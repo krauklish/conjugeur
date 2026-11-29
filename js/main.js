@@ -70,9 +70,19 @@ function start(root) {
     }
   }
 
-  function go(id) {
+  // The URL hash names the view (/#settings). The default view uses no hash.
+  function syncHash(id, push) {
+    const url = new URL(location.href);
+    url.hash = id === VIEWS[0].id ? '' : id;
+    if (url.href === location.href) return;
+    if (push) history.pushState(null, '', url);
+    else history.replaceState(null, '', url);
+  }
+
+  function go(id, { push = true } = {}) {
     if (id === current) return;
     const to = views.get(id);
+    syncHash(id, push);
     mark(id);
     if (!current) {
       current = id;
@@ -95,7 +105,13 @@ function start(root) {
     }, FADE_MS);
   }
 
-  go(VIEWS[0].id);
+  // Opens the view named by the hash, if any; unknown hashes fall back to the default.
+  const fromHash = () => {
+    const id = location.hash.slice(1);
+    return views.has(id) ? id : VIEWS[0].id;
+  };
+  window.addEventListener('hashchange', () => go(fromHash(), { push: false }));
+  go(fromHash(), { push: false });
   registerServiceWorker(nav);
 }
 
