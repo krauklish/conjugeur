@@ -13,6 +13,7 @@ export const FORMS = [
   { id: 'ind.futur', mood: 'Indicatif', label: 'Futur simple', kind: 'simple' },
   { id: 'subj.present', mood: 'Subjonctif', label: 'Présent', kind: 'simple' },
   { id: 'subj.passe', mood: 'Subjonctif', label: 'Passé', kind: 'compound', auxForm: 'subj.present' },
+  { id: 'cond.present', mood: 'Conditionnel', label: 'Présent', kind: 'simple' },
 ];
 
 export const SIMPLE_FORM_IDS = FORMS.filter((f) => f.kind === 'simple').map((f) => f.id);

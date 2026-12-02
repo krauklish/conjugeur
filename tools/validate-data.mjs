@@ -60,6 +60,13 @@ for (const v of VERBS) {
   const s = v.simple;
   checkEndings(inf, 'ind.imparfait', s['ind.imparfait'], ['ais', 'ais', 'ait', 'ions', 'iez', 'aient'], slots);
   checkEndings(inf, 'ind.futur', s['ind.futur'], ['rai', 'ras', 'ra', 'rons', 'rez', 'ront'], slots);
+  checkEndings(inf, 'cond.present', s['cond.present'], ['rais', 'rais', 'rait', 'rions', 'riez', 'raient'], slots);
+  // The conditionnel shares its stem with the futur: serai / serais, viendrai / viendrais.
+  for (const i of slots) {
+    const fu = s['ind.futur'][i], co = s['cond.present'][i];
+    const fs = fu.slice(0, -['rai', 'ras', 'ra', 'rons', 'rez', 'ront'][i].length), cs = co.slice(0, -['rais', 'rais', 'rait', 'rions', 'riez', 'raient'][i].length);
+    if (fs !== cs) err(inf, `cond.present[${i}] "${co}" stem differs from futur "${fu}"`);
+  }
   const pr = s['ind.present'];
   if (!v.impersonal) {
     if (!pr[3].endsWith('ons') && !PRESENT_EXC[3].includes(pr[3])) err(inf, `ind.present nous "${pr[3]}"`);

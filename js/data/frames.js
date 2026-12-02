@@ -84,4 +84,14 @@ export const FRAMES = [
   { id: 'spa-bien-que', form: 'subj.passe', text: "Bien que {S} ___ {C} hier, rien n'a changé.", cue: '« Bien que » + « hier » : concession sur un fait passé → subjonctif passé', notVerbs: OPINION },
   { id: 'spa-surpris', form: 'subj.passe', text: 'Tout le monde est surpris que {S} ___ {C} samedi dernier.', cue: '« Être surpris que » + « samedi dernier » → subjonctif passé' },
   { id: 'spa-possible', form: 'subj.passe', text: 'Il est possible que {S} ___ {C} avant-hier.', cue: '« Il est possible que » + « avant-hier » : fait passé incertain → subjonctif passé' },
+
+  // ── Conditionnel présent ──
+  { id: 'co-si-temps', form: 'cond.present', text: "Si j'avais plus de temps, {S} ___ {C}.", cue: '« Si » + imparfait : hypothèse → conditionnel présent' },
+  { id: 'co-si-argent', form: 'cond.present', text: "S'il avait plus d'argent, {S} ___ {C}.", cue: '« Si » + imparfait : hypothèse → conditionnel présent' },
+  { id: 'co-si-loto', form: 'cond.present', text: 'Si nous gagnions au loto, {S} ___ {C}.', cue: '« Si » + imparfait : hypothèse → conditionnel présent' },
+  { id: 'co-si-possible', form: 'cond.present', text: "Si c'était possible, {S} ___ {C}.", cue: '« Si » + imparfait : hypothèse → conditionnel présent' },
+  { id: 'co-si-demande', form: 'cond.present', text: 'Si on me le demandait, {S} ___ {C}.', cue: '« Si » + imparfait : hypothèse → conditionnel présent' },
+  { id: 'co-si-patron', form: 'cond.present', text: 'Si le patron était là, {S} ___ {C}.', cue: '« Si » + imparfait : hypothèse → conditionnel présent' },
+  { id: 'co-a-ta-place', form: 'cond.present', text: 'À ta place, {S} ___ {C}.', cue: '« À ta place » : conseil, situation imaginée → conditionnel présent', notPersons: [1], notSubjects: ['marie-et-toi'] },
+  { id: 'co-monde-ideal', form: 'cond.present', text: 'Dans un monde idéal, {S} ___ {C}.', cue: '« Dans un monde idéal » : situation imaginaire → conditionnel présent' },
 ];
