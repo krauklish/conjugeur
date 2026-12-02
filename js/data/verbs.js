@@ -4,7 +4,9 @@
 // Only simple tenses are stored; compound tenses derive from `aux` + `pp`.
 // Validate with `npm run validate` (add `-- --list` to proofread).
 
-export const VERBS = [
+import { LESSON_VERBS } from './lesson-verbs.js';
+
+const CORE_VERBS = [
   {
     inf: 'être', group: 3, aux: 'avoir', pp: 'été',
     simple: {
@@ -187,3 +189,6 @@ export const VERBS = [
     },
   },
 ];
+
+// Core verbs (hand-verified) followed by the verbs from the lessons (generated, see tools/import-base.mjs).
+export const VERBS = [...CORE_VERBS, ...LESSON_VERBS];

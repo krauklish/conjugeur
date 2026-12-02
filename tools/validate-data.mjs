@@ -19,7 +19,9 @@ function checkEndings(inf, id, row, endings, slots) {
     const f = row[i];
     if (typeof f !== 'string') continue;
     if (!f.endsWith(endings[i])) { err(inf, `${id}[${i}] "${f}" should end in -${endings[i]}`); continue; }
-    const s = f.slice(0, -endings[i].length);
+    let s = f.slice(0, -endings[i].length);
+    // Soft g / ç: « corrigeais », « commençais » before a/o only; before i the stem stays « corrig- », « commenc- ».
+    if (/^[ao]/.test(endings[i])) s = s.replace(/ge$/, 'g').replace(/ç$/, 'c');
     if (stem === null) stem = s;
     else if (s !== stem) err(inf, `${id}[${i}] "${f}" stem "${s}" differs from "${stem}"`);
   }

@@ -16,7 +16,9 @@ const BIEN_QUE_FRAMES = ['spa-bien-que']; // trivial act: « bien que… rien n'
 const NOW_FRAMES = ['pr-en-ce-moment', 'sp-normal', 'sp-surpris'];                                // « en ce moment »
 const SUMMER_FRAMES = ['im-chaque-ete', 'fu-quand-beau', 'pc-tout-l-ete'];
 
-export const COMPLEMENTS = {
+import { LESSON_COMPLEMENTS } from './lesson-complements.js';
+
+const CORE_COMPLEMENTS = {
   'être': [
     { text: 'en retard', notFrames: [...WISH_FRAMES, 'im-chaque-ete', ...FAR_FUTURE_FRAMES, 'pr-depuis', 'fu-quand-beau', 'fu-retraite', 'fu-quand-rentreras', ...LONG_PC_FRAMES, 'pc-tout-l-ete'] },
     { text: 'au travail', notFrames: [...FAR_FUTURE_FRAMES, ...COUNTED_PC_FRAMES, ...LONG_PC_FRAMES, 'fu-quand-beau', 'fu-retraite'] },
@@ -145,3 +147,6 @@ export const COMPLEMENTS = {
     { text: 'voyager', notForms: NOT_PERFECTIVE, notFrames: ['fu-prochaine-fois'] },
   ],
 };
+
+// Core complements followed by those for the lesson verbs (generated, see tools/import-base.mjs).
+export const COMPLEMENTS = { ...CORE_COMPLEMENTS, ...LESSON_COMPLEMENTS };
