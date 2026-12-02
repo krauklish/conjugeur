@@ -3,7 +3,7 @@
 // do not edit them by hand. tests/sw.test.js fails when they are stale.
 
 // <generated>
-const VERSION = '752beef9e07e';
+const VERSION = '2019392ae0f9';
 const PRECACHE = [
   './',
   'css/app.css',
@@ -41,7 +41,7 @@ const CACHE = `conjugeur-${VERSION}`;
 const url = (path) => new URL(path, self.registration.scope).href;
 
 self.addEventListener('install', (event) => {
-  // No skipWaiting() here: an update waits until the page asks for it.
+  // No skipWaiting() here: the page asks for activation when it is safe to reload.
   event.waitUntil(
     caches.open(CACHE).then((cache) =>
       cache.addAll(PRECACHE.map((p) => new Request(url(p), { cache: 'reload' })))),
