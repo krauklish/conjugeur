@@ -13,6 +13,11 @@
   --accent: #1440ff;
   --font: "Chivo", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --ease: cubic-bezier(.2, .7, .2, 1);
+  color-scheme: light dark;
+}
+/* Dark: follows the device setting. White on black, accent lightened for contrast. */
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #fff; --paper: #000; --accent: #7d96ff; }
 }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
