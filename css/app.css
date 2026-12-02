@@ -46,12 +46,6 @@ nav button { white-space: nowrap; transition: color .25s var(--ease); }
 nav button[aria-current="page"] { color: var(--accent); }
 
 /* Update notice: one caption line under the nav, unfolds like a drawer */
-.update { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .3s var(--ease), opacity .3s var(--ease); }
-.update > div { overflow: hidden; }
-.update.is-open { grid-template-rows: 1fr; opacity: 1; }
-.update p { display: flex; gap: 16px; align-items: baseline; padding: 0 20px 12px; }
-.update .link { margin-left: auto; white-space: nowrap; }
-.update .link:disabled { cursor: default; }
 
 /* Views: cross-fade */
 .view { padding-top: 36px; transition: opacity .2s var(--ease), transform .2s var(--ease); }

@@ -112,7 +112,7 @@ function start(root) {
   };
   window.addEventListener('hashchange', () => go(fromHash(), { push: false }));
   go(fromHash(), { push: false });
-  registerServiceWorker(nav);
+  registerServiceWorker();
 }
 
 // Sizes the app to the visible area, so the practice view's button sits above

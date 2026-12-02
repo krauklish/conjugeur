@@ -29,10 +29,6 @@ export const S = {
     clear: 'Effacer la progression',
     confirmClear: `Effacer toute la progression${NB}?`,
   },
-  update: {
-    text: 'Nouvelle version disponible',
-    action: 'Mettre à jour',
-  },
   irregular: 'irrégulier',
   group1: '1er groupe',
 };

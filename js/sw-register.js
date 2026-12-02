@@ -1,16 +1,15 @@
-// Service worker registration and the update notice.
+// Service worker registration and automatic updates.
 //
 // Development guard: on localhost / 127.0.0.1 the worker is NOT registered
 // unless the URL has ?sw=1. The worker serves cache-first, so while
 // developing it would keep handing back stale files.
 //
-// Updates never reload on their own: a new version shows a one-line notice,
-// and only « Mettre à jour » activates it and reloads (once).
+// Updates apply on their own, but never in the middle of an exercise: a new
+// version is activated and the page reloaded as soon as the tab is hidden
+// (or immediately when the page has only just loaded). The app is also
+// re-checked for a new version whenever the tab becomes visible again.
 
-import { el, nextFrame } from './ui/dom.js';
-import { S } from './ui/strings.js';
-
-export function registerServiceWorker(nav) {
+export function registerServiceWorker() {
   if (!('serviceWorker' in navigator)) return;
   const local = ['localhost', '127.0.0.1'].includes(location.hostname);
   if (local && new URLSearchParams(location.search).get('sw') !== '1') return;
@@ -21,21 +20,25 @@ export function registerServiceWorker(nav) {
 
     let reloading = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
-      if (!requested || reloading) return;
+      if (reloading) return;
       reloading = true;
       location.reload();
     });
 
-    let requested = false;
-    let notice = null;
-    const offer = (worker) => {
-      if (notice) { notice.worker = worker; return; }
-      notice = showNotice(nav, () => {
-        requested = true;
-        notice.worker.postMessage({ type: 'SKIP_WAITING' });
-      });
-      notice.worker = worker;
+    let pending = null;
+    const activate = () => {
+      if (pending) pending.postMessage({ type: 'SKIP_WAITING' });
     };
+    const offer = (worker) => {
+      pending = worker;
+      // Fresh page load: nothing to lose yet, so update right away.
+      if (document.hidden || performance.now() < 5000) activate();
+    };
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) activate();
+      else reg.update().catch(() => {});
+    });
 
     // A worker already waiting at page load.
     if (reg.waiting && navigator.serviceWorker.controller) offer(reg.waiting);
@@ -49,16 +52,4 @@ export function registerServiceWorker(nav) {
       });
     });
   });
-}
-
-function showNotice(nav, onConfirm) {
-  const button = el('button', { type: 'button', class: 'link' }, S.update.action);
-  const box = el('div', { class: 'update', role: 'status' },
-    el('div', {}, el('p', {}, el('span', {}, S.update.text), button)));
-  // Must not take focus away from the answer field.
-  button.addEventListener('pointerdown', (e) => e.preventDefault());
-  button.addEventListener('click', () => { button.disabled = true; onConfirm(); });
-  nav.after(box);
-  nextFrame(() => box.classList.add('is-open'));
-  return {};
 }
