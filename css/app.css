@@ -45,8 +45,6 @@ nav { display: flex; justify-content: space-between; align-items: baseline; padd
 nav button { white-space: nowrap; transition: color .25s var(--ease); }
 nav button[aria-current="page"] { color: var(--accent); }
 
-/* Update notice: one caption line under the nav, unfolds like a drawer */
-
 /* Views: cross-fade */
 .view { padding-top: 36px; transition: opacity .2s var(--ease), transform .2s var(--ease); }
 .view.is-leaving, .view.is-entering { opacity: 0; transform: translateY(6px); }

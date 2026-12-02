@@ -20,14 +20,18 @@ export function registerServiceWorker() {
 
     let reloading = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
-      if (reloading) return;
+      // Only reload for an update we requested, not for a first install claiming the page.
+      if (!requested || reloading) return;
       reloading = true;
       location.reload();
     });
 
     let pending = null;
+    let requested = false;
     const activate = () => {
-      if (pending) pending.postMessage({ type: 'SKIP_WAITING' });
+      if (!pending) return;
+      requested = true;
+      pending.postMessage({ type: 'SKIP_WAITING' });
     };
     const offer = (worker) => {
       pending = worker;
