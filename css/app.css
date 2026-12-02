@@ -87,11 +87,17 @@ nav button[aria-current="page"] { color: var(--accent); }
 .expected:not([hidden]) { margin-left: .25em; }
 .is-shaking .blank-wrap { animation: shake .32s var(--ease); }
 @keyframes shake { 20% { transform: translateX(-6px); } 50% { transform: translateX(5px); } 80% { transform: translateX(-3px); } }
+/* Correct: the typed answer gives a slight pop. */
+.is-correct .blank { animation: pop .32s var(--ease); }
+@keyframes pop { 40% { transform: scale(1.08); } }
 .mirror { position: absolute; visibility: hidden; white-space: pre; left: 0; top: 0; pointer-events: none; }
 
 /* Caption: the verb hint, then the explanation. Three lines are reserved so
    the sentence stays put when one replaces the other. */
 .caption { min-height: 60px; transition: opacity .18s var(--ease); text-wrap: balance; }
+/* The explanation fades in once the answer is checked. */
+.is-checked .caption { animation: fade-in .3s var(--ease); }
+@keyframes fade-in { from { opacity: 0; } }
 .sentence.is-out + .caption, .sentence.is-in + .caption { opacity: 0; }
 
 .empty-state { flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; }
