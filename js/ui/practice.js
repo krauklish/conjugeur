@@ -89,7 +89,11 @@ export function mountPractice(container, ctx) {
     expected.hidden = true;
     expected.textContent = '';
     phase = 'answering';
+    // Resize the blank without animating, so the sentence doesn't slide around.
+    input.classList.add('is-resetting');
     fit();
+    void input.offsetWidth;
+    input.classList.remove('is-resetting');
     form.className = 'practice';
   }
 

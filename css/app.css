@@ -69,6 +69,10 @@ nav button[aria-current="page"] { color: var(--accent); }
   transition: color .2s var(--ease), width .12s var(--ease);
 }
 .blank.is-filled, .is-checked .blank { color: var(--accent); }
+/* The first typed letter is accent right away, not faded in from ink. */
+.practice:not(.is-checked) .blank.is-filled { transition: width .12s var(--ease); }
+/* A new exercise resizes the blank at once, so the text doesn't slide. */
+.blank.is-resetting { transition: none; }
 .is-checked .blank { caret-color: transparent; }
 /* Wrong: the typed text is struck through in ink; the answer follows in accent. */
 .is-wrong .blank {
