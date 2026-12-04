@@ -53,7 +53,9 @@ export function mountPractice(container, ctx) {
   // No submit button: the field is the only input, so Enter submits the form.
   const form = el('form', { class: 'practice', autocomplete: 'off', novalidate: true },
     el('div', { class: 'stage' }, sentence, caption));
-  const empty = el('p', { class: 'empty-state', hidden: true }, S.empty);
+  // Zero screen: nothing to practise; the link goes to the settings view (hash routing in main.js).
+  const empty = el('div', { class: 'empty-state', hidden: true },
+    el('p', {}, S.empty.before, el('a', { href: '#settings' }, S.empty.link), S.empty.after));
   container.append(form, empty);
 
   const available = new Map();

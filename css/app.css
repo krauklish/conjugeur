@@ -1,5 +1,6 @@
 /* Conjugeur. Black on white, one accent, 1px black rules.
-   Two type styles only: .t-display and body (small text uses body too). */
+   Three type styles (Figma): .t-display 40/48 Light, body 20/28 Regular,
+   .t-caption 16/20 Medium lowercase. */
 @font-face {
   font-family: "Chivo";
   src: url("../fonts/chivo-latin-wght.woff2") format("woff2");
@@ -26,7 +27,8 @@ body {
   color: var(--ink);
   font: 400 20px/1.4 var(--font); /* Body: 20/28 */
 }
-.t-display { font-size: 40px; line-height: 1.2; font-weight: 300; letter-spacing: 0; } /* 40/48 */
+.t-display { font-size: 40px; line-height: 48px; font-weight: 300; letter-spacing: 0; } /* 40/48 */
+.t-caption { font-size: 16px; line-height: 20px; font-weight: 500; letter-spacing: 0; text-transform: lowercase; } /* 16/20 */
 button, input { font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; }
 button { background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
@@ -97,16 +99,21 @@ nav button[aria-current="page"] { color: var(--accent); }
 .sentence.is-out + .caption, .sentence.is-in + .caption { opacity: 0; }
 
 .empty-state { flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; }
+.empty-state p { width: 100%; }
+a { color: inherit; }
 
-/* Settings */
-h1 { margin-bottom: 28px; }
-h1 + .empty { margin: -12px 0 28px; }
-section + section { margin-top: 36px; }
-.row { display: flex; align-items: baseline; gap: 16px; margin-bottom: 12px; }
-.row .links { margin-left: auto; display: flex; gap: 16px; }
-.row .links button, .link { border-bottom: 1px solid var(--ink); }
-.group { margin-top: 18px; }
-.group > span { display: block; margin-bottom: 10px; }
+/* Settings and progress: a column with 36px between blocks; a section is its
+   title and what it holds, 16px apart (8px on the progress view). */
+.view:not(#view-practice) { display: flex; flex-direction: column; gap: 36px; }
+section { display: flex; flex-direction: column; gap: 16px; }
+#view-progress section, section.is-sync { gap: 8px; }
+.row { display: flex; align-items: flex-start; }
+.row .links { margin-left: auto; display: flex; }
+.row .links button { padding-left: 16px; }
+.row .links button, .link, .empty-state a {
+  text-decoration: underline; text-decoration-thickness: from-font; text-underline-position: from-font;
+}
+section > .link { align-self: flex-start; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip {
   padding: 9px 14px; border: 1px solid var(--ink);
@@ -114,27 +121,28 @@ section + section { margin-top: 36px; }
 }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 
-/* Sync: text and underlined actions; the link and code are long, unbroken strings */
-.sync p + p, .sync p + form, .sync form + p { margin-top: 12px; }
+/* Sync: caption type; the link and code are long, unbroken strings */
+.sync { display: flex; flex-direction: column; gap: 8px; }
+.sync-pair { display: flex; flex-direction: column; gap: 2px; }
 .sync .links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
 .sync-secret { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; color: var(--accent); user-select: all; }
 .sync-join { display: flex; align-items: baseline; gap: 16px; }
 .field {
   flex: 1; min-width: 0; padding: 4px 0; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0;
-  background: transparent; outline: none; caret-color: var(--accent);
+  background: transparent; outline: none; caret-color: var(--accent); text-transform: none;
 }
 .field:focus { border-bottom-color: var(--accent); }
 
-/* Progress */
-.list { list-style: none; padding: 0; border-top: 1px solid var(--ink); }
-.list li { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--ink); }
-.list li span:last-child { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--accent); white-space: nowrap; }
-.table-wrap { max-width: 100%; }
-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-th, td { padding: 9px 0 9px 6px; text-align: right; border-bottom: 1px solid var(--ink); font-weight: inherit; white-space: nowrap; vertical-align: baseline; }
-th:first-child, td:first-child { text-align: left; padding-left: 0; }
-/* The first column names a conjugation pattern (« parler et 19 autres »): it may wrap, the figures may not. */
-td:first-child { text-transform: none; font-size: 20px; line-height: 1.4; font-weight: 400; white-space: normal; }
+/* Progress: rows are 39px (9 + 20 + 9 + 1px rule), caption type */
+.list { list-style: none; padding: 0; }
+.list li { display: flex; align-items: center; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--ink); }
+.list li span:first-child, .list li span:last-child { color: var(--accent); }
+.list li span:last-child { margin-left: auto; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.table-wrap { max-width: 100%; overflow-x: auto; } /* Figma has six forms; a seventh scrolls rather than squeezing */
+table { width: 100%; min-width: max-content; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 9px 0; text-align: right; border-bottom: 1px solid var(--ink); font-weight: inherit; white-space: nowrap; vertical-align: baseline; }
+th:first-child, td:first-child { text-align: left; min-width: 98px; }
+th:not(:first-child), td:not(:first-child) { min-width: 42px; width: 42px; }
 abbr { text-decoration: none; }
 
 @media (prefers-reduced-motion: reduce) {
