@@ -34,8 +34,13 @@ for (const v of VERBS) {
   seen.add(inf);
   if (!['être', 'avoir'].includes(v.aux)) err(inf, `bad aux "${v.aux}"`);
   if (typeof v.pp !== 'string' || !v.pp) err(inf, 'empty pp');
-  if (![1, 3].includes(v.group)) err(inf, `bad group "${v.group}" (1 or 3)`);
+  if (![1, 2, 3].includes(v.group)) err(inf, `bad group "${v.group}" (1, 2 or 3)`);
   if (v.group === 1 && !inf.endsWith('er')) err(inf, 'group 1 must end in -er');
+  // 2e groupe: -ir with the -iss- infix (finir, finissons). partir, sentir… are group 3.
+  if (v.group === 2 && !(inf.endsWith('ir') && v.simple?.['ind.present']?.[3]?.endsWith('issons'))) err(inf, 'group 2 must end in -ir and have nous -issons');
+  // A reflexive verb is keyed by its reflexive infinitive, takes être, and the other way round.
+  if (!!v.pronominal !== /^(se |s')/.test(inf)) err(inf, 'pronominal flag and « se / s\' » infinitive must go together');
+  if (v.pronominal && v.aux !== 'être') err(inf, 'reflexive verbs take être');
   const keys = Object.keys(v.simple ?? {}).sort();
   const want = [...SIMPLE_FORM_IDS].sort();
   if (keys.join() !== want.join()) { err(inf, `simple keys [${keys}] != [${want}]`); continue; }

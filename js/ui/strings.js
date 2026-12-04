@@ -54,6 +54,7 @@ export const S = {
   },
   irregular: 'irrégulier',
   group1: '1er groupe',
+  group2: '2e groupe',
 };
 
 
@@ -119,9 +120,9 @@ export function formTitle(formId) {
   return isIndicatif(f) ? f.label : `${f.mood} · ${f.label}`;
 }
 
-// Hint under the sentence: « aller · irrégulier », « parler · 1er groupe ».
+// Hint under the sentence: « aller · irrégulier », « parler · 1er groupe », « finir · 2e groupe ».
 export function verbHint(infinitive, group) {
-  return `${infinitive} · ${group === 1 ? S.group1 : S.irregular}`;
+  return `${infinitive} · ${group === 1 ? S.group1 : group === 2 ? S.group2 : S.irregular}`;
 }
 
 // Ends a phrase with a period unless it already ends with terminal punctuation.
