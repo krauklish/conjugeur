@@ -8,7 +8,8 @@ import fs from 'node:fs';
 const src = process.argv[2] ?? new URL('../../french-base/packs/conjugeur.json', import.meta.url).pathname;
 const pack = JSON.parse(fs.readFileSync(src, 'utf8'));
 // Core verbs are read from the source text so the tool also runs when the generated modules do not exist yet.
-const coreInfs = new Set([...fs.readFileSync(new URL('../js/data/verbs.js', import.meta.url), 'utf8').matchAll(/inf: '([^']+)'/g)].map((m) => m[1]));
+// The literal may hold an escaped apostrophe (« s\'occuper »).
+const coreInfs = new Set([...fs.readFileSync(new URL('../js/data/verbs.js', import.meta.url), 'utf8').matchAll(/inf: '((?:[^'\\]|\\.)+)'/g)].map((m) => m[1].replace(/\\(.)/g, '$1')));
 const FORMS = ['ind.present', 'ind.imparfait', 'ind.futur', 'subj.present', 'cond.present'];
 const name = (v) => v.reflexive_inf ?? v.inf;            // « se lever », « s'intéresser » (the app keys reflexive verbs by this name)
 const pick = (v) => v.simple && v.complements && !coreInfs.has(name(v));

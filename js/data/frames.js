@@ -3,13 +3,13 @@
 
 const NO_HABIT = ['savoir', 'croire', 'aimer', 'vouloir', 'trouver']; // stative/perfective verbs odd with repeated-habit markers
 const NO_COUNTED = ['savoir', 'vouloir', 'croire', 'aimer'];          // odd with "pour la première fois", "deux fois"…
-const NO_OFTEN = ['savoir', 'vouloir', 'aimer', 'trouver'];           // odd with "plus souvent"
+const NO_OFTEN = ['savoir', 'vouloir', 'aimer', 'trouver', 'se sentir']; // odd with "plus souvent"
 const OPINION = ['trouver', 'aimer', 'croire'];                       // opinions/feelings: cannot be ordered or arranged
 const MODALS = ['falloir', 'devoir', 'vouloir'];                      // modal + modal (« il faut qu'il faille… »)
 // Action verbs: with « maintenant » the passé composé is also possible; with a long duration they need a habit reading.
-const ACTION = ['faire', 'dire', 'aller', 'voir', 'venir', 'prendre', 'donner', 'parler', 'mettre', 'passer'];
+const ACTION = ['faire', 'dire', 'aller', 'voir', 'venir', 'prendre', 'donner', 'parler', 'mettre', 'passer', 'finir', 'partir'];
 // Stative/modal verbs: with a bare past time point (« hier soir »…) the imparfait is equally natural.
-const NO_TIMEPOINT_PC = ['être', 'devoir', 'falloir', 'pouvoir', 'vouloir'];
+const NO_TIMEPOINT_PC = ['être', 'devoir', 'falloir', 'pouvoir', 'vouloir', 'se sentir'];
 // « Pendant » + bounded duration frames exist for the stative/modal verbs; action verbs have enough PC frames.
 const NO_DURATION_PC = [...ACTION, 'savoir', 'trouver'];
 const NO_SHORT_DURATION_PC = [...NO_DURATION_PC, 'aimer', 'croire']; // a week / a summer is too short for liking or believing

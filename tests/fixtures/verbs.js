@@ -41,4 +41,19 @@ export const VERBS = [
     'cond.present': [null, null, 'faudrait', null, null, null],
     'subj.present': [null, null, 'faille', null, null, null],
   } },
+  // 2e groupe (-iss-), and a reflexive -ir verb with être: tables are the plain verb's.
+  { inf: 'finir', aux: 'avoir', pp: 'fini', simple: {
+    'ind.present': ['finis', 'finis', 'finit', 'finissons', 'finissez', 'finissent'],
+    'ind.imparfait': ['finissais', 'finissais', 'finissait', 'finissions', 'finissiez', 'finissaient'],
+    'ind.futur': ['finirai', 'finiras', 'finira', 'finirons', 'finirez', 'finiront'],
+    'cond.present': ['finirais', 'finirais', 'finirait', 'finirions', 'finiriez', 'finiraient'],
+    'subj.present': ['finisse', 'finisses', 'finisse', 'finissions', 'finissiez', 'finissent'],
+  } },
+  { inf: 'se sentir', aux: 'être', pp: 'senti', pronominal: true, simple: {
+    'ind.present': ['sens', 'sens', 'sent', 'sentons', 'sentez', 'sentent'],
+    'ind.imparfait': ['sentais', 'sentais', 'sentait', 'sentions', 'sentiez', 'sentaient'],
+    'ind.futur': ['sentirai', 'sentiras', 'sentira', 'sentirons', 'sentirez', 'sentiront'],
+    'cond.present': ['sentirais', 'sentirais', 'sentirait', 'sentirions', 'sentiriez', 'sentiraient'],
+    'subj.present': ['sente', 'sentes', 'sente', 'sentions', 'sentiez', 'sentent'],
+  } },
 ];

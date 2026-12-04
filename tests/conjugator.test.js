@@ -58,6 +58,16 @@ test('opts.aux override on passer', () => {
   assert.deepEqual(cj('aller', 'ind.pc', { person: 0, gender: 'f' }, { aux: 'avoir' }), ['ai allé']);
 });
 
+test('2e groupe and a reflexive -ir verb', () => {
+  assert.deepEqual(cj('finir', 'ind.present', { person: 3 }), ['finissons']);
+  assert.deepEqual(cj('finir', 'ind.pc', { person: 5, gender: 'f' }), ['ont fini']);
+  assert.deepEqual(cj('finir', 'subj.passe', { person: 0 }), ['aie fini']);
+  assert.deepEqual(cj('se sentir', 'ind.present', { person: 0 }), ['me sens']);
+  assert.deepEqual(cj('se sentir', 'cond.present', { person: 4 }), ['vous sentiriez']);
+  assert.deepEqual(cj('se sentir', 'ind.pc', { person: 5, gender: 'f' }), ['se sont senties']);
+  assert.deepEqual(cj('se sentir', 'subj.passe', { person: 1, gender: 'm' }), ['te sois senti']);
+});
+
 test('falloir defective persons', () => {
   for (const p of [0, 1, 3, 4, 5]) for (const { id } of FORMS) assert.equal(cj('falloir', id, { person: p }), null, `${id}/${p}`);
   assert.deepEqual(cj('falloir', 'subj.passe', { person: 2 }), ['ait fallu']);

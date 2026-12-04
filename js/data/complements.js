@@ -146,6 +146,40 @@ const CORE_COMPLEMENTS = {
     { text: 'le chocolat', notForms: NOT_PERFECTIVE, notFrames: ['fu-prochaine-fois'] },
     { text: 'voyager', notForms: NOT_PERFECTIVE, notFrames: ['fu-prochaine-fois'] },
   ],
+  // « s'occuper de » : no complement names people the subject list also has (« les enfants s'occupent des enfants »).
+  's\'occuper': [
+    { text: 'du jardin', notFrames: ['fu-quelques-annees'] },
+    { text: 'des invités', notFrames: ['pr-tous-les-jours', 'im-tous-les-jours', 'pr-lundi', 'pr-depuis', ...LONG_PC_FRAMES, ...FAR_FUTURE_FRAMES, 'fu-retraite', 'fu-quand-beau'] },
+    { text: 'du chien des voisins', notFrames: [...FAR_FUTURE_FRAMES, 'fu-quand-beau'] },
+    { text: 'de la cuisine', notFrames: [...FAR_FUTURE_FRAMES, 'fu-quand-beau'] },
+    { text: 'des billets de train', notFrames: ['pr-tous-les-jours', 'im-tous-les-jours', 'pr-lundi', 'im-campagne', 'pr-depuis', ...DURATION_PC_FRAMES, ...FAR_FUTURE_FRAMES, 'fu-dix-ans', 'fu-retraite', 'fu-quand-beau', ...BIEN_QUE_FRAMES] },
+  ],
+  'finir': [
+    { text: 'le travail avant les autres', notFrames: ['fu-quelques-annees', 'fu-retraite', 'fu-quand-beau'] },
+    { text: 'de travailler tôt', notFrames: ['fu-quelques-annees', 'fu-retraite'] },
+    { text: 'le repas par un café', notFrames: [...FAR_FUTURE_FRAMES, 'fu-quand-beau', ...BIEN_QUE_FRAMES] },
+    // One-off task: no habit, no repetition, and none of the (all habitual or descriptive) imparfait frames.
+    { text: 'le rapport', notForms: ['ind.imparfait'], notFrames: [...HABIT_FRAMES, 'pr-depuis', ...COUNTED_PC_FRAMES, ...FAR_FUTURE_FRAMES, 'fu-dix-ans', 'fu-retraite', 'fu-quand-beau', 'sp-rare'] },
+    { text: 'les restes', notFrames: ['pr-actuellement', 'pr-depuis', 'pc-premiere-fois', 'sp-pour-que', ...FAR_FUTURE_FRAMES, 'fu-dix-ans', 'fu-retraite', 'fu-quand-beau', ...BIEN_QUE_FRAMES] },
+  ],
+  // A departure is an event: « en ce moment / depuis deux mois, il part en vacances » is odd (the passé
+  // composé « il est parti » is what one says), so the destinations stay out of the présent; the two
+  // habitual complements (au travail à vélo, tôt) carry it.
+  'partir': [
+    { text: 'en vacances', notForms: ['ind.present'], notFrames: ['im-tous-les-jours', 'im-campagne', 'fu-quelques-annees'] },
+    { text: 'à l\'étranger', notForms: ['ind.present'], notFrames: ['im-tous-les-jours', 'im-campagne', 'fu-quand-beau'] },
+    { text: 'au travail à vélo', notFrames: ['pc-hier-soir', 'im-campagne', ...FAR_FUTURE_FRAMES, 'fu-retraite', 'fu-quand-rentreras', 'sp-rare', 'sp-possible', 'spa-doute', 'spa-crois-pas', ...BIEN_QUE_FRAMES] },
+    { text: 'tôt', notFrames: ['pc-premiere-fois', ...FAR_FUTURE_FRAMES, 'fu-retraite'] },
+    { text: 'à la mer', notFrames: ['pr-en-ce-moment', ...ONGOING_FRAMES, 'pr-tous-les-jours', 'im-tous-les-jours', 'pr-lundi', ...FAR_FUTURE_FRAMES] },
+  ],
+  // Only invariable complements: an adjective would have to agree with the subject (« fatigué(e)(s) »).
+  'se sentir': [
+    { text: 'mieux', notFrames: ['pr-habitude', 'pr-lundi', 'im-tous-les-jours', 'im-campagne', 'pc-une-seule-fois', 'pc-deux-fois', 'pc-trois-fois'] },
+    { text: 'mal', notForms: ['ind.futur'], notFrames: [...WISH_FRAMES, 'pc-premiere-fois', ...LONG_PC_FRAMES] },
+    { text: 'bien dans cette ville', notFrames: [...HABIT_FRAMES, 'sp-rare', 'sp-pense-pas', 'sp-possible', 'pc-une-seule-fois', 'pc-deux-fois', 'pc-trois-fois'] },
+    { text: 'en sécurité dans ce quartier', notFrames: [...HABIT_FRAMES, 'sp-rare', 'sp-pense-pas', 'sp-possible', 'pc-une-seule-fois', 'pc-deux-fois', 'pc-trois-fois'] },
+    { text: 'à l\'aise avec les collègues', notFrames: ['pr-lundi', 'pr-tous-les-jours', 'im-tous-les-jours', 'im-campagne', 'im-chaque-ete', 'sp-rare', 'fu-retraite', 'fu-quand-beau'] },
+  ],
 };
 
 // Conditionnel présent: the hypothetical frames suit most complements, but a few read absurdly
@@ -163,8 +197,33 @@ const COND_RULES = {
   'devoir': { '*': COND_OBLIGATION }, 'falloir': { '*': COND_OBLIGATION },
   'trouver': { '*': [...COND_IF, 'co-monde-ideal', 'co-si-possible'] },
   'croire': { '*': COND_OBLIGATION },
+  's\'occuper': {
+    'du jardin': ['co-si-argent', 'co-si-loto', 'co-si-patron'], 'des invités': ['co-si-argent', 'co-si-loto'],
+    'du chien des voisins': ['co-si-argent', 'co-si-loto', 'co-si-patron'], 'de la cuisine': ['co-si-argent', 'co-si-loto', 'co-si-patron'],
+    'des billets de train': ['co-si-argent', 'co-si-loto'],
+  },
+  'finir': {
+    'de travailler tôt': ['co-si-temps'], 'le repas par un café': ['co-si-loto', 'co-si-demande', 'co-si-patron'],
+    'le rapport': ['co-si-argent', 'co-si-loto', 'co-monde-ideal'], 'les restes': [...COND_IF, 'co-si-patron', 'co-monde-ideal'],
+    'le travail avant les autres': ['co-si-argent', 'co-si-loto'],
+  },
+  'partir': {
+    'en vacances': ['co-si-demande', 'co-si-patron'], 'à l\'étranger': ['co-si-patron'],
+    'au travail à vélo': ['co-si-argent', 'co-si-loto', 'co-si-demande', 'co-si-patron'],
+    'tôt': [...COND_IF, 'co-monde-ideal'], 'à la mer': ['co-si-demande', 'co-si-patron'],
+  },
+  'se sentir': {
+    'mieux': ['co-si-possible', 'co-si-demande'], 'mal': [...COND_IF, 'co-si-possible', 'co-si-demande', 'co-monde-ideal'],
+    'bien dans cette ville': ['co-si-temps', 'co-si-possible', 'co-si-demande', 'co-si-patron'],
+    'en sécurité dans ce quartier': [...COND_IF, 'co-si-possible', 'co-si-demande', 'co-si-patron'],
+    'à l\'aise avec les collègues': [...COND_IF, 'co-si-possible', 'co-si-demande'],
+  },
 };
 for (const [inf, rules] of Object.entries(COND_RULES)) {
+  // A rule whose text matches no complement is a typo, not an exclusion.
+  for (const text of Object.keys(rules)) {
+    if (text !== '*' && !CORE_COMPLEMENTS[inf].some((c) => c.text === text)) throw new Error(`COND_RULES: no complement "${text}" for ${inf}`);
+  }
   for (const c of CORE_COMPLEMENTS[inf]) {
     const extra = rules[c.text] ?? rules['*'];
     if (extra) c.notFrames = [...(c.notFrames ?? []), ...extra];

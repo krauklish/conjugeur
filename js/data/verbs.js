@@ -1,6 +1,8 @@
-// Conjugation data for the 20 most frequent French verbs.
+// Conjugation data for the core verbs: the 20 most frequent French verbs, then four added by the owner
+// (s'occuper, finir, partir, se sentir).
 // Person index: 0 je, 1 tu, 2 il/elle/on, 3 nous, 4 vous, 5 ils/elles.
-// group: 1 = regular -er verb, 3 = irregular (shown as « irrégulier »).
+// group: 1 = regular -er verb, 2 = regular -ir verb with -iss- (finir), 3 = irregular (shown as « irrégulier »).
+// pronominal: true = reflexive verb, keyed by its reflexive infinitive; the tables are the plain verb's.
 // Only simple tenses are stored; compound tenses derive from `aux` + `pp`.
 // Validate with `npm run validate` (add `-- --list` to proofread).
 
@@ -206,6 +208,49 @@ const CORE_VERBS = [
       'ind.futur':     ['aimerai', 'aimeras', 'aimera',  'aimerons', 'aimerez', 'aimeront'],
       'cond.present': ['aimerais', 'aimerais', 'aimerait', 'aimerions', 'aimeriez', 'aimeraient'],
       'subj.present':  ['aime',    'aimes',   'aime',    'aimions',  'aimiez',  'aiment'],
+    },
+  },
+  // Added 2026-12-04 (owner's choice): a reflexive -er verb, the -ir/-iss- type, the other common
+  // -ir type with être, and its reflexive. Tables of reflexive verbs are the plain verb's (see README).
+  {
+    inf: 's\'occuper', group: 1, aux: 'être', pp: 'occupé', pronominal: true,
+    simple: {
+      'ind.present':   ['occupe',  'occupes', 'occupe',  'occupons', 'occupez', 'occupent'],
+      'ind.imparfait': ['occupais', 'occupais', 'occupait', 'occupions', 'occupiez', 'occupaient'],
+      'ind.futur':     ['occuperai', 'occuperas', 'occupera', 'occuperons', 'occuperez', 'occuperont'],
+      'cond.present': ['occuperais', 'occuperais', 'occuperait', 'occuperions', 'occuperiez', 'occuperaient'],
+      'subj.present':  ['occupe',  'occupes', 'occupe',  'occupions', 'occupiez', 'occupent'],
+    },
+  },
+  {
+    inf: 'finir', group: 2, aux: 'avoir', pp: 'fini',
+    simple: {
+      'ind.present':   ['finis',   'finis',   'finit',   'finissons', 'finissez', 'finissent'],
+      'ind.imparfait': ['finissais', 'finissais', 'finissait', 'finissions', 'finissiez', 'finissaient'],
+      'ind.futur':     ['finirai', 'finiras', 'finira',  'finirons', 'finirez', 'finiront'],
+      'cond.present': ['finirais', 'finirais', 'finirait', 'finirions', 'finiriez', 'finiraient'],
+      'subj.present':  ['finisse', 'finisses', 'finisse', 'finissions', 'finissiez', 'finissent'],
+    },
+  },
+  {
+    inf: 'partir', group: 3, aux: 'être', pp: 'parti',
+    simple: {
+      'ind.present':   ['pars',    'pars',    'part',    'partons',  'partez',  'partent'],
+      'ind.imparfait': ['partais', 'partais', 'partait', 'partions', 'partiez', 'partaient'],
+      'ind.futur':     ['partirai', 'partiras', 'partira', 'partirons', 'partirez', 'partiront'],
+      'cond.present': ['partirais', 'partirais', 'partirait', 'partirions', 'partiriez', 'partiraient'],
+      'subj.present':  ['parte',   'partes',  'parte',   'partions', 'partiez', 'partent'],
+    },
+  },
+  {
+    // The plain « sentir » is a lesson verb (avoir); the reflexive is its own entry, with être.
+    inf: 'se sentir', group: 3, aux: 'être', pp: 'senti', pronominal: true,
+    simple: {
+      'ind.present':   ['sens',    'sens',    'sent',    'sentons',  'sentez',  'sentent'],
+      'ind.imparfait': ['sentais', 'sentais', 'sentait', 'sentions', 'sentiez', 'sentaient'],
+      'ind.futur':     ['sentirai', 'sentiras', 'sentira', 'sentirons', 'sentirez', 'sentiront'],
+      'cond.present': ['sentirais', 'sentirais', 'sentirait', 'sentirions', 'sentiriez', 'sentiraient'],
+      'subj.present':  ['sente',   'sentes',  'sente',   'sentions', 'sentiez', 'sentent'],
     },
   },
 ];
