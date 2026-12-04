@@ -81,7 +81,7 @@ test('allForms', () => {
   const falloir = c.allForms('falloir');
   assert.equal(falloir.length, FORMS.length);
   assert.ok(falloir.every((f) => f.person === 2));
-  assert.deepEqual(falloir.map((f) => f.answers[0]), ['faut', 'a fallu', 'fallait', 'faudra', 'faille', 'ait fallu']);
+  assert.deepEqual(falloir.map((f) => f.answers[0]), ['faut', 'a fallu', 'fallait', 'faudra', 'faille', 'ait fallu', 'faudrait']);
 });
 
 test('every registry form is conjugable for aller', () => {

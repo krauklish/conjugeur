@@ -16,7 +16,9 @@ const BIEN_QUE_FRAMES = ['spa-bien-que']; // trivial act: « bien que… rien n'
 const NOW_FRAMES = ['pr-en-ce-moment', 'sp-normal', 'sp-surpris'];                                // « en ce moment »
 const SUMMER_FRAMES = ['im-chaque-ete', 'fu-quand-beau', 'pc-tout-l-ete'];
 
-export const COMPLEMENTS = {
+import { LESSON_COMPLEMENTS } from './lesson-complements.js';
+
+const CORE_COMPLEMENTS = {
   'être': [
     { text: 'en retard', notFrames: [...WISH_FRAMES, 'im-chaque-ete', ...FAR_FUTURE_FRAMES, 'pr-depuis', 'fu-quand-beau', 'fu-retraite', 'fu-quand-rentreras', ...LONG_PC_FRAMES, 'pc-tout-l-ete'] },
     { text: 'au travail', notFrames: [...FAR_FUTURE_FRAMES, ...COUNTED_PC_FRAMES, ...LONG_PC_FRAMES, 'fu-quand-beau', 'fu-retraite'] },
@@ -145,3 +147,29 @@ export const COMPLEMENTS = {
     { text: 'voyager', notForms: NOT_PERFECTIVE, notFrames: ['fu-prochaine-fois'] },
   ],
 };
+
+// Conditionnel présent: the hypothetical frames suit most complements, but a few read absurdly
+// (« Si j'avais plus de temps, je serais en retard »). Exclusions are listed here by complement text.
+const COND_IF = ['co-si-temps', 'co-si-argent', 'co-si-loto'];   // « if I had more time / money / won the lottery » = a wish
+const COND_ALL = [...COND_IF, 'co-si-possible', 'co-si-demande', 'co-si-patron', 'co-a-ta-place', 'co-monde-ideal'];
+const COND_OBLIGATION = [...COND_IF, 'co-monde-ideal', 'co-si-possible'];   // devoir, falloir: keep advice, request, boss
+const COND_RULES = {
+  'être': { 'en retard': COND_ALL.filter((f) => f !== 'co-si-patron'), 'au travail': [...COND_IF, 'co-monde-ideal'] },
+  'avoir': {
+    'de la chance': COND_IF, 'un problème avec la voiture': COND_ALL,
+    'rendez-vous chez le médecin': [...COND_IF, 'co-monde-ideal', 'co-si-demande'],
+    'beaucoup de travail': COND_ALL.filter((f) => f !== 'co-si-patron'), 'du temps libre': ['co-si-temps'],
+  },
+  'devoir': { '*': COND_OBLIGATION }, 'falloir': { '*': COND_OBLIGATION },
+  'trouver': { '*': [...COND_IF, 'co-monde-ideal', 'co-si-possible'] },
+  'croire': { '*': COND_OBLIGATION },
+};
+for (const [inf, rules] of Object.entries(COND_RULES)) {
+  for (const c of CORE_COMPLEMENTS[inf]) {
+    const extra = rules[c.text] ?? rules['*'];
+    if (extra) c.notFrames = [...(c.notFrames ?? []), ...extra];
+  }
+}
+
+// Core complements followed by those for the lesson verbs (generated, see tools/import-base.mjs).
+export const COMPLEMENTS = { ...CORE_COMPLEMENTS, ...LESSON_COMPLEMENTS };

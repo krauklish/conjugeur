@@ -42,6 +42,7 @@ const SHORT = {
   'ind.futur': 'Fut.',
   'subj.present': `S.${NB}pr.`,
   'subj.passe': `S.${NB}pa.`,
+  'cond.present': 'Cond.',
 };
 
 // Short column label for a form; falls back to the first letters of its label.

@@ -27,6 +27,10 @@ export function createChecker({ verbs }) {
     const form = formById(ex.formId);
     if (!form) throw new Error(`Unknown form id: ${ex.formId}`);
     const out = [];
+    // Reflexive verb typed without its pronoun (« lève » for « me lève »): the commonest slip.
+    if (verb.pronominal) {
+      out.push({ note: { kind: 'pronoun' }, answers: ex.answers.map((a) => a.replace(/^(m'|t'|s')/, '').replace(/^(me|te|se|nous|vous) /, '')) });
+    }
     const safe = (f) => { try { return f() ?? []; } catch { return []; } };
     const any = (person) => ({ person, gender: null, number: null });
 
