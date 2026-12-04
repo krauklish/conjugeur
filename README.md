@@ -73,6 +73,9 @@ the key; the stored document is not deleted (the backend has no delete).
 current and answers 409 with the current copy otherwise. Requests from origins other than
 `https://krauklish.github.io` and localhost are refused; bodies are capped at 256 KB.
 `node sync/dev-server.mjs` runs the same handler locally with an in-memory store.
+There is no rate limiting: someone who learns the Worker's address cannot read any document without
+its key, but could use up the free tier's daily KV writes with junk requests, which would stop syncing
+until the quota resets. If that ever happens, add a rate limiting rule in the Cloudflare dashboard.
 
 **Deploying.** `.github/workflows/sync.yml` runs `wrangler deploy` on pushes to `main` that touch
 `sync/` (or by hand: Actions → Deploy sync Worker → Run workflow). It needs two repository secrets

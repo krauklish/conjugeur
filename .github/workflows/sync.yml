@@ -39,6 +39,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      # No install step: the repo has no dependencies. Add `npm ci` here if
+      # that ever changes.
       - if: steps.secrets.outputs.present == 'true'
         run: npm test
       # Pinned: wrangler is the only third-party code that sees the token.

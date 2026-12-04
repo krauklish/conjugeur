@@ -8,10 +8,18 @@ const DEBOUNCE_MS = 15000;
 // A request that hangs must not block later syncs for ever.
 const TIMEOUT_MS = 20000;
 
-export const timedFetch = (url, init) => fetch(url, {
-  ...init,
-  ...(typeof AbortSignal?.timeout === 'function' ? { signal: AbortSignal.timeout(TIMEOUT_MS) } : {}),
-});
+// AbortController rather than AbortSignal.timeout(), which older browsers
+// lack: without any timeout there, one hung request would never settle and
+// every later trigger would wait behind it.
+export async function timedFetch(url, init) {
+  const abort = new AbortController();
+  const timer = setTimeout(() => abort.abort(), TIMEOUT_MS);
+  try {
+    return await fetch(url, { ...init, signal: abort.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 // Returns `touch`, to be called whenever the saved state changed (an answer,
 // a settings toggle, a clear): it schedules one debounced sync.
