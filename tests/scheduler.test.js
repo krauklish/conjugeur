@@ -139,7 +139,7 @@ test('migrate: legacy entries get a schedule from their streak; others untouched
     'b|x': { seen: 9, right: 9, streak: 9 },
   };
   const m = migrate(legacy, T0);
-  assert.deepEqual(m['a|x'], { seen: 5, right: 4, streak: 2, box: 2, due: T0 + 3 * DAY, first: T0 });
+  assert.deepEqual(m['a|x'], { seen: 5, right: 4, streak: 2, box: 2, due: T0 + 3 * DAY, first: 0 });
   assert.equal(m['a|y'].box, 0);
   assert.equal(m['a|y'].due, T0);
   assert.equal(m['b|x'].box, 5);

@@ -61,13 +61,14 @@ export function record(stats, verb, formId, isRight, now = Date.now()) {
 
 // Entries saved before spaced repetition have no schedule. Give them one from
 // their current streak, counted from `now`, so nothing is flooded as due at
-// once. Entries already scheduled are kept as they are.
+// once. They are not counted as introduced today (first = 0). Entries already
+// scheduled are kept as they are.
 export function migrate(stats, now = Date.now()) {
   const out = {};
   for (const [key, e] of Object.entries(stats ?? {})) {
     if (typeof e.due === 'number' || !(e.seen > 0)) { out[key] = e; continue; }
     const box = Math.min(e.streak ?? 0, MAX_BOX);
-    out[key] = { ...e, box, due: dueAfter(box, now), first: e.first ?? now };
+    out[key] = { ...e, box, due: dueAfter(box, now), first: e.first ?? 0 };
   }
   return out;
 }
