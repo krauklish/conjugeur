@@ -139,6 +139,7 @@ export function mountPractice(container, ctx) {
     if (!right) shake();
     ctx.stats = record(ctx.stats, current.ref.verb, current.formId, right);
     ctx.store.saveStats(ctx.stats);
+    ctx.touch?.();
   }
 
   form.addEventListener('submit', (e) => { // Enter in the field
@@ -193,6 +194,12 @@ export function mountPractice(container, ctx) {
       // The selection may have changed: keep the exercise if still valid.
       if (!inSelection(current)) show(false);
       else input.focus();
+    },
+    // A sync brought in another device's state. An exercise on screen stays,
+    // answered or not; only the empty state is worth a new look, in case the
+    // merged selection now has something to practise.
+    onStateChange() {
+      if (!current) show(false);
     },
   };
 }

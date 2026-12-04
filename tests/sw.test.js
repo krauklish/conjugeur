@@ -32,3 +32,27 @@ test('every PRECACHE entry is a relative URL', () => {
   assert.ok(!actual.precache.includes('sw.js'));
   assert.ok(actual.precache.includes('index.html'));
 });
+
+// The worker's fetch handler, run against stubs: which requests does it take over?
+function takenOver(request) {
+  const listeners = {};
+  const self = {
+    location: { origin: 'https://krauklish.github.io' },
+    registration: { scope: 'https://krauklish.github.io/conjugeur/' },
+    addEventListener: (type, fn) => { listeners[type] = fn; },
+  };
+  const caches = { open: async () => ({ match: async () => new Response('cached') }) };
+  new Function('self', 'caches', src)(self, caches);
+  let responded = false;
+  listeners.fetch({ request, respondWith: (p) => { responded = true; Promise.resolve(p).catch(() => {}); } });
+  return responded;
+}
+
+test('sync requests (cross-origin) are left to the network, never served or cached', () => {
+  const sync = 'https://conjugeur-sync.example.workers.dev/s/0123456789abcdef0123456789abcdef';
+  assert.equal(takenOver({ method: 'GET', url: sync, mode: 'cors' }), false);
+  assert.equal(takenOver({ method: 'PUT', url: sync, mode: 'cors' }), false);
+  assert.equal(takenOver({ method: 'OPTIONS', url: sync, mode: 'cors' }), false);
+  // Control: the app's own files are served by the worker.
+  assert.equal(takenOver({ method: 'GET', url: 'https://krauklish.github.io/conjugeur/js/main.js', mode: 'cors' }), true);
+});

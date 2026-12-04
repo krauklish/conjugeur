@@ -8,6 +8,9 @@ import { COMPLEMENTS } from './data/complements.js';
 import { createGenerator } from './core/generator.js';
 import { createChecker } from './core/checker.js';
 import { createStore } from './core/store.js';
+import { createSync, createSyncSettings, parseKey } from './core/sync.js';
+import { SYNC_URL } from './config.js';
+import { startSyncTriggers, timedFetch } from './sync-triggers.js';
 import { migrate } from './core/scheduler.js';
 import { el, nextFrame } from './ui/dom.js';
 import { S } from './ui/strings.js';
@@ -37,6 +40,34 @@ const ctx = {
 
 // Entries saved before spaced repetition get their schedule now, once.
 if (Object.keys(ctx.stats).length) store.saveStats(ctx.stats);
+
+// Replaces arr's contents in place: views hold on to ctx.selection's arrays.
+const assign = (arr, items) => arr.splice(0, arr.length, ...items);
+
+// After a sync replaced the saved state: reload what is held in memory, right
+// away, so the next answer is not recorded on top of stale statistics. The
+// exercise on screen is left alone; start() adds the view refresh.
+let refreshView = () => {};
+function reloadFromStore() {
+  ctx.stats = migrate(store.loadStats());
+  const selection = store.loadSelection(ALL_VERBS, ALL_FORM_IDS);
+  assign(ctx.selection.verbs, selection.verbs);
+  assign(ctx.selection.forms, selection.forms);
+  refreshView();
+}
+
+// Cross-device sync. With an empty SYNC_URL it is inert: `available` is false,
+// no request is ever made and the settings view shows nothing about it.
+ctx.sync = createSync({
+  url: SYNC_URL,
+  fetch: timedFetch,
+  store,
+  settings: createSyncSettings(),
+  isOnline: () => navigator.onLine !== false,
+  onLocalChange: reloadFromStore,
+});
+// Views call this after saving a change, to schedule a sync.
+ctx.touch = startSyncTriggers(ctx.sync);
 
 // View registry: { id, label, mount(container, ctx) -> { onShow? }? , onShow? }.
 // First entry is shown at start.
@@ -109,8 +140,34 @@ function start(root) {
     }, FADE_MS);
   }
 
+  // A sync changed the saved state: the visible view shows the new data.
+  // Hidden views catch up in their onShow. Views decide what is safe to
+  // redraw (the practice view never replaces an exercise in progress).
+  refreshView = () => views.get(current)?.api?.onStateChange?.();
+
+  // A pairing link carries the sync key as #sync=<key>: in the fragment, so it
+  // is never sent to a server. It is taken out of the address bar (and of the
+  // history entry) before anything else, then the settings view opens, where
+  // the result shows. Asked first: a link from someone else would otherwise
+  // silently mix their progress into this device's.
+  function consumePairing() {
+    const m = /^#sync=(.*)$/.exec(location.hash);
+    if (!m) return;
+    const usable = ctx.sync.available && parseKey(m[1]);
+    history.replaceState(null, '', `${location.pathname}${location.search}${usable ? '#settings' : ''}`);
+    const key = usable || null;
+    if (!key || key === ctx.sync.key()) return;
+    // After the view is on screen, not on a blank page.
+    setTimeout(() => {
+      if (!confirm(S.sync.confirmJoin)) return;
+      ctx.sync.join(key);
+      ctx.sync.run();
+    }, 0);
+  }
+
   // Opens the view named by the hash, if any; unknown hashes fall back to the default.
   const fromHash = () => {
+    consumePairing();
     const id = location.hash.slice(1);
     return views.has(id) ? id : VIEWS[0].id;
   };

@@ -30,6 +30,28 @@ export const S = {
     clear: 'Effacer la progression',
     confirmClear: `Effacer toute la progression${NB}?`,
   },
+  sync: {
+    title: 'Synchronisation',
+    intro: 'Retrouvez votre progression sur un autre appareil.',
+    enable: 'Activer',
+    haveCode: 'Avec le code d’un autre appareil',
+    codeLabel: 'Code',
+    join: 'Rejoindre',
+    invalid: 'Ce code n’est pas valable.',
+    link: 'Lien à ouvrir sur l’autre appareil',
+    copy: 'Copier',
+    copied: 'Copié',
+    code: 'Ou code à y saisir',
+    warning: 'Toute personne qui a ce lien ou ce code peut lire et modifier la progression.',
+    now: 'Synchroniser',
+    disconnect: 'Déconnecter cet appareil',
+    confirmDisconnect: `Déconnecter cet appareil${NB}? Sa progression est conservée, mais n’est plus synchronisée.`,
+    confirmJoin: `Synchroniser cet appareil avec ce lien${NB}? Sa progression sera fusionnée avec celle de l’autre appareil.`,
+    never: 'Pas encore synchronisé.',
+    syncing: 'Synchronisation en cours…',
+    offline: 'Connexion impossible. Nouvel essai plus tard.',
+    error: 'La synchronisation a échoué. Nouvel essai plus tard.',
+  },
   irregular: 'irrégulier',
   group1: '1er groupe',
 };
@@ -50,6 +72,22 @@ export function shortForm(formId) {
   if (SHORT[formId]) return SHORT[formId];
   const f = formById(formId);
   return f ? `${f.label.slice(0, 4)}.` : formId;
+}
+
+// « Synchronisé le 4 décembre à 14:05. »
+export function syncedLine(at) {
+  const d = new Date(at);
+  const day = d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' });
+  const time = d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+  return `Synchronisé le ${day} à ${time}.`;
+}
+
+// One line for the sync status (see core/sync.js for the states).
+export function syncStatusLine({ state, at }) {
+  if (state === 'syncing') return S.sync.syncing;
+  if (state === 'offline') return S.sync.offline;
+  if (state === 'error' || state === 'conflict') return S.sync.error;
+  return at ? syncedLine(at) : S.sync.never;
 }
 
 export const pct = (rate) => `${Math.round(rate * 100)}${NB}%`;
