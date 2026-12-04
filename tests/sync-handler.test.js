@@ -118,13 +118,14 @@ test('a corrupt stored value reads as never stored', async () => {
 
 test('CORS: the app origin and localhost are allowed, others refused', async () => {
   const { get, put, kv } = setup();
-  for (const origin of [APP, 'http://localhost:5173', 'http://127.0.0.1:8080', 'http://localhost']) {
+  for (const origin of [APP, 'https://krauklish.net', 'http://localhost:5173', 'http://127.0.0.1:8080', 'http://localhost']) {
     const res = await get(KEY, { origin });
     assert.equal(res.status, 200, origin);
     assert.equal(res.headers.get('access-control-allow-origin'), origin);
     assert.match(res.headers.get('vary'), /Origin/);
   }
   for (const origin of ['https://evil.example', 'https://krauklish.github.io.evil.example', 'http://krauklish.github.io',
+    'https://krauklish.net.evil.example', 'http://krauklish.net', 'https://www.krauklish.net',
     'https://localhost:5173', 'http://localhost.evil.example', 'null']) {
     const res = await get(KEY, { origin });
     assert.equal(res.status, 403, origin);
