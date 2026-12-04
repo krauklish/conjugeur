@@ -22,7 +22,10 @@ const KEY_RE = /^[0-9a-f]{32}$/;
 // The state is a few tens of KB at most; the cap only stops abuse.
 export const MAX_BODY_BYTES = 256 * 1024;
 
-export const DEFAULT_ORIGINS = ['https://krauklish.github.io'];
+// Where the app is served: GitHub Pages redirects krauklish.github.io to the
+// custom domain, so the browser's Origin is krauklish.net. Both are listed in
+// case the redirect ever goes away.
+export const DEFAULT_ORIGINS = ['https://krauklish.net', 'https://krauklish.github.io'];
 // Development: any port on the local machine.
 const LOCAL_ORIGIN_RE = /^http:\/\/(localhost|127\.0\.0\.1)(:\d{1,5})?$/;
 
