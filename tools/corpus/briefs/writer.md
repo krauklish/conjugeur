@@ -71,7 +71,8 @@ conditionnel passé, impératif, infinitif, participe).
    `« déclencheur » : explication courte → nom de la forme`
 
    - The trigger in « » is quoted **literally from your sentence** (same words, same elision). A
-     second trigger may be added with ` + « … »`, or a grammatical condition with ` + imparfait`.
+     second trigger may be added with ` + « … »`, or a grammatical condition with ` + imparfait`,
+     optionally followed by its words: ` + imparfait (« demandait »)`.
    - The explanation is in French, short (the whole cue under 120 characters), and says what the
      trigger means: « action terminée à un moment précis », « souhait », « hypothèse irréelle »…
    - It ends with ` → ` and the form's name in lower case: `présent`, `passé composé`,

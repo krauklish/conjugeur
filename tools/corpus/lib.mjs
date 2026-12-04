@@ -70,7 +70,9 @@ function checkCue(cue, c, problems) {
   if (cue !== cue.normalize('NFC').trim() || /\s{2,}/.test(cue)) problems.push('cue: not trimmed NFC text with single spaces');
   if (cue.length > MAX_CUE) problems.push(`cue: longer than ${MAX_CUE} characters`);
   const name = formName(c.form);
-  const m = /^(« [^«»]+ »(?: \+ (?:« [^«»]+ »|[^:«»+]+))*) : ([^→]+) → (.+)$/.exec(cue);
+  // Triggers: « quoted », joined by « + »; a grammatical condition may stand for one, with its
+  // words quoted after it: « Si » + imparfait (« demandait »).
+  const m = /^(« [^«»]+ »(?: \+ (?:« [^«»]+ »|[^:«»+()]+(?: \(« [^«»]+ »\))?))*) : ([^→]+) → (.+)$/.exec(cue);
   if (!m) { problems.push('cue: must read « déclencheur » : explication → forme'); return; }
   if (m[3] !== name) problems.push(`cue: must end with "→ ${name}"`);
   // What is quoted must be in the sentence, so the learner can find it there.
