@@ -2,7 +2,7 @@
 
 import { el, nextFrame } from './dom.js';
 import { S, formName, cueParts, verbHint } from './strings.js';
-import { pick, record, pairKey } from '../core/scheduler.js';
+import { pick, record, pairKey, advanceCursor } from '../core/scheduler.js';
 
 const SWAP_MS = 180;
 const REDRAWS = 5;
@@ -10,8 +10,14 @@ const REDRAWS = 5;
 const keyOf = (ex) => `${ex.ref.verb}|${ex.formId}|${ex.ref.frameId}`;
 
 // Draws an exercise: the scheduler picks the pair (pattern × form, avoiding the
-// previous one) and a verb of that pattern, the generator builds the sentence;
-// the same verb + form + frame is not repeated twice in a row.
+// previous one) and a verb of that pattern.
+// If the pair has pre-written sentences (the corpus), the next unused one whose
+// verb is switched on is shown, and the pair's sentence cursor moves past it
+// (and past the skipped ones) at once: a sentence shown counts as used, answered
+// or not, so it does not come back after a swipe or a reload. The cursor lives
+// in the statistics, so it is saved and synced with them.
+// Otherwise the generator builds the sentence; the same verb + form + frame is
+// not repeated twice in a row.
 // `lastVerbs` (pair key -> verb) remembers, for this session, which verb each
 // pair was last shown with, so the next showing takes another one.
 export function drawExercise(ctx, previous, isAvailable, lastVerbs = new Map()) {
@@ -23,7 +29,18 @@ export function drawExercise(ctx, previous, isAvailable, lastVerbs = new Map()) 
     avoid, isAvailable, patternOf, lastVerb: (key) => lastVerbs.get(key),
   });
   if (!picked) return null;
-  lastVerbs.set(pairKey(picked.pattern, picked.formId), picked.verb);
+  const key = pairKey(picked.pattern, picked.formId);
+  const hit = ctx.corpus?.next(picked.pattern, picked.formId, ctx.stats?.[key]?.n ?? 0,
+    (verb) => ctx.selection.verbs.includes(verb));
+  if (hit) {
+    const ex = ctx.corpus.build(picked.pattern, picked.formId, hit.index);
+    ctx.stats = advanceCursor(ctx.stats, key, hit.advance);
+    ctx.store.saveStats(ctx.stats);
+    ctx.touch?.();
+    lastVerbs.set(key, ex.infinitive);
+    return ex;
+  }
+  lastVerbs.set(key, picked.verb);
   const choice = { verb: picked.verb, formId: picked.formId };
   let ex = ctx.generator.generate(ctx.selection, choice);
   if (!ex || !previous) return ex;
@@ -61,7 +78,11 @@ export function mountPractice(container, ctx) {
   const available = new Map();
   const isAvailable = (verb, formId) => {
     const k = `${verb}|${formId}`;
-    if (!available.has(k)) available.set(k, ctx.generator.candidates(verb, formId).length > 0);
+    // A verb can be asked if the corpus has a sentence with it, or the generator can build one.
+    if (!available.has(k)) {
+      available.set(k, !!ctx.corpus?.hasVerb(verb, ctx.patterns.of(verb), formId)
+        || ctx.generator.candidates(verb, formId).length > 0);
+    }
     return available.get(k);
   };
 

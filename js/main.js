@@ -6,7 +6,9 @@ import { PATTERN_MODELS, PATTERN_ALONE } from './data/patterns.js';
 import { SUBJECTS } from './data/subjects.js';
 import { FRAMES } from './data/frames.js';
 import { COMPLEMENTS } from './data/complements.js';
+import { CORPUS } from './data/corpus/index.js';
 import { createGenerator } from './core/generator.js';
+import { createCorpus } from './core/corpus.js';
 import { createChecker } from './core/checker.js';
 import { createStore } from './core/store.js';
 import { createSync, createSyncSettings, parseKey } from './core/sync.js';
@@ -45,6 +47,8 @@ const ctx = {
   verbGroups: new Map(VERBS.map((v) => [v.inf, v.group])),
   stats: loadStats(),
   generator: createGenerator({ verbs: VERBS, subjects: SUBJECTS, frames: FRAMES, complements: COMPLEMENTS }),
+  // Pre-written sentences for the patterns that have them; the others use the generator.
+  corpus: createCorpus({ packs: CORPUS, verbs: VERBS }),
   checker: createChecker({ verbs: VERBS }),
   selection: store.loadSelection(ALL_VERBS, ALL_FORM_IDS),
 };

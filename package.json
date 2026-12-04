@@ -5,9 +5,10 @@
   "scripts": {
     "start": "python3 -m http.server 5173",
     "test": "node --test \"tests/**/*.test.js\"",
-    "validate": "node tools/validate-data.mjs && node tools/validate-sentences.mjs",
+    "validate": "node tools/validate-data.mjs && node tools/validate-sentences.mjs && node tools/validate-corpus.mjs",
     "sentences": "node tools/dump-sentences.mjs",
     "sw": "node tools/build-sw.mjs",
-    "icons": "node tools/make-icons.mjs"
+    "icons": "node tools/make-icons.mjs",
+    "corpus": "node tools/corpus/pipeline.mjs"
   }
 }

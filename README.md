@@ -16,6 +16,8 @@ npm run sw                             # REQUIRED after changing css/, js/, icon
 npm run icons                          # regenerate the icons (then run `npm run sw`)
 npm run sentences -- --verb aller      # print generated sentences for proofreading
 npm run sentences -- --count           # totals per verb × form
+npm run sentences -- --corpus          # the pre-written sentences that ship, per pattern and form, answers in [brackets] (--pattern être, --form ind.pc, --verb louer, --count)
+npm run corpus -- status               # the sentence corpus pipeline (plan, ingest, solve-prep…, accept, build, stats): see tools/corpus/README.md
 node tools/import-base.mjs             # regenerate js/data/lesson-*.js from ../french-base/packs/conjugeur.json (then validate, test, `npm run sw`)
 ```
 
@@ -25,9 +27,11 @@ node tools/import-base.mjs             # regenerate js/data/lesson-*.js from ../
 js/data/     forms.js (form registry), verbs.js (conjugation tables),
              patterns.js (the model verb of every conjugation pattern; a verb that matches none fails `npm run validate`),
              lesson-verbs.js, lesson-complements.js (GENERATED from french-base, never edit by hand),
-             subjects.js, frames.js, complements.js (sentence content)
+             subjects.js, frames.js, complements.js (content of the generated sentences),
+             corpus/ (GENERATED from tools/corpus/accepted/: the pre-written sentences, one module per conjugation pattern, and index.js)
 js/core/     conjugator.js, french.js (elision, agreement, normalisation),
              generator.js (frame + subject + verb form + complement → exercise),
+             corpus.js (pre-written sentences: the next one of a pattern × form, as an exercise of the same shape),
              checker.js (typed answer → verdict and diagnosis),
              patterns.js (which verbs conjugate alike: a verb's pattern is derived from its tables),
              scheduler.js (spaced repetition over pattern × form: Leitner boxes with 1/3/7/14/30-day intervals, new pairs introduced per day, weighted fallback, then a verb of the pattern; statistics),
@@ -46,8 +50,11 @@ sync/        the sync backend, a Cloudflare Worker (NOT part of the site, not pr
 index.html, css/app.css, sw.js, manifest.webmanifest, icons/
 prototype/   index.html: single-file design prototype with mocked data (not the app)
 tests/       node:test suites
-tools/       validate-data.mjs, validate-sentences.mjs, dump-sentences.mjs,
+tools/       validate-data.mjs, validate-sentences.mjs, validate-corpus.mjs, dump-sentences.mjs,
              build-sw.mjs (precache list and version), make-icons.mjs
+tools/corpus/  how the pre-written sentences are made (NOT part of the site): README.md (procedure), briefs/ (what the
+             writing, solving and reviewing subagents are told), vocab.mjs (core vocabulary), lib.mjs (mechanical checks),
+             pipeline.mjs, state/ (every candidate and its fate), accepted/ (what ships, in order), proofreading/ (for the owner)
 ```
 
 ## Offline
@@ -119,6 +126,45 @@ Rules for new content: B1 vocabulary; a frame must force its form (no other of t
 equally correct); complements carry no time expression, nothing that depends on the subject, no
 negation. After adding a verb or frame, run `npm run validate` and read `npm run sentences -- --verb <inf>`.
 
+## Corpus
+
+For the conjugation patterns that have one, the practice view shows **pre-written sentences**
+instead of generated ones: 60 per pattern × form, written in advance and shipped with the app, so
+they work offline and the app never calls a model. Pilot (2026-12-04): the patterns `parler`
+(regular -er with avoir, 20 verbs) and `être`. Every other pattern still uses the generator above.
+
+**Format.** `js/data/corpus/<pattern>.js` exports `{ pattern, forms: { <formId>: [sentence…] } }`,
+a sentence being `{ t, v, p, g?, n?, c }`: the text with one blank `___`, the verb, the subject's
+person (0–5), its gender and number where the sentence shows them, and the cue. **The answer is not
+stored**: `js/core/corpus.js` asks the conjugator, as the generator does, so unknown gender or
+number accepts every agreeing participle and a writer's slip cannot become an accepted answer. The
+exercise has the generator's shape; the checker and the practice view do not know the difference.
+The modules are imported statically by `js/main.js` and precached like all of `js/`.
+
+**Order and cursor.** The order of an item is fixed when it is built (verbs, persons, vocabulary
+and openings interleaved) and is the order of display. The item's statistics entry carries the
+cursor `n`: the next sentence is the first one at or after position `n` (modulo the item's length)
+whose verb is switched on, and the cursor moves past it, skipped sentences included, as soon as it
+is shown. So nothing repeats until the item is used up, then it starts again from the beginning. If
+none of the pattern's selected verbs has a sentence, the generator is used.
+
+**How they are made** (`tools/corpus/README.md` is the full procedure). Inside a Claude Code
+session, never by a script calling an API: writer subagents get slots (verb, person, a menu of
+vocabulary) and a brief; a program checks what can be checked for certain; **blind solvers**, who
+see only the blanked sentence and the infinitive, must find the target form and name no other
+trained form as equally acceptable; **reviewers** check grammar, naturalness, level and the cue;
+rejected sentences are replaced in further rounds. Nobody grades their own work. Vocabulary comes
+from `tools/corpus/vocab.mjs` (the owner's lesson words from `french-base` plus everyday B1 words):
+each sentence is built around 2–3 of its lemmas and no combination of lemmas is used twice.
+
+**Next patterns.** `npm run corpus -- plan --pattern <model>` and follow `tools/corpus/README.md`;
+`accept` and `build` add the module and regenerate `js/data/corpus/index.js`; then
+`npm run validate`, `npm test`, `npm run sw`. Nothing in `js/` needs to change.
+
+**Proofreading.** `tools/corpus/proofreading/<pattern>.md` lists every shipped sentence per form
+with its answer, verb, person, cue and lemmas (`npm run sentences -- --corpus` prints the same from
+the shipped modules). Corrections go into `tools/corpus/accepted/<pattern>.json`, then `build`.
+
 ## Status
 
 - [x] 1. Core: forms registry, conjugator, French helpers, tests
@@ -128,6 +174,7 @@ negation. After adding a verb or frame, run `npm run validate` and read `npm run
 - [x] 4. Practice screen (app shell, answer checker with diagnosis; tested in a desktop browser at phone width, not yet on a phone)
 - [x] 5. Settings, progress, scheduler (tested in a desktop browser at phone width, not yet on a phone). Review items by conjugation pattern (2026-12-04): exercised in headless Chromium at 390 px with legacy verb-keyed statistics. The pattern labels (« parler et 19 autres ») make the first column of the progress matrix wider, so it scrolls sideways a little further than before (472 px in a 350 px column at 390 px)
 - [x] 6. Offline: service worker, manifest, icons, automatic updates (verified offline in desktop Chrome; not yet installed on a phone)
+- [x] 6b. Sentence corpus, pilot (`parler`, `être`: 840 sentences). Checked: mechanical validation (0 errors), blind solve and language review of every shipped sentence by subagents, about 110 sentences read by the session's main agent. In headless Chromium at 390 px: 520 `être` exercises all from the corpus, each item in order and none twice before the item was used up; with 3 of the 20 `parler` verbs on, only their sentences; the cursor continued after a reload; `aller` + `finir` still generated; two devices synced through `sync/dev-server.mjs` ended with the larger cursor of each item. **Not checked**: owner proofreading (`tools/corpus/proofreading/`), a real phone (the longest sentence, 99 characters, fits a 844 px screen without the keyboard; with the keyboard open it was not tried)
 - [ ] 7. Device testing and deployment
 
 ## Decision log
@@ -202,6 +249,16 @@ negation. After adding a verb or frame, run `npm run validate` and read `npm run
 | 2026-12-04 | `SYNC_URL` in `js/config.js` is empty by default, and then sync is hidden and inert | The client could be merged before the Worker exists; switching it on is a one-line change |
 | 2026-12-04 | The KV namespace id is not committed: wrangler (pinned to 4.171.0 in the workflow) provisions it on first deploy. Read from wrangler's source, since Cloudflare's documentation site was not reachable from the development sandbox | No manual namespace step for the owner; confirmed by the first real deploy on 2026-12-04 |
 | 2026-12-04 | Sync switched on: `SYNC_URL` = `https://conjugeur-sync.krauklish.workers.dev` | The Worker is deployed; the address is public by nature (it is in the shipped JS), the sync key is what protects a document |
+| 2026-12-04 | **Pre-written sentence corpus**, pilot for the patterns `parler` and `être`: 60 sentences per pattern × form (840), shipped as data; the other 35 patterns keep the generator. Sentences are written, solved blind and reviewed by Claude subagents inside a Claude Code session, never by a script calling an API, and the app never calls a model | Owner's decision: generated sentences read as repetitive and unnatural. The pilot is to be proofread by the owner before the other patterns are written with the same pipeline (`tools/corpus/`) |
+| 2026-12-04 | A corpus sentence stores text with one blank, verb, person, gender and number as far as the sentence shows them, and its cue. **Answers are computed at run time by the conjugator**; the form the writer put in the sentence is only checked against the conjugator when the sentence is ingested | The model is never trusted for the answer. Agreement variants, reflexive pronouns and elision keep one implementation; checker and practice view are unchanged apart from the draw |
+| 2026-12-04 | The blank is one contiguous conjugated form: nothing between auxiliary and participle, no inversion; negation only where it does not split the form (« ne ___ pas » with simple forms, « n'___ à personne ») | The learner types what a conjugation table gives; the checker compares whole forms |
+| 2026-12-04 | A sentence is kept only if (1) the mechanical checks pass, (2) a blind solver, given only the blanked sentence and the infinitive, chooses the target form, names no other trained form as equally acceptable and conjugates it as the conjugator does, (3) a reviewer who did not write it accepts grammar, naturalness, level and cue. A sentence corrected by a reviewer is a new candidate and goes through all three again | "The context forces the form" cannot be checked by a program. Pilot counts: 1,075 written, 16 rejected mechanically, 39 by the blind solve, 65 by the review (27 of those came back corrected), 952 passed everything, 840 shipped, 112 spare; 3 corrected sentences were left untested. The commonest ambiguities: futur / présent with a near or dated future, passé composé / futur for *être* in an undated sentence |
+| 2026-12-04 | Core vocabulary in `tools/corpus/vocab.mjs` (337 lemmas: 131 from the owner's lessons in `french-base`, entries without `needs_review` and verbs left out, plus 206 everyday B1 words), **not shipped**. A writer gets, per sentence, a menu of 8 lemmas (4 lesson, 4 everyday, the least offered so far first) and must build the sentence around 2 or 3 of them; no combination of lemmas is used twice in the corpus | Fixed triples forced absurd sentences (« creuser » + « yaourt » + « ambassade »); a menu keeps the recurrence and lets the writer choose words that make a real situation. In the pilot's 840 sentences 315 lemmas are used, 5 times each at the median (1 to 21); 22 found no natural place (cendre, mégot, mondialisation…). The app does not need the list, so it stays out of the precache |
+| 2026-12-04 | One generated module per pattern in `js/data/corpus/`, imported statically through `index.js` and precached with the rest of `js/`. The pilot adds 176 KB (36 KB gzipped) | Same loading as all other data: synchronous, no fallback state, works offline from the first visit. At 37 patterns this would be about 3 MB raw (0.7 MB gzipped), downloaded once; loading patterns on demand can be added in `main.js` without changing the format if that proves too heavy |
+| 2026-12-04 | The cursor `n` of a pattern × form counts positions passed in its item, shown or skipped: the next sentence is the first at or after `n` (modulo the item's length) whose verb is switched on. It moves when the sentence is **shown**, not when it is answered, and is saved at once | A sentence seen is used, also after a swipe or a reload. Counting skipped sentences keeps `n` a plain number that merges as a maximum; sentences of a verb that was switched off come up on the next round. Consequence: every reload of the practice view uses up one sentence |
+| 2026-12-04 | The order of an item is fixed by `accept` (verbs, persons, lemmas, openings and cue triggers interleaved) and stored in `tools/corpus/accepted/`; later sentences are appended, a removed one is replaced in place by a spare | The cursor counts positions, so the order must never shift under a learner. Known imprecision: a cursor that has already gone round an item does not start at the first appended sentence |
+| 2026-12-04 | If none of the selected verbs of a pattern has a corpus sentence for the form, the generator is used for that draw; a test requires every verb of a corpus pattern to have a sentence in every form | A learner who keeps a single verb switched on still gets exercises, and never silently loses the corpus for a verb |
+| 2026-12-04 | Per item: persons within 40 % of an even share, verbs an even share give or take one, at most 5 sentences with the same three first words and 8 cues quoting the same trigger, 6–18 words; near-duplicates (60 % of the content words in common) are refused inside a pattern | Variety that a program can enforce; the brief asks for more (structures, subjects, situations), which the reviewers judge |
 | 2026-12-04 | Visual design follows the owner's Figma file (`conj`, frames « Exercice — aucun exercice », « Réglages », « Progrès »): a third type style, caption 16/20 Medium lowercase, for the progress lists, the matrix and the sync block; 36px between blocks, 16px between a section title and its content (8px on the progress view and the sync section); rows 39px (9 + 20 + 9 + 1px rule, no top rule); matrix columns 42px | Figma wins over the earlier « small text uses body » rule |
 | 2026-12-04 | Links are underlined text (from-font thickness and position), not a 1px rule under the box; in the progress list the verb and the percentage are accent | As drawn in Figma |
 | 2026-12-04 | Settings shows the forms as one flat set of chips, the mood as a prefix (« Subj. présent », « Cond. présent »), instead of one group per mood | As drawn in Figma |
