@@ -8,6 +8,7 @@ import { COMPLEMENTS } from './data/complements.js';
 import { createGenerator } from './core/generator.js';
 import { createChecker } from './core/checker.js';
 import { createStore } from './core/store.js';
+import { migrate } from './core/scheduler.js';
 import { el, nextFrame } from './ui/dom.js';
 import { S } from './ui/strings.js';
 import { mountPractice } from './ui/practice.js';
@@ -28,11 +29,14 @@ const ctx = {
   allVerbs: ALL_VERBS,
   allForms: FORMS,
   verbGroups: new Map(VERBS.map((v) => [v.inf, v.group])),
-  stats: store.loadStats(),
+  stats: migrate(store.loadStats()),
   generator: createGenerator({ verbs: VERBS, subjects: SUBJECTS, frames: FRAMES, complements: COMPLEMENTS }),
   checker: createChecker({ verbs: VERBS }),
   selection: store.loadSelection(ALL_VERBS, ALL_FORM_IDS),
 };
+
+// Entries saved before spaced repetition get their schedule now, once.
+if (Object.keys(ctx.stats).length) store.saveStats(ctx.stats);
 
 // View registry: { id, label, mount(container, ctx) -> { onShow? }? , onShow? }.
 // First entry is shown at start.

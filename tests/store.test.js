@@ -98,3 +98,16 @@ test('loadStats sanitises entries and returns a copy', () => {
   got.ok.seen = 99;
   assert.equal(s.loadStats().ok.seen, 3);
 });
+
+test('stats keep a well-formed schedule and drop a malformed one', () => {
+  const st = memStorage();
+  const s = createStore(st);
+  s.saveStats({
+    'a|x': { seen: 2, right: 2, streak: 2, box: 2, due: 1000, first: 500 },
+    'a|y': { seen: 2, right: 2, streak: 2, box: 9, due: 'soon', first: 'x' },
+  });
+  assert.deepEqual(createStore(st).loadStats(), {
+    'a|x': { seen: 2, right: 2, streak: 2, box: 2, due: 1000, first: 500 },
+    'a|y': { seen: 2, right: 2, streak: 2 },
+  });
+});
