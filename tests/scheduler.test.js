@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pairKey, record, weight, pick, summary, weakest, migrate, dueCount, NEW_PER_DAY } from '../js/core/scheduler.js';
+import { pairKey, record, weight, pick, summary, weakest, migrate, dueCount, lastOf, advanceCursor, NEW_PER_DAY } from '../js/core/scheduler.js';
 
 function mulberry32(a) {
   return () => {
@@ -117,7 +117,7 @@ const T0 = new Date(2026, 0, 10, 12, 0, 0).getTime();
 
 test('record: box ladder, wrong resets to 0 and is due now', () => {
   let s = record({}, 'a', 'x', true, T0);
-  assert.deepEqual(s['a|x'], { seen: 1, right: 1, streak: 1, box: 1, due: T0 + DAY, first: T0 });
+  assert.deepEqual(s['a|x'], { seen: 1, right: 1, streak: 1, box: 1, due: T0 + DAY, first: T0, last: T0 });
   s = record(s, 'a', 'x', true, T0 + DAY);
   assert.equal(s['a|x'].box, 2);
   assert.equal(s['a|x'].due, T0 + DAY + 3 * DAY);
@@ -139,7 +139,7 @@ test('migrate: legacy entries get a schedule from their streak; others untouched
     'b|x': { seen: 9, right: 9, streak: 9 },
   };
   const m = migrate(legacy, T0);
-  assert.deepEqual(m['a|x'], { seen: 5, right: 4, streak: 2, box: 2, due: T0 + 3 * DAY, first: 0 });
+  assert.deepEqual(m['a|x'], { seen: 5, right: 4, streak: 2, box: 2, due: T0 + 3 * DAY, first: 0, last: 0 });
   assert.equal(m['a|y'].box, 0);
   assert.equal(m['a|y'].due, T0);
   assert.equal(m['b|x'].box, 5);
@@ -211,4 +211,53 @@ test('pick: wrong answer is due again right away', () => {
   s = record(s, 'a', 'y', true, T0);
   const p = pick({ verbs: ['a'], forms: ['x', 'y'] }, s, { now: T0 + 1, random: () => 0.9 });
   assert.deepEqual(p, { verb: 'a', formId: 'x' });
+});
+
+test('record stamps `last` and carries the sentence cursor without moving it', () => {
+  let s = record({}, 'a', 'x', true, T0);
+  assert.equal(s['a|x'].last, T0);
+  assert.equal('n' in s['a|x'], false);
+  s = advanceCursor(s, 'a|x');
+  s = advanceCursor(s, 'a|x');
+  assert.equal(s['a|x'].n, 2);
+  s = record(s, 'a', 'x', false, T0 + 5);
+  assert.equal(s['a|x'].n, 2);
+  assert.equal(s['a|x'].last, T0 + 5);
+  assert.equal(s['a|x'].first, T0);
+});
+
+test('advanceCursor: pure, opaque key, works before the first answer', () => {
+  const s0 = {};
+  const s1 = advanceCursor(s0, 'pattern:3|ind.pres');
+  assert.deepEqual(s0, {});
+  assert.deepEqual(s1, { 'pattern:3|ind.pres': { seen: 0, right: 0, streak: 0, n: 1 } });
+  assert.equal(advanceCursor(s1, 'pattern:3|ind.pres', 3)['pattern:3|ind.pres'].n, 4);
+  // An unanswered item with a cursor is still unseen for the scheduler.
+  assert.deepEqual(migrate(s1, T0), s1);
+  assert.equal(dueCount(s1, ['pattern:3'], ['ind.pres'], T0), 0);
+});
+
+test('lastOf: explicit, else from the schedule, else first, else 0', () => {
+  assert.equal(lastOf({ seen: 1, right: 1, streak: 1, last: 42, box: 1, due: T0 + DAY }), 42);
+  assert.equal(lastOf({ seen: 2, right: 2, streak: 2, box: 2, due: T0 + 3 * DAY, first: 5 }), T0);
+  assert.equal(lastOf({ seen: 5, right: 5, streak: 5, box: 5, due: T0 + 30 * DAY }), T0);
+  assert.equal(lastOf({ seen: 1, right: 0, streak: 0, box: 0, due: T0 }), T0);
+  assert.equal(lastOf({ seen: 1, right: 0, streak: 0, first: 7 }), 7);
+  assert.equal(lastOf({ seen: 1, right: 0, streak: 0 }), 0);
+  assert.equal(lastOf({ seen: 1, right: 1, streak: 1, box: 1, due: 5 }), 0); // never negative
+  assert.equal(lastOf(undefined), 0);
+});
+
+test('migrate: entries without `last` get a derived one, never "now"', () => {
+  const NOW = T0 + 200 * DAY;
+  const m = migrate({
+    'a|x': { seen: 4, right: 4, streak: 4, box: 3, due: T0 + 7 * DAY, first: T0 - DAY }, // scheduled, pre-`last`
+    'a|y': { seen: 5, right: 4, streak: 2 }, // pre-schedule
+    'a|z': { seen: 1, right: 1, streak: 1, box: 1, due: T0 + DAY, first: T0, last: T0 }, // complete
+  }, NOW);
+  assert.deepEqual(m['a|x'], { seen: 4, right: 4, streak: 4, box: 3, due: T0 + 7 * DAY, first: T0 - DAY, last: T0 });
+  assert.equal(m['a|y'].last, 0);
+  assert.equal(m['a|y'].due, NOW + 3 * DAY);
+  assert.deepEqual(m['a|z'], { seen: 1, right: 1, streak: 1, box: 1, due: T0 + DAY, first: T0, last: T0 });
+  assert.deepEqual(migrate(m, NOW + DAY), m);
 });

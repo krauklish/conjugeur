@@ -1,5 +1,5 @@
 // Exercise scheduling: pure functions over a `stats` object
-// (keyed by "<infinitive>|<formId>" → { seen, right, streak, box?, due?, first? }).
+// (keyed by "<infinitive>|<formId>" → { seen, right, streak, box?, due?, first?, last?, n? }).
 // No storage, no DOM.
 //
 // Spaced repetition (Leitner-style): each answered pair sits in a box. A right
@@ -42,6 +42,18 @@ function dueAfter(box, now) {
   return box === 0 ? now : now + INTERVAL_DAYS[box - 1] * DAY_MS;
 }
 
+// When the pair was last answered. Entries saved before `last` existed get it
+// from their schedule (`due` minus the box's interval), else from `first`,
+// else 0. Never "now": on a device unused for months that would make stale
+// data look newer than what another device has.
+export function lastOf(entry) {
+  if (Number.isFinite(entry?.last)) return entry.last;
+  if (Number.isFinite(entry?.due) && entry.box >= 0 && entry.box <= MAX_BOX) {
+    return Math.max(0, entry.due - (entry.box === 0 ? 0 : INTERVAL_DAYS[entry.box - 1] * DAY_MS));
+  }
+  return Math.max(0, entry?.first ?? 0);
+}
+
 export function record(stats, verb, formId, isRight, now = Date.now()) {
   const key = pairKey(verb, formId);
   const prev = stats?.[key] ?? { seen: 0, right: 0, streak: 0 };
@@ -55,20 +67,36 @@ export function record(stats, verb, formId, isRight, now = Date.now()) {
       box,
       due: dueAfter(box, now),
       first: prev.first ?? now,
+      last: now,
+      // Sentence cursor: carried along, moved only by advanceCursor.
+      ...(prev.n > 0 ? { n: prev.n } : {}),
     },
   };
 }
 
+// Sentence cursor of an item: how many corpus sentences it has consumed.
+// `key` is the stats key as is. Works for an item not answered yet.
+export function advanceCursor(stats, key, by = 1) {
+  const prev = stats?.[key] ?? { seen: 0, right: 0, streak: 0 };
+  return { ...stats, [key]: { ...prev, n: (prev.n ?? 0) + by } };
+}
+
 // Entries saved before spaced repetition have no schedule. Give them one from
 // their current streak, counted from `now`, so nothing is flooded as due at
-// once. They are not counted as introduced today (first = 0). Entries already
-// scheduled are kept as they are.
+// once. They are not counted as introduced today (first = 0). Entries saved
+// before `last` existed get it derived (lastOf) from what they had before this
+// migration, not from the schedule just handed out. Complete entries are kept
+// as they are.
 export function migrate(stats, now = Date.now()) {
   const out = {};
   for (const [key, e] of Object.entries(stats ?? {})) {
-    if (typeof e.due === 'number' || !(e.seen > 0)) { out[key] = e; continue; }
-    const box = Math.min(e.streak ?? 0, MAX_BOX);
-    out[key] = { ...e, box, due: dueAfter(box, now), first: e.first ?? 0 };
+    if (!(e.seen > 0)) { out[key] = e; continue; }
+    let next = typeof e.last === 'number' ? e : { ...e, last: lastOf(e) };
+    if (typeof e.due !== 'number') {
+      const box = Math.min(e.streak ?? 0, MAX_BOX);
+      next = { ...next, box, due: dueAfter(box, now), first: e.first ?? 0 };
+    }
+    out[key] = next;
   }
   return out;
 }

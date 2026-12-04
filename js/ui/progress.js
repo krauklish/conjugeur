@@ -52,7 +52,8 @@ export function mountProgress(container, ctx) {
   clear.addEventListener('click', () => {
     if (!confirm(S.progress.confirmClear)) return;
     ctx.store.clearStats();
-    ctx.stats = {};
+    // Not {}: the store keeps sentence cursors through a clear.
+    ctx.stats = ctx.store.loadStats();
     render();
   });
 
