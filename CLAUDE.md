@@ -1,5 +1,7 @@
 # Workflow for every completed task
 
+**Whenever a pull request is opened in this repo, by the owner's request or on your own initiative, steps 4-6 below are mandatory for that PR: Fo reviews it, you fix what Fo raises, then you squash-merge once Fo approves and CI is green. The owner has authorised this merge in advance; do not leave a PR you opened unreviewed or unmerged.**
+
 Do this automatically after finishing each task, without waiting for a command:
 
 1. Run `npm run sw` (if app files changed) and `npm test`; fix failures.
