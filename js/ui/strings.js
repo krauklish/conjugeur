@@ -22,16 +22,13 @@ export const S = {
     title: 'Progrès',
     none: 'Aucune réponse pour l’instant.',
     review: 'À revoir',
+    dueNone: 'Rien à réviser pour l’instant.',
     notEnough: 'Pas encore assez de réponses.',
     table: `Réussite par verbe et par forme, en${NB}%`,
     verb: 'Verbe',
     unseen: '–',
     clear: 'Effacer la progression',
     confirmClear: `Effacer toute la progression${NB}?`,
-  },
-  update: {
-    text: 'Nouvelle version disponible',
-    action: 'Mettre à jour',
   },
   irregular: 'irrégulier',
   group1: '1er groupe',
@@ -60,6 +57,11 @@ export const pct = (rate) => `${Math.round(rate * 100)}${NB}%`;
 export function summaryLine(total, rate) {
   if (!total) return S.progress.none;
   return `${total}${NB}réponse${total > 1 ? 's' : ''}, ${pct(rate ?? 0)} juste${total > 1 ? 's' : ''}.`;
+}
+
+export function dueLine(n) {
+  if (!n) return S.progress.dueNone;
+  return `${n}${NB}paire${n > 1 ? 's' : ''} à réviser.`;
 }
 
 // The indicatif is the default mood and is never named: « Passé composé »,

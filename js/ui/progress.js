@@ -1,18 +1,19 @@
 // Progress view: summary, weakest pairs, verb × form success table.
 
 import { el } from './dom.js';
-import { S, pct, summaryLine, shortForm, formTitle } from './strings.js';
-import { summary, weakest } from '../core/scheduler.js';
+import { S, pct, summaryLine, dueLine, shortForm, formTitle } from './strings.js';
+import { summary, weakest, dueCount } from '../core/scheduler.js';
 
 export function mountProgress(container, ctx) {
   const line = el('p');
+  const due = el('p');
   const weak = el('div');
   const table = el('table', { });
   const clear = el('button', { type: 'button', class: 'link' }, S.progress.clear);
 
   container.append(
     el('h1', { class: 't-display' }, S.progress.title),
-    el('section', {}, line),
+    el('section', {}, line, due),
     el('section', {}, el('div', { class: 'row' }, el('span', { }, S.progress.review)), weak),
     el('section', {},
       el('div', { class: 'row' }, el('span', { }, S.progress.table)),
@@ -26,6 +27,7 @@ export function mountProgress(container, ctx) {
     const formIds = forms.map((f) => f.id);
     const sum = summary(ctx.stats, verbs, formIds);
     line.textContent = summaryLine(sum.total, sum.rate);
+    due.textContent = sum.total ? dueLine(dueCount(ctx.stats, verbs, formIds)) : '';
 
     const worst = weakest(ctx.stats, verbs, formIds, 5, 3);
     weak.replaceChildren(worst.length
@@ -50,7 +52,8 @@ export function mountProgress(container, ctx) {
   clear.addEventListener('click', () => {
     if (!confirm(S.progress.confirmClear)) return;
     ctx.store.clearStats();
-    ctx.stats = {};
+    // Not {}: the store keeps sentence cursors through a clear.
+    ctx.stats = ctx.store.loadStats();
     render();
   });
 

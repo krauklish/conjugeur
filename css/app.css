@@ -13,6 +13,11 @@
   --accent: #1440ff;
   --font: "Chivo", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --ease: cubic-bezier(.2, .7, .2, 1);
+  color-scheme: light dark;
+}
+/* Dark: follows the device setting. White on black, accent lightened for contrast. */
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #fff; --paper: #000; --accent: #7d96ff; }
 }
 * { box-sizing: border-box; margin: 0; }
 html { -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
@@ -40,14 +45,6 @@ nav { display: flex; justify-content: space-between; align-items: baseline; padd
 nav button { white-space: nowrap; transition: color .25s var(--ease); }
 nav button[aria-current="page"] { color: var(--accent); }
 
-/* Update notice: one caption line under the nav, unfolds like a drawer */
-.update { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .3s var(--ease), opacity .3s var(--ease); }
-.update > div { overflow: hidden; }
-.update.is-open { grid-template-rows: 1fr; opacity: 1; }
-.update p { display: flex; gap: 16px; align-items: baseline; padding: 0 20px 12px; }
-.update .link { margin-left: auto; white-space: nowrap; }
-.update .link:disabled { cursor: default; }
-
 /* Views: cross-fade */
 .view { padding-top: 36px; transition: opacity .2s var(--ease), transform .2s var(--ease); }
 .view.is-leaving, .view.is-entering { opacity: 0; transform: translateY(6px); }
@@ -72,6 +69,10 @@ nav button[aria-current="page"] { color: var(--accent); }
   transition: color .2s var(--ease), width .12s var(--ease);
 }
 .blank.is-filled, .is-checked .blank { color: var(--accent); }
+/* The first typed letter is accent right away, not faded in from ink. */
+.practice:not(.is-checked) .blank.is-filled { transition: width .12s var(--ease); }
+/* A new exercise resizes the blank at once, so the text doesn't slide. */
+.blank.is-resetting { transition: none; }
 .is-checked .blank { caret-color: transparent; }
 /* Wrong: the typed text is struck through in ink; the answer follows in accent. */
 .is-wrong .blank {
@@ -82,11 +83,17 @@ nav button[aria-current="page"] { color: var(--accent); }
 .expected:not([hidden]) { margin-left: .25em; }
 .is-shaking .blank-wrap { animation: shake .32s var(--ease); }
 @keyframes shake { 20% { transform: translateX(-6px); } 50% { transform: translateX(5px); } 80% { transform: translateX(-3px); } }
+/* Correct: the typed answer gives a slight pop. */
+.is-correct .blank { animation: pop .32s var(--ease); }
+@keyframes pop { 40% { transform: scale(1.08); } }
 .mirror { position: absolute; visibility: hidden; white-space: pre; left: 0; top: 0; pointer-events: none; }
 
 /* Caption: the verb hint, then the explanation. Three lines are reserved so
    the sentence stays put when one replaces the other. */
 .caption { min-height: 60px; transition: opacity .18s var(--ease); text-wrap: balance; }
+/* The explanation fades in once the answer is checked. */
+.is-checked .caption { animation: fade-in .3s var(--ease); }
+@keyframes fade-in { from { opacity: 0; } }
 .sentence.is-out + .caption, .sentence.is-in + .caption { opacity: 0; }
 
 .empty-state { flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; }
