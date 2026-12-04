@@ -131,6 +131,33 @@ place, dans un monde idéal, sans + noun (« sans ton aide, je… »), au cas o�
 after a past reporting verb (« il a dit qu'il ___ le lendemain »). Beware the futur and the
 imparfait: the frame must be clearly hypothetical or clearly reported from the past.
 
+## What got sentences rejected in the pilot
+
+- **Futur simple with a dated or near future** (« demain », « ce week-end », « dans une heure »,
+  « l'année prochaine … c'est décidé », « si » + présent, a promise): the présent passes too. What
+  held: « quand / dès que / lorsque » + futur in the other clause, « dans dix ans », « un jour »,
+  predictions (« tu verras, … »), « j'espère que … » with a distant date.
+- **Passé composé of *être* in a sentence that nothing dates** (« Le frigo ___ vide trois jours
+  entiers », « Tu ___ gentil pendant tout le déménagement »): the futur fits as well. A duration
+  alone is not enough: add a past anchor (« l'été dernier », « hier », a second verb in the past).
+- **Conditionnel without a clear unreal frame** (« Avec un salaire de médecin, nous … », « Dans un
+  monde idéal, … »): the présent passes; after « savait que », « avait annoncé que » the imparfait
+  passes. « Si » + imparfait and « à ta place » held; « même si » + imparfait did not.
+- **Subjunctive with nothing that dates the action** (présent / passé both fit), or with two
+  markers that pull in opposite directions (« demain » and « ma fille l'attendait »).
+- **Imparfait where a summing-up passé composé is possible** (« à l'époque, vous ___ tous vos
+  voyages ? », « l'an dernier … parce que tu ___ moins d'eau »).
+- **Forced vocabulary**: a menu word dropped at the end of the sentence (« …, avec ton fils »),
+  or a pair that makes no real situation (new switches that lower consumption). Choose other
+  lemmas from the menu, or leave the slot out.
+- **Wrong collocation for the verb**: « chauffer des pâtes » (réchauffer), « consommer deux
+  cafés » (prendre), « verser la soupe » without saying where, « annuler la voiture » (la
+  réservation), « couper la photo ».
+- **Empty sentences**: no situation, nothing concrete (« Si on changeait de méthode, on
+  consommerait pareil »).
+- **The same idea twice in one file** (two sentences about paying a deposit, two about heating a
+  dish in the microwave).
+
 ## Metadata per sentence
 
 - `slot`: copied from the slots file.
