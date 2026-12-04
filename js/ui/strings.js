@@ -9,7 +9,8 @@ export const S = {
   navLabel: 'Navigation',
   views: { practice: 'Exercice', settings: 'Réglages', progress: 'Progrès' },
   answerLabel: 'Votre réponse',
-  empty: 'Choisissez au moins un verbe et une forme dans les réglages.',
+  // Zero screen: the middle part links to the settings view.
+  empty: { before: `Choisissez au moins un verbe et une forme `, link: 'dans les réglages', after: '.' },
   settings: {
     title: 'Réglages',
     forms: 'Formes',
@@ -52,6 +53,8 @@ export const S = {
     offline: 'Connexion impossible. Nouvel essai plus tard.',
     error: 'La synchronisation a échoué. Nouvel essai plus tard.',
   },
+  // Mood prefixes on the form chips in settings; the indicatif is never named.
+  moodShort: { Subjonctif: 'Subj.', Conditionnel: 'Cond.' },
   irregular: 'irrégulier',
   group1: '1er groupe',
   group2: '2e groupe',
@@ -89,6 +92,12 @@ export function syncStatusLine({ state, at }) {
   if (state === 'offline') return S.sync.offline;
   if (state === 'error' || state === 'conflict') return S.sync.error;
   return at ? syncedLine(at) : S.sync.never;
+}
+
+// Chip label for a form: « Passé composé », « Subj. présent ».
+export function formChipLabel(f) {
+  const short = S.moodShort[f.mood];
+  return short ? `${short} ${f.label.toLowerCase()}` : f.label;
 }
 
 export const pct = (rate) => `${Math.round(rate * 100)}${NB}%`;

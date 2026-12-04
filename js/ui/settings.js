@@ -2,7 +2,7 @@
 // place (keeping data order) and is saved immediately.
 
 import { el } from './dom.js';
-import { S, syncStatusLine } from './strings.js';
+import { S, syncStatusLine, formChipLabel } from './strings.js';
 import { formatKey } from '../core/sync.js';
 
 function chip(label, pressed, onToggle) {
@@ -24,7 +24,7 @@ function assignInOrder(arr, order, set) {
 // Off: enable (makes a key) or join with another device's code. On: the link
 // and code for the other device, the last sync, sync now, disconnect.
 function syncSection(sync) {
-  const body = el('div', { class: 'sync' });
+  const body = el('div', { class: 'sync t-caption' });
   const status = el('p', { 'aria-live': 'polite' });
   let invalid = false;
 
@@ -65,12 +65,14 @@ function syncSection(sync) {
     });
     status.textContent = syncStatusLine(sync.status());
     body.replaceChildren(
-      el('p', {}, S.sync.link),
-      el('p', { class: 'sync-secret' }, link),
+      el('div', { class: 'sync-pair' },
+        el('p', {}, S.sync.link),
+        el('p', { class: 'sync-secret' }, link)),
       // Without the clipboard API (http, old browsers) the link is selected by hand.
       ...(navigator.clipboard ? [el('p', {}, copy)] : []),
-      el('p', {}, S.sync.code),
-      el('p', { class: 'sync-secret', lang: 'en' }, formatKey(key)),
+      el('div', { class: 'sync-pair' },
+        el('p', {}, S.sync.code),
+        el('p', { class: 'sync-secret', lang: 'en' }, formatKey(key))),
       el('p', {}, S.sync.warning),
       status,
       el('p', { class: 'links' },
@@ -91,7 +93,7 @@ function syncSection(sync) {
   sync.subscribe(render);
   render();
 
-  return el('section', {}, el('div', { class: 'row' }, el('span', {}, S.sync.title)), body);
+  return el('section', { class: 'is-sync' }, el('div', { class: 'row' }, el('span', {}, S.sync.title)), body);
 }
 
 export function mountSettings(container, ctx) {
@@ -100,7 +102,7 @@ export function mountSettings(container, ctx) {
   const sel = ctx.selection;
 
   const hint = el('p', { class: 'empty' }, S.settings.emptyHint);
-  const formsBox = el('div');
+  const formsBox = el('div', { class: 'chips' });
   const verbsBox = el('div', { class: 'chips' });
   const all = el('button', { type: 'button' }, S.settings.all);
   const none = el('button', { type: 'button' }, S.settings.none);
@@ -137,11 +139,8 @@ export function mountSettings(container, ctx) {
   const toggleVerb = toggler('verbs', allVerbs);
 
   function render() {
-    const moods = [...new Set(ctx.allForms.map((f) => f.mood))];
-    formsBox.replaceChildren(...moods.map((mood) => el('div', { class: 'group' },
-      el('span', { }, mood),
-      el('div', { class: 'chips' }, ...ctx.allForms.filter((f) => f.mood === mood)
-        .map((f) => chip(f.label, sel.forms.includes(f.id), toggleForm(f.id)))))));
+    formsBox.replaceChildren(...ctx.allForms
+      .map((f) => chip(formChipLabel(f), sel.forms.includes(f.id), toggleForm(f.id))));
     verbsBox.replaceChildren(...allVerbs.map((v) => chip(v, sel.verbs.includes(v), toggleVerb(v))));
     hint.hidden = sel.verbs.length > 0 && sel.forms.length > 0;
   }
