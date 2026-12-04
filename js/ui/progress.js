@@ -7,9 +7,9 @@ import { summary, weakest, dueCount } from '../core/scheduler.js';
 export function mountProgress(container, ctx) {
   const line = el('p');
   const due = el('p');
-  const weak = el('div');
-  const table = el('table', { });
-  const clear = el('button', { type: 'button', class: 'link' }, S.progress.clear);
+  const weak = el('div', { class: 't-caption' });
+  const table = el('table', { class: 't-caption' });
+  const clear = el('button', { type: 'button', class: 'link t-caption' }, S.progress.clear);
 
   container.append(
     el('h1', { class: 't-display' }, S.progress.title),
