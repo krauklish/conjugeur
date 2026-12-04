@@ -2,20 +2,29 @@
 
 import { el, nextFrame } from './dom.js';
 import { S, formName, cueParts, verbHint } from './strings.js';
-import { pick, record } from '../core/scheduler.js';
+import { pick, record, pairKey } from '../core/scheduler.js';
 
 const SWAP_MS = 180;
 const REDRAWS = 5;
 
 const keyOf = (ex) => `${ex.ref.verb}|${ex.formId}|${ex.ref.frameId}`;
 
-// Draws an exercise: the scheduler picks verb + form (avoiding the previous
-// pair), the generator builds the sentence; the same verb + form + frame is not
-// repeated twice in a row.
-export function drawExercise(ctx, previous, isAvailable) {
-  const avoid = previous ? { verb: previous.ref.verb, formId: previous.formId } : undefined;
-  const choice = pick(ctx.selection, ctx.stats, { avoid, isAvailable });
-  if (!choice) return null;
+// Draws an exercise: the scheduler picks the pair (pattern × form, avoiding the
+// previous one) and a verb of that pattern, the generator builds the sentence;
+// the same verb + form + frame is not repeated twice in a row.
+// `lastVerbs` (pair key -> verb) remembers, for this session, which verb each
+// pair was last shown with, so the next showing takes another one.
+export function drawExercise(ctx, previous, isAvailable, lastVerbs = new Map()) {
+  const patternOf = ctx.patterns.of;
+  const avoid = previous
+    ? { pattern: patternOf(previous.ref.verb), formId: previous.formId, verb: previous.ref.verb }
+    : undefined;
+  const picked = pick(ctx.selection, ctx.stats, {
+    avoid, isAvailable, patternOf, lastVerb: (key) => lastVerbs.get(key),
+  });
+  if (!picked) return null;
+  lastVerbs.set(pairKey(picked.pattern, picked.formId), picked.verb);
+  const choice = { verb: picked.verb, formId: picked.formId };
   let ex = ctx.generator.generate(ctx.selection, choice);
   if (!ex || !previous) return ex;
   for (let i = 0; i < REDRAWS && keyOf(ex) === keyOf(previous); i++) {
@@ -56,6 +65,7 @@ export function mountPractice(container, ctx) {
 
   let current = null;
   let phase = 'answering'; // 'answering' | 'checked'
+  const lastVerbs = new Map(); // see drawExercise
 
   // Width of a string in the sentence's type.
   function textWidth(text) {
@@ -98,7 +108,7 @@ export function mountPractice(container, ctx) {
   }
 
   function show(animate) {
-    const ex = drawExercise(ctx, current, isAvailable);
+    const ex = drawExercise(ctx, current, isAvailable, lastVerbs);
     current = ex;
     form.hidden = !ex;
     empty.hidden = !!ex;
@@ -137,7 +147,8 @@ export function mountPractice(container, ctx) {
     caption.replaceChildren(line(name), ...(cue ? [line(...cue.map((p) => (p.italic ? el('em', {}, p.text) : p.text)))] : []));
     form.className = `practice is-checked ${right ? 'is-correct' : 'is-wrong'}`;
     if (!right) shake();
-    ctx.stats = record(ctx.stats, current.ref.verb, current.formId, right);
+    // The answer counts for the verb's conjugation pattern, not for the verb.
+    ctx.stats = record(ctx.stats, ctx.patterns.of(current.ref.verb), current.formId, right);
     ctx.store.saveStats(ctx.stats);
     ctx.touch?.();
   }

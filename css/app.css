@@ -133,7 +133,8 @@ section + section { margin-top: 36px; }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 th, td { padding: 9px 0 9px 6px; text-align: right; border-bottom: 1px solid var(--ink); font-weight: inherit; white-space: nowrap; vertical-align: baseline; }
 th:first-child, td:first-child { text-align: left; padding-left: 0; }
-td:first-child { text-transform: none; font-size: 20px; line-height: 1.4; font-weight: 400; }
+/* The first column names a conjugation pattern (« parler et 19 autres »): it may wrap, the figures may not. */
+td:first-child { text-transform: none; font-size: 20px; line-height: 1.4; font-weight: 400; white-space: normal; }
 abbr { text-decoration: none; }
 
 @media (prefers-reduced-motion: reduce) {

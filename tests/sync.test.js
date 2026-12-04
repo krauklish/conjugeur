@@ -5,6 +5,7 @@ import { merge } from '../js/core/state.js';
 import {
   createSync, createSyncSettings, generateKey, parseKey, formatKey,
 } from '../js/core/sync.js';
+import { rekeyState } from '../js/core/rekey.js';
 import { createHandler } from '../sync/handler.js';
 import { fakeKV } from './helpers/fake-kv.js';
 
@@ -359,4 +360,95 @@ test('settings storage that throws falls back to memory', () => {
   assert.equal(s.key(), null);
   // Corrupt saved settings read as none.
   assert.equal(createSyncSettings(memStorage({ 'conjugeur.sync': '{"key":"zz","at":"x"}' })).key(), null);
+});
+
+// --- normalize: statistics move from verb keys to pattern keys on every merge ---
+
+// aller is its own pattern; parler and donner share one.
+const PATTERN_OF = { aller: '~aller', parler: '~parler', donner: '~parler' };
+const normalize = (state) => rekeyState(state, (v) => PATTERN_OF[v] ?? null);
+const full = (last, o = {}) => ({ seen: 2, right: 1, streak: 1, box: 1, due: last + 100, first: 1, last, ...o });
+
+test('normalize: verb keys from an old-version device never reach the new device or stay in the document', async () => {
+  const b = backend();
+  const oldDevice = device(b.fetch); // previous app version: no normalize, verb keys
+  const newDevice = device(b.fetch, { normalize });
+  oldDevice.store.saveStats({ 'parler|ind.pc': full(50), 'donner|ind.pc': full(60, { box: 0, due: 60 }), 'aller|ind.pc': full(40) });
+  newDevice.store.saveStats({ '~aller|ind.pc': full(90, { box: 3 }) });
+  await oldDevice.sync.run();
+  assert.deepEqual(Object.keys(b.doc().doc.stats), ['aller|ind.pc', 'donner|ind.pc', 'parler|ind.pc']);
+
+  await newDevice.sync.run();
+  const mine = newDevice.store.loadState().stats;
+  assert.deepEqual(Object.keys(mine), ['~aller|ind.pc', '~parler|ind.pc']);
+  assert.deepEqual(mine['~aller|ind.pc'], full(90, { box: 3 }), 'older verb entry dropped');
+  assert.deepEqual(mine['~parler|ind.pc'], { seen: 4, right: 2, streak: 1, box: 0, due: 60, first: 1, last: 60 });
+  // The uploaded document holds pattern keys only.
+  assert.deepEqual(Object.keys(b.doc().doc.stats), ['~aller|ind.pc', '~parler|ind.pc']);
+  assert.equal(newDevice.changes(), 1);
+
+  // Nothing new: the next sync of the new device only pulls.
+  b.calls.length = 0;
+  await newDevice.sync.run();
+  assert.deepEqual(b.calls.map((c) => c.method), ['GET']);
+  assert.equal(newDevice.changes(), 1);
+});
+
+test('normalize: the old device keeps uploading its verb keys; they never resurrect or regress anything', async () => {
+  const b = backend();
+  const oldDevice = device(b.fetch);
+  const newDevice = device(b.fetch, { normalize });
+  oldDevice.store.saveStats({ 'parler|ind.pc': full(50, { box: 0, due: 50 }), 'donner|ind.pc': full(60) });
+  await oldDevice.sync.run();
+  await newDevice.sync.run();
+  // The learner moves on, on the new device.
+  const progressed = { '~parler|ind.pc': { seen: 9, right: 7, streak: 4, box: 4, due: 9000, first: 1, last: 500 } };
+  newDevice.store.saveStats(progressed);
+  await newDevice.sync.run();
+
+  for (let round = 0; round < 3; round++) {
+    // The old device pulls the pattern keys (unknown to it, kept as they are) and uploads its verb keys again.
+    await oldDevice.sync.run();
+    const theirs = oldDevice.store.loadState().stats;
+    assert.deepEqual(Object.keys(theirs).sort(), ['donner|ind.pc', 'parler|ind.pc', '~parler|ind.pc'].sort());
+    assert.deepEqual(theirs['~parler|ind.pc'], progressed['~parler|ind.pc']);
+    assert.ok('parler|ind.pc' in b.doc().doc.stats, 'old keys are back in the document');
+    // The new device folds them away again, with no effect on its progress.
+    await newDevice.sync.run();
+    assert.deepEqual(newDevice.store.loadState().stats, progressed);
+    assert.deepEqual(b.doc().doc.stats, progressed);
+  }
+  assert.equal(newDevice.changes(), 1, 'local state only changed at the first sync');
+
+  // Once updated, the old device moves its keys itself (as main.js does at start) and all is quiet.
+  oldDevice.store.replaceState(normalize(oldDevice.store.loadState()));
+  assert.deepEqual(oldDevice.store.loadState().stats, progressed);
+});
+
+test('normalize: an answer given on the old device after the fold is taken in once', async () => {
+  const b = backend();
+  const oldDevice = device(b.fetch);
+  const newDevice = device(b.fetch, { normalize });
+  newDevice.store.saveStats({ '~parler|ind.pc': full(500, { box: 4, due: 9000 }) });
+  await newDevice.sync.run();
+  oldDevice.store.saveStats({ 'donner|ind.pc': { seen: 1, right: 0, streak: 0, box: 0, due: 700, first: 700, last: 700 } });
+  await oldDevice.sync.run();
+  await newDevice.sync.run();
+  const after = newDevice.store.loadState().stats;
+  assert.deepEqual(after, { '~parler|ind.pc': { seen: 3, right: 1, streak: 0, box: 0, due: 700, first: 1, last: 700 } });
+  await oldDevice.sync.run();
+  await newDevice.sync.run();
+  assert.deepEqual(newDevice.store.loadState().stats, after);
+});
+
+test('normalize: a clear on the new device still voids what the old device answered before it', async () => {
+  const b = backend();
+  const oldDevice = device(b.fetch);
+  const newDevice = device(b.fetch, { normalize });
+  oldDevice.store.saveStats({ 'parler|ind.pc': full(50), 'donner|ind.pc': full(900) });
+  await oldDevice.sync.run();
+  newDevice.store.clearStats(600);
+  await newDevice.sync.run();
+  assert.deepEqual(newDevice.store.loadState().stats, { '~parler|ind.pc': full(900) });
+  assert.equal(b.doc().doc.resetAt, 600);
 });
