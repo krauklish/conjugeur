@@ -44,9 +44,9 @@
 14. Ils ne **sont** jamais là pour les mariages, nos cousins expatriés : l'avion coûte trop cher.  
    *être · 3p · « jamais » + « l'avion coûte » : habitude expliquée par un fait actuel → présent*  
    `etre.ind.present.r1.57` · mariage, expatrié, avion
-15. Il **est** en laisse chaque fois que nous sortons, même s'il a l'air gentil.  
-   *être · 3s · « chaque fois que nous sortons » : habitude actuelle → présent*  
-   `etre.ind.present.r1.03` · laisse, gentil
+15. Franchement, ils **sont** pénibles en ce moment, nos adolescents, avec leur musique à fond !  
+   *être · 3p · « en ce moment » : comportement de la période actuelle → présent*  
+   `etre.ind.present.r1.37` · franchement, adolescent, musique
 16. Voilà une heure que vous **êtes** à la fenêtre : vous avez rendez-vous ?  
    *être · 2p · « Voilà une heure que » : situation qui dure encore → présent*  
    `etre.ind.present.r1.59` · fenêtre, rendez-vous
@@ -89,9 +89,9 @@
 29. D'habitude, l'ambiance **est** excellente en cuisine, mais aujourd'hui tout le monde se tait.  
    *être · 3s · « D'habitude » : ce qui est vrai en général, opposé à « aujourd'hui » → présent*  
    `etre.ind.present.r1.24` · habitude, ambiance, cuisine
-30. Ça fait quinze ans que ma mère et moi **sommes** clientes du magasin d'en bas.  
-   *être · 1p · « Ça fait quinze ans que » : situation qui dure encore → présent*  
-   `etre.ind.present.r1.68` · mère, client, magasin
+30. Pour l'instant, nous **sommes** débutants, mais le directeur du stage nous fait confiance.  
+   *être · 1p · « Pour l'instant » + « nous fait confiance » : état actuel, provisoire → présent*  
+   `etre.ind.present.r1.72` · débutant, directeur, stage
 31. Chaque fois que vous **êtes** en banlieue, vous me passez un petit coup de téléphone.  
    *être · 2p · « Chaque fois que » + « vous me passez » : habitude actuelle → présent*  
    `etre.ind.present.r1.56` · banlieue, téléphone
@@ -926,9 +926,9 @@
 3. Est-ce qu'il est possible que vous **ayez été** trompés sur le prix l'année dernière ?  
    *être · 2p · « il est possible que » + « l'année dernière » : possibilité d'un fait passé (passif) → subjonctif passé*  
    `etre.subj.passe.r1.51` · prix, année
-4. Il est normal que j'**aie été** morte de peur sur ce sentier étroit hier.  
-   *être · 1s · « Il est normal que » + « hier » : jugement sur un fait passé → subjonctif passé*  
-   `etre.subj.passe.r1.66` · peur, sentier
+4. Bien que j'**aie été** gardien d'immeuble pendant vingt ans, je préfère vivre à la campagne.  
+   *être · 1s · « Bien que » + « pendant vingt ans » : concession sur une période terminée → subjonctif passé*  
+   `etre.subj.passe.r1.49` · gardien, campagne
 5. Je regrette que nous n'**ayons été** tranquilles qu'un mois dans notre ancien appartement.  
    *être · 1p · « Je regrette que » + « ancien appartement » : regret d'un fait passé → subjonctif passé*  
    `etre.subj.passe.r1.42` · tranquille, appartement
@@ -1274,9 +1274,9 @@
 58. Au cas où tu **serais** en réunion, je garde ton repas au chaud.  
    *être · 2s · « Au cas où » : éventualité → conditionnel présent*  
    `etre.cond.present.r1.07` · réunion, repas
-59. À ta place, elle ne **serait** pas contente d'attendre encore ce rendez-vous.  
-   *être · 3s · « À ta place » : situation imaginée → conditionnel présent*  
-   `etre.cond.present.r1.59` · content, encore, rendez-vous
+59. Appelle ton cousin, au cas où il ne **serait** pas encore au courant de la nouvelle.  
+   *être · 3s · « au cas où » : éventualité → conditionnel présent*  
+   `etre.cond.present.r1.28.fix` · cousin, nouvelle
 60. À ma place, tu **serais** vraiment aussi poli avec un type pareil ?  
    *être · 2s · « À ma place » : situation imaginée → conditionnel présent*  
    `etre.cond.present.r1.69` · vraiment, poli

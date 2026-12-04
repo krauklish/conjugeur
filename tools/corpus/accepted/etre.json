@@ -207,18 +207,19 @@
     "cue": "« jamais » + « l'avion coûte » : habitude expliquée par un fait actuel → présent"
    },
    {
-    "id": "etre.ind.present.r1.03",
-    "text": "Il ___ en laisse chaque fois que nous sortons, même s'il a l'air gentil.",
+    "id": "etre.ind.present.r1.37",
+    "text": "Franchement, ils ___ pénibles en ce moment, nos adolescents, avec leur musique à fond !",
     "verb": "être",
-    "person": 2,
-    "subject": "Il",
+    "person": 5,
+    "subject": "ils",
     "gender": "m",
-    "number": "s",
+    "number": "p",
     "lemmas": [
-     "laisse",
-     "gentil"
+     "franchement",
+     "adolescent",
+     "musique"
     ],
-    "cue": "« chaque fois que nous sortons » : habitude actuelle → présent"
+    "cue": "« en ce moment » : comportement de la période actuelle → présent"
    },
    {
     "id": "etre.ind.present.r1.59",
@@ -422,19 +423,19 @@
     "cue": "« D'habitude » : ce qui est vrai en général, opposé à « aujourd'hui » → présent"
    },
    {
-    "id": "etre.ind.present.r1.68",
-    "text": "Ça fait quinze ans que ma mère et moi ___ clientes du magasin d'en bas.",
+    "id": "etre.ind.present.r1.72",
+    "text": "Pour l'instant, nous ___ débutants, mais le directeur du stage nous fait confiance.",
     "verb": "être",
     "person": 3,
-    "subject": "ma mère et moi",
-    "gender": "f",
+    "subject": "nous",
+    "gender": "m",
     "number": "p",
     "lemmas": [
-     "mère",
-     "client",
-     "magasin"
+     "débutant",
+     "directeur",
+     "stage"
     ],
-    "cue": "« Ça fait quinze ans que » : situation qui dure encore → présent"
+    "cue": "« Pour l'instant » + « nous fait confiance » : état actuel, provisoire → présent"
    },
    {
     "id": "etre.ind.present.r1.56",
@@ -4368,18 +4369,18 @@
     "cue": "« il est possible que » + « l'année dernière » : possibilité d'un fait passé (passif) → subjonctif passé"
    },
    {
-    "id": "etre.subj.passe.r1.66",
-    "text": "Il est normal que j'___ morte de peur sur ce sentier étroit hier.",
+    "id": "etre.subj.passe.r1.49",
+    "text": "Bien que j'___ gardien d'immeuble pendant vingt ans, je préfère vivre à la campagne.",
     "verb": "être",
     "person": 0,
     "subject": "j'",
-    "gender": "f",
+    "gender": "m",
     "number": "s",
     "lemmas": [
-     "peur",
-     "sentier"
+     "gardien",
+     "campagne"
     ],
-    "cue": "« Il est normal que » + « hier » : jugement sur un fait passé → subjonctif passé"
+    "cue": "« Bien que » + « pendant vingt ans » : concession sur une période terminée → subjonctif passé"
    },
    {
     "id": "etre.subj.passe.r1.42",
@@ -6013,19 +6014,18 @@
     "cue": "« Au cas où » : éventualité → conditionnel présent"
    },
    {
-    "id": "etre.cond.present.r1.59",
-    "text": "À ta place, elle ne ___ pas contente d'attendre encore ce rendez-vous.",
+    "id": "etre.cond.present.r1.28.fix",
+    "text": "Appelle ton cousin, au cas où il ne ___ pas encore au courant de la nouvelle.",
     "verb": "être",
     "person": 2,
-    "subject": "elle",
-    "gender": "f",
+    "subject": "il",
+    "gender": "m",
     "number": "s",
     "lemmas": [
-     "content",
-     "encore",
-     "rendez-vous"
+     "cousin",
+     "nouvelle"
     ],
-    "cue": "« À ta place » : situation imaginée → conditionnel présent"
+    "cue": "« au cas où » : éventualité → conditionnel présent"
    },
    {
     "id": "etre.cond.present.r1.69",
