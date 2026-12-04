@@ -151,8 +151,9 @@ export function checkSentence(c, { conj, patterns }) {
   } else if (g.word !== 'qui') {
     // A noun subject (or « nous » / « vous » as object after one): third person,
     // unless it is coordinated with moi / toi.
-    const withMoi = /\b(moi|nous)\b/.test(subj);
-    const withToi = /\b(toi|vous)\b/.test(subj);
+    // Whole words only: « rendez-vous » is not « vous ».
+    const withMoi = /(?<![\p{L}-])(moi|nous)(?![\p{L}-])/u.test(subj);
+    const withToi = /(?<![\p{L}-])(toi|vous)(?![\p{L}-])/u.test(subj);
     const allowed = withMoi ? [3] : withToi ? [4] : [2, 5];
     if (!allowed.includes(c.person)) bad(`subject: "${c.subject}" cannot be person ${PERSON_CODES[c.person]}`);
   }

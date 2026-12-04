@@ -38,7 +38,7 @@ const BLOCKS = {
       ukrainien norvégien`,
   },
   core: {
-    people: `ami/m=amie|amies collègue/m enfant/m frère/m sœur/f fils/m fille/f parents/mp grand-mère/f grand-père/m
+    people: `ami/m=amie|amies collègue/m enfant/m frère/m sœur/f fils/m fille/f parents/mp grand-mère/f=grands-mères grand-père/m=grands-pères
       cousin/m=cousine|cousines professeur/m médecin/m directeur/m=directrice|directrices client/m=cliente|clientes
       étudiant/m=étudiante|étudiantes patron/m=patronne|patronnes chef/m touriste/m serveur/m=serveuse|serveuses
       boulanger/m=boulangère|boulangères infirmier/m=infirmière|infirmières équipe/f famille/f gens/mp`,
