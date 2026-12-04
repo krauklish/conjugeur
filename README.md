@@ -16,6 +16,8 @@ npm run sw                             # REQUIRED after changing css/, js/, icon
 npm run icons                          # regenerate the icons (then run `npm run sw`)
 npm run sentences -- --verb aller      # print generated sentences for proofreading
 npm run sentences -- --count           # totals per verb × form
+npm run sentences -- --corpus          # the pre-written sentences that ship, per pattern and form, answers in [brackets] (--pattern être, --form ind.pc, --verb louer, --count)
+npm run corpus -- status               # the sentence corpus pipeline (plan, ingest, solve-prep…, accept, build, stats): see tools/corpus/README.md
 node tools/import-base.mjs             # regenerate js/data/lesson-*.js from ../french-base/packs/conjugeur.json (then validate, test, `npm run sw`)
 ```
 
@@ -25,9 +27,11 @@ node tools/import-base.mjs             # regenerate js/data/lesson-*.js from ../
 js/data/     forms.js (form registry), verbs.js (conjugation tables),
              patterns.js (the model verb of every conjugation pattern; a verb that matches none fails `npm run validate`),
              lesson-verbs.js, lesson-complements.js (GENERATED from french-base, never edit by hand),
-             subjects.js, frames.js, complements.js (sentence content)
+             subjects.js, frames.js, complements.js (content of the generated sentences),
+             corpus/ (GENERATED from tools/corpus/accepted/: the pre-written sentences, one module per conjugation pattern, and index.js)
 js/core/     conjugator.js, french.js (elision, agreement, normalisation),
              generator.js (frame + subject + verb form + complement → exercise),
+             corpus.js (pre-written sentences: the next one of a pattern × form, as an exercise of the same shape),
              checker.js (typed answer → verdict and diagnosis),
              patterns.js (which verbs conjugate alike: a verb's pattern is derived from its tables),
              scheduler.js (spaced repetition over pattern × form: Leitner boxes with 1/3/7/14/30-day intervals, new pairs introduced per day, weighted fallback, then a verb of the pattern; statistics),
@@ -46,8 +50,11 @@ sync/        the sync backend, a Cloudflare Worker (NOT part of the site, not pr
 index.html, css/app.css, sw.js, manifest.webmanifest, icons/
 prototype/   index.html: single-file design prototype with mocked data (not the app)
 tests/       node:test suites
-tools/       validate-data.mjs, validate-sentences.mjs, dump-sentences.mjs,
+tools/       validate-data.mjs, validate-sentences.mjs, validate-corpus.mjs, dump-sentences.mjs,
              build-sw.mjs (precache list and version), make-icons.mjs
+tools/corpus/  how the pre-written sentences are made (NOT part of the site): README.md (procedure), briefs/ (what the
+             writing, solving and reviewing subagents are told), vocab.mjs (core vocabulary), lib.mjs (mechanical checks),
+             pipeline.mjs, state/ (every candidate and its fate), accepted/ (what ships, in order), proofreading/ (for the owner)
 ```
 
 ## Offline
@@ -118,6 +125,45 @@ must be safe to combine. Combinations that don't work are switched off with:
 Rules for new content: B1 vocabulary; a frame must force its form (no other of the trained forms
 equally correct); complements carry no time expression, nothing that depends on the subject, no
 negation. After adding a verb or frame, run `npm run validate` and read `npm run sentences -- --verb <inf>`.
+
+## Corpus
+
+For the conjugation patterns that have one, the practice view shows **pre-written sentences**
+instead of generated ones: 60 per pattern × form, written in advance and shipped with the app, so
+they work offline and the app never calls a model. Pilot (2026-12-04): the patterns `parler`
+(regular -er with avoir, 20 verbs) and `être`. Every other pattern still uses the generator above.
+
+**Format.** `js/data/corpus/<pattern>.js` exports `{ pattern, forms: { <formId>: [sentence…] } }`,
+a sentence being `{ t, v, p, g?, n?, c }`: the text with one blank `___`, the verb, the subject's
+person (0–5), its gender and number where the sentence shows them, and the cue. **The answer is not
+stored**: `js/core/corpus.js` asks the conjugator, as the generator does, so unknown gender or
+number accepts every agreeing participle and a writer's slip cannot become an accepted answer. The
+exercise has the generator's shape; the checker and the practice view do not know the difference.
+The modules are imported statically by `js/main.js` and precached like all of `js/`.
+
+**Order and cursor.** The order of an item is fixed when it is built (verbs, persons, vocabulary
+and openings interleaved) and is the order of display. The item's statistics entry carries the
+cursor `n`: the next sentence is the first one at or after position `n` (modulo the item's length)
+whose verb is switched on, and the cursor moves past it, skipped sentences included, as soon as it
+is shown. So nothing repeats until the item is used up, then it starts again from the beginning. If
+none of the pattern's selected verbs has a sentence, the generator is used.
+
+**How they are made** (`tools/corpus/README.md` is the full procedure). Inside a Claude Code
+session, never by a script calling an API: writer subagents get slots (verb, person, a menu of
+vocabulary) and a brief; a program checks what can be checked for certain; **blind solvers**, who
+see only the blanked sentence and the infinitive, must find the target form and name no other
+trained form as equally acceptable; **reviewers** check grammar, naturalness, level and the cue;
+rejected sentences are replaced in further rounds. Nobody grades their own work. Vocabulary comes
+from `tools/corpus/vocab.mjs` (the owner's lesson words from `french-base` plus everyday B1 words):
+each sentence is built around 2–3 of its lemmas and no combination of lemmas is used twice.
+
+**Next patterns.** `npm run corpus -- plan --pattern <model>` and follow `tools/corpus/README.md`;
+`accept` and `build` add the module and regenerate `js/data/corpus/index.js`; then
+`npm run validate`, `npm test`, `npm run sw`. Nothing in `js/` needs to change.
+
+**Proofreading.** `tools/corpus/proofreading/<pattern>.md` lists every shipped sentence per form
+with its answer, verb, person, cue and lemmas (`npm run sentences -- --corpus` prints the same from
+the shipped modules). Corrections go into `tools/corpus/accepted/<pattern>.json`, then `build`.
 
 ## Status
 
