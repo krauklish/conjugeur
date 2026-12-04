@@ -1,6 +1,12 @@
 // Exercise scheduling: pure functions over a `stats` object
-// (keyed by "<infinitive>|<formId>" → { seen, right, streak, box?, due?, first?, last?, n? }).
+// (keyed by "<pattern>|<formId>" → { seen, right, streak, box?, due?, first?, last?, n? }).
 // No storage, no DOM.
+//
+// The review unit ("pair", "item") is a conjugation pattern × a form, not a
+// verb × a form: verbs that conjugate alike are one piece of knowledge, and
+// asking it once per verb would repeat the same question dozens of times. The
+// verbs of a pattern supply the sentences. This module does not know what a
+// pattern is: the caller passes `patternOf(verb)` (see core/patterns.js).
 //
 // Spaced repetition (Leitner-style): each answered pair sits in a box. A right
 // answer moves it up one box and schedules its next review further out
@@ -25,11 +31,17 @@ const MAX_BOX = INTERVAL_DAYS.length;
 const DAY_MS = 24 * 60 * 60 * 1000;
 // Unseen pairs introduced per day, and the chance that one is mixed in while
 // reviews are due (when nothing is due, new pairs are introduced for certain).
-export const NEW_PER_DAY = 8;
+// It was 8 when a pair was verb × form: of 66 verbs, 21 were plain -er verbs, so
+// most "new" pairs repeated a known pattern. A pair is now pattern × form (37
+// patterns), each one really new: 8 × 37/66 ≈ 4.5, rounded up, keeps the daily
+// amount of new material (and of the reviews it causes) about what it was, and
+// the whole programme still takes about as long (259 pairs / 5 ≈ 52 days,
+// before 462 / 8 ≈ 58).
+export const NEW_PER_DAY = 5;
 const NEW_MIX = 0.25;
 
-export function pairKey(verb, formId) {
-  return `${verb}|${formId}`;
+export function pairKey(pattern, formId) {
+  return `${pattern}|${formId}`;
 }
 
 // Box after an answer: up one when right (to the top at most), back to 0 when wrong.
@@ -54,8 +66,8 @@ export function lastOf(entry) {
   return Math.max(0, entry?.first ?? 0);
 }
 
-export function record(stats, verb, formId, isRight, now = Date.now()) {
-  const key = pairKey(verb, formId);
+export function record(stats, pattern, formId, isRight, now = Date.now()) {
+  const key = pairKey(pattern, formId);
   const prev = stats?.[key] ?? { seen: 0, right: 0, streak: 0 };
   const box = nextBox(stats?.[key], isRight);
   return {
@@ -103,11 +115,11 @@ export function migrate(stats, now = Date.now()) {
 
 const isDue = (entry, now) => entry?.seen > 0 && typeof entry.due === 'number' && entry.due <= now;
 
-// Number of seen pairs due for review now, among the given verbs and forms.
-export function dueCount(stats, verbs, forms, now = Date.now()) {
+// Number of seen pairs due for review now, among the given patterns and forms.
+export function dueCount(stats, patterns, forms, now = Date.now()) {
   let n = 0;
-  for (const verb of verbs) {
-    for (const formId of forms) if (isDue(stats?.[pairKey(verb, formId)], now)) n++;
+  for (const pattern of patterns) {
+    for (const formId of forms) if (isDue(stats?.[pairKey(pattern, formId)], now)) n++;
   }
   return n;
 }
@@ -130,35 +142,77 @@ export function weight(entry) {
   return w;
 }
 
+// Which verb supplies the sentence. Not the verb this pair was shown with last
+// time, and preferably not the verb of the previous exercise either: the
+// pattern is the same, so the variety has to come from the verb.
+function pickVerb(verbs, lastForPair, previousVerb, random) {
+  let pool = verbs;
+  for (const skip of [lastForPair, previousVerb]) {
+    const rest = pool.filter((v) => v !== skip);
+    if (rest.length > 0) pool = rest;
+  }
+  return pool[Math.min(Math.floor(random() * pool.length), pool.length - 1)];
+}
+
+/**
+ * Picks the next exercise: first the pair (pattern × form), then a verb.
+ * Returns { pattern, formId, verb }, or null when nothing can be asked.
+ *
+ * selection        { verbs, forms }: what the learner switched on (per verb)
+ * opts.patternOf   verb -> pattern id (default: each verb is its own pattern)
+ * opts.isAvailable (verb, formId) -> can a sentence be built?
+ * opts.avoid       { pattern, formId, verb? } of the previous exercise
+ * opts.lastVerb    pair key -> verb that pair was last shown with, if known
+ * opts.random, opts.now
+ *
+ * A pair is eligible when at least one selected verb of its pattern is
+ * available for the form; only those verbs can then be drawn. A pattern with
+ * no selected verb is never asked, whatever its statistics say.
+ */
 export function pick(selection, stats, opts = {}) {
   const random = opts.random ?? Math.random;
   const avoid = opts.avoid ?? null;
   const isAvailable = opts.isAvailable ?? (() => true);
+  const patternOf = opts.patternOf ?? ((verb) => verb);
+  const lastVerb = opts.lastVerb ?? (() => undefined);
   const now = opts.now ?? Date.now();
-  const eligible = [];
+  // Pairs in selection order (first verb of each pattern, then forms).
+  const byKey = new Map();
   for (const verb of selection?.verbs ?? []) {
+    const pattern = patternOf(verb);
+    if (pattern == null) continue;
     for (const formId of selection?.forms ?? []) {
-      if (isAvailable(verb, formId)) eligible.push({ verb, formId });
+      if (!isAvailable(verb, formId)) continue;
+      const key = pairKey(pattern, formId);
+      if (!byKey.has(key)) byKey.set(key, { key, pattern, formId, verbs: [] });
+      byKey.get(key).verbs.push(verb);
     }
   }
+  const eligible = [...byKey.values()];
   if (eligible.length === 0) return null;
   let pool = eligible;
   if (avoid && eligible.length > 1) {
-    const rest = eligible.filter((p) => !(p.verb === avoid.verb && p.formId === avoid.formId));
+    const rest = eligible.filter((p) => !(p.pattern === avoid.pattern && p.formId === avoid.formId));
     if (rest.length > 0) pool = rest;
   }
-  const entryOf = (p) => stats?.[pairKey(p.verb, p.formId)];
+  const entryOf = (p) => stats?.[p.key];
   const due = pool.filter((p) => isDue(entryOf(p), now));
   const unseen = pool.filter((p) => !(entryOf(p)?.seen > 0));
   const canIntroduce = unseen.length > 0 && newToday(stats, now) < NEW_PER_DAY;
 
+  const withVerb = (p) => ({
+    pattern: p.pattern,
+    formId: p.formId,
+    verb: pickVerb(p.verbs, lastVerb(p.key), avoid?.verb, random),
+  });
+
   if (due.length > 0 && !(canIntroduce && random() < NEW_MIX)) {
     // Most overdue first; ties keep selection order.
-    return due
+    return withVerb(due
       .map((p, i) => ({ p, i, d: entryOf(p).due }))
-      .sort((a, b) => a.d - b.d || a.i - b.i)[0].p;
+      .sort((a, b) => a.d - b.d || a.i - b.i)[0].p);
   }
-  if (canIntroduce) return unseen[Math.min(Math.floor(random() * unseen.length), unseen.length - 1)];
+  if (canIntroduce) return withVerb(unseen[Math.min(Math.floor(random() * unseen.length), unseen.length - 1)]);
 
   // Nothing due and no new pairs allowed today: extra practice, weighted by
   // weakness, among the pairs already seen (all pairs if none has been).
@@ -169,30 +223,31 @@ export function pick(selection, stats, opts = {}) {
   let r = random() * total;
   for (let i = 0; i < pool.length; i++) {
     r -= weights[i];
-    if (r < 0) return pool[i];
+    if (r < 0) return withVerb(pool[i]);
   }
-  return pool[pool.length - 1];
+  return withVerb(pool[pool.length - 1]);
 }
 
-export function summary(stats, verbs, forms) {
+// Totals and one line per pair, for the given patterns and forms.
+export function summary(stats, patterns, forms) {
   const pairs = [];
   let total = 0;
   let right = 0;
-  for (const verb of verbs) {
+  for (const pattern of patterns) {
     for (const formId of forms) {
-      const e = stats?.[pairKey(verb, formId)];
+      const e = stats?.[pairKey(pattern, formId)];
       const seen = e?.seen ?? 0;
       const r = e?.right ?? 0;
       total += seen;
       right += r;
-      pairs.push({ verb, formId, seen, right: r, rate: seen > 0 ? r / seen : null });
+      pairs.push({ pattern, formId, seen, right: r, rate: seen > 0 ? r / seen : null });
     }
   }
   return { total, right, rate: total > 0 ? right / total : null, pairs };
 }
 
-export function weakest(stats, verbs, forms, n = 5, minSeen = 3) {
-  return summary(stats, verbs, forms)
+export function weakest(stats, patterns, forms, n = 5, minSeen = 3) {
+  return summary(stats, patterns, forms)
     .pairs.map((p, i) => ({ p, i }))
     .filter(({ p }) => p.seen >= minSeen && p.seen > 0)
     .sort((a, b) => a.p.rate - b.p.rate || b.p.seen - a.p.seen || a.i - b.i)

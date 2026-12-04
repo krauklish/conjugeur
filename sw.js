@@ -3,7 +3,7 @@
 // do not edit them by hand. tests/sw.test.js fails when they are stale.
 
 // <generated>
-const VERSION = '16b1d7fb64ec';
+const VERSION = 'c1ca81ddd247';
 const PRECACHE = [
   './',
   'css/app.css',
@@ -19,6 +19,8 @@ const PRECACHE = [
   'js/core/conjugator.js',
   'js/core/french.js',
   'js/core/generator.js',
+  'js/core/patterns.js',
+  'js/core/rekey.js',
   'js/core/scheduler.js',
   'js/core/state.js',
   'js/core/store.js',
@@ -28,6 +30,7 @@ const PRECACHE = [
   'js/data/frames.js',
   'js/data/lesson-complements.js',
   'js/data/lesson-verbs.js',
+  'js/data/patterns.js',
   'js/data/subjects.js',
   'js/data/verbs.js',
   'js/main.js',

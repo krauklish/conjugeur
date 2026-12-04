@@ -25,8 +25,8 @@ export const S = {
     review: 'À revoir',
     dueNone: 'Rien à réviser pour l’instant.',
     notEnough: 'Pas encore assez de réponses.',
-    table: `Réussite par verbe et par forme, en${NB}%`,
-    verb: 'Verbe',
+    table: `Réussite par modèle de conjugaison et par forme, en${NB}%`,
+    verb: 'Modèle',
     unseen: '–',
     clear: 'Effacer la progression',
     confirmClear: `Effacer toute la progression${NB}?`,
@@ -127,6 +127,13 @@ export function formTitle(formId) {
   const f = formById(formId);
   if (!f) return formId;
   return isIndicatif(f) ? f.label : `${f.mood} · ${f.label}`;
+}
+
+// A conjugation pattern, by its model verb: « aller », « parler et 20 autres ».
+// `count` is the number of verbs that follow the pattern, the model included.
+export function patternLabel(model, count) {
+  const others = count - 1;
+  return others > 0 ? `${model} et ${others}${NB}autre${others > 1 ? 's' : ''}` : model;
 }
 
 // Hint under the sentence: « aller · irrégulier », « parler · 1er groupe », « finir · 2e groupe ».

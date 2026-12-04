@@ -100,9 +100,16 @@ const RETRIES = 3;
 //   onLocalChange  called synchronously right after the local state was
 //                  replaced, so holders of in-memory copies can reload them
 //                  before anything else runs
+//   normalize      state -> state, applied to every merge result before it is
+//                  stored or uploaded. The app passes the move of statistics
+//                  from verb keys to pattern keys (core/rekey.js): merge()
+//                  treats keys as opaque, so the verb keys an old-version
+//                  device uploads would otherwise survive in the document and
+//                  come back at every sync. Must be pure and idempotent; the
+//                  local state is expected to be normalised already.
 export function createSync({
   url, fetch, store, settings,
-  now = Date.now, isOnline = () => true, onLocalChange = () => {},
+  now = Date.now, isOnline = () => true, onLocalChange = () => {}, normalize = (state) => state,
 }) {
   const base = String(url ?? '').replace(/\/+$/, '');
   const available = base !== '';
@@ -140,8 +147,8 @@ export function createSync({
       // No await between reading the local state and replacing it, so an
       // answer recorded during a request is never lost: it is read here.
       const local = store.loadState();
-      const merged = merge(local, remote.doc ?? {});
-      if (canon(merged) !== canon(merge(local, local))) {
+      const merged = normalize(merge(local, remote.doc ?? {}));
+      if (canon(merged) !== canon(normalize(merge(local, local)))) {
         store.replaceState(merged);
         onLocalChange();
       }

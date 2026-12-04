@@ -1,7 +1,8 @@
 // Bootstrap: data -> generator + checker, app shell with a view registry.
 
 import { VERBS } from './data/verbs.js';
-import { FORMS } from './data/forms.js';
+import { FORMS, SIMPLE_FORM_IDS } from './data/forms.js';
+import { PATTERN_MODELS, PATTERN_ALONE } from './data/patterns.js';
 import { SUBJECTS } from './data/subjects.js';
 import { FRAMES } from './data/frames.js';
 import { COMPLEMENTS } from './data/complements.js';
@@ -12,6 +13,8 @@ import { createSync, createSyncSettings, parseKey } from './core/sync.js';
 import { SYNC_URL } from './config.js';
 import { startSyncTriggers, timedFetch } from './sync-triggers.js';
 import { migrate } from './core/scheduler.js';
+import { createPatterns } from './core/patterns.js';
+import { rekeyStats, rekeyState } from './core/rekey.js';
 import { el, nextFrame } from './ui/dom.js';
 import { S } from './ui/strings.js';
 import { mountPractice } from './ui/practice.js';
@@ -24,22 +27,32 @@ const FADE_MS = 200;
 const ALL_VERBS = VERBS.map((v) => v.inf);
 const ALL_FORM_IDS = FORMS.map((f) => f.id);
 const store = createStore();
+// Which verbs conjugate alike: the review unit is pattern × form.
+const patterns = createPatterns({ verbs: VERBS, models: PATTERN_MODELS, alone: PATTERN_ALONE, simpleFormIds: SIMPLE_FORM_IDS });
+
+// Saved statistics as the app uses them: with a schedule (migrate), then under
+// pattern keys (rekeyStats; it combines the schedules, so it comes second).
+// Both steps leave up-to-date statistics as they are.
+const loadStats = () => rekeyStats(migrate(store.loadStats()), patterns.of);
 
 // Shared state. Views read ctx.selection on every new exercise; the settings
 // view mutates it in place (it stays one object).
 const ctx = {
   store,
   allVerbs: ALL_VERBS,
+  patterns,
   allForms: FORMS,
   verbGroups: new Map(VERBS.map((v) => [v.inf, v.group])),
-  stats: migrate(store.loadStats()),
+  stats: loadStats(),
   generator: createGenerator({ verbs: VERBS, subjects: SUBJECTS, frames: FRAMES, complements: COMPLEMENTS }),
   checker: createChecker({ verbs: VERBS }),
   selection: store.loadSelection(ALL_VERBS, ALL_FORM_IDS),
 };
 
-// Entries saved before spaced repetition get their schedule now, once.
-if (Object.keys(ctx.stats).length) store.saveStats(ctx.stats);
+// Entries saved before spaced repetition get their schedule, and entries saved
+// per verb move to their pattern, now and once: saved even when nothing is left,
+// so that no verb key stays behind.
+if (JSON.stringify(ctx.stats) !== JSON.stringify(store.loadStats())) store.saveStats(ctx.stats);
 
 // Replaces arr's contents in place: views hold on to ctx.selection's arrays.
 const assign = (arr, items) => arr.splice(0, arr.length, ...items);
@@ -49,7 +62,7 @@ const assign = (arr, items) => arr.splice(0, arr.length, ...items);
 // exercise on screen is left alone; start() adds the view refresh.
 let refreshView = () => {};
 function reloadFromStore() {
-  ctx.stats = migrate(store.loadStats());
+  ctx.stats = loadStats();
   const selection = store.loadSelection(ALL_VERBS, ALL_FORM_IDS);
   assign(ctx.selection.verbs, selection.verbs);
   assign(ctx.selection.forms, selection.forms);
@@ -65,6 +78,9 @@ ctx.sync = createSync({
   settings: createSyncSettings(),
   isOnline: () => navigator.onLine !== false,
   onLocalChange: reloadFromStore,
+  // A device on the previous version may upload verb keys at any time: every
+  // merge result is moved to pattern keys before it is stored or uploaded.
+  normalize: (state) => rekeyState(state, patterns.of),
 });
 // Views call this after saving a change, to schedule a sync.
 ctx.touch = startSyncTriggers(ctx.sync);

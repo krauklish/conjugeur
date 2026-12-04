@@ -1,8 +1,11 @@
 #!/usr/bin/env node
 // Validates js/data/verbs.js against js/data/forms.js. Zero dependencies.
-// Usage: node tools/validate-data.mjs [--list]
+// Usage: node tools/validate-data.mjs [--list] [--patterns]
 import { SIMPLE_FORM_IDS } from '../js/data/forms.js';
 import { VERBS } from '../js/data/verbs.js';
+import { COMPLEMENTS } from '../js/data/complements.js';
+import { PATTERN_MODELS, PATTERN_ALONE } from '../js/data/patterns.js';
+import { createPatterns } from '../js/core/patterns.js';
 
 const errors = [];
 const err = (inf, msg) => errors.push(`${inf}: ${msg}`);
@@ -87,6 +90,17 @@ for (const v of VERBS) {
 }
 for (const req of ['être', 'avoir']) if (!seen.has(req)) err(req, 'required verb missing');
 
+// Conjugation patterns (the review unit is pattern × form). A verb's pattern is
+// derived from its tables: it is the model it conjugates like. Every verb must
+// match a model, no model may be listed for nothing or twice, and a verb whose
+// auxiliary changes with the meaning (a complement with `aux`) shares with no one.
+const patterns = createPatterns({ verbs: VERBS, models: PATTERN_MODELS, alone: PATTERN_ALONE, simpleFormIds: SIMPLE_FORM_IDS });
+for (const p of patterns.problems) errors.push(`pattern: ${p}`);
+for (const [inf, list] of Object.entries(COMPLEMENTS)) {
+  const mates = patterns.verbsOf(patterns.of(inf));
+  if (list.some((c) => c.aux) && mates.length > 1) err(inf, `has complements that set the auxiliary, so it must be alone in its pattern (shares with ${mates.filter((m) => m !== inf).join(', ')}): add it to PATTERN_ALONE`);
+}
+
 if (process.argv.includes('--list')) {
   for (const v of VERBS) {
     console.log(`\n== ${v.inf}  (aux ${v.aux}, pp ${v.pp}${v.impersonal ? ', impersonal' : ''})`);
@@ -99,7 +113,12 @@ if (process.argv.includes('--list')) {
   console.log();
 }
 
-console.log(`${VERBS.length} verbs, ${SIMPLE_FORM_IDS.length} simple forms checked.`);
+if (process.argv.includes('--patterns')) {
+  for (const id of patterns.ids) console.log(`${patterns.model(id)}: ${patterns.verbsOf(id).join(', ')}`);
+  console.log();
+}
+
+console.log(`${VERBS.length} verbs, ${SIMPLE_FORM_IDS.length} simple forms, ${patterns.ids.length} conjugation patterns checked.`);
 if (errors.length) {
   console.error(`${errors.length} error(s):\n  ` + errors.join('\n  '));
   process.exit(1);

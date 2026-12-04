@@ -1,7 +1,9 @@
-// Progress view: summary, weakest pairs, verb × form success table.
+// Progress view: summary, weakest pairs, pattern × form success table.
+// Statistics are kept per conjugation pattern (see core/patterns.js); a pattern
+// is shown as its model verb and how many other verbs conjugate like it.
 
 import { el } from './dom.js';
-import { S, pct, summaryLine, dueLine, shortForm, formTitle } from './strings.js';
+import { S, pct, summaryLine, dueLine, shortForm, formTitle, patternLabel } from './strings.js';
 import { summary, weakest, dueCount } from '../core/scheduler.js';
 
 export function mountProgress(container, ctx) {
@@ -22,28 +24,29 @@ export function mountProgress(container, ctx) {
   );
 
   function render() {
-    const verbs = ctx.allVerbs;
+    const patterns = ctx.patterns.ids;
+    const label = (id) => patternLabel(ctx.patterns.model(id), ctx.patterns.verbsOf(id).length);
     const forms = ctx.allForms;
     const formIds = forms.map((f) => f.id);
-    const sum = summary(ctx.stats, verbs, formIds);
+    const sum = summary(ctx.stats, patterns, formIds);
     line.textContent = summaryLine(sum.total, sum.rate);
-    due.textContent = sum.total ? dueLine(dueCount(ctx.stats, verbs, formIds)) : '';
+    due.textContent = sum.total ? dueLine(dueCount(ctx.stats, patterns, formIds)) : '';
 
-    const worst = weakest(ctx.stats, verbs, formIds, 5, 3);
+    const worst = weakest(ctx.stats, patterns, formIds, 5, 3);
     weak.replaceChildren(worst.length
       ? el('ul', { class: 'list' }, ...worst.map((p) => el('li', {},
-        el('span', {}, p.verb),
+        el('span', { lang: 'fr' }, label(p.pattern)),
         el('span', {}, formTitle(p.formId).toLowerCase()),
         el('span', {}, pct(p.rate)))))
       : el('p', {}, S.progress.notEnough));
 
-    const cell = new Map(sum.pairs.map((p) => [`${p.verb}|${p.formId}`, p]));
+    const cell = new Map(sum.pairs.map((p) => [`${p.pattern}|${p.formId}`, p]));
     const head = el('tr', {}, el('th', { scope: 'col' }, S.progress.verb),
       ...forms.map((f) => el('th', { scope: 'col', title: formTitle(f.id) },
         el('abbr', { title: formTitle(f.id) }, shortForm(f.id)))));
-    const rows = verbs.map((v) => el('tr', {}, el('td', { lang: 'fr' }, v),
+    const rows = patterns.map((id) => el('tr', {}, el('td', { lang: 'fr' }, label(id)),
       ...forms.map((f) => {
-        const p = cell.get(`${v}|${f.id}`);
+        const p = cell.get(`${id}|${f.id}`);
         return el('td', {}, p && p.seen && p.rate != null ? String(Math.round(p.rate * 100)) : S.progress.unseen);
       })));
     table.replaceChildren(el('thead', {}, head), el('tbody', {}, ...rows));
