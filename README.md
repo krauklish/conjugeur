@@ -96,9 +96,11 @@ copy the namespace id from the dashboard into `wrangler.jsonc` as `"id"`.
 (`https://conjugeur-sync.<subdomain>.workers.dev`). Put it in `SYNC_URL` in `js/config.js`, run
 `npm run sw`, commit. While `SYNC_URL` is empty the feature is hidden and no request is ever made.
 
-Not yet verified against real Cloudflare: the deploy workflow and the Worker running on Workers/KV
-have only been exercised locally (unit tests, `wrangler deploy --dry-run`, and the app in a browser
-against `dev-server.mjs`).
+**State (2026-12-04).** The Worker is deployed at `https://conjugeur-sync.krauklish.workers.dev` and
+`SYNC_URL` points to it. The deploy workflow and KV provisioning ran for real (namespace
+`conjugeur-sync-docs` was created by the first deploy). The live Worker itself has not been called
+from the development sandbox (its network policy blocks the host), so the first real sync from the
+app is still the first end-to-end check.
 
 ## Sentence content
 
@@ -182,4 +184,5 @@ negation. After adding a verb or frame, run `npm run validate` and read `npm run
 | 2026-12-04 | After a sync changed the saved state, in-memory statistics and selection are reloaded at once, the visible settings or progress view is redrawn, and the exercise on screen is left as it is | The next answer must build on the merged statistics; an exercise in progress is never replaced (same rule as service worker updates) |
 | 2026-12-04 | Pairing link carries the key in the URL fragment (`#sync=…`), is confirmed by the user, then removed from the address bar and history entry. No QR code | A fragment is not sent to any server or written to its logs. The confirmation stops a link from someone else silently mixing their progress into the device. A QR code would need a library |
 | 2026-12-04 | `SYNC_URL` in `js/config.js` is empty by default, and then sync is hidden and inert | The client could be merged before the Worker exists; switching it on is a one-line change |
-| 2026-12-04 | The KV namespace id is not committed: wrangler (pinned to 4.171.0 in the workflow) provisions it on first deploy. Read from wrangler's source, since Cloudflare's documentation site was not reachable from the development sandbox | No manual namespace step for the owner; not yet confirmed by a real deploy |
+| 2026-12-04 | The KV namespace id is not committed: wrangler (pinned to 4.171.0 in the workflow) provisions it on first deploy. Read from wrangler's source, since Cloudflare's documentation site was not reachable from the development sandbox | No manual namespace step for the owner; confirmed by the first real deploy on 2026-12-04 |
+| 2026-12-04 | Sync switched on: `SYNC_URL` = `https://conjugeur-sync.krauklish.workers.dev` | The Worker is deployed; the address is public by nature (it is in the shipped JS), the sync key is what protects a document |
