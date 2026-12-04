@@ -1,32 +1,10 @@
 // localStorage wrapper. Never throws: on any storage problem it keeps working
 // from an in-memory copy for the session.
 
+// New fields are added to this key (see state.js); older saved data loads as is.
 const KEY = 'conjugeur.v1';
 
-const isObj = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
-const strArr = (v) => (Array.isArray(v) ? v.filter((x) => typeof x === 'string') : []);
-const nat = (v) => Number.isInteger(v) && v >= 0;
-
-function sanitizeStats(raw) {
-  const out = {};
-  if (!isObj(raw)) return out;
-  for (const [k, e] of Object.entries(raw)) {
-    if (!isObj(e) || !nat(e.seen) || !nat(e.right) || e.right > e.seen) continue;
-    out[k] = { seen: e.seen, right: e.right, streak: nat(e.streak) ? e.streak : 0 };
-    // Spaced-repetition schedule: optional, kept only when well formed.
-    if (nat(e.box) && e.box <= 5 && Number.isFinite(e.due)) { out[k].box = e.box; out[k].due = e.due; }
-    if (Number.isFinite(e.first)) out[k].first = e.first;
-  }
-  return out;
-}
-
-function sanitize(raw) {
-  const off = isObj(raw) && isObj(raw.off) ? raw.off : {};
-  return {
-    off: { verbs: strArr(off.verbs), forms: strArr(off.forms) },
-    stats: sanitizeStats(isObj(raw) ? raw.stats : null),
-  };
-}
+import { sanitize, sanitizeStats, clearedStats } from './state.js';
 
 export function createStore(storage = globalThis.localStorage) {
   let state = null; // in-memory copy, source of truth after first read
@@ -62,8 +40,10 @@ export function createStore(storage = globalThis.localStorage) {
         forms: allForms.filter((f) => !offF.has(f)),
       };
     },
-    saveSelection(selection, allVerbs = [], allForms = []) {
+    saveSelection(selection, allVerbs = [], allForms = [], now = Date.now()) {
       read();
+      // Stamped so that, between devices, the selection saved last wins.
+      state.offAt = now;
       const onV = new Set(selection?.verbs ?? []);
       const onF = new Set(selection?.forms ?? []);
       state.off = {
@@ -80,9 +60,23 @@ export function createStore(storage = globalThis.localStorage) {
       state.stats = sanitizeStats(stats);
       write();
     },
-    clearStats() {
+    // Also records when: merged into another device's state, the reset then
+    // removes what that device answered before it. Never moves backwards.
+    // Sentence cursors are kept (see state.js), so reload stats after this.
+    clearStats(now = Date.now()) {
       read();
-      state.stats = {};
+      state.stats = clearedStats(state.stats);
+      state.resetAt = Math.max(state.resetAt, now);
+      write();
+    },
+    // Whole persisted state as a plain object (a copy), for merging and sync.
+    loadState() {
+      return structuredClone(read());
+    },
+    // Replace everything, typically with merge(loadState(), remote). Callers
+    // holding stats or a selection in memory must reload them afterwards.
+    replaceState(next) {
+      state = sanitize(next);
       write();
     },
   };
