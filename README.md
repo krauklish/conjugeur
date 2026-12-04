@@ -207,3 +207,4 @@ negation. After adding a verb or frame, run `npm run validate` and read `npm run
 | 2026-12-04 | Settings shows the forms as one flat set of chips, the mood as a prefix (« Subj. présent », « Cond. présent »), instead of one group per mood | As drawn in Figma |
 | 2026-12-04 | The empty practice screen links « dans les réglages » to `#settings` | Owner's request; the view was a dead end |
 | 2026-12-04 | The sync section stays in settings, styled like the Figma sync block (which Figma draws under Progrès); the matrix scrolls sideways when it has a seventh column (conditionnel, not in Figma) | Design only, no features moved or removed |
+| 2026-12-04 | Matrix form columns are 48px wide (Figma drew 42px) and an unseen cell shows « · » instead of « – » | Owner's request |

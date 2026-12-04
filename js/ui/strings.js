@@ -27,7 +27,7 @@ export const S = {
     notEnough: 'Pas encore assez de réponses.',
     table: `Réussite par modèle de conjugaison et par forme, en${NB}%`,
     verb: 'Modèle',
-    unseen: '–',
+    unseen: '·',
     clear: 'Effacer la progression',
     confirmClear: `Effacer toute la progression${NB}?`,
   },
