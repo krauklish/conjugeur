@@ -114,6 +114,17 @@ section + section { margin-top: 36px; }
 }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 
+/* Sync: text and underlined actions; the link and code are long, unbroken strings */
+.sync p + p, .sync p + form, .sync form + p { margin-top: 12px; }
+.sync .links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.sync-secret { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; color: var(--accent); user-select: all; }
+.sync-join { display: flex; align-items: baseline; gap: 16px; }
+.field {
+  flex: 1; min-width: 0; padding: 4px 0; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0;
+  background: transparent; outline: none; caret-color: var(--accent);
+}
+.field:focus { border-bottom-color: var(--accent); }
+
 /* Progress */
 .list { list-style: none; padding: 0; border-top: 1px solid var(--ink); }
 .list li { display: flex; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--ink); }

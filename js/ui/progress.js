@@ -54,9 +54,10 @@ export function mountProgress(container, ctx) {
     ctx.store.clearStats();
     // Not {}: the store keeps sentence cursors through a clear.
     ctx.stats = ctx.store.loadStats();
+    ctx.touch?.();
     render();
   });
 
   render();
-  return { onShow: render };
+  return { onShow: render, onStateChange: render };
 }

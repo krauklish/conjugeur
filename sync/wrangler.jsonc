@@ -1,0 +1,10 @@
+// Deployed by .github/workflows/sync.yml (`wrangler deploy` from this directory).
+{
+  "name": "conjugeur-sync",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  // No "id" on purpose: wrangler 4 creates the namespace on the first deploy
+  // (named "conjugeur-sync-docs") and later deploys keep the binding the
+  // deployed Worker already has. See README, "Sync".
+  "kv_namespaces": [{ "binding": "DOCS" }]
+}

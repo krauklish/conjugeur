@@ -2,7 +2,8 @@
 // place (keeping data order) and is saved immediately.
 
 import { el } from './dom.js';
-import { S } from './strings.js';
+import { S, syncStatusLine } from './strings.js';
+import { formatKey } from '../core/sync.js';
 
 function chip(label, pressed, onToggle) {
   const b = el('button', { type: 'button', class: 'chip', 'aria-pressed': String(pressed) }, label);
@@ -17,6 +18,80 @@ function chip(label, pressed, onToggle) {
 // Replaces arr's contents in place with the members of `order` that are in `set`.
 function assignInOrder(arr, order, set) {
   arr.splice(0, arr.length, ...order.filter((x) => set.has(x)));
+}
+
+// Sync section: pairing and status. Built only when a backend is configured.
+// Off: enable (makes a key) or join with another device's code. On: the link
+// and code for the other device, the last sync, sync now, disconnect.
+function syncSection(sync) {
+  const body = el('div', { class: 'sync' });
+  const status = el('p', { 'aria-live': 'polite' });
+  let invalid = false;
+
+  const linkButton = (label, onClick) => {
+    const b = el('button', { type: 'button', class: 'link' }, label);
+    b.addEventListener('click', onClick);
+    return b;
+  };
+  // The key travels in the fragment: browsers never send it to a server.
+  const pairingLink = (key) => `${location.origin}${location.pathname}#sync=${key}`;
+
+  function renderOff() {
+    const input = el('input', {
+      class: 'field', type: 'text', lang: 'en', inputmode: 'text', 'aria-label': S.sync.codeLabel,
+      autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false',
+    });
+    const form = el('form', { class: 'sync-join', novalidate: true },
+      input, el('button', { type: 'submit', class: 'link' }, S.sync.join));
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      invalid = !sync.join(input.value);
+      if (invalid) render(); else sync.run();
+    });
+    body.replaceChildren(
+      el('p', {}, S.sync.intro),
+      el('p', {}, linkButton(S.sync.enable, () => { sync.enable(); sync.run(); })),
+      el('p', {}, S.sync.haveCode),
+      form,
+      ...(invalid ? [el('p', { role: 'alert' }, S.sync.invalid)] : []),
+    );
+    if (invalid) input.focus();
+  }
+
+  function renderOn(key) {
+    const link = pairingLink(key);
+    const copy = linkButton(S.sync.copy, async () => {
+      try { await navigator.clipboard.writeText(link); copy.textContent = S.sync.copied; } catch { /* select by hand */ }
+    });
+    status.textContent = syncStatusLine(sync.status());
+    body.replaceChildren(
+      el('p', {}, S.sync.link),
+      el('p', { class: 'sync-secret' }, link),
+      // Without the clipboard API (http, old browsers) the link is selected by hand.
+      ...(navigator.clipboard ? [el('p', {}, copy)] : []),
+      el('p', {}, S.sync.code),
+      el('p', { class: 'sync-secret', lang: 'en' }, formatKey(key)),
+      el('p', {}, S.sync.warning),
+      status,
+      el('p', { class: 'links' },
+        linkButton(S.sync.now, () => sync.run()),
+        linkButton(S.sync.disconnect, () => { if (confirm(S.sync.confirmDisconnect)) sync.disconnect(); })),
+    );
+  }
+
+  let shown; // key the section was last built for
+  function render() {
+    const key = sync.key();
+    // A status change alone only rewrites the status line: the link and the
+    // code field are not rebuilt under the user's fingers.
+    if (key && key === shown) { status.textContent = syncStatusLine(sync.status()); return; }
+    shown = key;
+    if (key) { invalid = false; renderOn(key); } else renderOff();
+  }
+  sync.subscribe(render);
+  render();
+
+  return el('section', {}, el('div', { class: 'row' }, el('span', {}, S.sync.title)), body);
 }
 
 export function mountSettings(container, ctx) {
@@ -41,11 +116,13 @@ export function mountSettings(container, ctx) {
         el('span', { }, S.settings.verbs),
         el('span', { class: 'links' }, all, none)),
       verbsBox),
+    ...(ctx.sync?.available ? [syncSection(ctx.sync)] : []),
   );
 
   function save() {
     ctx.store.saveSelection(sel, allVerbs, allFormIds);
     hint.hidden = sel.verbs.length > 0 && sel.forms.length > 0;
+    ctx.touch?.();
   }
 
   function toggler(key, order) {
@@ -78,5 +155,6 @@ export function mountSettings(container, ctx) {
   none.addEventListener('click', setAll(false));
 
   render();
-  return { onShow: render };
+  // A sync may have brought another device's selection: redraw the chips.
+  return { onShow: render, onStateChange: render };
 }
