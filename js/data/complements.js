@@ -14,6 +14,7 @@ const ONGOING_FRAMES = ['pr-depuis', 'pr-actuellement', 'pr-ces-jours-ci'];     
 const FAR_FUTURE_FRAMES = ['fu-un-jour', 'fu-quelques-annees'];                                 // everyday acts sound absurd there
 const BIEN_QUE_FRAMES = ['spa-bien-que']; // trivial act: « bien que… rien n'a changé » has no concessive point
 const NOW_FRAMES = ['pr-en-ce-moment', 'sp-normal', 'sp-surpris'];                                // « en ce moment »
+const PRESENT_NOT_DEPARTURE = ['pr-en-ce-moment', ...ONGOING_FRAMES, 'pr-tous-les-jours', 'pr-lundi'];       // a single departure: only « d'habitude » fits
 const SUMMER_FRAMES = ['im-chaque-ete', 'fu-quand-beau', 'pc-tout-l-ete'];
 
 import { LESSON_COMPLEMENTS } from './lesson-complements.js';
@@ -163,18 +164,18 @@ const CORE_COMPLEMENTS = {
     { text: 'les restes', notFrames: ['pr-actuellement', 'pr-depuis', 'pc-premiere-fois', 'sp-pour-que', ...FAR_FUTURE_FRAMES, 'fu-dix-ans', 'fu-retraite', 'fu-quand-beau', ...BIEN_QUE_FRAMES] },
   ],
   // A departure is an event: « en ce moment / depuis deux mois, il part en vacances » is odd (the passé
-  // composé « il est parti » is what one says), so the destinations stay out of the présent; the two
-  // habitual complements (au travail à vélo, tôt) carry it.
+  // composé « il est parti » is what one says), so the destinations keep only « D'habitude, … » in the
+  // présent; the two habitual complements (au travail à vélo, tôt) carry the rest.
   'partir': [
-    { text: 'en vacances', notForms: ['ind.present'], notFrames: ['im-tous-les-jours', 'im-campagne', 'fu-quelques-annees'] },
-    { text: 'à l\'étranger', notForms: ['ind.present'], notFrames: ['im-tous-les-jours', 'im-campagne', 'fu-quand-beau'] },
+    { text: 'en vacances', notFrames: [...PRESENT_NOT_DEPARTURE, 'im-tous-les-jours', 'im-campagne', 'fu-quelques-annees'] },
+    { text: 'à l\'étranger', notFrames: [...PRESENT_NOT_DEPARTURE, 'im-tous-les-jours', 'im-campagne', 'fu-quand-beau'] },
     { text: 'au travail à vélo', notFrames: ['pc-hier-soir', 'im-campagne', ...FAR_FUTURE_FRAMES, 'fu-retraite', 'fu-quand-rentreras', 'sp-rare', 'sp-possible', 'spa-doute', 'spa-crois-pas', ...BIEN_QUE_FRAMES] },
     { text: 'tôt', notFrames: ['pc-premiere-fois', ...FAR_FUTURE_FRAMES, 'fu-retraite'] },
-    { text: 'à la mer', notFrames: ['pr-en-ce-moment', ...ONGOING_FRAMES, 'pr-tous-les-jours', 'im-tous-les-jours', 'pr-lundi', ...FAR_FUTURE_FRAMES] },
+    { text: 'à la mer', notFrames: [...PRESENT_NOT_DEPARTURE, 'im-tous-les-jours', ...FAR_FUTURE_FRAMES] },
   ],
   // Only invariable complements: an adjective would have to agree with the subject (« fatigué(e)(s) »).
   'se sentir': [
-    { text: 'mieux', notFrames: ['pr-habitude', 'pr-lundi', 'im-tous-les-jours', 'im-campagne', 'pc-une-seule-fois', 'pc-deux-fois', 'pc-trois-fois'] },
+    { text: 'mieux', notFrames: [...HABIT_FRAMES, 'pc-une-seule-fois', 'pc-deux-fois', 'pc-trois-fois'] },
     { text: 'mal', notForms: ['ind.futur'], notFrames: [...WISH_FRAMES, 'pc-premiere-fois', ...LONG_PC_FRAMES] },
     { text: 'bien dans cette ville', notFrames: [...HABIT_FRAMES, 'sp-rare', 'sp-pense-pas', 'sp-possible', 'pc-une-seule-fois', 'pc-deux-fois', 'pc-trois-fois'] },
     { text: 'en sécurité dans ce quartier', notFrames: [...HABIT_FRAMES, 'sp-rare', 'sp-pense-pas', 'sp-possible', 'pc-une-seule-fois', 'pc-deux-fois', 'pc-trois-fois'] },
