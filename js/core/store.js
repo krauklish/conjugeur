@@ -13,6 +13,9 @@ function sanitizeStats(raw) {
   for (const [k, e] of Object.entries(raw)) {
     if (!isObj(e) || !nat(e.seen) || !nat(e.right) || e.right > e.seen) continue;
     out[k] = { seen: e.seen, right: e.right, streak: nat(e.streak) ? e.streak : 0 };
+    // Spaced-repetition schedule: optional, kept only when well formed.
+    if (nat(e.box) && e.box <= 5 && Number.isFinite(e.due)) { out[k].box = e.box; out[k].due = e.due; }
+    if (Number.isFinite(e.first)) out[k].first = e.first;
   }
   return out;
 }

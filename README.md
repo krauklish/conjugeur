@@ -25,7 +25,7 @@ js/data/     forms.js (form registry), verbs.js (conjugation tables),
 js/core/     conjugator.js, french.js (elision, agreement, normalisation),
              generator.js (frame + subject + verb form + complement → exercise),
              checker.js (typed answer → verdict and diagnosis),
-             scheduler.js (weighted choice of the next verb × form, statistics),
+             scheduler.js (spaced repetition: Leitner boxes with 1/3/7/14/30-day intervals, new pairs introduced per day, weighted fallback; statistics),
              store.js (localStorage: selection and statistics)
 js/ui/       practice.js, settings.js, progress.js, strings.js (all French UI text), dom.js
 js/main.js   bootstrap, view registry, navigation
