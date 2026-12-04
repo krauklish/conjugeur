@@ -56,12 +56,19 @@ export function sanitize(raw) {
 // so that two different entries with the same `last` still have one winner
 // whatever the argument order. Entries that compare equal differ at most in `n`.
 const RANK = ['seen', 'right', 'streak', 'box', 'due', 'first'];
+// A missing optional field ranks below any value. Compared, not subtracted:
+// -Infinity - -Infinity is NaN, which would end the walk with no winner.
+const rank = (entry, field) => entry[field] ?? -Infinity;
 function compareEntries(x, y) {
-  let d = lastOf(x) - lastOf(y);
-  for (let i = 0; d === 0 && i < RANK.length; i++) {
-    d = (x[RANK[i]] ?? -Infinity) - (y[RANK[i]] ?? -Infinity);
+  const lx = lastOf(x);
+  const ly = lastOf(y);
+  if (lx !== ly) return lx < ly ? -1 : 1;
+  for (const f of RANK) {
+    const vx = rank(x, f);
+    const vy = rank(y, f);
+    if (vx !== vy) return vx < vy ? -1 : 1;
   }
-  return d;
+  return 0;
 }
 
 // A clear on one device removes what the other device answered before it.

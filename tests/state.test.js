@@ -20,6 +20,9 @@ const SAMPLES = [
   // legacy: no `last`, one with a schedule, one without; selection never stamped
   state({ stats: { 'a|x': { seen: 3, right: 3, streak: 3, box: 3, due: 120 + 7 * DAY, first: 10 }, 'd|x': { seen: 1, right: 0, streak: 0 } }, off: { verbs: ['voir'], forms: [] } }),
   state({ resetAt: 450, off: { verbs: [], forms: ['ind.pres'] }, offAt: 70 }),
+  // tie on `last` and counters, differing only in optional fields (one absent on each side)
+  state({ stats: { 'a|x': e(100, { first: 50 }), 'a|y': e(300, { box: 1, due: 900 }), 'b|x': e(150, { first: 20 }) } }),
+  state({ stats: { 'a|x': e(100), 'a|y': e(300, { first: 10 }), 'b|x': e(150, { box: 2, due: 800 }) } }),
   { off: 'x', offAt: -1, resetAt: 'never', stats: { 'a|x': e(250), junk: 5, bad: { seen: 1, right: 2 } } },
 ];
 
@@ -72,6 +75,18 @@ test('equal `last`: one deterministic winner, not a blend', () => {
   const m = merge(state({ stats: { k: x } }), state({ stats: { k: y } }));
   assert.deepEqual(m.stats.k, x);
   assert.deepEqual(merge(state({ stats: { k: y } }), state({ stats: { k: x } })).stats.k, x);
+});
+
+test('equal `last` and counters: entries missing the same optional fields still have one winner', () => {
+  const x = e(100, { first: 50 }); // no box / due on either side
+  const y = e(100);
+  for (const m of [merge(state({ stats: { k: x } }), state({ stats: { k: y } })), merge(state({ stats: { k: y } }), state({ stats: { k: x } }))]) {
+    assert.deepEqual(m.stats.k, x);
+  }
+  const p = e(100, { box: 1, due: 500 });
+  const q = e(100, { box: 1, due: 400, first: 5 });
+  assert.deepEqual(merge(state({ stats: { k: p } }), state({ stats: { k: q } })).stats.k, p);
+  assert.deepEqual(merge(state({ stats: { k: q } }), state({ stats: { k: p } })).stats.k, p);
 });
 
 test('cursor is the max of both sides, whichever entry wins', () => {
