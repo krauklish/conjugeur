@@ -71,6 +71,21 @@
      "réponse"
     ],
     "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "passer.ind.present.r2.04",
+    "text": "Depuis lundi, je ___ à la bibliothèque, sur le conseil de Léa, prêt pour l'examen.",
+    "verb": "passer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "conseil",
+     "prêt"
+    ],
+    "cue": "« Depuis lundi » : action commencée et toujours en cours → présent"
    }
   ],
   "ind.pc": [
@@ -119,6 +134,22 @@
      "aéroport"
     ],
     "cue": "« puis » : suite d'événements bornés → passé composé"
+   },
+   {
+    "id": "passer.ind.pc.r2.07",
+    "text": "Ce jour-là, Paul ___ sous silence le grand défaut de sa voiture.",
+    "verb": "passer",
+    "person": 2,
+    "aux": "avoir",
+    "subject": "Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "défaut",
+     "voiture",
+     "grand"
+    ],
+    "cue": "« Ce jour-là » : fait ponctuel et unique → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -163,6 +194,36 @@
      "village"
     ],
     "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "passer.ind.imparfait.r2.06",
+    "text": "Quand j'étais enfant, je ___ chaque dimanche chez ma grand-mère, timide devant ses histoires.",
+    "verb": "passer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dimanche",
+     "timide",
+     "histoire"
+    ],
+    "cue": "« Quand j'étais enfant » : habitude passée → imparfait"
+   },
+   {
+    "id": "passer.ind.imparfait.r2.09",
+    "text": "Quand vous habitiez en Corée, vous ___ vos repas en riant, c'était drôle.",
+    "verb": "passer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "Corée",
+     "repas",
+     "drôle"
+    ],
+    "cue": "« Quand vous habitiez en Corée » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -208,6 +269,36 @@
      "vite"
     ],
     "cue": "« Quand » + futur : action future liée à un moment à venir → futur simple"
+   },
+   {
+    "id": "passer.ind.futur.r2.01",
+    "text": "Quand je serai grand, je ___ mes soirées devant mon ordinateur, sous la lampe.",
+    "verb": "passer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand",
+     "ordinateur",
+     "lampe"
+    ],
+    "cue": "« Quand je serai grand » : moment lointain dans l'avenir → futur simple"
+   },
+   {
+    "id": "passer.ind.futur.r2.03",
+    "text": "Quand mes neveux seront grands, ils ___ leurs repas à raconter des histoires.",
+    "verb": "passer",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand",
+     "repas",
+     "histoire"
+    ],
+    "cue": "« Quand mes neveux seront grands » : moment futur lointain → futur simple"
    }
   ],
   "subj.present": [
@@ -282,6 +373,20 @@
      "vite"
     ],
     "cue": "« Il faut que » + « maintenant » : urgence présente → subjonctif présent"
+   },
+   {
+    "id": "passer.subj.present.r1.05.fix",
+    "text": "Maintenant, il ne faut pas que nous ___ devant le directeur en silence.",
+    "verb": "passer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "directeur",
+     "silence"
+    ],
+    "cue": "« Il ne faut pas que » + « Maintenant » : obligation présente → subjonctif présent"
    }
   ],
   "cond.present": [
@@ -326,6 +431,55 @@
      "sucré"
     ],
     "cue": "« À ta place » : hypothèse, conseil imaginé → conditionnel présent"
+   },
+   {
+    "id": "passer.cond.present.r2.03",
+    "text": "Si Paul n'était pas fatigué, il ___ sa soirée à la fête plutôt que devant l'ordinateur.",
+    "verb": "passer",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fatigué",
+     "ordinateur",
+     "fête"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "passer.subj.passe.r2.02",
+    "text": "Il est possible que tu ___ hier, fatigué, pour une question sérieuse.",
+    "verb": "passer",
+    "person": 1,
+    "aux": "être",
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fatigué",
+     "question",
+     "sérieux"
+    ],
+    "cue": "« Il est possible que » + « hier » : hypothèse sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "passer.subj.passe.r2.07",
+    "text": "Il est possible que Léa ___ à la bibliothèque dimanche dernier, sur mon conseil.",
+    "verb": "passer",
+    "person": 2,
+    "aux": "être",
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "dimanche",
+     "conseil"
+    ],
+    "cue": "« Il est possible que » + « dimanche dernier » : hypothèse sur un fait passé → subjonctif passé"
    }
   ]
  }

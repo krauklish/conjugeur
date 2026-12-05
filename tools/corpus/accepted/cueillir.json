@@ -44,6 +44,21 @@
      "sœur"
     ],
     "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "cueillir.ind.present.r2.06",
+    "text": "Quand il fait beau, vous ___ des fleurs près du grand puits, c'est toujours pareil.",
+    "verb": "cueillir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "grand",
+     "puits",
+     "pareil"
+    ],
+    "cue": "« Quand il fait beau » : fait habituel, vrai maintenant → présent"
    }
   ],
   "ind.pc": [
@@ -117,6 +132,20 @@
      "village"
     ],
     "cue": "« Hier » : événement unique et terminé → passé composé"
+   },
+   {
+    "id": "cueillir.ind.pc.r2.02",
+    "text": "Une fois, sur le conseil de mon ami, j'___ des fraises : c'était drôle.",
+    "verb": "cueillir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conseil",
+     "drôle"
+    ],
+    "cue": "« Une fois » : action unique et terminée → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -148,6 +177,48 @@
      "ami"
     ],
     "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "cueillir.ind.imparfait.r2.08",
+    "text": "À cette époque, mes grands-parents ___ des fraises pour la crème en écoutant de la musique.",
+    "verb": "cueillir",
+    "person": 5,
+    "subject": "mes grands-parents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "crème",
+     "musique"
+    ],
+    "cue": "« À cette époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "cueillir.ind.imparfait.r2.01",
+    "text": "Quand j'étais petit, je ___ lentement des mûres près du vieux puits.",
+    "verb": "cueillir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lentement",
+     "puits"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "cueillir.ind.imparfait.r2.06",
+    "text": "Autrefois, tu ___ des fraises pour la crème, maintenant tu n'as plus le temps.",
+    "verb": "cueillir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "crème",
+     "maintenant"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -165,6 +236,62 @@
      "banlieue"
     ],
     "cue": "« Quand » + futur : action future liée à une condition → futur simple"
+   },
+   {
+    "id": "cueillir.ind.futur.r2.10",
+    "text": "Quand sa nouvelle maison sera prête, Marie ___ des fleurs dans le jardin.",
+    "verb": "cueillir",
+    "person": 2,
+    "subject": "Marie",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nouvelle",
+     "prêt"
+    ],
+    "cue": "« Quand sa nouvelle maison sera prête » : moment futur → futur simple"
+   },
+   {
+    "id": "cueillir.ind.futur.r2.15",
+    "text": "Un jour, tu ___ des cerises en Corée, dans un grand jardin.",
+    "verb": "cueillir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "grand"
+    ],
+    "cue": "« Un jour » : avenir lointain, projet → futur simple"
+   },
+   {
+    "id": "cueillir.ind.futur.r2.11",
+    "text": "Je te promets que je ___ des fraises de ma serre pour ton petit-déjeuner.",
+    "verb": "cueillir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "serre",
+     "petit-déjeuner"
+    ],
+    "cue": "« Je te promets que » : promesse pour plus tard → futur simple"
+   },
+   {
+    "id": "cueillir.ind.futur.r2.12",
+    "text": "Quand la serre sera prête, les enfants ___ des fraises avec leur grand-père.",
+    "verb": "cueillir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "serre",
+     "prêt"
+    ],
+    "cue": "« Quand la serre sera prête » : moment futur → futur simple"
    }
   ],
   "subj.present": [
@@ -196,6 +323,34 @@
      "collègue"
     ],
     "cue": "« Il faut que » + « demain » : obligation future → subjonctif présent"
+   },
+   {
+    "id": "cueillir.subj.present.r2.10",
+    "text": "Maintenant, avant que tu ___ des fleurs, réponds à ma question.",
+    "verb": "cueillir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maintenant",
+     "question"
+    ],
+    "cue": "« Avant que » + « Maintenant » : action à venir → subjonctif présent"
+   },
+   {
+    "id": "cueillir.subj.present.r2.07",
+    "text": "Demain, il faut que les élèves ___ des fleurs, sur le conseil du professeur.",
+    "verb": "cueillir",
+    "person": 5,
+    "subject": "les élèves",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conseil",
+     "professeur"
+    ],
+    "cue": "« Demain » + « il faut que » : obligation à venir → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -226,6 +381,34 @@
      "voisin"
     ],
     "cue": "« Bien que » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "cueillir.subj.passe.r2.09",
+    "text": "Bien que j'___ des fraises pour le gâteau hier, je suis fatigué.",
+    "verb": "cueillir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gâteau",
+     "fatigué"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "cueillir.subj.passe.r2.01",
+    "text": "Hier, je ne crois pas que mon mari ___ des fleurs à la montagne.",
+    "verb": "cueillir",
+    "person": 2,
+    "subject": "mon mari",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "montagne"
+    ],
+    "cue": "« Hier » + « je ne crois pas que » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -242,6 +425,34 @@
      "banlieue"
     ],
     "cue": "« a dit que » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "cueillir.cond.present.r2.13",
+    "text": "Sans le conseil de votre fils, vous ne ___ pas de champignons, ce serait risqué.",
+    "verb": "cueillir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "conseil",
+     "fils"
+    ],
+    "cue": "« Sans le conseil » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "cueillir.cond.present.r2.01",
+    "text": "Si j'avais un jardin, je ___ des fraises le matin, pour ma santé.",
+    "verb": "cueillir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "santé"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

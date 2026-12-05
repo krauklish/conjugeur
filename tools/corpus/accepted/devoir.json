@@ -43,6 +43,36 @@
      "propre"
     ],
     "cue": "« Depuis deux ans » : action toujours en cours → présent"
+   },
+   {
+    "id": "devoir.ind.present.r2.03",
+    "text": "Si tu es fatigué, tu ___ suivre le conseil de ton médecin et quitter la bibliothèque.",
+    "verb": "devoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fatigué",
+     "conseil",
+     "bibliothèque"
+    ],
+    "cue": "« Si » + présent : règle générale → présent"
+   },
+   {
+    "id": "devoir.ind.present.r2.02",
+    "text": "Depuis trois mois, je ___ éviter la crème, selon le conseil de ma nouvelle médecin.",
+    "verb": "devoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "crème",
+     "conseil",
+     "nouvelle"
+    ],
+    "cue": "« Depuis trois mois » : durée qui dure encore → présent"
    }
   ],
   "ind.pc": [
@@ -73,6 +103,21 @@
      "écouteurs"
     ],
     "cue": "« Tout à coup » : événement soudain, bref → passé composé"
+   },
+   {
+    "id": "devoir.ind.pc.r2.04",
+    "text": "Tout à coup, les adolescents ___ arrêter le hockey et couper la musique.",
+    "verb": "devoir",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "hockey",
+     "musique"
+    ],
+    "cue": "« Tout à coup » : événement soudain et unique → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -117,6 +162,36 @@
      "parc"
     ],
     "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "devoir.ind.imparfait.r2.04",
+    "text": "Quand tu étais adolescent, tu ___ éteindre la lampe après ton match de hockey.",
+    "verb": "devoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "lampe",
+     "hockey"
+    ],
+    "cue": "« Quand tu étais adolescent » : habitude passée → imparfait"
+   },
+   {
+    "id": "devoir.ind.imparfait.r1.02.fix",
+    "text": "Mon collègue habitait en banlieue et, chaque matin, il ___ partir vite.",
+    "verb": "devoir",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "banlieue",
+     "vite"
+    ],
+    "cue": "« Chaque matin » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -270,6 +345,21 @@
      "nuit"
     ],
     "cue": "« À votre place » : conseil → conditionnel présent"
+   },
+   {
+    "id": "devoir.cond.present.r2.04",
+    "text": "Si son mari n'était pas là, Julie ___ faire le gâteau pour leur fils.",
+    "verb": "devoir",
+    "person": 2,
+    "subject": "Julie",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "gâteau",
+     "fils"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

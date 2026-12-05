@@ -45,6 +45,49 @@
      "déjà"
     ],
     "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "prendre.ind.present.r2.10",
+    "text": "Quand ils sont fatigués, mes amis timides ___ souvent la voiture.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "mes amis timides",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fatigué",
+     "timide",
+     "voiture"
+    ],
+    "cue": "« Quand ils sont fatigués » : fait habituel → présent"
+   },
+   {
+    "id": "prendre.ind.present.r2.06",
+    "text": "Depuis deux ans, vous ne ___ plus conseil auprès de personne, vous réfléchissez trop lentement.",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "conseil",
+     "lentement"
+    ],
+    "cue": "« Depuis deux ans » : situation qui dure encore → présent"
+   },
+   {
+    "id": "prendre.ind.present.r2.07",
+    "text": "Chaque hiver, tu ___ froid, c'est une vraie habitude.",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "habitude"
+    ],
+    "cue": "« Chaque hiver » : habitude de chaque année → présent"
    }
   ],
   "ind.pc": [
@@ -274,6 +317,20 @@
      "ami"
     ],
     "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "prendre.ind.futur.r2.06",
+    "text": "Dès que je serai libre, je ___ soin de ma santé et je marcherai lentement.",
+    "verb": "prendre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "santé",
+     "lentement"
+    ],
+    "cue": "« Dès que je serai libre » : action future après un événement → futur simple"
    }
   ],
   "subj.present": [
@@ -408,6 +465,20 @@
      "fille"
     ],
     "cue": "« Il est dommage que » + « la semaine dernière » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prendre.subj.passe.r2.03",
+    "text": "Est-ce qu'il est possible que vous ___ le bateau pour l'archipel hier, malgré le prix ?",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "archipel",
+     "prix"
+    ],
+    "cue": "« Est-ce qu'il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -453,6 +524,20 @@
      "magasin"
     ],
     "cue": "« si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r2.05",
+    "text": "Franchement, à ma place, vous ___ le journal du matin.",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "journal",
+     "matin"
+    ],
+    "cue": "« à ma place » : conseil hypothétique → conditionnel présent"
    }
   ]
  }

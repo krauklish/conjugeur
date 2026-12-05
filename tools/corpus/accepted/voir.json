@@ -59,6 +59,21 @@
      "fenêtre"
     ],
     "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "voir.ind.present.r2.04",
+    "text": "Chaque fois que nous ___ la nouvelle bibliothèque, nous sommes fatigués.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nouvelle",
+     "bibliothèque",
+     "fatigué"
+    ],
+    "cue": "« Chaque fois que » : habitude → présent"
    }
   ],
   "ind.pc": [
@@ -120,6 +135,21 @@
      "voisin"
     ],
     "cue": "« L'an dernier » : date passée précise → passé composé"
+   },
+   {
+    "id": "voir.ind.pc.r2.04",
+    "text": "Soudain, pendant le repas, mes collègues ___ leur professeur fatigué tomber.",
+    "verb": "voir",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "professeur",
+     "fatigué"
+    ],
+    "cue": "« Soudain » : événement subit et unique → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -267,6 +297,21 @@
      "sapin"
     ],
     "cue": "« Quand » + futur : moment à venir → futur simple"
+   },
+   {
+    "id": "voir.ind.futur.r2.03",
+    "text": "Dans dix ans, je ___ une nouvelle protestation contre la mondialisation.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "protestation",
+     "nouvelle",
+     "mondialisation"
+    ],
+    "cue": "« Dans dix ans » : avenir lointain → futur simple"
    }
   ],
   "subj.present": [
@@ -311,6 +356,36 @@
      "vite"
     ],
     "cue": "« Pour que » + « ce soir » : but futur → subjonctif présent"
+   },
+   {
+    "id": "voir.subj.present.r2.02",
+    "text": "Je doute que tu ___ la mosquée maintenant : tu es plongé dans ton livre d'histoire.",
+    "verb": "voir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mosquée",
+     "livre",
+     "histoire"
+    ],
+    "cue": "« Je doute que » + « maintenant » : doute sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "voir.subj.present.r2.03",
+    "text": "Il est important que je ___ la mosquée et la bibliothèque maintenant, avant le repas.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mosquée",
+     "bibliothèque",
+     "repas"
+    ],
+    "cue": "« Il est important que » + « maintenant » : nécessité présente → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -371,6 +446,21 @@
      "promenade"
     ],
     "cue": "« Il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "voir.subj.passe.r2.03",
+    "text": "C'est dommage que nous ___ le professeur fatigué au marché hier.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "fatigué",
+     "marché"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -388,6 +478,21 @@
      "touriste"
     ],
     "cue": "« à ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "voir.cond.present.r2.02",
+    "text": "Si le câble lâchait, vous ne ___ plus la lampe ni l'ordinateur.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "câble",
+     "lampe",
+     "ordinateur"
+    ],
+    "cue": "« Si » + imparfait (« lâchait ») : hypothèse → conditionnel présent"
    }
   ]
  }

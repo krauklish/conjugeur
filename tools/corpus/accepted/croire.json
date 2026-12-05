@@ -29,6 +29,34 @@
      "feu"
     ],
     "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "croire.ind.present.r2.06",
+    "text": "De nos jours, vous ___ tous les titres, même les plus drôles.",
+    "verb": "croire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "titre",
+     "drôle"
+    ],
+    "cue": "« De nos jours » : situation actuelle, vérité générale → présent"
+   },
+   {
+    "id": "croire.ind.present.r2.08",
+    "text": "Chaque fois que l'hiver arrive, tu ___ que la voiture va tomber en panne.",
+    "verb": "croire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "voiture"
+    ],
+    "cue": "« Chaque fois que » : fait répété, général → présent"
    }
   ],
   "ind.pc": [
@@ -45,6 +73,21 @@
      "aéroport"
     ],
     "cue": "« Soudain » : changement brusque, événement unique → passé composé"
+   },
+   {
+    "id": "croire.ind.pc.r2.02",
+    "text": "Trois fois, les touristes fatigués ___ apercevoir l'archipel depuis la voiture.",
+    "verb": "croire",
+    "person": 5,
+    "subject": "les touristes fatigués",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fatigué",
+     "archipel",
+     "voiture"
+    ],
+    "cue": "« Trois fois » : nombre précis d'événements bornés → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -105,6 +148,20 @@
      "promenade"
     ],
     "cue": "« Chaque fois que » : habitude passée → imparfait"
+   },
+   {
+    "id": "croire.ind.imparfait.r2.01",
+    "text": "Quand vous étiez adolescents, vous ___ à toutes ces histoires.",
+    "verb": "croire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "histoire"
+    ],
+    "cue": "« Quand vous étiez » : description ou habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -164,6 +221,21 @@
      "pays"
     ],
     "cue": "« Quand » + futur : moment futur lié à une autre action → futur simple"
+   },
+   {
+    "id": "croire.ind.futur.r2.02",
+    "text": "Quand je verrai la Corée gagner au hockey, je ___ vraiment à ce miracle.",
+    "verb": "croire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "hockey",
+     "vraiment"
+    ],
+    "cue": "« Quand je verrai » : événement futur attendu, dans la principale → futur simple"
    }
   ],
   "subj.present": [
@@ -282,6 +354,49 @@
      "aéroport"
     ],
     "cue": "« est content que » + « hier » : satisfaction sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "croire.subj.passe.r2.02",
+    "text": "Est-ce possible que tu ___ ce titre sérieux hier ?",
+    "verb": "croire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "titre",
+     "sérieux"
+    ],
+    "cue": "« Est-ce possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "croire.subj.passe.r2.09",
+    "text": "Il est dommage que j'___ cette théorie hier, alors que le professeur doutait.",
+    "verb": "croire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "théorie",
+     "professeur"
+    ],
+    "cue": "« Il est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "croire.subj.passe.r2.06",
+    "text": "Lundi dernier, il est possible que les lycéens ___ ce titre du journal.",
+    "verb": "croire",
+    "person": 5,
+    "subject": "les lycéens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "lundi",
+     "titre",
+     "journal"
+    ],
+    "cue": "« Lundi dernier » + « Il est possible que » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

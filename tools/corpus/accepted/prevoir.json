@@ -46,6 +46,48 @@
      "collègue"
     ],
     "cue": "« toujours » : habitude présente → présent"
+   },
+   {
+    "id": "prevoir.ind.present.r2.07",
+    "text": "D'habitude, tu ___ un repas rapide avant d'aller à la bibliothèque.",
+    "verb": "prévoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "repas",
+     "bibliothèque"
+    ],
+    "cue": "« D'habitude » : habitude présente → présent"
+   },
+   {
+    "id": "prevoir.ind.present.r2.03",
+    "text": "Actuellement, le directeur ___ un conseil pour la nouvelle équipe.",
+    "verb": "prévoir",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "conseil",
+     "nouvelle"
+    ],
+    "cue": "« Actuellement » : situation en cours → présent"
+   },
+   {
+    "id": "prevoir.ind.present.r2.09",
+    "text": "Chaque fois que vous prenez la voiture, vous ___ une pause pour votre santé.",
+    "verb": "prévoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voiture",
+     "santé"
+    ],
+    "cue": "« Chaque fois que » : habitude présente → présent"
    }
   ],
   "ind.pc": [
@@ -107,6 +149,20 @@
      "téléphone"
     ],
     "cue": "« Tout à coup » : événement soudain et unique → passé composé"
+   },
+   {
+    "id": "prevoir.ind.pc.r2.03",
+    "text": "Hier, est-ce que vous ___ une activité drôle pour les adolescents ?",
+    "verb": "prévoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "drôle",
+     "adolescent"
+    ],
+    "cue": "« Hier » : action passée bornée → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -256,6 +312,21 @@
      "directeur"
     ],
     "cue": "« Dans quelques années » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "prevoir.ind.futur.r2.06",
+    "text": "Quand le professeur sera prêt, il ___ une sortie sur l'histoire de la ville.",
+    "verb": "prévoir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "prêt",
+     "professeur",
+     "histoire"
+    ],
+    "cue": "« Quand le professeur sera prêt » : moment futur → futur simple"
    }
   ],
   "subj.present": [
@@ -287,6 +358,49 @@
      "ville"
     ],
     "cue": "« il est important que » + « Maintenant » : jugement présent → subjonctif présent"
+   },
+   {
+    "id": "prevoir.subj.present.r2.11",
+    "text": "Maintenant, il est important que vous ___ un repas sain à la station.",
+    "verb": "prévoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "maintenant",
+     "sain",
+     "station"
+    ],
+    "cue": "« il est important que » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "prevoir.subj.present.r2.02",
+    "text": "Ce soir, il faut que nous ___ un repas avec de la musique.",
+    "verb": "prévoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "musique"
+    ],
+    "cue": "« Ce soir » + « il faut que » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "prevoir.subj.present.r2.08",
+    "text": "Maintenant, il faut que mon frère ___ un repas sain, même si le prix est élevé.",
+    "verb": "prévoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sain",
+     "prix"
+    ],
+    "cue": "« Maintenant » + « il faut que » : nécessité présente → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -317,6 +431,36 @@
      "temps"
     ],
     "cue": "« bien que » + « L'an dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prevoir.subj.passe.r1.01.fix",
+    "text": "Je suis content que vous ___ hier une promenade à vélo avec le voisin.",
+    "verb": "prévoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "promenade",
+     "vélo",
+     "voisin"
+    ],
+    "cue": "« content que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prevoir.subj.passe.r1.02.fix",
+    "text": "Je ne crois pas que la ville ___ assez de sacs pour les gens hier.",
+    "verb": "prévoir",
+    "person": 2,
+    "subject": "la ville",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "ville",
+     "sac",
+     "gens"
+    ],
+    "cue": "« je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

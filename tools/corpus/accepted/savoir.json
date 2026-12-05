@@ -59,6 +59,36 @@
      "plage"
     ],
     "cue": "« soudain » : événement brusque, unique → passé composé"
+   },
+   {
+    "id": "savoir.ind.pc.r2.09",
+    "text": "Tout à coup, le voisin timide ___, grâce au journal, que sa voiture était volée.",
+    "verb": "savoir",
+    "person": 2,
+    "subject": "le voisin timide",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "timide",
+     "journal",
+     "voiture"
+    ],
+    "cue": "« Tout à coup » : nouvelle apprise d'un coup → passé composé"
+   },
+   {
+    "id": "savoir.ind.pc.r2.02",
+    "text": "Tout à coup, j'___ la vraie histoire du serveur et de sa voiture.",
+    "verb": "savoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "histoire",
+     "serveur",
+     "voiture"
+    ],
+    "cue": "« Tout à coup » : nouvelle apprise d'un coup → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -175,6 +205,36 @@
      "nuit"
     ],
     "cue": "« Quand vous serez grands » : événement futur lointain → futur simple"
+   },
+   {
+    "id": "savoir.ind.futur.r2.01",
+    "text": "Un jour, nous ___ jouer au hockey comme notre professeur d'histoire.",
+    "verb": "savoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hockey",
+     "professeur",
+     "histoire"
+    ],
+    "cue": "« Un jour » : projet lointain → futur simple"
+   },
+   {
+    "id": "savoir.ind.futur.r2.03",
+    "text": "Quand mes enfants habiteront en Corée, ils ___ parler la langue, et ce sera drôle.",
+    "verb": "savoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "Corée",
+     "langue",
+     "drôle"
+    ],
+    "cue": "« Quand » + futur : moment futur → futur simple"
    }
   ],
   "subj.present": [
@@ -219,6 +279,21 @@
      "client"
     ],
     "cue": "« Est-ce qu'il faut que » : nécessité actuelle, question → subjonctif présent"
+   },
+   {
+    "id": "savoir.subj.present.r2.09",
+    "text": "Il faut que mon frère ___ maintenant quel conseil suivre pour sa trottinette.",
+    "verb": "savoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "conseil",
+     "trottinette",
+     "maintenant"
+    ],
+    "cue": "« Il faut que » + « maintenant » : obligation actuelle → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -277,6 +352,21 @@
      "parc"
     ],
     "cue": "« Bien que » + « l'an dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "savoir.subj.passe.r2.01",
+    "text": "Je doute que Karim et toi ___ la nouvelle du grand concert de musique hier.",
+    "verb": "savoir",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nouvelle",
+     "grand",
+     "musique"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -307,6 +397,21 @@
      "ami"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "savoir.cond.present.r2.09",
+    "text": "À ta place, je ___ quelle crème acheter au marché pour que le gâteau soit parfait.",
+    "verb": "savoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "crème",
+     "marché",
+     "gâteau"
+    ],
+    "cue": "« À ta place » : situation imaginaire, je me mets à ta place → conditionnel présent"
    }
   ]
  }

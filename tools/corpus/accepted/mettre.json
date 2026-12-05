@@ -15,6 +15,51 @@
      "collègue"
     ],
     "cue": "« Tous les matins » : habitude répétée → présent"
+   },
+   {
+    "id": "mettre.ind.present.r2.06",
+    "text": "En ce moment, il ___ le journal de côté, sur le conseil de sa nouvelle femme.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "journal",
+     "conseil",
+     "nouvelle"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "mettre.ind.present.r2.04",
+    "text": "Quand vous êtes fatigués, vous ___ de la crème et vous êtes prêts à dormir.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fatigué",
+     "crème",
+     "prêt"
+    ],
+    "cue": "« Quand vous êtes fatigués » : habitude actuelle → présent"
+   },
+   {
+    "id": "mettre.ind.present.r2.14",
+    "text": "En ce moment, les adolescents ___ leur santé en danger, c'est sérieux.",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "santé",
+     "sérieux"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
    }
   ],
   "ind.pc": [
@@ -74,6 +119,21 @@
      "téléphone"
     ],
     "cue": "« Hier » : action passée datée, terminée → passé composé"
+   },
+   {
+    "id": "mettre.ind.pc.r2.05",
+    "text": "Dimanche dernier, le professeur ___ le doigt sur le défaut de notre projet.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "le professeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "dimanche",
+     "professeur",
+     "défaut"
+    ],
+    "cue": "« Dimanche dernier » : fait ponctuel achevé → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -120,6 +180,21 @@
      "ville"
     ],
     "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r2.07",
+    "text": "Quand vous étiez adolescents, vous ___ votre trottinette à l'abri, c'était une habitude.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "trottinette",
+     "habitude"
+    ],
+    "cue": "« Quand vous étiez adolescents » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -223,6 +298,21 @@
      "fenêtre"
     ],
     "cue": "« Il faut que » + « ce soir » : consigne pour ce soir → subjonctif présent"
+   },
+   {
+    "id": "mettre.subj.present.r2.04",
+    "text": "Ce soir, il faut que vous ___ un titre drôle sur votre livre.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "titre",
+     "drôle",
+     "livre"
+    ],
+    "cue": "« Ce soir » + « il faut que » : obligation présente → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -281,6 +371,21 @@
      "sac"
     ],
     "cue": "« Il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "mettre.subj.passe.r2.03",
+    "text": "Bien que nous ___ la voiture au garage hier, le défaut persiste aujourd'hui.",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voiture",
+     "défaut",
+     "aujourd'hui"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -298,6 +403,21 @@
      "village"
     ],
     "cue": "« m'a demandé si » + « le lendemain » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r2.01",
+    "text": "Si mon adolescent mangeait plus sain, il ___ moins de crème dans son café.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "sain",
+     "crème"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

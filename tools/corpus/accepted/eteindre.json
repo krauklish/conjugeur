@@ -89,6 +89,51 @@
      "gens"
     ],
     "cue": "« Quand le colloque s'est enfin terminé » : fin unique d'un événement → passé composé"
+   },
+   {
+    "id": "eteindre.ind.pc.r2.01",
+    "text": "Hier soir, après le repas, vous ___ la lampe, puis votre adolescent est monté.",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "lampe",
+     "adolescent"
+    ],
+    "cue": "« Hier soir » : action unique terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "eteindre.ind.pc.r2.03",
+    "text": "Après la nouvelle du match de hockey, tu ___ la télé, prêt à dormir.",
+    "verb": "éteindre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nouvelle",
+     "hockey",
+     "prêt"
+    ],
+    "cue": "« Après la nouvelle » : action unique terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "eteindre.ind.pc.r2.06",
+    "text": "Dimanche dernier, les voisins ___ la musique, vraiment trop tard.",
+    "verb": "éteindre",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "dimanche",
+     "musique",
+     "vraiment"
+    ],
+    "cue": "« Dimanche dernier » : action unique et datée → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -134,6 +179,21 @@
      "tôt"
     ],
     "cue": "« Quand tu étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "eteindre.ind.imparfait.r2.06",
+    "text": "À l'époque, par habitude, j'___ l'ordinateur dès que le travail devenait sérieux.",
+    "verb": "éteindre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "habitude",
+     "ordinateur",
+     "sérieux"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -296,6 +356,21 @@
      "feu"
     ],
     "cue": "« Je ne crois pas que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r2.03",
+    "text": "Il est possible que mon adolescent ___ lentement la lumière hier matin.",
+    "verb": "éteindre",
+    "person": 2,
+    "subject": "mon adolescent",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "lentement",
+     "matin"
+    ],
+    "cue": "« Il est possible que » + « hier matin » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -312,6 +387,21 @@
      "aéroport"
     ],
     "cue": "« Si tu étais » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "eteindre.cond.present.r2.04",
+    "text": "En hiver, si vous lisiez le journal après le repas, vous ___ la télé.",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "hiver",
+     "journal",
+     "repas"
+    ],
+    "cue": "« si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

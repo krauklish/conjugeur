@@ -44,6 +44,48 @@
      "présentateur"
     ],
     "cue": "« Ça fait deux ans que » : durée qui dure encore → présent"
+   },
+   {
+    "id": "soutenir.ind.present.r2.06",
+    "text": "En ce moment, tu ___ la grande bibliothèque du quartier.",
+    "verb": "soutenir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand",
+     "bibliothèque"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "soutenir.ind.present.r2.09",
+    "text": "Chaque fois que l'élève est timide, le conseil de classe ne le ___ pas.",
+    "verb": "soutenir",
+    "person": 2,
+    "subject": "le conseil de classe",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "timide",
+     "conseil"
+    ],
+    "cue": "« Chaque fois que » : situation habituelle → présent"
+   },
+   {
+    "id": "soutenir.ind.present.r2.02",
+    "text": "Dans cet archipel, les habitants ___ la bibliothèque depuis toujours.",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "les habitants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "archipel",
+     "bibliothèque"
+    ],
+    "cue": "« depuis toujours » : durée qui dure encore → présent"
    }
   ],
   "ind.pc": [
@@ -91,6 +133,21 @@
      "téléphone"
     ],
     "cue": "« Hier » : action ponctuelle passée et achevée → passé composé"
+   },
+   {
+    "id": "soutenir.ind.pc.r2.09",
+    "text": "Hier au conseil, nous ___ un projet sérieux pour la langue.",
+    "verb": "soutenir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conseil",
+     "sérieux",
+     "langue"
+    ],
+    "cue": "« Hier au conseil » : fait ponctuel et daté → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -137,6 +194,35 @@
      "audacieux"
     ],
     "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "soutenir.ind.imparfait.r2.06",
+    "text": "Quand nous étions jeunes, nous ___ les voisins timides qui vendaient des gâteaux le dimanche.",
+    "verb": "soutenir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "timide",
+     "gâteau",
+     "dimanche"
+    ],
+    "cue": "« Quand nous étions jeunes » : habitude passée → imparfait"
+   },
+   {
+    "id": "soutenir.ind.imparfait.r2.02",
+    "text": "À l'époque, est-ce que vous ___ la mosquée du quartier pendant l'hiver ?",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mosquée",
+     "hiver"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -168,6 +254,48 @@
      "salaire"
     ],
     "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "soutenir.ind.futur.r2.04",
+    "text": "Quand notre fils sera adolescent, nous le ___ malgré ses défauts.",
+    "verb": "soutenir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "défaut"
+    ],
+    "cue": "« Quand notre fils sera » : événement futur → futur simple"
+   },
+   {
+    "id": "soutenir.ind.futur.r2.10",
+    "text": "Dans dix ans, les adolescents d'aujourd'hui ___ la langue de leurs parents.",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "les adolescents d'aujourd'hui",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "langue"
+    ],
+    "cue": "« Dans dix ans » : horizon lointain → futur simple"
+   },
+   {
+    "id": "soutenir.ind.futur.r2.12",
+    "text": "Tu verras, un jour tu ___ ton professeur malgré ses défauts.",
+    "verb": "soutenir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "défaut"
+    ],
+    "cue": "« Tu verras » : prédiction, avenir → futur simple"
    }
   ],
   "subj.present": [
@@ -375,6 +503,20 @@
      "parc"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "soutenir.cond.present.r2.07",
+    "text": "Avec un peu plus d'argent, nous ___ l'équipe de hockey de la station de ski.",
+    "verb": "soutenir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hockey",
+     "station"
+    ],
+    "cue": "« Avec un peu plus d'argent » : moyens supposés, hypothèse → conditionnel présent"
    }
   ]
  }

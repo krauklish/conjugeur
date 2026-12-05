@@ -30,6 +30,35 @@
      "boule"
     ],
     "cue": "« le soir » : habitude quotidienne, négation → présent"
+   },
+   {
+    "id": "venir.ind.present.r2.07",
+    "text": "Depuis deux mois, je ___ au hockey et je trouve les joueurs drôles.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "drôle"
+    ],
+    "cue": "« Depuis deux mois » : durée qui dure encore → présent"
+   },
+   {
+    "id": "venir.ind.present.r2.03",
+    "text": "Depuis deux ans, nous ___ à la bibliothèque, sur le conseil d'un ami drôle.",
+    "verb": "venir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bibliothèque",
+     "conseil",
+     "drôle"
+    ],
+    "cue": "« Depuis deux ans » : situation qui dure encore → présent"
    }
   ],
   "ind.pc": [
@@ -91,6 +120,20 @@
      "boule"
     ],
     "cue": "« Samedi dernier » : sortie unique et terminée → passé composé"
+   },
+   {
+    "id": "venir.ind.pc.r2.02",
+    "text": "Soudain, ma grande sœur ___ en voiture.",
+    "verb": "venir",
+    "person": 2,
+    "subject": "ma grande sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "grand",
+     "voiture"
+    ],
+    "cue": "« Soudain » : événement brusque et unique → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -225,6 +268,21 @@
      "aéroport"
     ],
     "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "venir.ind.futur.r2.01",
+    "text": "Quand vous serez fatigués par le grand voyage, vous ___ à l'archipel.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fatigué",
+     "grand",
+     "archipel"
+    ],
+    "cue": "« Quand vous serez fatigués » : action future après « quand » → futur simple"
    }
   ],
   "subj.present": [
@@ -403,6 +461,20 @@
      "village"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "venir.cond.present.r2.09",
+    "text": "Dans un monde sans examens, est-ce que nous ___ voir le professeur ?",
+    "verb": "venir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "examen",
+     "professeur"
+    ],
+    "cue": "« Dans un monde sans examens » : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

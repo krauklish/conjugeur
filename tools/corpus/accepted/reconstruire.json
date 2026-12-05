@@ -75,6 +75,21 @@
      "plage"
     ],
     "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "reconstruire.ind.imparfait.r2.07",
+    "text": "Avant, je ___ ma voiture, mais aujourd'hui je suis fatigué.",
+    "verb": "reconstruire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voiture",
+     "fatigué",
+     "aujourd'hui"
+    ],
+    "cue": "« Avant » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -179,6 +194,38 @@
      "acier"
     ],
     "cue": "« Si » + imparfait (« détruisait ») : hypothèse → conditionnel présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "reconstruire.ind.pc.r2.01",
+    "text": "Hier, vous ___ la fin de la mondialisation, puis vous êtes rentrés lentement, fatigués.",
+    "verb": "prédire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mondialisation",
+     "fatigué",
+     "lentement"
+    ],
+    "cue": "« Hier » + « puis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "reconstruire.ind.pc.r2.04",
+    "text": "Hier, après un bon match de hockey, j'___ le mur couvert de lierre.",
+    "verb": "reconstruire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "lierre",
+     "bon"
+    ],
+    "cue": "« Hier » : événement unique et terminé → passé composé"
    }
   ]
  }
