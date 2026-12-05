@@ -233,3 +233,28 @@ test('choose spreads an item over the persons a pattern has even when the cap wo
   assert.equal(picked.length, 6);
   assert.ok(per.every((k) => k >= 1 && k <= 2), `persons ${per}`);
 });
+
+// ── two independent blind solvers ──────────────────────────────────────────
+import { judgeSolves } from '../tools/corpus/pipeline.mjs';
+const cand = { pattern: '~parler', form: 'ind.pc', verb: 'discuter', person: 3, gender: null, number: 'p' };
+const said = (best, answer, also = []) => ({ best, answer, also });
+
+test('two solvers: a candidate is kept only if both give the target and name no other form', () => {
+  const tags = ['solve1', 'solve2'];
+  const right = said('ind.pc', 'avons discuté');
+  assert.deepEqual(judgeSolves(cand, [right, right], tags), []);
+  // One of them hesitates: rejected, and the reason says which solver.
+  assert.deepEqual(judgeSolves(cand, [right, said('ind.pc', 'avons discuté', ['ind.imparfait'])], tags), ['solve2: solver also accepts ind.imparfait']);
+  // One picks another form.
+  assert.deepEqual(judgeSolves(cand, [said('ind.imparfait', 'discutions'), right], tags), ['solve1: solver chose ind.imparfait']);
+  // The right form but for another person: the sentence does not show who speaks.
+  assert.match(judgeSolves(cand, [right, said('ind.pc', 'ai discuté')], tags)[0], /^solve2: solver wrote "ai discuté"/);
+});
+
+test('two solvers: a missing answer leaves the candidate undecided, unless the other already condemns it', () => {
+  const right = said('ind.pc', 'avons discuté');
+  assert.equal(judgeSolves(cand, [right, undefined]), null);
+  assert.deepEqual(judgeSolves(cand, [said('ind.futur', 'discuterons'), undefined], ['a', 'b']), ['a: solver chose ind.futur']);
+  // A single solver keeps the plain reasons.
+  assert.deepEqual(judgeSolves(cand, [said('ind.pc', 'avons discuté', ['ind.present'])]), ['solver also accepts ind.present']);
+});

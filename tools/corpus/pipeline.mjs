@@ -298,31 +298,54 @@ function solvePrep(args) {
   console.log(`${all.length} sentences in ${batches.length} batches -> tools/corpus/work/${tag}/batchNN.in.json (answers to batchNN.out.json)`);
 }
 
+// What is wrong with one solver's verdict on a candidate (empty list: the solver found the target
+// form, named no other trained form as acceptable, and wrote an answer the conjugator gives).
+export function solveReasons(c, v, conjugator = conj) {
+  const also = (v.also ?? []).filter((f) => f !== v.best);
+  const answers = answersOf(conjugator, c).map(normalizeAnswer);
+  const reasons = [];
+  if (v.best !== c.form) reasons.push(`solver chose ${v.best}`);
+  if (also.length) reasons.push(`solver also accepts ${also.join(', ')}`);
+  if (!reasons.length && !answers.includes(normalizeAnswer(v.answer ?? ''))) reasons.push(`solver wrote "${v.answer}" (person or subject unclear)`);
+  return reasons;
+}
+const solveRecord = (v) => ({ best: v.best, answer: v.answer, also: (v.also ?? []).filter((f) => f !== v.best), ...(v.note ? { note: v.note } : {}) });
+
+// The reasons to reject a candidate given the verdicts of its solvers (one per tag, undefined where
+// a solver gave none); null when nothing can be said yet. A solver that answered and found a
+// problem condemns the candidate even if the other one is missing.
+export function judgeSolves(c, verdicts, tags = verdicts.map((_, i) => `solve${i + 1}`), conjugator = conj) {
+  const reasons = verdicts.flatMap((v, i) => (v ? solveReasons(c, v, conjugator).map((x) => (verdicts.length > 1 ? `${tags[i]}: ${x}` : x)) : []));
+  return !reasons.length && verdicts.some((v) => !v) ? null : reasons;
+}
+
+// --tag solve1,solve2: every candidate must have been solved under each tag (prepared before the
+// merge, with different shuffles, and given to different solvers). It is kept only if ALL of them
+// pass: Haiku solvers miss ambiguity one at a time, so two independent reads catch more of it.
+// A candidate with an answer missing under one of the tags stays `mech-ok` and is not judged.
 function solveMerge(args) {
-  const tag = String(args.tag ?? 'solve');
-  const map = readJson(join(args.private, `${tag}.map.json`));
-  const dir = join(WORK, tag);
-  const verdicts = new Map();
-  for (const f of readdirSync(dir).filter((x) => x.endsWith('.out.json'))) for (const v of readJson(join(dir, f))) verdicts.set(map[v.id], v);
+  const tags = String(args.tag ?? 'solve').split(',');
+  const runs = tags.map((tag) => {
+    const map = readJson(join(args.private, `${tag}.map.json`));
+    const dir = join(WORK, tag);
+    const verdicts = new Map();
+    for (const f of readdirSync(dir).filter((x) => x.endsWith('.out.json'))) for (const v of readJson(join(dir, f))) verdicts.set(map[v.id], v);
+    return { tag, ids: new Set(Object.values(map)), verdicts };
+  });
   let ok = 0; let rej = 0; let none = 0;
   for (const p of statePatterns()) {
     const state = loadState(p);
     for (const c of state) {
-      if (c.status !== 'mech-ok' || !Object.values(map).includes(c.id)) continue;
-      const v = verdicts.get(c.id);
-      if (!v) { none++; continue; }
-      const also = (v.also ?? []).filter((f) => f !== v.best);
-      const answers = answersOf(conj, c).map(normalizeAnswer);
-      const reasons = [];
-      if (v.best !== c.form) reasons.push(`solver chose ${v.best}`);
-      if (also.length) reasons.push(`solver also accepts ${also.join(', ')}`);
-      if (!reasons.length && !answers.includes(normalizeAnswer(v.answer ?? ''))) reasons.push(`solver wrote "${v.answer}" (person or subject unclear)`);
-      c.solve = { best: v.best, answer: v.answer, also, ...(v.note ? { note: v.note } : {}) };
+      if (c.status !== 'mech-ok' || !runs.every((r) => r.ids.has(c.id))) continue;
+      const vs = runs.map((r) => r.verdicts.get(c.id));
+      const reasons = judgeSolves(c, vs, tags);
+      if (!reasons) { none++; continue; }
+      vs.forEach((v, i) => { if (v) c[i === 0 ? 'solve' : `solve${i + 1}`] = solveRecord(v); });
       if (reasons.length) { c.status = 'rej-solve'; c.reasons = reasons; rej++; } else { c.status = 'solve-ok'; ok++; }
     }
     saveState(p, state);
   }
-  console.log(`blind solve ${tag}: ${ok} kept, ${rej} rejected, ${none} without an answer`);
+  console.log(`blind solve ${tags.join(' + ')}: ${ok} kept, ${rej} rejected, ${none} without an answer`);
 }
 
 // ── language review ────────────────────────────────────────────────────────
@@ -429,7 +452,7 @@ function chooseOnce(kept, pool, target, { verbs, persons, verbUse = new Map(), l
       const score = count((x) => x.person, c.person) * 10 + (verbUse.get(c.verb) ?? 0) * 5 + count((x) => x.verb, c.verb) * 3
         + count((x) => triggerOf(x.cue), triggerOf(c.cue)) * 2
         + c.lemmas.reduce((sum, l) => sum + (lemmaUse.get(l) ?? 0), 0) * 0.3
-        + (c.solve?.note ? 3 : 0) + (c.aux ? count((x) => x.aux, c.aux) * 4 : 0) + jitter[i];
+        + (c.solve?.note || c.solve2?.note ? 3 : 0) + (c.aux ? count((x) => x.aux, c.aux) * 4 : 0) + jitter[i];
       if (score < bestScore) { bestScore = score; best = i; }
     });
     if (best < 0) break;
