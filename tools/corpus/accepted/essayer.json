@@ -1,0 +1,571 @@
+{
+ "pattern": "~essayer",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "essayer.ind.present.r1.11",
+    "text": "En ce moment, le gardien n'___ pas de changer sa façon de travailler.",
+    "verb": "essayer",
+    "person": 2,
+    "subject": "le gardien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "façon"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "essayer.ind.present.r1.08",
+    "text": "Le lundi, tu ___ de payer ta facture, c'est important.",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "facture",
+     "important"
+    ],
+    "cue": "« Le lundi » : habitude actuelle → présent"
+   },
+   {
+    "id": "essayer.ind.present.r1.06",
+    "text": "Chaque fois qu'il fait beau, les étudiants ___ de planifier un voyage.",
+    "verb": "essayer",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "beau",
+     "voyage"
+    ],
+    "cue": "« Chaque fois qu'il fait beau » : habitude actuelle → présent"
+   },
+   {
+    "id": "essayer.ind.present.r1.12",
+    "text": "Actuellement, j'___ de trouver un billet pour le concert.",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "billet",
+     "concert"
+    ],
+    "cue": "« Actuellement » : action en cours → présent"
+   },
+   {
+    "id": "essayer.ind.present.r2.03",
+    "text": "Depuis deux semaines, vous ___ de trouver un travail, car l'argent manque.",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "travail",
+     "argent"
+    ],
+    "cue": "« Depuis deux semaines » : action qui dure encore → présent"
+   },
+   {
+    "id": "essayer.ind.present.r2.02",
+    "text": "En ce moment, nous ___ une solution simple pour réparer la baignoire.",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "solution",
+     "baignoire"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "essayer.ind.pc.r1.04",
+    "text": "Hier soir, Paul ___ une fois de réparer le frigo tout seul.",
+    "verb": "essayer",
+    "person": 2,
+    "subject": "Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frigo",
+     "seul"
+    ],
+    "cue": "« une fois » : tentative unique à un moment précis → passé composé"
+   },
+   {
+    "id": "essayer.ind.pc.r1.01",
+    "text": "Hier, j'___ trois fois d'ouvrir la porte, c'était difficile.",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "porte",
+     "difficile"
+    ],
+    "cue": "« Hier » + « trois fois » : action passée comptée et terminée → passé composé"
+   },
+   {
+    "id": "essayer.ind.pc.r1.09",
+    "text": "Tout à coup, nous ___ de changer notre décision de partir en Corée.",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Corée",
+     "décision"
+    ],
+    "cue": "« Tout à coup » : changement soudain à un moment précis → passé composé"
+   },
+   {
+    "id": "essayer.ind.pc.r1.06",
+    "text": "Hier, les cuisiniers ___ le gâteau.",
+    "verb": "essayer",
+    "person": 5,
+    "subject": "les cuisiniers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cuisinier",
+     "gâteau"
+    ],
+    "cue": "« Hier » : action unique et terminée → passé composé"
+   },
+   {
+    "id": "essayer.ind.pc.r2.03",
+    "text": "Trois fois, vous ___ de déchiffrer la pancarte en norvégien.",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pancarte",
+     "norvégien"
+    ],
+    "cue": "« Trois fois » : nombre précis d'essais, achevés → passé composé"
+   },
+   {
+    "id": "essayer.ind.pc.r4.02",
+    "text": "Une fois, tu ___ ta chance en politique, comme ton neveu.",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chance",
+     "politique",
+     "neveu"
+    ],
+    "cue": "« Une fois » : action unique et bornée → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "essayer.ind.imparfait.r1.06",
+    "text": "Quand j'étais au lycée, avant chaque examen, j'___ de cacher ma peur.",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "examen",
+     "peur"
+    ],
+    "cue": "« Quand j'étais au lycée » : habitude passée → imparfait"
+   },
+   {
+    "id": "essayer.ind.imparfait.r1.07",
+    "text": "Gamins, nous ___ souvent de rattraper le bus.",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bus",
+     "souvent"
+    ],
+    "cue": "« Gamins » + « souvent » : habitude d'enfance → imparfait"
+   },
+   {
+    "id": "essayer.ind.imparfait.r1.09",
+    "text": "Quand il vivait à Lille, Julien ___ de dormir dans le train qui arrivait tard.",
+    "verb": "essayer",
+    "person": 2,
+    "subject": "Julien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "train",
+     "tard"
+    ],
+    "cue": "« Quand il vivait à Lille » : habitude passée → imparfait"
+   },
+   {
+    "id": "essayer.ind.imparfait.r2.05",
+    "text": "À l'époque, à la montagne, est-ce que vous ___ de travailler sur l'ordinateur ?",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "montagne",
+     "ordinateur"
+    ],
+    "cue": "« À l'époque » : époque révolue, action habituelle → imparfait"
+   },
+   {
+    "id": "essayer.ind.imparfait.r2.07",
+    "text": "Quand tu étais étudiant, est-ce que tu ___ de poser une question au professeur ?",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "question"
+    ],
+    "cue": "« Quand tu étais étudiant » : période passée, habitude → imparfait"
+   },
+   {
+    "id": "essayer.ind.imparfait.r4.01",
+    "text": "Quand mes amis étaient à l'université, ils ___ de faire de la politique chaque automne.",
+    "verb": "essayer",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "université",
+     "politique",
+     "automne"
+    ],
+    "cue": "« chaque automne » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "essayer.ind.futur.r1.04",
+    "text": "Dans dix ans, les journalistes ___ de faire une émission sur cette histoire.",
+    "verb": "essayer",
+    "person": 5,
+    "subject": "les journalistes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "émission",
+     "histoire"
+    ],
+    "cue": "« Dans dix ans » : projet lointain → futur simple"
+   },
+   {
+    "id": "essayer.ind.futur.r1.01",
+    "text": "Quand tu seras touriste ici, tu ___ de faire la cueillette.",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "cueillette"
+    ],
+    "cue": "« Quand tu seras » : action future après une condition → futur simple"
+   },
+   {
+    "id": "essayer.ind.futur.r1.11",
+    "text": "— Quand l'eau bouillira, j'___ de faire le petit-déjeuner.",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "eau",
+     "petit-déjeuner"
+    ],
+    "cue": "« Quand l'eau bouillira » : action future après une condition → futur simple"
+   },
+   {
+    "id": "essayer.ind.futur.r1.10",
+    "text": "Dans dix ans, mon frère ___ de partir en Corée, il en a envie.",
+    "verb": "essayer",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "envie"
+    ],
+    "cue": "« Dans dix ans » : projet lointain → futur simple"
+   },
+   {
+    "id": "essayer.ind.futur.r2.04",
+    "text": "Quand vous déménagerez en banlieue, vous ___ de voir vos parents plus souvent.",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "banlieue",
+     "parents"
+    ],
+    "cue": "« Quand vous déménagerez » : moment futur, pas encore arrivé → futur simple"
+   },
+   {
+    "id": "essayer.ind.futur.r4.03",
+    "text": "Quand notre neveu sera expatrié, est-ce que nous ___ de prendre un rendez-vous avec lui ?",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "expatrié",
+     "rendez-vous"
+    ],
+    "cue": "« Quand notre neveu sera » : action future après « quand » → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "essayer.subj.present.r1.08",
+    "text": "Je veux que tu ___ de venir au concert ce soir, même si tu es fatigué.",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concert",
+     "fatigué"
+    ],
+    "cue": "« Je veux que » + « ce soir » : souhait pour un moment à venir → subjonctif présent"
+   },
+   {
+    "id": "essayer.subj.present.r1.11",
+    "text": "Il est important que ma nièce n'___ pas de finir le projet ce week-end.",
+    "verb": "essayer",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "projet",
+     "week-end"
+    ],
+    "cue": "« Il est important que » + « ce week-end » : nécessité pour un moment à venir → subjonctif présent"
+   },
+   {
+    "id": "essayer.subj.present.r1.12",
+    "text": "Il faut que nous ___ de finir la démarche cette semaine.",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "démarche",
+     "semaine"
+    ],
+    "cue": "« Il faut que » + « cette semaine » : nécessité pour un moment à venir → subjonctif présent"
+   },
+   {
+    "id": "essayer.subj.present.r1.05",
+    "text": "Il faut que vous ___ ce manteau bientôt, la boutique ferme.",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "manteau",
+     "bientôt"
+    ],
+    "cue": "« Il faut que » + « bientôt » : nécessité future → subjonctif présent"
+   },
+   {
+    "id": "essayer.subj.present.r2.05",
+    "text": "Franchement, tu veux que j'___ de gagner le match ce soir ?",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "match",
+     "franchement"
+    ],
+    "cue": "« tu veux que » + « ce soir » : souhait pour le soir même → subjonctif présent"
+   },
+   {
+    "id": "essayer.subj.present.r3.03",
+    "text": "Il est important que les stagiaires ___ ensemble de maîtriser cette compétence maintenant.",
+    "verb": "essayer",
+    "person": 5,
+    "subject": "les stagiaires",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ensemble",
+     "compétence"
+    ],
+    "cue": "« Il est important que » + « maintenant » : nécessité présente → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "essayer.subj.passe.r1.01",
+    "text": "Je suis surpris que le cuisinier ___ cette recette dimanche dernier.",
+    "verb": "essayer",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "dimanche"
+    ],
+    "cue": "« Je suis surpris que » + « dimanche dernier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "essayer.subj.passe.r1.04",
+    "text": "C'est dommage que tu ___ ce gâteau inconnu hier.",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "inconnu",
+     "gâteau"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "essayer.subj.passe.r1.08",
+    "text": "Je suis fier que vous ___ une nouvelle démarche hier.",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "fier",
+     "démarche"
+    ],
+    "cue": "« Je suis fier que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "essayer.subj.passe.r1.10",
+    "text": "C'est dommage que les vieux collègues ___ de lancer le projet l'an dernier.",
+    "verb": "essayer",
+    "person": 5,
+    "subject": "les vieux collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vieux",
+     "projet"
+    ],
+    "cue": "« C'est dommage que » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "essayer.subj.passe.r4.02",
+    "text": "Tu es surpris que nous ___ de repeindre la chambre de ma mère l'automne dernier ?",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chambre",
+     "mère",
+     "automne"
+    ],
+    "cue": "« surpris que » + « l'automne dernier » : étonnement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "essayer.subj.passe.r4.01",
+    "text": "Bien que j'___ le remède du médecin hier soir, je n'ai pas changé d'avis.",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "médecin",
+     "soir",
+     "avis"
+    ],
+    "cue": "« Bien que » + « hier soir » : concession sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "essayer.cond.present.r1.07",
+    "text": "Si le concert était annulé, tu ___ d'aller au match de hockey.",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concert",
+     "hockey"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "essayer.cond.present.r1.09",
+    "text": "À ta place, j'___ d'apprendre la langue de ce pays.",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pays",
+     "langue"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "essayer.cond.present.r2.01",
+    "text": "Si les trains étaient supprimés, nous ___ le vélo, c'est la meilleure solution.",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vélo",
+     "solution"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   }
+  ]
+ }
+}

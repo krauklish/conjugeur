@@ -1,0 +1,484 @@
+{
+ "pattern": "~se lever",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "se-lever.ind.present.r1.04",
+    "text": "En ce moment, les enfants ___ tard, car il fait froid le matin.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "froid"
+    ],
+    "cue": "« En ce moment » : état actuel → présent"
+   },
+   {
+    "id": "se-lever.ind.present.r1.08",
+    "text": "Tous les week-ends, mon père ___ tôt, c'est naturel chez lui.",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "mon père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "week-end",
+     "naturel"
+    ],
+    "cue": "« Tous les week-ends » : habitude actuelle → présent"
+   },
+   {
+    "id": "se-lever.ind.present.r2.03",
+    "text": "Depuis septembre, est-ce que tu ___ à six heures pour ton travail d'étudiant ?",
+    "verb": "se lever",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "travail",
+     "étudiant"
+    ],
+    "cue": "« Depuis septembre » : action qui dure encore → présent"
+   },
+   {
+    "id": "se-lever.ind.present.r2.06",
+    "text": "Actuellement, vous ___ tôt pour prendre un café avec vos parents.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "café",
+     "parents"
+    ],
+    "cue": "« Actuellement » : situation présente → présent"
+   },
+   {
+    "id": "se-lever.ind.present.r2.04.fix",
+    "text": "En ce moment, je ___ toujours tôt pour faire de l'escalade.",
+    "verb": "se lever",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "toujours",
+     "escalade"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "se-lever.ind.pc.r2.04",
+    "text": "Hier, nous ___ tristes de quitter la maison.",
+    "verb": "se lever",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "triste",
+     "maison"
+    ],
+    "cue": "« Hier » : événement ponctuel terminé, daté → passé composé"
+   },
+   {
+    "id": "se-lever.ind.pc.r3.03",
+    "text": "Mon fils ___ sans dire un mot, puis il a éteint l'interrupteur.",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "Mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "interrupteur",
+     "mot"
+    ],
+    "cue": "« puis » : suite d'actions uniques → passé composé"
+   },
+   {
+    "id": "se-lever.ind.pc.r4.02",
+    "text": "Épuisée par le film d'hier soir, je ___ tôt pour aider mon équipe.",
+    "verb": "se lever",
+    "person": 0,
+    "subject": "je",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "film",
+     "soir",
+     "équipe"
+    ],
+    "cue": "« d'hier soir » : événement passé unique et daté → passé composé"
+   },
+   {
+    "id": "se-lever.ind.pc.r2.07",
+    "text": "Soudain, les immigrés ___, pancartes en main.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les immigrés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "immigré",
+     "pancarte"
+    ],
+    "cue": "« Soudain » : événement ponctuel → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "se-lever.ind.imparfait.r1.06",
+    "text": "Quand tu étais petit, tu ___ le dimanche pour aller au jardin.",
+    "verb": "se lever",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "dimanche",
+     "jardin"
+    ],
+    "cue": "« Quand tu étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-lever.ind.imparfait.r1.07",
+    "text": "À l'époque, les étudiants ne ___ pas pour le cours quand il faisait beau.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cours",
+     "beau"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-lever.ind.imparfait.r1.01",
+    "text": "Quand j'étais jeune, je ne ___ pas tôt pour aller au lac le week-end.",
+    "verb": "se lever",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lac",
+     "week-end"
+    ],
+    "cue": "« Quand j'étais jeune » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-lever.ind.imparfait.r1.04",
+    "text": "À l'époque, dans notre pays, nous ___ tôt pour prendre le bus.",
+    "verb": "se lever",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pays",
+     "bus"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-lever.ind.imparfait.r2.05",
+    "text": "Quand vous étiez jeunes, vous ___ au moindre bruit.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "bruit"
+    ],
+    "cue": "« Quand vous étiez jeunes » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-lever.ind.imparfait.r3.03",
+    "text": "Quand mon père était enfant, il ___ chaque matin pour acheter le pain.",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "pain"
+    ],
+    "cue": "« Quand mon père était enfant » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "se-lever.ind.futur.r1.09",
+    "text": "Dans dix ans, toi et ta sœur ___ tôt pour préparer le repas en Corée.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "toi et ta sœur",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "Corée"
+    ],
+    "cue": "« Dans dix ans » : projection lointaine → futur simple"
+   },
+   {
+    "id": "se-lever.ind.futur.r1.03",
+    "text": "Quand le domaine sera prêt, nous ___ tôt pour la fête.",
+    "verb": "se lever",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "domaine",
+     "prêt",
+     "fête"
+    ],
+    "cue": "« Quand le domaine sera prêt » : événement futur après « quand » → futur simple"
+   },
+   {
+    "id": "se-lever.ind.futur.r1.04",
+    "text": "Ton grand-père ___ dès que l'eau sera chaude, ne t'inquiète pas !",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "Ton grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "eau"
+    ],
+    "cue": "« dès que l'eau sera chaude » : action future liée à un événement → futur simple"
+   },
+   {
+    "id": "se-lever.ind.futur.r4.05",
+    "text": "Dans dix ans, si la tendance continue, les habitants de ce bâtiment ___ encore tôt.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les habitants de ce bâtiment",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "tendance",
+     "bâtiment",
+     "encore"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "se-lever.ind.futur.r2.02",
+    "text": "Quand tu habiteras près de l'aéroport, tu ___ tôt pour faire du vélo.",
+    "verb": "se lever",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "vélo"
+    ],
+    "cue": "« Quand tu habiteras » : action future dans la subordonnée → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "se-lever.subj.present.r1.03",
+    "text": "Est-ce qu'il faut que le cuisinier ___ tôt, malgré le froid ?",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "froid"
+    ],
+    "cue": "« Est-ce qu'il faut que » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "se-lever.subj.present.r1.12",
+    "text": "Il est souhaitable que vous ___ bientôt pour prendre le bus.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bientôt",
+     "bus"
+    ],
+    "cue": "« Il est souhaitable que » : souhait à venir → subjonctif présent"
+   },
+   {
+    "id": "se-lever.subj.present.r1.05.fix",
+    "text": "Il faut que je ___ pour le hockey, même fatigué.",
+    "verb": "se lever",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "fatigué"
+    ],
+    "cue": "« Il faut que » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "se-lever.subj.present.r1.04",
+    "text": "Je veux que tu ___ tôt demain, car le concert commence avant ton cours.",
+    "verb": "se lever",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concert",
+     "cours"
+    ],
+    "cue": "« Je veux que » : souhait à venir → subjonctif présent"
+   },
+   {
+    "id": "se-lever.subj.present.r3.04",
+    "text": "Il faut que les infirmiers ___ demain matin.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les infirmiers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "matin"
+    ],
+    "cue": "« Il faut que » + « demain matin » : obligation future → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "se-lever.subj.passe.r1.08",
+    "text": "Je suis content que tu ___ calmement l'autre jour, même fatigué.",
+    "verb": "se lever",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "calmement",
+     "fatigué"
+    ],
+    "cue": "« Je suis content que » + « l'autre jour » : satisfaction sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-lever.subj.passe.r2.09",
+    "text": "Je ne pense pas que vous ___ hier pour le déménagement du petit appartement.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "déménagement",
+     "petit"
+    ],
+    "cue": "« Je ne pense pas que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-lever.subj.passe.r3.06",
+    "text": "Ma mère était inquiète qu'Ali ___ si tôt hier pour son stage.",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "qu'Ali",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "inquiet",
+     "stage"
+    ],
+    "cue": "« inquiète qu'Ali » + « hier » : crainte sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-lever.subj.passe.r3.07",
+    "text": "Je doute que les gens du quartier ___ tôt pour le sport samedi dernier.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les gens du quartier",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "quartier",
+     "sport"
+    ],
+    "cue": "« Je doute que » + « samedi dernier » : doute sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "se-lever.cond.present.r1.06",
+    "text": "Moi, à ta place, je ___ tôt : mon cousin habite tout proche.",
+    "verb": "se lever",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "proche"
+    ],
+    "cue": "« à ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "se-lever.cond.present.r1.05",
+    "text": "Avec un peu plus de sommeil, le voisin sportif et vous ___ tôt.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "le voisin sportif et vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "sportif"
+    ],
+    "cue": "« Avec un peu plus de sommeil » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "se-lever.cond.present.r2.01",
+    "text": "Si le sapin était déjà dans la maison, les enfants ___ à l'aube.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sapin",
+     "maison"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "se-lever.cond.present.r3.01",
+    "text": "Si le parc ouvrait avant sept heures, mon frère et moi ___ tôt.",
+    "verb": "se lever",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "frère"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

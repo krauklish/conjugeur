@@ -1,0 +1,571 @@
+{
+ "pattern": "~partir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "partir.ind.present.r1.01",
+    "text": "Chaque fois que je ___ chez mon grand-père, je ferme la porte à clé.",
+    "verb": "partir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "porte"
+    ],
+    "cue": "« Chaque fois que » : action répétée à chaque fois → présent"
+   },
+   {
+    "id": "partir.ind.present.r1.02",
+    "text": "En ce moment, les enfants ___ en vacances chez leur oncle.",
+    "verb": "partir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "vacances"
+    ],
+    "cue": "« En ce moment » : action en cours, au moment où l'on parle → présent"
+   },
+   {
+    "id": "partir.ind.present.r1.12",
+    "text": "Quand mon frère a peur, il ___ sans finir son projet.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "peur",
+     "projet"
+    ],
+    "cue": "« Quand mon frère a peur » : réaction habituelle → présent"
+   },
+   {
+    "id": "partir.ind.present.r1.06",
+    "text": "Actuellement, nous ne ___ pas, car le patron attend un message important.",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patron",
+     "message",
+     "important"
+    ],
+    "cue": "« Actuellement » : situation présente → présent"
+   },
+   {
+    "id": "partir.ind.present.r1.11",
+    "text": "Chaque fois que vous ___ en vacances, vous mangez au restaurant.",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "vacances",
+     "restaurant"
+    ],
+    "cue": "« Chaque fois que » : habitude répétée → présent"
+   },
+   {
+    "id": "partir.ind.present.r1.10",
+    "text": "En ce moment, tu ___ au lac avec ton grand-père, non ?",
+    "verb": "partir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lac",
+     "grand-père"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "partir.ind.pc.r1.03",
+    "text": "Vendredi dernier, mes collègues ___ au Royaume-Uni, parce que le billet était bon marché.",
+    "verb": "partir",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Royaume-Uni",
+     "billet"
+    ],
+    "cue": "« Vendredi dernier » : départ unique à une date passée → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r2.05",
+    "text": "Après la photo de l'escalade, je ___ seul, sans rien dire.",
+    "verb": "partir",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "photo",
+     "escalade"
+    ],
+    "cue": "« Après la photo de l'escalade » : enchaînement d'un événement unique → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r2.01",
+    "text": "Vendredi dernier, vous ___ en urgence avec le client norvégien, laissant le débutant seul.",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "norvégien",
+     "débutant"
+    ],
+    "cue": "« Vendredi dernier » : départ unique à une date précise → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r4.02",
+    "text": "Hier soir, nous ___ tôt, car le médecin de l'équipe était malade.",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soir",
+     "médecin",
+     "équipe"
+    ],
+    "cue": "« Hier soir » : événement unique et daté dans le passé → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r4.04",
+    "text": "Hier, tu ___ en retard, sans sortir les ordures ni dire bonjour à ton neveu.",
+    "verb": "partir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "retard",
+     "ordures",
+     "neveu"
+    ],
+    "cue": "« Hier » : départ unique, achevé hier → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r1.10",
+    "text": "Hier, mon fils ___ passer son examen de droit.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "examen",
+     "droit"
+    ],
+    "cue": "« Hier » : départ ponctuel déjà terminé → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "partir.ind.imparfait.r1.11",
+    "text": "Quand vous habitiez au Royaume-Uni, est-ce que vous ___ au concert le samedi ?",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "Royaume-Uni",
+     "concert"
+    ],
+    "cue": "« Quand vous habitiez » : habitude passée pendant une période → imparfait"
+   },
+   {
+    "id": "partir.ind.imparfait.r1.04",
+    "text": "Pendant que nous ___ pour la station en train, le ciel devenait gris.",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "train",
+     "station"
+    ],
+    "cue": "« Pendant que » : action en cours pendant un autre fait passé → imparfait"
+   },
+   {
+    "id": "partir.ind.imparfait.r1.03",
+    "text": "Autrefois, mes cousins ___ après le repas du dimanche.",
+    "verb": "partir",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "dimanche"
+    ],
+    "cue": "« Autrefois » : habitude passée répétée → imparfait"
+   },
+   {
+    "id": "partir.ind.imparfait.r1.02",
+    "text": "Quand j'étais petit, mon voisin ___ au marché dès que le temps était ensoleillé.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "marché",
+     "ensoleillé"
+    ],
+    "cue": "« Quand j'étais petit » : habitude d'enfance → imparfait"
+   },
+   {
+    "id": "partir.ind.imparfait.r1.05",
+    "text": "Quand tu étais petit, est-ce que tu ___ au hockey après l'école ?",
+    "verb": "partir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "école"
+    ],
+    "cue": "« Quand tu étais petit » : habitude d'enfance → imparfait"
+   },
+   {
+    "id": "partir.ind.imparfait.r1.08",
+    "text": "« Quand j'étais gosse, je ___ à la cueillette avec mon grand-père ! »",
+    "verb": "partir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "grand-père"
+    ],
+    "cue": "« Quand j'étais gosse » : souvenir d'une habitude d'enfance → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "partir.ind.futur.r1.09",
+    "text": "Quand votre fils finira enfin l'école, vous ___ pour fêter son prix.",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "école",
+     "prix"
+    ],
+    "cue": "« Quand votre fils finira » : événement à venir, puis départ → futur simple"
+   },
+   {
+    "id": "partir.ind.futur.r1.06",
+    "text": "Je te promets que je ___ à la campagne, près de mes proches, un jour.",
+    "verb": "partir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "campagne",
+     "proche"
+    ],
+    "cue": "« Je te promets que » : promesse pour plus tard → futur simple"
+   },
+   {
+    "id": "partir.ind.futur.r2.03",
+    "text": "Dès que la réunion sera finie, nous ___ en avion pour la Hongrie.",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "avion",
+     "Hongrie"
+    ],
+    "cue": "« Dès que la réunion sera finie » : action future après un événement à venir → futur simple"
+   },
+   {
+    "id": "partir.ind.futur.r3.06",
+    "text": "Les employés de l'ambassade ___ en poste à l'étranger quand ce sera possible.",
+    "verb": "partir",
+    "person": 5,
+    "subject": "Les employés de l'ambassade",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ambassade",
+     "possible"
+    ],
+    "cue": "« quand ce sera possible » : moment à venir, dans une subordonnée → futur simple"
+   },
+   {
+    "id": "partir.ind.futur.r4.04",
+    "text": "Dès que sa valise sera prête, l'expatrié ___ et ne reviendra jamais.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "l'expatrié",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "valise",
+     "expatrié",
+     "jamais"
+    ],
+    "cue": "« Dès que » : départ futur, après un événement à venir → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "partir.subj.present.r1.05",
+    "text": "Est-ce qu'il est important que vous ___ dimanche prochain ?",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "important",
+     "dimanche"
+    ],
+    "cue": "« il est important que » + « dimanche prochain » : obligation future → subjonctif présent"
+   },
+   {
+    "id": "partir.subj.present.r1.09",
+    "text": "Il est possible que je ___ demain dans un département inconnu.",
+    "verb": "partir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "département",
+     "inconnu"
+    ],
+    "cue": "« Il est possible que » + « demain » : possibilité future → subjonctif présent"
+   },
+   {
+    "id": "partir.subj.present.r1.04",
+    "text": "Je veux que tu ___ maintenant avec la voiture, ton examen commence à huit heures.",
+    "verb": "partir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voiture",
+     "examen"
+    ],
+    "cue": "« Je veux que » + « maintenant » : souhait immédiat → subjonctif présent"
+   },
+   {
+    "id": "partir.subj.present.r1.03",
+    "text": "Il faut que nous ___ demain à la plage, car la route sera difficile.",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "plage",
+     "difficile"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation pour une action future → subjonctif présent"
+   },
+   {
+    "id": "partir.subj.present.r1.12",
+    "text": "Il est dommage que les gardiens du musée ___ demain.",
+    "verb": "partir",
+    "person": 5,
+    "subject": "les gardiens du musée",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "musée"
+    ],
+    "cue": "« Il est dommage que » + « demain » : regret sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "partir.subj.present.r2.01",
+    "text": "Il faut que la jeune stagiaire ne ___ pas avant son entretien de demain.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "la jeune stagiaire",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "jeune",
+     "entretien"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation pour un moment à venir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "partir.subj.passe.r1.04",
+    "text": "Je doute que vous ___ au marché hier sans acheter le cadeau.",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "marché",
+     "cadeau"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "partir.subj.passe.r1.08",
+    "text": "Je doute que nous ___ à la station hier, avec ce froid.",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "station",
+     "froid"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "partir.subj.passe.r3.01.fix",
+    "text": "C'est dommage que mes frères ___ hier avant le début du repas festif.",
+    "verb": "partir",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "festif"
+    ],
+    "cue": "« Hier » + « c'est dommage que » : regret d'un fait passé → subjonctif passé"
+   },
+   {
+    "id": "partir.subj.passe.r3.03",
+    "text": "Il est possible qu'elle ___ hier matin sans prendre sa clé.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "clé"
+    ],
+    "cue": "« Il est possible qu'elle » + « hier matin » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "partir.subj.passe.r1.07",
+    "text": "Thomas, il est possible que tu ___ au concert hier avec ton cousin.",
+    "verb": "partir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "concert",
+     "cousin"
+    ],
+    "cue": "« Il est possible que » + « hier » : possibilité sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "partir.cond.present.r1.08",
+    "text": "À ta place, je ___ chez mon neveu avec un cadeau.",
+    "verb": "partir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "cadeau"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "partir.cond.present.r1.05",
+    "text": "Si tu avais le prix du billet, est-ce que tu ___ au village en hiver ?",
+    "verb": "partir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "prix",
+     "village",
+     "hiver"
+    ],
+    "cue": "« Si tu avais » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "partir.cond.present.r1.01.fix",
+    "text": "Si vous aviez le temps, est-ce que vous ___ longtemps dans un pays lointain ?",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "longtemps",
+     "pays"
+    ],
+    "cue": "« Si vous aviez » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "partir.cond.present.r2.03",
+    "text": "« Si cette cloison nous gênait, nous ___ vraiment vivre ailleurs ! »",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cloison",
+     "vraiment"
+    ],
+    "cue": "« Si cette cloison nous gênait » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "partir.cond.present.r3.01.fix",
+    "text": "Si le chef le demandait, Hugo ___ avec l'équipe, tous ensemble.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "Hugo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "ensemble"
+    ],
+    "cue": "« Si » + imparfait (« demandait ») : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

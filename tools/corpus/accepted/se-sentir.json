@@ -1,0 +1,541 @@
+{
+ "pattern": "~se sentir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "se-sentir.ind.present.r1.02",
+    "text": "Depuis cette semaine sportive, Paul ___ en forme.",
+    "verb": "se sentir",
+    "person": 2,
+    "subject": "Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "sportif"
+    ],
+    "cue": "« Depuis cette semaine » : état qui dure encore → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r1.06",
+    "text": "En ce moment, avec notre projet de classe, nous ___ fiers.",
+    "verb": "se sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "classe"
+    ],
+    "cue": "« En ce moment » : état actuel → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r2.03",
+    "text": "Depuis le déménagement, les étudiants ___ plus heureux.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "déménagement",
+     "étudiant"
+    ],
+    "cue": "« Depuis le déménagement » : depuis + présent, état qui dure → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r2.08",
+    "text": "Chaque fois que je parle norvégien avec le boulanger, je ___ ridicule.",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "norvégien",
+     "boulanger"
+    ],
+    "cue": "« Chaque fois que » : situation répétée → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r2.10",
+    "text": "En ce moment, grâce à cette méthode, vous ___ plus calmes.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "méthode",
+     "calme"
+    ],
+    "cue": "« En ce moment » : état actuel → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r2.05",
+    "text": "Ça fait deux ans que tu es étudiant, mais tu ___ encore débutant.",
+    "verb": "se sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "débutant"
+    ],
+    "cue": "« Ça fait deux ans que » : durée jusqu'à maintenant → présent"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "se-sentir.ind.imparfait.r1.01",
+    "text": "Quand j'étais petit, je ___ content après chaque fête.",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fête",
+     "content"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-sentir.ind.imparfait.r1.04",
+    "text": "Autrefois, est-ce que le patron ___ mal quand il rentrait tard ?",
+    "verb": "se sentir",
+    "person": 2,
+    "subject": "le patron",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "tard"
+    ],
+    "cue": "« Autrefois » : habitude passée, état → imparfait"
+   },
+   {
+    "id": "se-sentir.ind.imparfait.r1.11",
+    "text": "Quand vous étiez en ville, est-ce que vous ___ seuls ?",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ville",
+     "seul"
+    ],
+    "cue": "« Quand vous étiez » : état passé, arrière-plan → imparfait"
+   },
+   {
+    "id": "se-sentir.ind.imparfait.r1.09",
+    "text": "Autrefois, à la plage, quand il faisait froid, nous ___ mal.",
+    "verb": "se sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "plage",
+     "froid"
+    ],
+    "cue": "« quand il faisait froid » : description passée, arrière-plan → imparfait"
+   },
+   {
+    "id": "se-sentir.ind.imparfait.r1.06",
+    "text": "Autrefois, quand ta nièce te demandait conseil, tu ___ important.",
+    "verb": "se sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "important"
+    ],
+    "cue": "« Autrefois » : habitude passée, état → imparfait"
+   },
+   {
+    "id": "se-sentir.ind.imparfait.r2.04",
+    "text": "Pendant que le présentateur parlait, les invités assis à table ___ gênés.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les invités",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "table"
+    ],
+    "cue": "« Pendant que » : action de fond, état passé → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "se-sentir.ind.futur.r1.12",
+    "text": "À la retraite, quand nous ferons ce parcours avec notre nièce, nous ___ fiers.",
+    "verb": "se sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parcours",
+     "nièce"
+    ],
+    "cue": "« À la retraite » : avenir lointain → futur simple"
+   },
+   {
+    "id": "se-sentir.ind.futur.r1.09",
+    "text": "Je te promets que, dans dix ans, je ___ proche de mes voisins.",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "proche",
+     "voisin"
+    ],
+    "cue": "« Je te promets que » : promesse pour l'avenir → futur simple"
+   },
+   {
+    "id": "se-sentir.ind.futur.r1.11",
+    "text": "Dans dix ans, avec ce projet sérieux, vous ___ fiers.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "sérieux"
+    ],
+    "cue": "« Dans dix ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "se-sentir.ind.futur.r1.03",
+    "text": "Un jour, quand tu seras ton propre patron et moins occupé, tu ___ libre.",
+    "verb": "se sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "occupé"
+    ],
+    "cue": "« Un jour » : avenir indéterminé, quand + futur → futur simple"
+   },
+   {
+    "id": "se-sentir.ind.futur.r2.06",
+    "text": "Quand la rencontre sera finie, les citoyens ___ plus fiers de leur ville.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les citoyens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "rencontre",
+     "citoyen"
+    ],
+    "cue": "« Quand » + futur : événement à venir, la suite aussi → futur simple"
+   },
+   {
+    "id": "se-sentir.ind.futur.r4.04",
+    "text": "Quand Inès verra la mer, elle ___ soulagée et avancera lentement avec sa valise.",
+    "verb": "se sentir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mer",
+     "lentement",
+     "valise"
+    ],
+    "cue": "« Quand Inès verra » : événement futur, quand + futur → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "se-sentir.subj.present.r1.11",
+    "text": "Bien que tu ___ prêt maintenant, ton patron hésite encore.",
+    "verb": "se sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "prêt",
+     "patron"
+    ],
+    "cue": "« Bien que » + « maintenant » : concession sur un fait actuel → subjonctif présent"
+   },
+   {
+    "id": "se-sentir.subj.present.r1.10",
+    "text": "Pour que Marc ___ vite rassuré, il faut lire ce message maintenant.",
+    "verb": "se sentir",
+    "person": 2,
+    "subject": "Marc",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "vite",
+     "message"
+    ],
+    "cue": "« Pour que » : but, action présente → subjonctif présent"
+   },
+   {
+    "id": "se-sentir.subj.present.r2.01",
+    "text": "Demain, votre fils part en Hongrie, et il faut que vous ___ tranquilles.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Hongrie",
+     "fils"
+    ],
+    "cue": "« Il faut que » + « Demain » : obligation, fait à venir → subjonctif présent"
+   },
+   {
+    "id": "se-sentir.subj.present.r3.01",
+    "text": "Mon médecin veut que je ___ bien dès demain matin, avec ce nouveau traitement.",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "nouveau"
+    ],
+    "cue": "« veut que » + « dès demain matin » : souhait pour un moment à venir → subjonctif présent"
+   },
+   {
+    "id": "se-sentir.subj.present.r3.03",
+    "text": "Est-ce qu'il est possible que les candidats ___ prêts pour le concours demain matin ?",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les candidats",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "concours",
+     "matin"
+    ],
+    "cue": "« il est possible que » + « demain matin » : doute sur un fait à venir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "se-sentir.subj.passe.r1.05",
+    "text": "Est-ce qu'il est possible que tu ___ seul à la gare hier ?",
+    "verb": "se sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "gare"
+    ],
+    "cue": "« Est-ce qu'il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-sentir.subj.passe.r1.06",
+    "text": "Bien que le directeur ___ mal au marché hier, il est venu au bureau.",
+    "verb": "se sentir",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "marché"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-sentir.subj.passe.r1.01",
+    "text": "C'est dommage que vous ___ fatigués après la cueillette d'hier.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cueillette",
+     "fatigué"
+    ],
+    "cue": "« C'est dommage que » + « d'hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-sentir.subj.passe.r1.02",
+    "text": "Est-ce que mon voisin craint que je ___ mal devant sa porte hier ?",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "porte"
+    ],
+    "cue": "« craint que » + « hier » : crainte sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-sentir.subj.passe.r2.05",
+    "text": "Je doute que ma famille et moi, nous ___ bien hier, après ce retard.",
+    "verb": "se sentir",
+    "person": 3,
+    "subject": "ma famille et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "retard"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-sentir.subj.passe.r2.06",
+    "text": "Il est dommage que les spectateurs ___ agités à cause du bruit, hier.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les spectateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "agité",
+     "bruit"
+    ],
+    "cue": "« Il est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "se-sentir.cond.present.r1.09",
+    "text": "Dans un monde idéal, mon neveu ___ bien sous un ciel ensoleillé.",
+    "verb": "se sentir",
+    "person": 2,
+    "subject": "mon neveu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "ensoleillé"
+    ],
+    "cue": "« Dans un monde idéal » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "se-sentir.cond.present.r1.03",
+    "text": "Si ce pays était ensoleillé, Léa et moi, nous ___ mieux ici.",
+    "verb": "se sentir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pays",
+     "ensoleillé"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "se-sentir.cond.present.r2.03",
+    "text": "Si vous preniez des cours de musique, vous ___ moins débutants.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musique",
+     "débutant"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "se-sentir.cond.present.r2.01.fix",
+    "text": "À ta place, je ___ coupable de rater le dîner avec ta mère !",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dîner",
+     "mère"
+    ],
+    "cue": "« À ta place » : conseil, hypothèse → conditionnel présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "se-sentir.ind.pc.r2.04",
+    "text": "Tout à coup, après votre erreur de langue, vous ___ gênés.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "erreur",
+     "langue"
+    ],
+    "cue": "« Tout à coup » : changement soudain, moment précis → passé composé"
+   },
+   {
+    "id": "se-sentir.ind.pc.r4.05",
+    "text": "Ma chérie, d'un coup, tu ___ étrangère dans ce bâtiment, toi qui étais si tranquille.",
+    "verb": "se sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "étranger",
+     "bâtiment",
+     "tranquille"
+    ],
+    "cue": "« d'un coup » : changement soudain à un moment précis → passé composé"
+   },
+   {
+    "id": "se-sentir.ind.pc.r4.07",
+    "text": "Trois fois, sous l'arbre, nous ___ libres de parler politique, mes frères et moi.",
+    "verb": "se sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "arbre",
+     "libre",
+     "politique"
+    ],
+    "cue": "« Trois fois » : nombre précis d'événements bornés → passé composé"
+   },
+   {
+    "id": "se-sentir.ind.pc.r4.04",
+    "text": "Les gosses, tranquilles, regardaient un film à la télé, et d'un coup ils ___ mal.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "tranquille",
+     "film",
+     "télé"
+    ],
+    "cue": "« d'un coup » : changement soudain à un moment précis → passé composé"
+   }
+  ]
+ }
+}

@@ -1,0 +1,566 @@
+{
+ "pattern": "~jeter",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "jeter.ind.present.r1.08",
+    "text": "Mon père, méticuleux, ___ tous les vieux papiers chaque week-end.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "mon père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "méticuleux",
+     "week-end"
+    ],
+    "cue": "« chaque week-end » : habitude répétée → présent"
+   },
+   {
+    "id": "jeter.ind.present.r1.03",
+    "text": "Depuis deux mois, nous ___ nos vieilles affaires, le canapé compris.",
+    "verb": "jeter",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mois",
+     "canapé"
+    ],
+    "cue": "« Depuis deux mois » : action commencée et toujours en cours → présent"
+   },
+   {
+    "id": "jeter.ind.present.r1.11",
+    "text": "Chaque fois qu'il y a un concert, vous ___ vos mégots par terre.",
+    "verb": "jeter",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "concert",
+     "mégot"
+    ],
+    "cue": "« Chaque fois qu'il y a un concert » : habitude répétée → présent"
+   },
+   {
+    "id": "jeter.ind.present.r1.10",
+    "text": "Tous les soirs, je ___ les papiers de ma classe, c'est facile.",
+    "verb": "jeter",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "classe",
+     "facile"
+    ],
+    "cue": "« Tous les soirs » : habitude répétée → présent"
+   },
+   {
+    "id": "jeter.ind.present.r1.06",
+    "text": "En ce moment, tu ___ la moitié de tes projets.",
+    "verb": "jeter",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "moitié",
+     "projet"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "jeter.ind.present.r1.01",
+    "text": "En ce moment, les gardiens du parc ___ les mégots à la poubelle.",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "les gardiens du parc",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "mégot"
+    ],
+    "cue": "« En ce moment » : situation actuelle, en cours → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "jeter.ind.pc.r1.01",
+    "text": "La semaine dernière, tu ___ d'un coup les vieilles branches du jardin.",
+    "verb": "jeter",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "branche"
+    ],
+    "cue": "« La semaine dernière » : action unique et datée, terminée → passé composé"
+   },
+   {
+    "id": "jeter.ind.pc.r3.02",
+    "text": "Une seule fois, après le repas festif, toi et Karim, vous ___ les prunes pourries.",
+    "verb": "jeter",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "festif",
+     "prune"
+    ],
+    "cue": "« Une seule fois » : événement unique et borné → passé composé"
+   },
+   {
+    "id": "jeter.ind.pc.r1.09",
+    "text": "Tout à coup, le technicien ___ le câble, parce qu'il avait un gros défaut.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "le technicien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "câble",
+     "défaut"
+    ],
+    "cue": "« Tout à coup » : changement brusque, action unique terminée → passé composé"
+   },
+   {
+    "id": "jeter.ind.pc.r1.04",
+    "text": "Ce matin, Léa et moi ___ la vieille lampe près de la porte.",
+    "verb": "jeter",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lampe",
+     "porte"
+    ],
+    "cue": "« Ce matin » : action unique terminée ce matin → passé composé"
+   },
+   {
+    "id": "jeter.ind.pc.r1.06",
+    "text": "Il y a une semaine, j'___ mes vieux documents de l'examen.",
+    "verb": "jeter",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "examen"
+    ],
+    "cue": "« Il y a une semaine » : événement daté dans le passé, terminé → passé composé"
+   },
+   {
+    "id": "jeter.ind.pc.r3.01",
+    "text": "Soudain, mes sœurs ___ les pâtes moisies, sans nous dire un mot.",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "pâtes",
+     "mot"
+    ],
+    "cue": "« Soudain » : action brusque et unique → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "jeter.ind.imparfait.r1.10",
+    "text": "Autrefois, à la campagne, les paysans ___ les branches mortes au feu.",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "les paysans",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "campagne",
+     "branche"
+    ],
+    "cue": "« Autrefois » + habitude passée : action répétée dans le passé → imparfait"
+   },
+   {
+    "id": "jeter.ind.imparfait.r1.12",
+    "text": "Quand nous étions étudiants, nous ___ chaque dimanche les lettres de pub.",
+    "verb": "jeter",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lettre",
+     "dimanche"
+    ],
+    "cue": "« Quand nous étions étudiants » : habitude passée, cadre passé → imparfait"
+   },
+   {
+    "id": "jeter.ind.imparfait.r1.02",
+    "text": "Pendant que l'émission passait à la télé, je ___ mes vieilles factures.",
+    "verb": "jeter",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "émission",
+     "facture"
+    ],
+    "cue": "« Pendant que » + imparfait : action de fond pendant un moment passé → imparfait"
+   },
+   {
+    "id": "jeter.ind.imparfait.r1.04",
+    "text": "Mais avant, vous ___ tout, même le gâteau du congélateur !",
+    "verb": "jeter",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "congélateur",
+     "gâteau"
+    ],
+    "cue": "« Mais avant » : habitude passée en dialogue → imparfait"
+   },
+   {
+    "id": "jeter.ind.imparfait.r2.06",
+    "text": "Autrefois, est-ce que ton voisin norvégien ___ ses vieilles photos ?",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "ton voisin norvégien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "norvégien",
+     "photo"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "jeter.ind.imparfait.r2.03",
+    "text": "À l'époque où tu habitais à Lille, tu ___ toujours le pain rassis du boulanger.",
+    "verb": "jeter",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "toujours",
+     "boulanger"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "jeter.ind.futur.r1.04",
+    "text": "Quand le projet sera fini, nous ___ les chutes de bois.",
+    "verb": "jeter",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "bois"
+    ],
+    "cue": "« Quand » + futur : action future après une échéance → futur simple"
+   },
+   {
+    "id": "jeter.ind.futur.r1.12",
+    "text": "Dans dix ans, vous ne ___ pas ce vieux sac de plage.",
+    "verb": "jeter",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sac",
+     "plage"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine, action future → futur simple"
+   },
+   {
+    "id": "jeter.ind.futur.r1.05",
+    "text": "Lorsque la fête sera finie, mes amis ___ la moitié du repas.",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "moitié",
+     "repas"
+    ],
+    "cue": "« Lorsque » + futur : événement futur, moment non daté → futur simple"
+   },
+   {
+    "id": "jeter.ind.futur.r1.03",
+    "text": "Tu verras, tu ___ ces vieilles branches, et tu seras fier du résultat.",
+    "verb": "jeter",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "branche",
+     "fier"
+    ],
+    "cue": "« Tu verras » : prédiction sur l'avenir → futur simple"
+   },
+   {
+    "id": "jeter.ind.futur.r1.10",
+    "text": "Dans dix ans, je ___ cette vieille porte du jardin.",
+    "verb": "jeter",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "porte",
+     "jardin"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine, action future → futur simple"
+   },
+   {
+    "id": "jeter.ind.futur.r3.04",
+    "text": "Dès que le lait tournera, Léa le ___, même si elle est inquiète de gaspiller.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "lait",
+     "inquiet"
+    ],
+    "cue": "« Dès que » + futur : action après un événement futur → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "jeter.subj.present.r1.06",
+    "text": "Il faut que je ___ ce câble bientôt.",
+    "verb": "jeter",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "câble",
+     "bientôt"
+    ],
+    "cue": "« Il faut que » : nécessité, action à venir (« bientôt ») → subjonctif présent"
+   },
+   {
+    "id": "jeter.subj.present.r1.11",
+    "text": "La voisine ne veut pas que le touriste ___ son canapé demain.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "le touriste",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "canapé"
+    ],
+    "cue": "« ne veut pas que » : refus d'un tiers, action future → subjonctif présent"
+   },
+   {
+    "id": "jeter.subj.present.r1.09",
+    "text": "Il faut bien que les gars ___ ce frigo, c'est facile, non ?",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "les gars",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "frigo",
+     "facile"
+    ],
+    "cue": "« Il faut bien que » : nécessité, action présente → subjonctif présent"
+   },
+   {
+    "id": "jeter.subj.present.r1.08",
+    "text": "À condition que tu ___ ce mégot, l'ambiance restera bonne.",
+    "verb": "jeter",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mégot",
+     "ambiance"
+    ],
+    "cue": "« À condition que » : condition posée pour l'avenir → subjonctif présent"
+   },
+   {
+    "id": "jeter.subj.present.r1.04",
+    "text": "Pour que la réserve soit propre, il faut que nous ___ les vieilles affaires du voisin.",
+    "verb": "jeter",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réserve",
+     "voisin"
+    ],
+    "cue": "« il faut que » : nécessité, action à venir → subjonctif présent"
+   },
+   {
+    "id": "jeter.subj.present.r3.04",
+    "text": "Il vaut mieux que vous ___ la prune pourrie qui traîne dans la cuisine ce soir.",
+    "verb": "jeter",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "prune",
+     "cuisine"
+    ],
+    "cue": "« Il vaut mieux que » : conseil pour ce soir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "jeter.subj.passe.r4.05",
+    "text": "Je suis surpris que vous ___ la télé hier soir, vous adoriez ce film.",
+    "verb": "jeter",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "télé",
+     "soir",
+     "film"
+    ],
+    "cue": "« Je suis surpris que » + « hier soir » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "jeter.subj.passe.r2.02",
+    "text": "Je ne crois pas que nous ___ nos photos en quittant la banlieue l'an dernier.",
+    "verb": "jeter",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "photo",
+     "banlieue"
+    ],
+    "cue": "« Je ne crois pas que » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "jeter.subj.passe.r3.02",
+    "text": "Il est possible que tu ___ le lait la semaine dernière, en nettoyant la cuisine.",
+    "verb": "jeter",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lait",
+     "cuisine"
+    ],
+    "cue": "« Il est possible que » + « la semaine dernière » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "jeter.subj.passe.r2.03",
+    "text": "Bien que mon voisin ___ l'éponge hier face au problème, il est heureux.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "problème",
+     "heureux"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "jeter.subj.passe.r3.04",
+    "text": "C'est dommage que les garçons ___ la fougère du bureau hier.",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "les garçons",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fougère",
+     "bureau"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret d'un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "jeter.cond.present.r1.07",
+    "text": "Avec un peu plus d'argent, nous ___ nos vieux écouteurs qui ne marchent plus.",
+    "verb": "jeter",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vieux",
+     "écouteurs"
+    ],
+    "cue": "« Avec un peu plus d'argent » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "jeter.cond.present.r2.01",
+    "text": "Si le programmeur avait une meilleure méthode, il ___ moins de code inutile.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "méthode"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "jeter.cond.present.r2.05",
+    "text": "Dans un monde idéal, je ___ le vieux sapin et je laisserais grimper le lierre.",
+    "verb": "jeter",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sapin",
+     "lierre"
+    ],
+    "cue": "« Dans un monde idéal » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "jeter.cond.present.r3.04",
+    "text": "Si la récolte était mauvaise, est-ce que mes frères ___ les prunes abîmées ?",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "prune",
+     "frère"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

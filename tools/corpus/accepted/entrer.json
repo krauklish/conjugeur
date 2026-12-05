@@ -1,0 +1,588 @@
+{
+ "pattern": "~entrer",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "entrer.ind.present.r1.03",
+    "text": "D'habitude, les enfants ___ sans frapper et se jettent sur le canapé.",
+    "verb": "entrer",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "canapé"
+    ],
+    "cue": "« D'habitude » : habitude actuelle → présent"
+   },
+   {
+    "id": "entrer.ind.present.r1.11",
+    "text": "Le lundi, le train ___ en gare et le contrôleur vérifie les billets.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "le train",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "train",
+     "billet"
+    ],
+    "cue": "« Le lundi » : habitude régulière → présent"
+   },
+   {
+    "id": "entrer.ind.present.r1.06",
+    "text": "Depuis trois mois, nous ___ dans l'eau de la piscine chaque matin.",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "eau",
+     "mois"
+    ],
+    "cue": "« Depuis trois mois » : action encore en cours → présent"
+   },
+   {
+    "id": "entrer.ind.present.r1.04",
+    "text": "Tous les matins, vous ___ dans la classe à moitié endormis.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "classe",
+     "moitié"
+    ],
+    "cue": "« Tous les matins » : habitude actuelle → présent"
+   },
+   {
+    "id": "entrer.ind.present.r2.02",
+    "text": "D'habitude, j'___ dans la boutique et j'achète toujours du fromage.",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fromage",
+     "toujours"
+    ],
+    "cue": "« D'habitude » : habitude actuelle → présent"
+   },
+   {
+    "id": "entrer.ind.present.r4.05",
+    "text": "Tous les samedis, tu ___ dans la forêt avec l'équipe quand tu es libre.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "forêt",
+     "équipe",
+     "libre"
+    ],
+    "cue": "« Tous les samedis » : habitude → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "entrer.ind.pc.r1.06",
+    "text": "Le mois dernier, ma nièce et ses amis ___ dans l'eau sans attendre.",
+    "verb": "entrer",
+    "person": 5,
+    "subject": "ma nièce et ses amis",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nièce",
+     "eau",
+     "mois"
+    ],
+    "cue": "« Le mois dernier » : événement précis passé → passé composé"
+   },
+   {
+    "id": "entrer.ind.pc.r1.09",
+    "text": "Hier, mon grand-père ___ dans la cuisine et il a ouvert le frigo.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "mon grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "frigo"
+    ],
+    "cue": "« Hier » : événement précis passé → passé composé"
+   },
+   {
+    "id": "entrer.ind.pc.r1.08",
+    "text": "Quand le bus est arrivé à la station, je ___ sans payer.",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bus",
+     "station"
+    ],
+    "cue": "« Quand le bus est arrivé » : événement ponctuel, suite d'actions → passé composé"
+   },
+   {
+    "id": "entrer.ind.pc.r1.05",
+    "text": "Hier, vous ___ dans le lac par ce froid, vous êtes fous !",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lac",
+     "froid"
+    ],
+    "cue": "« Hier » : événement précis passé → passé composé"
+   },
+   {
+    "id": "entrer.ind.pc.r2.03",
+    "text": "Julie, ce jour-là, tu ___ dans la salle de conférence de ton travail.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "travail"
+    ],
+    "cue": "« ce jour-là » : événement unique et daté → passé composé"
+   },
+   {
+    "id": "entrer.ind.pc.r2.02",
+    "text": "Une seule fois, nous ___ dans le petit café au bout de la rue.",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "petit",
+     "rue"
+    ],
+    "cue": "« Une seule fois » : événement unique et borné → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "entrer.ind.imparfait.r1.06",
+    "text": "Quand tu habitais à Lyon, tu ___ au musée chaque semaine.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "semaine"
+    ],
+    "cue": "« Quand tu habitais à Lyon » : habitude passée → imparfait"
+   },
+   {
+    "id": "entrer.ind.imparfait.r1.05",
+    "text": "À l'époque, les enfants du village ___ dans la réserve naturelle sans payer.",
+    "verb": "entrer",
+    "person": 5,
+    "subject": "les enfants du village",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "réserve"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "entrer.ind.imparfait.r1.08",
+    "text": "Quand mon père était jeune, il ___ souvent au restaurant le dimanche, car il aimait l'ambiance.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "restaurant",
+     "dimanche"
+    ],
+    "cue": "« Quand mon père était jeune » : habitude passée → imparfait"
+   },
+   {
+    "id": "entrer.ind.imparfait.r1.09",
+    "text": "Pendant que notre cousin préparait le repas, nous ___ sans cesse dans la cuisine.",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "repas"
+    ],
+    "cue": "« Pendant que » : action de fond pendant une autre → imparfait"
+   },
+   {
+    "id": "entrer.ind.imparfait.r2.01",
+    "text": "Quand vous étiez petits, vous ___ chez le boulanger avant le dîner.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "boulanger",
+     "dîner"
+    ],
+    "cue": "« Quand vous étiez petits » : habitude passée → imparfait"
+   },
+   {
+    "id": "entrer.ind.imparfait.r2.06",
+    "text": "Quand j'habitais en Hongrie, j'___ souvent dans un petit café.",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Hongrie",
+     "petit",
+     "café"
+    ],
+    "cue": "« Quand j'habitais en Hongrie » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "entrer.ind.futur.r1.10",
+    "text": "Quand les travaux seront finis, nous ___ dans le beau jardin.",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jardin",
+     "beau"
+    ],
+    "cue": "« Quand les travaux seront finis » : action future liée à « quand » → futur simple"
+   },
+   {
+    "id": "entrer.ind.futur.r1.02",
+    "text": "Tu verras, un jour, les vieux du quartier ___ dans le palais comme chez eux !",
+    "verb": "entrer",
+    "person": 5,
+    "subject": "les vieux du quartier",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "palais",
+     "vieux"
+    ],
+    "cue": "« Tu verras, un jour » : prédiction sur un avenir lointain → futur simple"
+   },
+   {
+    "id": "entrer.ind.futur.r1.12",
+    "text": "Dès que le pont sera réparé, vous ___ en ville avec vos voisins.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pont",
+     "voisin"
+    ],
+    "cue": "« Dès que le pont sera réparé » : action future liée à « dès que » → futur simple"
+   },
+   {
+    "id": "entrer.ind.futur.r1.06",
+    "text": "Dans deux ans, le jeune cuisinier ___ dans le domaine de la restauration.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "le jeune cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "domaine"
+    ],
+    "cue": "« Dans deux ans » : avenir lointain, projet → futur simple"
+   },
+   {
+    "id": "entrer.ind.futur.r1.03",
+    "text": "Dans dix ans, si mon projet réussit, j'___ dans le département de droit.",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "projet",
+     "département",
+     "droit"
+    ],
+    "cue": "« Dans dix ans » : avenir lointain, projet → futur simple"
+   },
+   {
+    "id": "entrer.ind.futur.r2.02",
+    "text": "Quand tu réussiras l'entretien, tu ___ dans une entreprise au Japon.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "entretien",
+     "Japon"
+    ],
+    "cue": "« Quand tu réussiras » : événement futur → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "entrer.subj.present.r1.04",
+    "text": "Il faut que les candidats ___ par la porte maintenant pour passer l'examen.",
+    "verb": "entrer",
+    "person": 5,
+    "subject": "les candidats",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "porte",
+     "examen"
+    ],
+    "cue": "« Il faut que » : obligation immédiate → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r2.07",
+    "text": "Demain, avant que j'___ dans l'aéroport, je veux prendre une dernière photo de la ville.",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "photo"
+    ],
+    "cue": "« avant que » + « Demain » : action future avant la principale → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r2.02",
+    "text": "Ce soir, je veux que vous ___ dans la maison de vos parents.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "maison",
+     "parents"
+    ],
+    "cue": "« je veux que » + « Ce soir » : souhait pour ce soir → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r2.06",
+    "text": "Il faut que tu ___ maintenant, la table est mise !",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maintenant",
+     "table"
+    ],
+    "cue": "« Il faut que » + « maintenant » : nécessité immédiate → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r2.05",
+    "text": "Il est important que la nouvelle loi ___ maintenant en vigueur pour les clients.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "la nouvelle loi",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "loi",
+     "client"
+    ],
+    "cue": "« il est important que » + « maintenant » : nécessité actuelle → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r4.01",
+    "text": "Est-ce que le médecin veut que nous ___ dans le bâtiment avec nos chaussures ?",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "médecin",
+     "bâtiment",
+     "chaussures"
+    ],
+    "cue": "« veut que » : souhait pour une action présente ou à venir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "entrer.subj.passe.r2.08",
+    "text": "Je suis surpris que les étudiants ___ dans une petite université l'an dernier.",
+    "verb": "entrer",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "petit"
+    ],
+    "cue": "« Je suis surpris que » + « l'an dernier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "entrer.subj.passe.r2.04",
+    "text": "Marine, franchement, je ne crois pas que tu ___ au café hier.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "café"
+    ],
+    "cue": "« je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "entrer.subj.passe.r2.05",
+    "text": "Je suis ravi que nous ___ dans la bibliothèque de la banlieue hier.",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "banlieue",
+     "bibliothèque",
+     "hier"
+    ],
+    "cue": "« Je suis ravi que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "entrer.subj.passe.r4.05",
+    "text": "Il est possible que ma voisine, expatriée, ___ à l'université l'an dernier pour devenir médecin.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "ma voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "université",
+     "médecin"
+    ],
+    "cue": "« Il est possible que » + « l'an dernier » : fait passé incertain → subjonctif passé"
+   },
+   {
+    "id": "entrer.subj.passe.r1.12",
+    "text": "J'ai peur que vous et votre cousin ___ dans le pays le mois dernier.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous et votre cousin",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pays",
+     "mois",
+     "cousin"
+    ],
+    "cue": "« le mois dernier » : passé daté, action achevée → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "entrer.cond.present.r1.04",
+    "text": "Sans ce retard, Léo, fatigué, ___ dans le train tout de suite.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "Léo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "train",
+     "fatigué"
+    ],
+    "cue": "« Sans ce retard » : hypothèse non réalisée → conditionnel présent"
+   },
+   {
+    "id": "entrer.cond.present.r1.03",
+    "text": "Sans cette nouvelle décision, mes collègues ___ en négociation avec la direction.",
+    "verb": "entrer",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "décision",
+     "nouvelle"
+    ],
+    "cue": "« Sans » + nom : hypothèse non réalisée → conditionnel présent"
+   },
+   {
+    "id": "entrer.cond.present.r2.05",
+    "text": "Avec un peu plus de temps, Léa et moi ___ dans notre club d'escalade préféré.",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "préféré"
+    ],
+    "cue": "« Avec un peu plus de temps » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "entrer.cond.present.r4.03",
+    "text": "Si la mer était encore plus tranquille, vous ___ dans l'eau.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mer",
+     "tranquille",
+     "encore"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "entrer.cond.present.r1.10",
+    "text": "Si la réserve était sale, est-ce que j'___ quand même ?",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "réserve",
+     "sale"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

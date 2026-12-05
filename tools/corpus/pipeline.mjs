@@ -12,6 +12,7 @@
 //   review-merge reviewers' verdicts -> state
 //   accept       the ITEM_SIZE sentences of each item, in their final order -> accepted/<pattern>.json
 //   crop         cuts accepted items down to ITEM_SIZE (once, for the first 8 patterns)
+//   rebalance    re-picks items that ship short so that they are balanced for their own length
 //   build        accepted/ -> js/data/corpus/*.js and the proofreading file
 //   status       counts per item;  stats: counts per stage and reason
 //
@@ -298,31 +299,54 @@ function solvePrep(args) {
   console.log(`${all.length} sentences in ${batches.length} batches -> tools/corpus/work/${tag}/batchNN.in.json (answers to batchNN.out.json)`);
 }
 
+// What is wrong with one solver's verdict on a candidate (empty list: the solver found the target
+// form, named no other trained form as acceptable, and wrote an answer the conjugator gives).
+export function solveReasons(c, v, conjugator = conj) {
+  const also = (v.also ?? []).filter((f) => f !== v.best);
+  const answers = answersOf(conjugator, c).map(normalizeAnswer);
+  const reasons = [];
+  if (v.best !== c.form) reasons.push(`solver chose ${v.best}`);
+  if (also.length) reasons.push(`solver also accepts ${also.join(', ')}`);
+  if (!reasons.length && !answers.includes(normalizeAnswer(v.answer ?? ''))) reasons.push(`solver wrote "${v.answer}" (person or subject unclear)`);
+  return reasons;
+}
+const solveRecord = (v) => ({ best: v.best, answer: v.answer, also: (v.also ?? []).filter((f) => f !== v.best), ...(v.note ? { note: v.note } : {}) });
+
+// The reasons to reject a candidate given the verdicts of its solvers (one per tag, undefined where
+// a solver gave none); null when nothing can be said yet. A solver that answered and found a
+// problem condemns the candidate even if the other one is missing.
+export function judgeSolves(c, verdicts, tags = verdicts.map((_, i) => `solve${i + 1}`), conjugator = conj) {
+  const reasons = verdicts.flatMap((v, i) => (v ? solveReasons(c, v, conjugator).map((x) => (verdicts.length > 1 ? `${tags[i]}: ${x}` : x)) : []));
+  return !reasons.length && verdicts.some((v) => !v) ? null : reasons;
+}
+
+// --tag solve1,solve2: every candidate must have been solved under each tag (prepared before the
+// merge, with different shuffles, and given to different solvers). It is kept only if ALL of them
+// pass: Haiku solvers miss ambiguity one at a time, so two independent reads catch more of it.
+// A candidate with an answer missing under one of the tags stays `mech-ok` and is not judged.
 function solveMerge(args) {
-  const tag = String(args.tag ?? 'solve');
-  const map = readJson(join(args.private, `${tag}.map.json`));
-  const dir = join(WORK, tag);
-  const verdicts = new Map();
-  for (const f of readdirSync(dir).filter((x) => x.endsWith('.out.json'))) for (const v of readJson(join(dir, f))) verdicts.set(map[v.id], v);
+  const tags = String(args.tag ?? 'solve').split(',');
+  const runs = tags.map((tag) => {
+    const map = readJson(join(args.private, `${tag}.map.json`));
+    const dir = join(WORK, tag);
+    const verdicts = new Map();
+    for (const f of readdirSync(dir).filter((x) => x.endsWith('.out.json'))) for (const v of readJson(join(dir, f))) verdicts.set(map[v.id], v);
+    return { tag, ids: new Set(Object.values(map)), verdicts };
+  });
   let ok = 0; let rej = 0; let none = 0;
   for (const p of statePatterns()) {
     const state = loadState(p);
     for (const c of state) {
-      if (c.status !== 'mech-ok' || !Object.values(map).includes(c.id)) continue;
-      const v = verdicts.get(c.id);
-      if (!v) { none++; continue; }
-      const also = (v.also ?? []).filter((f) => f !== v.best);
-      const answers = answersOf(conj, c).map(normalizeAnswer);
-      const reasons = [];
-      if (v.best !== c.form) reasons.push(`solver chose ${v.best}`);
-      if (also.length) reasons.push(`solver also accepts ${also.join(', ')}`);
-      if (!reasons.length && !answers.includes(normalizeAnswer(v.answer ?? ''))) reasons.push(`solver wrote "${v.answer}" (person or subject unclear)`);
-      c.solve = { best: v.best, answer: v.answer, also, ...(v.note ? { note: v.note } : {}) };
+      if (c.status !== 'mech-ok' || !runs.every((r) => r.ids.has(c.id))) continue;
+      const vs = runs.map((r) => r.verdicts.get(c.id));
+      const reasons = judgeSolves(c, vs, tags);
+      if (!reasons) { none++; continue; }
+      vs.forEach((v, i) => { if (v) c[i === 0 ? 'solve' : `solve${i + 1}`] = solveRecord(v); });
       if (reasons.length) { c.status = 'rej-solve'; c.reasons = reasons; rej++; } else { c.status = 'solve-ok'; ok++; }
     }
     saveState(p, state);
   }
-  console.log(`blind solve ${tag}: ${ok} kept, ${rej} rejected, ${none} without an answer`);
+  console.log(`blind solve ${tags.join(' + ')}: ${ok} kept, ${rej} rejected, ${none} without an answer`);
 }
 
 // ── language review ────────────────────────────────────────────────────────
@@ -405,6 +429,18 @@ export function choose(kept, pool, target, ctx) {
   }
   return best.sort((a, b) => pool.indexOf(a) - pool.indexOf(b));
 }
+// An item that cannot reach `target` ships shorter, and then the caps (no verb or person above
+// its even share) must hold for the length it ships, not for 6: a cap of 3 per verb on an item of
+// 4 with 2 verbs lets one verb take 3 of 4. So when the pick falls short, pick again for each
+// smaller size until one is reached in full. Returns the sentences chosen, in the order of `pool`.
+export function chooseShort(pool, target, ctx) {
+  for (let t = Math.min(target, pool.length); t > 0; t--) {
+    const got = choose([], pool, t, ctx);
+    if (got.length === t) return got;
+  }
+  return [];
+}
+
 // A greedy pick can paint itself into a corner (two sentences taking the two allowed « si » cues
 // that another person needed). The first attempt is plain greedy; if it ends short, later ones
 // shake the scores a little (deterministically) and the best result is kept.
@@ -429,7 +465,7 @@ function chooseOnce(kept, pool, target, { verbs, persons, verbUse = new Map(), l
       const score = count((x) => x.person, c.person) * 10 + (verbUse.get(c.verb) ?? 0) * 5 + count((x) => x.verb, c.verb) * 3
         + count((x) => triggerOf(x.cue), triggerOf(c.cue)) * 2
         + c.lemmas.reduce((sum, l) => sum + (lemmaUse.get(l) ?? 0), 0) * 0.3
-        + (c.solve?.note ? 3 : 0) + (c.aux ? count((x) => x.aux, c.aux) * 4 : 0) + jitter[i];
+        + (c.solve?.note || c.solve2?.note ? 3 : 0) + (c.aux ? count((x) => x.aux, c.aux) * 4 : 0) + jitter[i];
       if (score < bestScore) { bestScore = score; best = i; }
     });
     if (best < 0) break;
@@ -501,6 +537,35 @@ function accept(args) {
     }
     writeJson(acceptedPath(pattern), acc);
     console.log(`${patterns.model(pattern)}\n  ${lines.join('\n  ')}`);
+  }
+}
+
+// Re-picks every accepted item shorter than `target` from its accepted sentences and the spares,
+// with chooseShort, so that a short item is balanced for its own length. Survivors keep their
+// order; sentences taken from the spares go after them. Used once before the first release of a
+// pattern: afterwards positions are the learner's cursors and nothing is re-picked.
+function rebalance(args) {
+  const target = Number(args.target ?? ITEM_SIZE);
+  const lemmaUse = lemmaUseOf(acceptedPatterns());
+  for (const pattern of args.pattern ? [requirePattern(args.pattern)] : acceptedPatterns()) {
+    const acc = loadAccepted(pattern);
+    const state = loadState(pattern);
+    const byId = new Map(state.map((c) => [c.id, c]));
+    const lines = [];
+    for (const form of FORM_IDS) {
+      const have = acc.forms[form] ?? [];
+      if (!have.length || have.length >= target) continue;
+      const haveIds = new Set(have.map((s) => s.id));
+      const pool = [...have.map((s) => byId.get(s.id) ?? s), ...state.filter((c) => c.form === form && c.status === 'ok' && !haveIds.has(c.id))];
+      const ctx = { verbs: patterns.verbsOf(pattern), persons: personsOf(pattern), verbUse: verbUseOf(acc, form), lemmaUse };
+      const keep = chooseShort(pool, target, ctx);
+      if (!keep.length) continue;
+      const kept = have.filter((s) => keep.some((c) => c.id === s.id));
+      const added = arrange(keep.filter((c) => !haveIds.has(c.id)), rng(`${pattern}/${form}/rebalance`)).map(shipFields);
+      acc.forms[form] = [...kept, ...added];
+      lines.push(`${form}: ${have.length} -> ${acc.forms[form].length}`);
+    }
+    if (lines.length) { writeJson(acceptedPath(pattern), acc); console.log(`${patterns.model(pattern)}  ${lines.join('  ')}`); }
   }
 }
 
@@ -645,7 +710,7 @@ function printStats() {
 
 const COMMANDS = {
   plan, ingest, 'solve-prep': solvePrep, 'solve-merge': solveMerge, 'review-prep': reviewPrep, 'review-merge': reviewMerge,
-  accept, crop, build, status, stats: printStats,
+  accept, crop, rebalance, build, status, stats: printStats,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

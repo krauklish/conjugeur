@@ -1,0 +1,497 @@
+{
+ "pattern": "~s'arrêter",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "s-arreter.ind.present.r1.08",
+    "text": "Alors, vous deux, vous ___ de l'école sportive en ce moment ?",
+    "verb": "s'occuper",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sportif",
+     "école"
+    ],
+    "cue": "« en ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "s-arreter.ind.present.r1.06",
+    "text": "Depuis une semaine, tu ___ sur ton projet, même quand ta nièce crie.",
+    "verb": "se concentrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "projet",
+     "nièce"
+    ],
+    "cue": "« Depuis une semaine » : depuis + durée, encore vrai → présent"
+   },
+   {
+    "id": "s-arreter.ind.present.r1.01",
+    "text": "Actuellement, je ___ à l'architecture de notre vieux quartier.",
+    "verb": "s'intéresser",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "architecture",
+     "vieux"
+    ],
+    "cue": "« Actuellement » : situation en cours, vraie maintenant → présent"
+   },
+   {
+    "id": "s-arreter.ind.present.r1.07",
+    "text": "Chaque fois que le frigo est plein, le patron ___ des restes.",
+    "verb": "se débarrasser",
+    "person": 2,
+    "subject": "le patron",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frigo",
+     "patron"
+    ],
+    "cue": "« Chaque fois que » : cas général, toujours vrai → présent"
+   },
+   {
+    "id": "s-arreter.ind.present.r2.01",
+    "text": "En ce moment, les étudiants ___ tôt tous les lundis pour la réunion.",
+    "verb": "se réveiller",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "réunion"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "s-arreter.ind.present.r2.06",
+    "text": "Chaque fois que nous faisons de l'escalade, nous ___ quelques minutes dans le calme.",
+    "verb": "s'arrêter",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "calme"
+    ],
+    "cue": "« Chaque fois que » : habitude régulière → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "s-arreter.ind.pc.r1.09",
+    "text": "Quand tu as vu la protestation sur le pont, tu ___ net.",
+    "verb": "s'arrêter",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "protestation",
+     "pont"
+    ],
+    "cue": "« Quand tu as vu » : action soudaine, événement ponctuel → passé composé"
+   },
+   {
+    "id": "s-arreter.ind.pc.r2.05",
+    "text": "Hier, les voisins ___ de vieux meubles qui encombraient la rue.",
+    "verb": "se débarrasser",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hier",
+     "rue"
+    ],
+    "cue": "« Hier » : événement daté et terminé → passé composé"
+   },
+   {
+    "id": "s-arreter.ind.pc.r4.04",
+    "text": "Une seule fois, je ___ de mon neveu pendant que l'équipe regardait la télé.",
+    "verb": "s'occuper",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "équipe",
+     "télé"
+    ],
+    "cue": "« Une seule fois » : événement unique, non répété → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "s-arreter.ind.imparfait.r1.06",
+    "text": "Quand j'étais gamin, je ___ tôt pour le hockey, avant de prendre le bus.",
+    "verb": "se réveiller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "bus"
+    ],
+    "cue": "« Quand j'étais gamin » : cadre passé, habitude → imparfait"
+   },
+   {
+    "id": "s-arreter.ind.imparfait.r1.07",
+    "text": "Quand mon oncle était jeune, il ___ souvent de sa famille, qui le trouvait froid.",
+    "verb": "se distancier",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "froid",
+     "souvent"
+    ],
+    "cue": "« Quand mon oncle était jeune » : cadre passé, habitude → imparfait"
+   },
+   {
+    "id": "s-arreter.ind.imparfait.r1.08",
+    "text": "Quand vous étiez jeunes, la fête était importante, mais vous ne ___ pas des invitations.",
+    "verb": "s'occuper",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fête",
+     "important"
+    ],
+    "cue": "« Quand vous étiez jeunes » : cadre passé, état et habitude → imparfait"
+   },
+   {
+    "id": "s-arreter.ind.imparfait.r1.10",
+    "text": "Autrefois, mes voisins ___ au jardin, car le prix des légumes était élevé.",
+    "verb": "s'intéresser",
+    "person": 5,
+    "subject": "mes voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jardin",
+     "prix"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "s-arreter.ind.imparfait.r2.01",
+    "text": "Quand tu étais jeune, tu ___ des soucis de famille grâce à la musique.",
+    "verb": "se débarrasser",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "musique"
+    ],
+    "cue": "« Quand tu étais jeune » : habitude passée → imparfait"
+   },
+   {
+    "id": "s-arreter.ind.imparfait.r3.04",
+    "text": "Autrefois, nous ___ au bureau le samedi.",
+    "verb": "se concentrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "samedi",
+     "bureau"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "s-arreter.ind.futur.r1.03",
+    "text": "Quand le colloque sera terminé, le directeur ___ sur le budget.",
+    "verb": "se concentrer",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "directeur"
+    ],
+    "cue": "« Quand le colloque sera terminé » : quand + futur, avenir → futur simple"
+   },
+   {
+    "id": "s-arreter.ind.futur.r1.08",
+    "text": "Quand vous rentrerez tard, vous, les garçons, vous ___ du congélateur.",
+    "verb": "s'occuper",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "tard",
+     "congélateur"
+    ],
+    "cue": "« Quand vous rentrerez » : quand + futur, avenir → futur simple"
+   },
+   {
+    "id": "s-arreter.ind.futur.r1.05",
+    "text": "Un jour, nous ___ de nos mauvaises habitudes, et nous serons fiers de nous.",
+    "verb": "se distancier",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "habitude",
+     "fier"
+    ],
+    "cue": "« Un jour » : avenir lointain, projet d'un changement → futur simple"
+   },
+   {
+    "id": "s-arreter.ind.futur.r1.09",
+    "text": "Quand l'hiver arrivera, je ___ sous le chêne.",
+    "verb": "s'arrêter",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "chêne"
+    ],
+    "cue": "« Quand l'hiver arrivera » : quand + futur, avenir → futur simple"
+   },
+   {
+    "id": "s-arreter.ind.futur.r2.06",
+    "text": "Dès que l'avion atterrira, les enfants ___, et nous prendrons une photo.",
+    "verb": "se réveiller",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "avion",
+     "photo"
+    ],
+    "cue": "« Dès que l'avion atterrira » : action future dans la subordonnée → futur simple"
+   },
+   {
+    "id": "s-arreter.ind.futur.r2.04",
+    "text": "Quand tu seras étudiant, tu ___ à la bibliothèque du campus.",
+    "verb": "s'intéresser",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "bibliothèque"
+    ],
+    "cue": "« Quand tu seras étudiant » : action future dans la subordonnée → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "s-arreter.subj.present.r1.08",
+    "text": "Il faut que les enfants ___ demain, les sacs sont prêts pour les vacances.",
+    "verb": "se réveiller",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sac",
+     "vacances"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation pour demain → subjonctif présent"
+   },
+   {
+    "id": "s-arreter.subj.present.r1.03",
+    "text": "Bien que tu ___ peu au patrimoine, tu iras au musée demain.",
+    "verb": "s'intéresser",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patrimoine",
+     "demain"
+    ],
+    "cue": "« Bien que » + « demain » : concession sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "s-arreter.subj.present.r1.05",
+    "text": "Il faut que je ___, car je dois être prêt bientôt.",
+    "verb": "se concentrer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "prêt",
+     "bientôt"
+    ],
+    "cue": "« Il faut que » + « bientôt » : obligation pour bientôt → subjonctif présent"
+   },
+   {
+    "id": "s-arreter.subj.present.r2.03",
+    "text": "Il est essentiel que le citoyen ___ de ces querelles maintenant.",
+    "verb": "se distancier",
+    "person": 2,
+    "subject": "le citoyen",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "citoyen",
+     "maintenant"
+    ],
+    "cue": "« Il est essentiel que » + « maintenant » : nécessité présente → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "s-arreter.subj.passe.r1.02",
+    "text": "Je suis surpris que ma sœur ___ tard hier, la maison était vide.",
+    "verb": "se réveiller",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "tard",
+     "vide"
+    ],
+    "cue": "« Je suis surpris que » + « hier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "s-arreter.subj.passe.r1.05",
+    "text": "Bien que nous ___ sur le projet dimanche dernier, le résultat est décevant.",
+    "verb": "se concentrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "dimanche"
+    ],
+    "cue": "« Bien que » + « dimanche dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "s-arreter.subj.passe.r3.07",
+    "text": "Il est possible que tu ___ du lait tourné hier soir.",
+    "verb": "se débarrasser",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "possible",
+     "lait"
+    ],
+    "cue": "« Il est possible que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "s-arreter.subj.passe.r3.01",
+    "text": "Il est dommage que les étudiantes ___ au stage seulement l'année dernière.",
+    "verb": "s'intéresser",
+    "person": 5,
+    "subject": "les étudiantes",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "stage",
+     "année"
+    ],
+    "cue": "« Il est dommage que » + « l'année dernière » : regret sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "s-arreter.cond.present.r1.07",
+    "text": "Les parents ont dit que les enfants ___ de la lampe du salon, le lendemain.",
+    "verb": "s'occuper",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "lampe"
+    ],
+    "cue": "« ont dit que » + « le lendemain » : discours rapporté, futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "s-arreter.cond.present.r1.04",
+    "text": "Si le bus n'était pas si bruyant, nous ___ mieux sur ce travail difficile.",
+    "verb": "se concentrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bus",
+     "difficile"
+    ],
+    "cue": "« Si » + imparfait (« n'était ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "s-arreter.cond.present.r3.08",
+    "text": "Avec un peu plus d'argent, vous ___ de ce vieux bouleau du quartier.",
+    "verb": "se débarrasser",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bouleau",
+     "quartier"
+    ],
+    "cue": "« Avec un peu plus d'argent » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "s-arreter.cond.present.r3.02",
+    "text": "À ta place, je ___ à la boulangerie samedi matin pour acheter du pain.",
+    "verb": "s'arrêter",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "samedi",
+     "pain"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "s-arreter.cond.present.r3.06",
+    "text": "Au cas où le restaurant fermerait, Marc ___ à un stage de cuisine.",
+    "verb": "s'intéresser",
+    "person": 2,
+    "subject": "Marc",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "cuisine"
+    ],
+    "cue": "« Au cas où » : éventualité non réalisée → conditionnel présent"
+   }
+  ]
+ }
+}

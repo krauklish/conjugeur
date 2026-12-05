@@ -10,6 +10,34 @@ checked by a program, solved blind by another agent who sees only the blanked se
 infinitive, and reviewed by a third. Sentences that fail are thrown away, so precision matters more
 than speed.
 
+## Checklist: the hard rules, in short
+
+Haiku writers lose these rules in the long text below. **Before you save, check every sentence
+against this list, one item at a time; rewrite the sentence or leave the slot out if one fails.**
+
+1. **One form only.** Cover the blank and try the other six trained forms: if a careful speaker
+   could use any of them, the sentence fails. Typical traps: « demain » / « ce soir » / a promise
+   (présent fits), « hier » with a state or a modal (imparfait fits), a bare « si » + imparfait
+   (conditionnel: use at most 2 per file), a subjunctive with no date (présent / passé both fit).
+2. **The blank is one contiguous form**: nothing between auxiliary and participle (« a déjà fini »
+   is wrong), no inversion, no imperative, correct elision (« j'ai », « qu'il ait »).
+3. **The slot's verb and person**: `1s` je · `2s` tu · `3s` il / elle / on / a noun · `1p` nous ·
+   `2p` vous · `3p` ils / elles / a plural noun. The subject stands before the blank and is copied
+   into `subject`.
+4. **3 menu lemmas** (2 only when no third one fits at all), really present in the sentence, listed in
+   `lemmas`, forming a natural situation; no word dropped in just to use it. A pair of lemmas is
+   usually already taken by an earlier sentence of the corpus and the sentence is then thrown away
+   (17 of 22 in one file); a triple almost never is.
+5. **6 to 16 words, one sentence**, natural standard French a person would say; no
+   contractions like « t'as », « y a », « j'sais »; B1 vocabulary; no textbook filler.
+6. **The subject agrees with the frame**: « À ta place, **tu** … », not « elle ». A pronoun always
+   has an antecedent in the sentence (no « elle » out of nowhere). A past tense with « hier » needs
+   an event that makes sense as a finished event (not a state of being).
+7. **The cue** quotes a trigger literally from the sentence and ends with « → » and the form's
+   name: `« déclencheur » : explication → forme`.
+8. **Gender and number** (`gender`, `number`) only where the sentence shows them; être-verbs and
+   reflexives show them where natural (a name, « elle », « mes sœurs »).
+
 ## The seven trained forms
 
 présent · passé composé · imparfait · futur simple · subjonctif présent · subjonctif passé ·
@@ -90,6 +118,44 @@ conditionnel passé, impératif, infinitif, participe).
      dire », « en vouloir à qqn », « bien vouloir », polite wish (« je voudrais », conditionnel),
      « vouloir absolument / à tout prix », « ne pas vouloir ». Passé composé = refused or decided
      once (« il a voulu partir », « elle n'a pas voulu me parler »).
+   - **Batch A patterns.** Every verb of the slot's pattern is listed; use the verb of the slot.
+     - **entrer** (être): « entrer dans la pièce / le magasin / la salle », « entrer à l'université /
+       à l'hôpital », « entrer en contact / en vigueur / en ville », « entrer chez qqn ». Always
+       intransitive (never « entrer un code »). Show gender and number in the compound forms.
+     - **s'arrêter** (7 verbs; reflexive, être; the pronoun is in the blank): **s'occuper** (de qqn /
+       qqc.: « s'occuper des enfants / du dîner »), **s'arrêter** (de + infinitif, à, devant, au feu
+       rouge, « s'arrêter de pleuvoir »), **se réveiller** (tôt, en retard, à sept heures, « se réveiller
+       en sursaut »), **se concentrer** (sur qqc., « pour se concentrer »), **s'intéresser** (à qqn / qqc.),
+       **se distancier** (de qqn / qqc.: « se distancier de ses amis / de cette opinion »),
+       **se débarrasser** (de qqc.: « se débarrasser de vieux meubles »). Never put a pronoun between
+       subject and blank.
+     - **finir** (avoir): « finir un travail / son repas / ses études », « finir de + infinitif »,
+       « finir par + infinitif » (= eventually), « finir en prison », « ça finit mal », « finir tard ».
+     - **partir** (être): « partir en vacances / à Paris / pour Lyon / de chez soi / tôt / sans rien dire »,
+       « partir à la retraite ». No « partir qqch ». Show gender and number in the compound forms.
+     - **corriger** (3 verbs, -ger: nous corrigeons, je corrigeais): **corriger** (des copies, des
+       erreurs, un texte), **partager** (qqch avec qqn: un repas, un appartement, une opinion),
+       **ranger** (sa chambre, ses affaires, les livres, « ranger la vaisselle »).
+     - **commencer** (2 verbs, -cer: nous commençons, je commençais): **commencer** (à + infinitif,
+       par + nom / infinitif, un travail), **tracer** (une ligne, un plan, un chemin, un cercle).
+     - **jeter** (je jette, nous jetons): « jeter qqch à la poubelle / par la fenêtre », « jeter un
+       coup d'œil », « jeter l'éponge », « jeter de vieux papiers ».
+     - **congeler** (je congèle, nous congelons): « congeler du pain / de la viande / des légumes /
+       un reste de soupe » (the food is always named).
+     - **protéger** (je protège, nous protégeons): « protéger qqn / qqc. de / contre le froid, le
+       soleil, le bruit », « protéger ses données / la nature / les enfants ».
+     - **essayer** (j'essaie, nous essayons; write « essaie », never « essaye »): « essayer de +
+       infinitif », « essayer un vêtement / un plat / une méthode », « essayer de nouveau ».
+     - **se lever** (reflexive, être; je me lève, nous nous levons): « se lever tôt / tard / à six
+       heures / du mauvais pied / de table ». Pronoun in the blank.
+     - **se rappeler** (reflexive; direct object, no « de »: « je me rappelle son nom », « elle se
+       rappelle que… », « tu te rappelles cette soirée ? »; the participle does not agree with the
+       subject: « elle s'est rappelé »): the sentence always has the thing remembered.
+     - **sentir** (avoir): « sentir une odeur / le froid / une douleur / le danger », « sentir bon /
+       mauvais » (« ça sent bon »: 3s « ça »), « sentir que + indicatif ». Beware « je sens » vs the
+       pronominal « se sentir » (a different pattern).
+     - **se sentir** (reflexive, être): « se sentir bien / mal / seul / fatigué / en forme / obligé de
+       / chez soi / mieux », always with an adjective or adverb after the blank.
 9. **The cue.** After answering, the learner reads one line that explains why this form is
    required. Format, exactly:
 
@@ -224,6 +290,32 @@ imparfait: the frame must be clearly hypothetical or clearly reported from the p
   consommerait pareil »).
 - **The same idea twice in one file** (two sentences about paying a deposit, two about heating a
   dish in the microwave).
+
+## What got batch A sentences rejected (round 1: 1,000 candidates, 426 survived)
+
+- **« combination already used »** was the commonest mechanical rejection (194): two writers pick
+  the same obvious pair of menu words. **Use 3 menu lemmas whenever they fit naturally**, and prefer
+  an unusual but sensible pair/triple over the obvious one (the check refuses a set of lemmas that
+  any earlier sentence of the corpus already used).
+- **« ils » / « elles »** always carry `gender` (`"m"` / `"f"`); « elle » `"f"`, « il » `"m"`.
+- **Passé composé accepted next to the imparfait** (74 sentences): the event must be bounded and
+  unrepeatable. Use « tout à coup », « soudain », « une seule fois », « trois fois », a sequence
+  (« d'abord… puis… »), « ce jour-là », a result, or a second verb in the passé composé. Never a
+  state or a habit, never « hier » alone with a verb of being, feeling or wanting.
+- **Imparfait accepted next to the passé composé / présent**: the frame must be a past habit or
+  description (« quand j'étais petit », « chaque été à cette époque », « pendant que… »), or a
+  background interrupted by a passé composé.
+- **Conditionnel accepted next to the futur or présent**: use « si » + imparfait (max 2), « à ta
+  place », « sans » + noun, « au cas où », reported speech after a past verb. « Sans » + noun alone,
+  with no unreal frame, also takes the futur.
+- **Subjonctif présent accepted next to the passé** and the reverse: the present subjunctive needs a
+  present or future marker (« maintenant », « demain », « ce soir ») outside the form; the passé
+  needs a past marker (« hier », « l'an dernier », « avant mon arrivée »). Never both.
+- **Futur accepted next to the présent**: avoid « demain », « ce soir », « la semaine prochaine ».
+  Use « quand / dès que » + futur, « un jour », « dans dix ans », predictions (« tu verras »).
+- **Unnatural** was the commonest review rejection (133): after writing, read the sentence aloud as a
+  native speaker and ask « est-ce que quelqu'un dirait ça ? ». A weird or forced scene, a verb with
+  the wrong object (« protéger le canapé »), a menu word glued on, all fail.
 
 ## Metadata per sentence
 

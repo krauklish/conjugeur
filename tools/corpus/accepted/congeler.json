@@ -1,0 +1,526 @@
+{
+ "pattern": "~congeler",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "congeler.ind.present.r1.01",
+    "text": "Depuis un mois, je ___ de la purée : c'est très pratique.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mois",
+     "purée"
+    ],
+    "cue": "« Depuis un mois » : action qui dure encore → présent"
+   },
+   {
+    "id": "congeler.ind.present.r1.05",
+    "text": "En ce moment, le patron du département ne ___ plus son pain.",
+    "verb": "congeler",
+    "person": 2,
+    "subject": "le patron du département",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "département"
+    ],
+    "cue": "« En ce moment » : état actuel → présent"
+   },
+   {
+    "id": "congeler.ind.present.r2.07",
+    "text": "Depuis deux ans, tu ___ le café avec la même méthode, c'est ennuyeux.",
+    "verb": "congeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "café",
+     "méthode",
+     "ennuyeux"
+    ],
+    "cue": "« Depuis deux ans » : action qui dure encore → présent"
+   },
+   {
+    "id": "congeler.ind.present.r2.03",
+    "text": "En général, les jeunes ne ___ pas le pain, l'idée leur semble bizarre.",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "les jeunes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "idée"
+    ],
+    "cue": "« En général » : fait habituel → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "congeler.ind.pc.r1.12",
+    "text": "Dimanche dernier, vous ___ le pain du petit-déjeuner.",
+    "verb": "congeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "dimanche",
+     "petit-déjeuner"
+    ],
+    "cue": "« Dimanche dernier » : action passée datée → passé composé"
+   },
+   {
+    "id": "congeler.ind.pc.r1.10",
+    "text": "Hier, après l'examen, nous ___ la soupe avant le voyage.",
+    "verb": "congeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "examen",
+     "voyage"
+    ],
+    "cue": "« Hier » : enchaînement d'actions passées → passé composé"
+   },
+   {
+    "id": "congeler.ind.pc.r3.01",
+    "text": "Ce matin, j'___ le lait que mon frère a acheté.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lait",
+     "frère"
+    ],
+    "cue": "« Ce matin » : événement unique et borné → passé composé"
+   },
+   {
+    "id": "congeler.ind.pc.r2.05",
+    "text": "Après la réunion, les collègues ___ le gâteau puis sont partis.",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "les collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "parti"
+    ],
+    "cue": "« Après la réunion » : événement unique et terminé → passé composé"
+   },
+   {
+    "id": "congeler.ind.pc.r3.05",
+    "text": "Est-ce que Léa ___ le gâteau du bureau hier, dans la cuisine ?",
+    "verb": "congeler",
+    "person": 2,
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "bureau",
+     "cuisine"
+    ],
+    "cue": "« hier » : action passée bien délimitée → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "congeler.ind.imparfait.r1.06",
+    "text": "Tous les soirs, tu rentrais tard et tu ___ la moitié du repas.",
+    "verb": "congeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tard",
+     "moitié"
+    ],
+    "cue": "« Tous les soirs » : habitude passée → imparfait"
+   },
+   {
+    "id": "congeler.ind.imparfait.r1.07",
+    "text": "Quand Paul travaillait à la gare, il ___ le pain chaque mois.",
+    "verb": "congeler",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gare",
+     "mois"
+    ],
+    "cue": "« Quand Paul travaillait » : état et habitude passés → imparfait"
+   },
+   {
+    "id": "congeler.ind.imparfait.r1.12",
+    "text": "Quand vous étiez enfants, vous ___ des yaourts en cachette.",
+    "verb": "congeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "enfant",
+     "yaourt"
+    ],
+    "cue": "« Quand vous étiez enfants » : habitude passée → imparfait"
+   },
+   {
+    "id": "congeler.ind.imparfait.r1.02.fix",
+    "text": "À l'époque, je ___ la purée tous les week-ends.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "purée",
+     "week-end"
+    ],
+    "cue": "« à l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "congeler.ind.imparfait.r2.01",
+    "text": "Quand j'étais petit, mes voisins ___ toujours le café parce que le prix montait.",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "mes voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "café",
+     "toujours"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "congeler.ind.imparfait.r2.03",
+    "text": "Avant le déménagement, nous ___ les restes du dîner chaque semaine.",
+    "verb": "congeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "déménagement",
+     "dîner"
+    ],
+    "cue": "« Avant le déménagement » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "congeler.ind.futur.r1.01",
+    "text": "Dès que vous aurez un grand congélateur, vous ___ les repas.",
+    "verb": "congeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "grand",
+     "repas"
+    ],
+    "cue": "« Dès que vous aurez » : condition future → futur simple"
+   },
+   {
+    "id": "congeler.ind.futur.r1.12",
+    "text": "Dès que le patron sera parti, mes collègues ___ le gâteau.",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patron",
+     "gâteau"
+    ],
+    "cue": "« Dès que le patron sera parti » : condition future → futur simple"
+   },
+   {
+    "id": "congeler.ind.futur.r1.06",
+    "text": "Quand tu seras directeur, tu ___ les repas de la semaine.",
+    "verb": "congeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "semaine"
+    ],
+    "cue": "« Quand tu seras » : événement futur → futur simple"
+   },
+   {
+    "id": "congeler.ind.futur.r1.09",
+    "text": "Lorsque l'hiver arrivera, est-ce que nous ___ ce sac de framboises ?",
+    "verb": "congeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hiver",
+     "sac"
+    ],
+    "cue": "« Lorsque l'hiver arrivera » : événement futur → futur simple"
+   },
+   {
+    "id": "congeler.ind.futur.r1.08",
+    "text": "Quand Marc aura réussi son examen, il ___ du gâteau dans son propre congélateur.",
+    "verb": "congeler",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "examen",
+     "propre"
+    ],
+    "cue": "« Quand Marc aura réussi » : événement futur → futur simple"
+   },
+   {
+    "id": "congeler.ind.futur.r4.02",
+    "text": "Quand je serai expatrié, je ___ les fruits de mer que je ne trouve jamais.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "mer",
+     "jamais"
+    ],
+    "cue": "« Quand je serai expatrié » : action future après un changement à venir → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "congeler.subj.present.r1.08",
+    "text": "J'ai peur que tu ___ la purée maintenant.",
+    "verb": "congeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "peur",
+     "purée"
+    ],
+    "cue": "« J'ai peur que » + « maintenant » : crainte sur le présent → subjonctif présent"
+   },
+   {
+    "id": "congeler.subj.present.r1.06",
+    "text": "Il vaut mieux que vous ne ___ pas le gâteau tard ce soir.",
+    "verb": "congeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "tard",
+     "gâteau"
+    ],
+    "cue": "« Il vaut mieux que » + « ce soir » : conseil pour le présent ou l'avenir → subjonctif présent"
+   },
+   {
+    "id": "congeler.subj.present.r1.03",
+    "text": "Mes collègues ont peur que les restaurants ___ la soupe ce soir.",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "les restaurants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "restaurant",
+     "soupe"
+    ],
+    "cue": "« ont peur que » + « ce soir » : crainte sur un fait présent ou futur → subjonctif présent"
+   },
+   {
+    "id": "congeler.subj.present.r1.01",
+    "text": "Il est important que le cuisinier ___ la moitié du gâteau demain.",
+    "verb": "congeler",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "moitié"
+    ],
+    "cue": "« Il est important que » + « demain » : nécessité future → subjonctif présent"
+   },
+   {
+    "id": "congeler.subj.present.r2.05",
+    "text": "Ce soir, il faut que je ___ le gâteau sucré pour ma famille qui arrive.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sucré",
+     "famille"
+    ],
+    "cue": "« il faut que » + « Ce soir » : obligation présente → subjonctif présent"
+   },
+   {
+    "id": "congeler.subj.present.r4.01",
+    "text": "Il faut que nous ___ la soupe demain, sur le conseil de mon neveu expatrié.",
+    "verb": "congeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conseil",
+     "neveu",
+     "expatrié"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation à venir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "congeler.subj.passe.r1.05",
+    "text": "Il est possible que le cuisinier ___ le gâteau hier avant le concert.",
+    "verb": "congeler",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "concert"
+    ],
+    "cue": "« Il est possible que » + « hier » : hypothèse sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "congeler.subj.passe.r1.01",
+    "text": "Je suis surpris que vous ___ le pain hier, alors que le frigo est vide.",
+    "verb": "congeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "frigo",
+     "vide"
+    ],
+    "cue": "« Je suis surpris que » + « hier » : fait passé, action finie avant le verbe principal → subjonctif passé"
+   },
+   {
+    "id": "congeler.subj.passe.r1.04",
+    "text": "C'est dommage que nous ___ les yaourts du pays l'an dernier.",
+    "verb": "congeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "yaourt",
+     "pays"
+    ],
+    "cue": "« C'est dommage que » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "congeler.subj.passe.r1.02",
+    "text": "Je doute que tu ___ le poisson cher du marché la semaine dernière.",
+    "verb": "congeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cher",
+     "marché"
+    ],
+    "cue": "« Je doute que » + « la semaine dernière » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "congeler.subj.passe.r2.04",
+    "text": "Bien que j'___ le fromage du magasin hier, il reste toujours bon.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "magasin",
+     "toujours"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "congeler.subj.passe.r2.03",
+    "text": "Hier, je ne crois pas que les enfants ___ le gâteau ; quelle idée, vraiment !",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "idée",
+     "vraiment"
+    ],
+    "cue": "« je ne crois pas que » + « Hier » : doute sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "congeler.cond.present.r1.01",
+    "text": "Si le patron avait un congélateur, sa nièce ___ des framboises.",
+    "verb": "congeler",
+    "person": 2,
+    "subject": "sa nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "nièce"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "congeler.cond.present.r1.02",
+    "text": "Si le congélateur en acier n'avait aucun défaut, nous ___ la soupe.",
+    "verb": "congeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "acier",
+     "défaut"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "congeler.cond.present.r2.05",
+    "text": "Au cas où le client annulerait, je ___ le dîner.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "client",
+     "dîner"
+    ],
+    "cue": "« Au cas où » : précaution, hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}
