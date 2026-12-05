@@ -43,6 +43,48 @@
      "réserve"
     ],
     "cue": "« De nos jours » : vérité actuelle → présent"
+   },
+   {
+    "id": "proteger.ind.present.r2.04",
+    "text": "Franchement, tu ___ trop ton argent depuis ton divorce.",
+    "verb": "protéger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "argent"
+    ],
+    "cue": "« depuis ton divorce » : situation qui dure encore → présent"
+   },
+   {
+    "id": "proteger.ind.present.r2.01",
+    "text": "En ce moment, les nouvelles cloisons ___ la salle de réunion des regards.",
+    "verb": "protéger",
+    "person": 5,
+    "subject": "les nouvelles cloisons",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "cloison",
+     "réunion"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "proteger.ind.present.r2.07",
+    "text": "Depuis un an, vous ___ les jeunes boulangers de la concurrence.",
+    "verb": "protéger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "jeune",
+     "boulanger"
+    ],
+    "cue": "« Depuis un an » : action qui dure encore → présent"
    }
   ],
   "ind.pc": [
@@ -59,6 +101,20 @@
      "enfant"
     ],
     "cue": "« Soudain » : événement brusque et daté → passé composé"
+   },
+   {
+    "id": "proteger.ind.pc.r2.06",
+    "text": "Une fois, quand le client a copié votre idée, vous ___ votre travail.",
+    "verb": "protéger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "idée",
+     "travail"
+    ],
+    "cue": "« Une fois » + « quand le client a copié » : événement unique et borné → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -204,6 +260,20 @@
      "droit"
     ],
     "cue": "« Quand je serai patron » : action future liée à une condition future → futur simple"
+   },
+   {
+    "id": "proteger.ind.futur.r2.05",
+    "text": "Quand l'été arrivera, mon ami ___ son jardin du soleil comme il le fait toujours.",
+    "verb": "protéger",
+    "person": 2,
+    "subject": "mon ami",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "été"
+    ],
+    "cue": "« Quand l'été arrivera » : moment futur, prévision → futur simple"
    }
   ],
   "subj.present": [
@@ -262,6 +332,34 @@
      "seul"
     ],
     "cue": "« Il faut que » + « ce soir » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "proteger.subj.present.r2.05",
+    "text": "Demain, il faut que vous ___ votre argent, parce que les gens sont malins.",
+    "verb": "protéger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "argent",
+     "gens"
+    ],
+    "cue": "« Demain » + « il faut que » : obligation pour demain → subjonctif présent"
+   },
+   {
+    "id": "proteger.subj.present.r2.01",
+    "text": "Demain, il faut que tu ___ ton secret pendant la réunion.",
+    "verb": "protéger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "secret",
+     "réunion"
+    ],
+    "cue": "« Demain » + « il faut que » : obligation pour demain → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -306,6 +404,34 @@
      "week-end"
     ],
     "cue": "« Il est possible que » + « le week-end dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "proteger.subj.passe.r2.02",
+    "text": "Je doute que les randonneurs ___ la montagne hier, pourtant le conseil était clair.",
+    "verb": "protéger",
+    "person": 5,
+    "subject": "les randonneurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "montagne",
+     "conseil"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "proteger.subj.passe.r2.04",
+    "text": "Je ne crois pas qu'il ___ son sapin norvégien du gel, hier soir.",
+    "verb": "protéger",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sapin",
+     "norvégien"
+    ],
+    "cue": "« Je ne crois pas » + « hier soir » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -322,6 +448,34 @@
      "ambiance"
     ],
     "cue": "« Avec un patron plus sympa » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "proteger.cond.present.r2.04",
+    "text": "Si votre mère vous aidait, vous ___ mieux votre arbre.",
+    "verb": "protéger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mère",
+     "arbre"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "proteger.cond.present.r2.03",
+    "text": "Au cas où la montagne deviendrait dangereuse, les enfants ___ leur grand-mère.",
+    "verb": "protéger",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "montagne",
+     "grand-mère"
+    ],
+    "cue": "« Au cas où » : hypothèse prévue → conditionnel présent"
    }
   ]
  }

@@ -144,6 +144,20 @@
      "prix"
     ],
     "cue": "« Hier » : sortie ponctuelle, terminée → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r2.05",
+    "text": "Après la photo de l'escalade, je ___ seul, sans rien dire.",
+    "verb": "partir",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "photo",
+     "escalade"
+    ],
+    "cue": "« Après la photo de l'escalade » : enchaînement d'un événement unique → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -275,6 +289,21 @@
      "vacances"
     ],
     "cue": "« Dès que le marché sera fini » : événement futur qui déclenche l'action → futur simple"
+   },
+   {
+    "id": "partir.ind.futur.r2.03",
+    "text": "Dès que la réunion sera finie, nous ___ en avion pour la Hongrie.",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "avion",
+     "Hongrie"
+    ],
+    "cue": "« Dès que la réunion sera finie » : action future après un événement à venir → futur simple"
    }
   ],
   "subj.present": [
@@ -347,6 +376,20 @@
      "musée"
     ],
     "cue": "« Il est dommage que » + « demain » : regret sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "partir.subj.present.r2.01",
+    "text": "Il faut que la jeune stagiaire ne ___ pas avant son entretien de demain.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "la jeune stagiaire",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "jeune",
+     "entretien"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation pour un moment à venir → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -465,6 +508,34 @@
      "voyage"
     ],
     "cue": "« Sans le prix du billet » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "partir.cond.present.r1.01.fix",
+    "text": "Si vous aviez le temps, est-ce que vous ___ longtemps dans un pays lointain ?",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "longtemps",
+     "pays"
+    ],
+    "cue": "« Si vous aviez » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "partir.cond.present.r2.03",
+    "text": "« Si cette cloison nous gênait, nous ___ vraiment vivre ailleurs ! »",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cloison",
+     "vraiment"
+    ],
+    "cue": "« Si cette cloison nous gênait » : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

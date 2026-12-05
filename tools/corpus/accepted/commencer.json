@@ -101,6 +101,20 @@
      "vacances"
     ],
     "cue": "« La semaine dernière » : action passée datée, achevée → passé composé"
+   },
+   {
+    "id": "commencer.ind.pc.r2.04",
+    "text": "D'abord, nous ___ le dîner avec un petit retard, puis nous avons ri.",
+    "verb": "commencer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "dîner",
+     "petit"
+    ],
+    "cue": "« D'abord » + « puis » : suite d'événements bornés → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -145,6 +159,20 @@
      "droit"
     ],
     "cue": "« Au collège » : habitude passée → imparfait"
+   },
+   {
+    "id": "commencer.ind.imparfait.r2.05",
+    "text": "Quand tu étais jeune, tu ___ des cercles sur tes cahiers, c'était ennuyeux.",
+    "verb": "tracer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jeune",
+     "ennuyeux"
+    ],
+    "cue": "« Quand tu étais jeune » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -319,6 +347,34 @@
      "gare"
     ],
     "cue": "« Je suis content que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "commencer.subj.passe.r2.07",
+    "text": "Bien que nous ___ l'étude sur la mondialisation la semaine dernière, l'intérêt reste faible.",
+    "verb": "commencer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mondialisation",
+     "intérêt"
+    ],
+    "cue": "« Bien que » + « la semaine dernière » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "commencer.subj.passe.r2.02",
+    "text": "Je doute que tu ___ le plan de la banlieue hier sans ton programmeur.",
+    "verb": "tracer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "programmeur"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

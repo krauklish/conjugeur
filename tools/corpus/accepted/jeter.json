@@ -215,6 +215,34 @@
      "gâteau"
     ],
     "cue": "« Mais avant » : habitude passée en dialogue → imparfait"
+   },
+   {
+    "id": "jeter.ind.imparfait.r2.06",
+    "text": "Autrefois, est-ce que ton voisin norvégien ___ ses vieilles photos ?",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "ton voisin norvégien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "norvégien",
+     "photo"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "jeter.ind.imparfait.r2.03",
+    "text": "À l'époque où tu habitais à Lille, tu ___ toujours le pain rassis du boulanger.",
+    "verb": "jeter",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "toujours",
+     "boulanger"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -475,6 +503,34 @@
      "écouteurs"
     ],
     "cue": "« Avec un peu plus d'argent » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "jeter.cond.present.r2.01",
+    "text": "Si le programmeur avait une meilleure méthode, il ___ moins de code inutile.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "méthode"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "jeter.cond.present.r2.05",
+    "text": "Dans un monde idéal, je ___ le vieux sapin et je laisserais grimper le lierre.",
+    "verb": "jeter",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sapin",
+     "lierre"
+    ],
+    "cue": "« Dans un monde idéal » : situation imaginée → conditionnel présent"
    }
   ]
  }

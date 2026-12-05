@@ -43,6 +43,34 @@
      "naturel"
     ],
     "cue": "« Tous les week-ends » : habitude actuelle → présent"
+   },
+   {
+    "id": "se-lever.ind.present.r2.03",
+    "text": "Depuis septembre, est-ce que tu ___ à six heures pour ton travail d'étudiant ?",
+    "verb": "se lever",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "travail",
+     "étudiant"
+    ],
+    "cue": "« Depuis septembre » : action qui dure encore → présent"
+   },
+   {
+    "id": "se-lever.ind.present.r2.07",
+    "text": "Depuis le déménagement, vous ne ___ pas à l'aube pour prendre l'avion.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "déménagement",
+     "avion"
+    ],
+    "cue": "« Depuis le déménagement » : action qui dure encore → présent"
    }
   ],
   "ind.pc": [
@@ -59,6 +87,20 @@
      "cueillette"
     ],
     "cue": "« Hier » + imparfait (« menaçait ») : action ponctuelle sur fond de description → passé composé"
+   },
+   {
+    "id": "se-lever.ind.pc.r2.04",
+    "text": "Hier, nous ___ tristes de quitter la maison.",
+    "verb": "se lever",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "triste",
+     "maison"
+    ],
+    "cue": "« Hier » : événement ponctuel terminé, daté → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -117,6 +159,20 @@
      "bus"
     ],
     "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-lever.ind.imparfait.r2.05",
+    "text": "Quand vous étiez jeunes, vous ___ au moindre bruit.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "bruit"
+    ],
+    "cue": "« Quand vous étiez jeunes » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -278,6 +334,20 @@
      "fatigué"
     ],
     "cue": "« Je suis content que » + « l'autre jour » : satisfaction sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-lever.subj.passe.r2.09",
+    "text": "Je ne pense pas que vous ___ hier pour le déménagement du petit appartement.",
+    "verb": "se lever",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "déménagement",
+     "petit"
+    ],
+    "cue": "« Je ne pense pas que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -322,6 +392,20 @@
      "sportif"
     ],
     "cue": "« Avec un peu plus de sommeil » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "se-lever.cond.present.r2.01",
+    "text": "Si le sapin était déjà dans la maison, les enfants ___ à l'aube.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sapin",
+     "maison"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

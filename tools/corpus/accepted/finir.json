@@ -29,6 +29,48 @@
      "campagne"
     ],
     "cue": "« Chaque fois que » : habitude présente → présent"
+   },
+   {
+    "id": "finir.ind.present.r2.06",
+    "text": "En général, les jeunes ___ par trouver une solution.",
+    "verb": "finir",
+    "person": 5,
+    "subject": "les jeunes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "solution"
+    ],
+    "cue": "« En général » : vérité générale → présent"
+   },
+   {
+    "id": "finir.ind.present.r2.08",
+    "text": "« Tous les soirs, vous ___ votre café dans le calme, non ? »",
+    "verb": "finir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "café",
+     "calme"
+    ],
+    "cue": "« Tous les soirs » : habitude présente → présent"
+   },
+   {
+    "id": "finir.ind.present.r2.09",
+    "text": "Chaque fois qu'un problème arrive, mes collègues et moi ___ le travail ensemble.",
+    "verb": "finir",
+    "person": 3,
+    "subject": "mes collègues et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "problème",
+     "travail"
+    ],
+    "cue": "« Chaque fois qu'un problème » : répétition, habitude → présent"
    }
   ],
   "ind.pc": [
@@ -187,6 +229,20 @@
      "drôle"
     ],
     "cue": "« À l'époque » + « chaque matin » : habitude passée → imparfait"
+   },
+   {
+    "id": "finir.ind.imparfait.r2.03",
+    "text": "Autrefois, est-ce que les débutants ___ leurs séances d'escalade sous la pluie ?",
+    "verb": "finir",
+    "person": 5,
+    "subject": "les débutants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "débutant",
+     "escalade"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -289,6 +345,48 @@
      "aujourd'hui"
     ],
     "cue": "« Il faut que » + « aujourd'hui » : obligation dans le présent → subjonctif présent"
+   },
+   {
+    "id": "finir.subj.present.r2.02",
+    "text": "Il est possible que ce débutant ___ sa méthode demain.",
+    "verb": "finir",
+    "person": 2,
+    "subject": "ce débutant",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "débutant",
+     "méthode"
+    ],
+    "cue": "« Il est possible que » + « demain » : doute sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "finir.subj.present.r2.01",
+    "text": "Il faut que tu ___ ce déménagement maintenant, on perd de l'argent.",
+    "verb": "finir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "déménagement",
+     "argent"
+    ],
+    "cue": "« Il faut que » + « maintenant » : nécessité, action présente → subjonctif présent"
+   },
+   {
+    "id": "finir.subj.present.r2.04",
+    "text": "Ma mère veut que les enfants ___ leur dîner maintenant.",
+    "verb": "finir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "dîner",
+     "maintenant"
+    ],
+    "cue": "« Ma mère veut que » + « maintenant » : souhait, action présente → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -319,6 +417,34 @@
      "froid"
     ],
     "cue": "« Ça m'étonne que » + « hier » : étonnement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "finir.subj.passe.r2.02",
+    "text": "Je suis content que tu ___ de décorer le sapin hier avec ta grand-mère.",
+    "verb": "finir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sapin",
+     "grand-mère"
+    ],
+    "cue": "« Je suis content que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "finir.subj.passe.r2.09",
+    "text": "Il est normal que le présentateur ___ son émission en retard hier.",
+    "verb": "finir",
+    "person": 2,
+    "subject": "le présentateur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "retard"
+    ],
+    "cue": "« Il est normal que » + « hier » : jugement sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -364,6 +490,34 @@
      "hockey"
     ],
     "cue": "« pensaient qu'ils » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "finir.cond.present.r2.05",
+    "text": "Sans la réunion de ce matin, Léa et moi ___ le travail plus tôt.",
+    "verb": "finir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "travail"
+    ],
+    "cue": "« Sans la réunion de ce matin » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "finir.cond.present.r2.04",
+    "text": "Si cette musique durait toute la nuit, est-ce que vous ___ par changer de chambre ?",
+    "verb": "finir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "musique",
+     "chambre"
+    ],
+    "cue": "« Si » + imparfait (« durait ») : hypothèse → conditionnel présent"
    }
   ]
  }

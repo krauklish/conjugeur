@@ -29,6 +29,35 @@
      "département"
     ],
     "cue": "« En ce moment » : état actuel → présent"
+   },
+   {
+    "id": "congeler.ind.present.r2.07",
+    "text": "Depuis deux ans, tu ___ le café avec la même méthode, c'est ennuyeux.",
+    "verb": "congeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "café",
+     "méthode",
+     "ennuyeux"
+    ],
+    "cue": "« Depuis deux ans » : action qui dure encore → présent"
+   },
+   {
+    "id": "congeler.ind.present.r2.03",
+    "text": "En général, les jeunes ne ___ pas le pain, l'idée leur semble bizarre.",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "les jeunes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "idée"
+    ],
+    "cue": "« En général » : fait habituel → présent"
    }
   ],
   "ind.pc": [
@@ -131,6 +160,48 @@
      "yaourt"
     ],
     "cue": "« Quand vous étiez enfants » : habitude passée → imparfait"
+   },
+   {
+    "id": "congeler.ind.imparfait.r1.02.fix",
+    "text": "À l'époque, je ___ la purée tous les week-ends.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "purée",
+     "week-end"
+    ],
+    "cue": "« à l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "congeler.ind.imparfait.r2.01",
+    "text": "Quand j'étais petit, mes voisins ___ toujours le café parce que le prix montait.",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "mes voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "café",
+     "toujours"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "congeler.ind.imparfait.r2.03",
+    "text": "Avant le déménagement, nous ___ les restes du dîner chaque semaine.",
+    "verb": "congeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "déménagement",
+     "dîner"
+    ],
+    "cue": "« Avant le déménagement » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -261,6 +332,20 @@
      "moitié"
     ],
     "cue": "« Il est important que » + « demain » : nécessité future → subjonctif présent"
+   },
+   {
+    "id": "congeler.subj.present.r2.05",
+    "text": "Ce soir, il faut que je ___ le gâteau sucré pour ma famille qui arrive.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sucré",
+     "famille"
+    ],
+    "cue": "« il faut que » + « Ce soir » : obligation présente → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -319,6 +404,34 @@
      "marché"
     ],
     "cue": "« Je doute que » + « la semaine dernière » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "congeler.subj.passe.r2.04",
+    "text": "Bien que j'___ le fromage du magasin hier, il reste toujours bon.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "magasin",
+     "toujours"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "congeler.subj.passe.r2.03",
+    "text": "Hier, je ne crois pas que les enfants ___ le gâteau ; quelle idée, vraiment !",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "idée",
+     "vraiment"
+    ],
+    "cue": "« je ne crois pas que » + « Hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

@@ -58,6 +58,34 @@
      "patron"
     ],
     "cue": "« Chaque fois que » : cas général, toujours vrai → présent"
+   },
+   {
+    "id": "s-arreter.ind.present.r2.01",
+    "text": "En ce moment, les étudiants ___ tôt tous les lundis pour la réunion.",
+    "verb": "se réveiller",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "réunion"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "s-arreter.ind.present.r2.06",
+    "text": "Chaque fois que nous faisons de l'escalade, nous ___ quelques minutes dans le calme.",
+    "verb": "s'arrêter",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "calme"
+    ],
+    "cue": "« Chaque fois que » : habitude régulière → présent"
    }
   ],
   "ind.pc": [
@@ -74,6 +102,34 @@
      "pont"
     ],
     "cue": "« Quand tu as vu » : action soudaine, événement ponctuel → passé composé"
+   },
+   {
+    "id": "s-arreter.ind.pc.r2.03",
+    "text": "Tout à coup, dans l'avion, je ___ sur mon travail.",
+    "verb": "se concentrer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avion",
+     "travail"
+    ],
+    "cue": "« Tout à coup » : événement soudain et unique → passé composé"
+   },
+   {
+    "id": "s-arreter.ind.pc.r2.05",
+    "text": "Hier, les voisins ___ de vieux meubles qui encombraient la rue.",
+    "verb": "se débarrasser",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hier",
+     "rue"
+    ],
+    "cue": "« Hier » : événement daté et terminé → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -132,6 +188,20 @@
      "prix"
     ],
     "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "s-arreter.ind.imparfait.r2.01",
+    "text": "Quand tu étais jeune, tu ___ des soucis de famille grâce à la musique.",
+    "verb": "se débarrasser",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "musique"
+    ],
+    "cue": "« Quand tu étais jeune » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -190,6 +260,34 @@
      "chêne"
     ],
     "cue": "« Quand l'hiver arrivera » : quand + futur, avenir → futur simple"
+   },
+   {
+    "id": "s-arreter.ind.futur.r2.06",
+    "text": "Dès que l'avion atterrira, les enfants ___, et nous prendrons une photo.",
+    "verb": "se réveiller",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "avion",
+     "photo"
+    ],
+    "cue": "« Dès que l'avion atterrira » : action future dans la subordonnée → futur simple"
+   },
+   {
+    "id": "s-arreter.ind.futur.r2.04",
+    "text": "Quand tu seras étudiant, tu ___ à la bibliothèque du campus.",
+    "verb": "s'intéresser",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "bibliothèque"
+    ],
+    "cue": "« Quand tu seras étudiant » : action future dans la subordonnée → futur simple"
    }
   ],
   "subj.present": [
@@ -234,6 +332,20 @@
      "bientôt"
     ],
     "cue": "« Il faut que » + « bientôt » : obligation pour bientôt → subjonctif présent"
+   },
+   {
+    "id": "s-arreter.subj.present.r2.03",
+    "text": "Il est essentiel que le citoyen ___ de ces querelles maintenant.",
+    "verb": "se distancier",
+    "person": 2,
+    "subject": "le citoyen",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "citoyen",
+     "maintenant"
+    ],
+    "cue": "« Il est essentiel que » + « maintenant » : nécessité présente → subjonctif présent"
    }
   ],
   "subj.passe": [

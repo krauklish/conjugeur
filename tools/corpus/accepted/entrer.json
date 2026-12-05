@@ -57,6 +57,20 @@
      "moitié"
     ],
     "cue": "« Tous les matins » : habitude actuelle → présent"
+   },
+   {
+    "id": "entrer.ind.present.r2.02",
+    "text": "D'habitude, j'___ dans la boutique et j'achète toujours du fromage.",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fromage",
+     "toujours"
+    ],
+    "cue": "« D'habitude » : habitude actuelle → présent"
    }
   ],
   "ind.pc": [
@@ -116,6 +130,34 @@
      "froid"
     ],
     "cue": "« Hier » : événement précis passé → passé composé"
+   },
+   {
+    "id": "entrer.ind.pc.r2.03",
+    "text": "Julie, ce jour-là, tu ___ dans la salle de conférence de ton travail.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "travail"
+    ],
+    "cue": "« ce jour-là » : événement unique et daté → passé composé"
+   },
+   {
+    "id": "entrer.ind.pc.r2.02",
+    "text": "Une seule fois, nous ___ dans le petit café au bout de la rue.",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "petit",
+     "rue"
+    ],
+    "cue": "« Une seule fois » : événement unique et borné → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -174,6 +216,35 @@
      "repas"
     ],
     "cue": "« Pendant que » : action de fond pendant une autre → imparfait"
+   },
+   {
+    "id": "entrer.ind.imparfait.r2.01",
+    "text": "Quand vous étiez petits, vous ___ chez le boulanger avant le dîner.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "boulanger",
+     "dîner"
+    ],
+    "cue": "« Quand vous étiez petits » : habitude passée → imparfait"
+   },
+   {
+    "id": "entrer.ind.imparfait.r2.06",
+    "text": "Quand j'habitais en Hongrie, j'___ souvent dans un petit café.",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Hongrie",
+     "petit",
+     "café"
+    ],
+    "cue": "« Quand j'habitais en Hongrie » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -247,6 +318,20 @@
      "droit"
     ],
     "cue": "« Dans dix ans » : avenir lointain, projet → futur simple"
+   },
+   {
+    "id": "entrer.ind.futur.r2.02",
+    "text": "Quand tu réussiras l'entretien, tu ___ dans une entreprise au Japon.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "entretien",
+     "Japon"
+    ],
+    "cue": "« Quand tu réussiras » : événement futur → futur simple"
    }
   ],
   "subj.present": [
@@ -291,6 +376,34 @@
      "examen"
     ],
     "cue": "« Il faut que » : obligation immédiate → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r2.07",
+    "text": "Demain, avant que j'___ dans l'aéroport, je veux prendre une dernière photo de la ville.",
+    "verb": "entrer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "photo"
+    ],
+    "cue": "« avant que » + « Demain » : action future avant la principale → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r2.02",
+    "text": "Ce soir, je veux que vous ___ dans la maison de vos parents.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "maison",
+     "parents"
+    ],
+    "cue": "« je veux que » + « Ce soir » : souhait pour ce soir → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -337,6 +450,34 @@
      "cousin"
     ],
     "cue": "« le mois dernier » : passé daté, action achevée → subjonctif passé"
+   },
+   {
+    "id": "entrer.subj.passe.r2.08",
+    "text": "Je suis surpris que les étudiants ___ dans une petite université l'an dernier.",
+    "verb": "entrer",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "petit"
+    ],
+    "cue": "« Je suis surpris que » + « l'an dernier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "entrer.subj.passe.r2.04",
+    "text": "Marine, franchement, je ne crois pas que tu ___ au café hier.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "café"
+    ],
+    "cue": "« je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -395,6 +536,20 @@
      "vide"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "entrer.cond.present.r2.01",
+    "text": "Si l'été était plus frais, tu ___ dans la forêt.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "été",
+     "forêt"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

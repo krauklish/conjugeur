@@ -57,6 +57,34 @@
      "concert"
     ],
     "cue": "« Actuellement » : action en cours → présent"
+   },
+   {
+    "id": "essayer.ind.present.r2.03",
+    "text": "Depuis deux semaines, vous ___ de trouver un travail, car l'argent manque.",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "travail",
+     "argent"
+    ],
+    "cue": "« Depuis deux semaines » : action qui dure encore → présent"
+   },
+   {
+    "id": "essayer.ind.present.r2.02",
+    "text": "En ce moment, nous ___ une solution simple pour réparer la baignoire.",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "solution",
+     "baignoire"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
    }
   ],
   "ind.pc": [
@@ -115,6 +143,20 @@
      "gâteau"
     ],
     "cue": "« Hier » : action unique et terminée → passé composé"
+   },
+   {
+    "id": "essayer.ind.pc.r2.03",
+    "text": "Trois fois, vous ___ de déchiffrer la pancarte en norvégien.",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pancarte",
+     "norvégien"
+    ],
+    "cue": "« Trois fois » : nombre précis d'essais, achevés → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -159,6 +201,34 @@
      "tard"
     ],
     "cue": "« Quand il vivait à Lille » : habitude passée → imparfait"
+   },
+   {
+    "id": "essayer.ind.imparfait.r2.05",
+    "text": "À l'époque, à la montagne, est-ce que vous ___ de travailler sur l'ordinateur ?",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "montagne",
+     "ordinateur"
+    ],
+    "cue": "« À l'époque » : époque révolue, action habituelle → imparfait"
+   },
+   {
+    "id": "essayer.ind.imparfait.r2.07",
+    "text": "Quand tu étais étudiant, est-ce que tu ___ de poser une question au professeur ?",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "question"
+    ],
+    "cue": "« Quand tu étais étudiant » : période passée, habitude → imparfait"
    }
   ],
   "ind.futur": [
@@ -217,6 +287,20 @@
      "envie"
     ],
     "cue": "« Dans dix ans » : projet lointain → futur simple"
+   },
+   {
+    "id": "essayer.ind.futur.r2.04",
+    "text": "Quand vous déménagerez en banlieue, vous ___ de voir vos parents plus souvent.",
+    "verb": "essayer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "banlieue",
+     "parents"
+    ],
+    "cue": "« Quand vous déménagerez » : moment futur, pas encore arrivé → futur simple"
    }
   ],
   "subj.present": [
@@ -276,6 +360,20 @@
      "bientôt"
     ],
     "cue": "« Il faut que » + « bientôt » : nécessité future → subjonctif présent"
+   },
+   {
+    "id": "essayer.subj.present.r2.05",
+    "text": "Franchement, tu veux que j'___ de gagner le match ce soir ?",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "match",
+     "franchement"
+    ],
+    "cue": "« tu veux que » + « ce soir » : souhait pour le soir même → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -378,6 +476,20 @@
      "langue"
     ],
     "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "essayer.cond.present.r2.01",
+    "text": "Si les trains étaient supprimés, nous ___ le vélo, c'est la meilleure solution.",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vélo",
+     "solution"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

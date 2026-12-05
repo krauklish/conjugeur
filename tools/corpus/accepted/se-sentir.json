@@ -29,6 +29,62 @@
      "classe"
     ],
     "cue": "« En ce moment » : état actuel → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r2.03",
+    "text": "Depuis le déménagement, les étudiants ___ plus heureux.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "déménagement",
+     "étudiant"
+    ],
+    "cue": "« Depuis le déménagement » : depuis + présent, état qui dure → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r2.08",
+    "text": "Chaque fois que je parle norvégien avec le boulanger, je ___ ridicule.",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "norvégien",
+     "boulanger"
+    ],
+    "cue": "« Chaque fois que » : situation répétée → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r2.10",
+    "text": "En ce moment, grâce à cette méthode, vous ___ plus calmes.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "méthode",
+     "calme"
+    ],
+    "cue": "« En ce moment » : état actuel → présent"
+   },
+   {
+    "id": "se-sentir.ind.present.r2.05",
+    "text": "Ça fait deux ans que tu es étudiant, mais tu ___ encore débutant.",
+    "verb": "se sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "débutant"
+    ],
+    "cue": "« Ça fait deux ans que » : durée jusqu'à maintenant → présent"
    }
   ],
   "ind.imparfait": [
@@ -101,6 +157,20 @@
      "important"
     ],
     "cue": "« Autrefois » : habitude passée, état → imparfait"
+   },
+   {
+    "id": "se-sentir.ind.imparfait.r2.04",
+    "text": "Pendant que le présentateur parlait, les invités assis à table ___ gênés.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les invités",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "table"
+    ],
+    "cue": "« Pendant que » : action de fond, état passé → imparfait"
    }
   ],
   "ind.futur": [
@@ -159,6 +229,20 @@
      "occupé"
     ],
     "cue": "« Un jour » : avenir indéterminé, quand + futur → futur simple"
+   },
+   {
+    "id": "se-sentir.ind.futur.r2.06",
+    "text": "Quand la rencontre sera finie, les citoyens ___ plus fiers de leur ville.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les citoyens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "rencontre",
+     "citoyen"
+    ],
+    "cue": "« Quand » + futur : événement à venir, la suite aussi → futur simple"
    }
   ],
   "subj.present": [
@@ -217,6 +301,20 @@
      "classe"
     ],
     "cue": "« Il faut que » : obligation pour l'avenir → subjonctif présent"
+   },
+   {
+    "id": "se-sentir.subj.present.r2.06",
+    "text": "Il faut que je ___ franchement mieux avant de partir pour l'aéroport.",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "aéroport"
+    ],
+    "cue": "« Il faut que » + « avant de partir » : obligation future → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -275,6 +373,34 @@
      "porte"
     ],
     "cue": "« craint que » + « hier » : crainte sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-sentir.subj.passe.r2.05",
+    "text": "Je doute que ma famille et moi, nous ___ bien hier, après ce retard.",
+    "verb": "se sentir",
+    "person": 3,
+    "subject": "ma famille et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "retard"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-sentir.subj.passe.r2.06",
+    "text": "Il est dommage que les spectateurs ___ agités à cause du bruit, hier.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les spectateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "agité",
+     "bruit"
+    ],
+    "cue": "« Il est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -305,6 +431,51 @@
      "ensoleillé"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "se-sentir.cond.present.r2.04",
+    "text": "Au cas où la conférence se prolongerait, je ___ vraiment agité.",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "agité",
+     "vraiment"
+    ],
+    "cue": "« Au cas où » : éventualité imaginée → conditionnel présent"
+   },
+   {
+    "id": "se-sentir.cond.present.r2.03",
+    "text": "Si vous preniez des cours de musique, vous ___ moins débutants.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musique",
+     "débutant"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "se-sentir.ind.pc.r2.04",
+    "text": "Tout à coup, après votre erreur de langue, vous ___ gênés.",
+    "verb": "se sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "erreur",
+     "langue"
+    ],
+    "cue": "« Tout à coup » : changement soudain, moment précis → passé composé"
    }
   ]
  }

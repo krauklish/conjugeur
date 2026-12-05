@@ -43,6 +43,20 @@
      "eau"
     ],
     "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "corriger.ind.present.r2.06",
+    "text": "Actuellement, les collègues ___ la table de la salle après la réunion.",
+    "verb": "ranger",
+    "person": 5,
+    "subject": "les collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "table"
+    ],
+    "cue": "« Actuellement » : action en cours au moment présent → présent"
    }
   ],
   "ind.pc": [
@@ -131,6 +145,20 @@
      "habitude"
     ],
     "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "corriger.ind.imparfait.r2.04",
+    "text": "Quand vous étiez étudiants, vous ___ toujours vos livres de langue.",
+    "verb": "ranger",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "toujours",
+     "langue"
+    ],
+    "cue": "« Quand vous étiez étudiants » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -175,6 +203,20 @@
      "frigo"
     ],
     "cue": "« Quand la fête sera finie » : action future après une autre → futur simple"
+   },
+   {
+    "id": "corriger.ind.futur.r2.05",
+    "text": "Les techniciens ___ la pancarte quand ils arriveront à l'aéroport.",
+    "verb": "corriger",
+    "person": 5,
+    "subject": "Les techniciens",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pancarte",
+     "aéroport"
+    ],
+    "cue": "« quand ils arriveront » : action future liée à une arrivée future → futur simple"
    }
   ],
   "subj.present": [
@@ -205,6 +247,36 @@
      "voisin"
     ],
     "cue": "« Il faut que » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "corriger.subj.present.r2.07",
+    "text": "Il est important que vous ___ la salle maintenant, avant le rendez-vous avec le boulanger.",
+    "verb": "ranger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "rendez-vous",
+     "boulanger",
+     "maintenant"
+    ],
+    "cue": "« Il est important que » + « maintenant » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "corriger.subj.present.r2.04",
+    "text": "Il est possible que le conseil ___ ses calculs de salaire maintenant, avant la réunion.",
+    "verb": "corriger",
+    "person": 2,
+    "subject": "le conseil",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "conseil",
+     "salaire",
+     "réunion"
+    ],
+    "cue": "« Il est possible que » + « maintenant » : doute sur un fait présent → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -263,6 +335,64 @@
      "examen"
     ],
     "cue": "« Il est possible que » + « hier » : hypothèse sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "corriger.subj.passe.r2.06",
+    "text": "C'est dommage que j'___ le titre après notre rencontre de la semaine dernière.",
+    "verb": "corriger",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "titre",
+     "rencontre"
+    ],
+    "cue": "« C'est dommage que » + « la semaine dernière » : regret d'un fait passé → subjonctif passé"
+   },
+   {
+    "id": "corriger.subj.passe.r2.01",
+    "text": "Est-ce normal que vous ___ la table et les livres hier ?",
+    "verb": "ranger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "table",
+     "livre"
+    ],
+    "cue": "« Est-ce normal que » + « hier » : jugement sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "corriger.cond.present.r2.02",
+    "text": "Au cas où la pluie tomberait, nous ___ le vélo dans la serre.",
+    "verb": "ranger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vélo",
+     "serre"
+    ],
+    "cue": "« Au cas où » : hypothèse prudente → conditionnel présent"
+   },
+   {
+    "id": "corriger.cond.present.r2.04",
+    "text": "Mon chef a dit que je ___ le problème du bâtiment le lendemain.",
+    "verb": "corriger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "problème",
+     "bâtiment"
+    ],
+    "cue": "« a dit que » + « le lendemain » : futur vu du passé → conditionnel présent"
    }
   ]
  }
