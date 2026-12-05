@@ -21,7 +21,7 @@ export default {
     'ind.imparfait': [
       {"t":"Pendant que notre sœur travaillait la nuit, nous ___ qu'elle gagnait un bon salaire.","v":"croire","p":3,"n":"p","c":"« Pendant que » : action de fond en cours → imparfait"},
       {"t":"Quand vous étiez adolescents, vous ___ à toutes ces histoires.","v":"croire","p":4,"n":"p","c":"« Quand vous étiez » : description ou habitude passée → imparfait"},
-      {"t":"Avant, ce gamin timide ___ à tout, même à la lampe magique.","v":"croire","p":2,"g":"m","n":"s","c":"« Avant » : habitude passée, état d'un temps révolu → imparfait"},
+      {"t":"Quand ma sœur vivait en banlieue, elle ne ___ pas les lettres du maire.","v":"croire","p":2,"g":"f","n":"s","c":"« Quand » + imparfait : situation passée décrite, habitude → imparfait"},
       {"t":"Quand j'étais petit, je ___ mes parents et les émissions de télé sans poser de questions.","v":"croire","p":0,"n":"s","c":"« Quand j'étais petit » : habitude passée → imparfait"},
       {"t":"Quand tu étais adolescent, tu ___ vraiment à tout ce qu'on te disait.","v":"croire","p":1,"g":"m","n":"s","c":"« Quand tu étais adolescent » : description ou habitude passée → imparfait"},
     ],

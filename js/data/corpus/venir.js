@@ -53,7 +53,7 @@ export default {
       {"t":"Bien que nous ___ à la mer hier, il faisait froid.","v":"venir","p":3,"n":"p","c":"« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"},
     ],
     'cond.present': [
-      {"t":"Avec un peu plus de temps, je ___ au palais avec mon ami et ma grand-mère.","v":"venir","p":0,"n":"s","c":"« Avec un peu plus de temps » : hypothèse irréelle → conditionnel présent"},
+      {"t":"À ta place, je ___ au repas, c'est un bon conseil.","v":"venir","p":0,"n":"s","c":"« À ta place » : conseil hypothétique → conditionnel présent"},
       {"t":"Au cas où il neigerait, vous ___ chercher du bois avec un manteau chaud.","v":"venir","p":4,"c":"« Au cas où » : éventualité → conditionnel présent"},
       {"t":"Si les chômeurs avaient un vélo, ils ___ au village tous les jours.","v":"venir","p":5,"g":"m","n":"p","c":"« Si » + imparfait : hypothèse → conditionnel présent"},
       {"t":"Dans un monde sans examens, est-ce que nous ___ voir le professeur ?","v":"venir","p":3,"n":"p","c":"« Dans un monde sans examens » : hypothèse irréelle → conditionnel présent"},

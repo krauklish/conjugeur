@@ -62,20 +62,6 @@
     "cue": "« En ce moment » : action en cours → présent"
    },
    {
-    "id": "mettre.ind.present.r4.01",
-    "text": "Ben quoi, tu ___ le vin au frigo maintenant, non ?",
-    "verb": "mettre",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "vin",
-     "frigo"
-    ],
-    "cue": "« maintenant » : action en cours → présent"
-   },
-   {
     "id": "mettre.ind.present.r4.08",
     "text": "Ces jours-ci, je ___ mes cours de droit dans un classeur.",
     "verb": "mettre",

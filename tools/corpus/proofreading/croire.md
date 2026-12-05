@@ -44,9 +44,9 @@
 2. Quand vous étiez adolescents, vous **croyiez** à toutes ces histoires.  
    *croire · 2p · « Quand vous étiez » : description ou habitude passée → imparfait*  
    `croire.ind.imparfait.r2.01` · adolescent, histoire
-3. Avant, ce gamin timide **croyait** à tout, même à la lampe magique.  
-   *croire · 3s · « Avant » : habitude passée, état d'un temps révolu → imparfait*  
-   `croire.ind.imparfait.r2.04` · timide, lampe
+3. Quand ma sœur vivait en banlieue, elle ne **croyait** pas les lettres du maire.  
+   *croire · 3s · « Quand » + imparfait : situation passée décrite, habitude → imparfait*  
+   `croire.ind.imparfait.r1.02` · banlieue, lettre
 4. Quand j'étais petit, je **croyais** mes parents et les émissions de télé sans poser de questions.  
    *croire · 1s · « Quand j'étais petit » : habitude passée → imparfait*  
    `croire.ind.imparfait.r3.03.fix` · parents, émission

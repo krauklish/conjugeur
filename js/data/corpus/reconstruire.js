@@ -25,7 +25,6 @@ export default {
       {"t":"Autrefois, les clients de la plage ___ la pluie, parce que le ciel restait gris.","v":"prédire","p":5,"n":"p","c":"« Autrefois » : habitude passée → imparfait"},
       {"t":"Avant, je ___ ma voiture, mais aujourd'hui je suis fatigué.","v":"reconstruire","p":0,"n":"s","c":"« Avant » : habitude passée → imparfait"},
       {"t":"— À l'époque, nous ___ souvent ce vieux mur en pierre, c'était ennuyeux.","v":"reconstruire","p":3,"n":"p","c":"« À l'époque » : habitude passée → imparfait"},
-      {"t":"— À l'époque, tu ___ toujours la météo avant la randonnée, mon vieux.","v":"prédire","p":1,"n":"s","c":"« À l'époque » : habitude passée → imparfait"},
     ],
     'ind.futur': [
       {"t":"Quand il fera beau, nous ___ notre chemin préféré pour la promenade.","v":"reconstruire","p":3,"n":"p","c":"« Quand » + futur (« fera ») : action future liée à une condition → futur simple"},

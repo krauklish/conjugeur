@@ -16,7 +16,7 @@ export default {
       {"t":"Hier au conseil, nous ___ un projet sérieux pour la langue.","v":"soutenir","p":3,"n":"p","c":"« Hier au conseil » : fait ponctuel et daté → passé composé"},
       {"t":"Hier, des chercheurs du Royaume-Uni ___ leur méthode devant le jury.","v":"soutenir","p":5,"n":"p","c":"« Hier » : soutenance unique à une date → passé composé"},
       {"t":"Une seule fois, vous ___ un bon projet de puits.","v":"soutenir","p":4,"c":"« Une seule fois » : fait unique et borné → passé composé"},
-      {"t":"Dis donc, hier, tu ___ ton avis devant tout le monde, quel beau geste !","v":"soutenir","p":1,"n":"s","c":"« hier » : action unique et datée → passé composé"},
+      {"t":"Hier, au colloque, tu ___ ce présentateur ukrainien devant tout le monde.","v":"soutenir","p":1,"n":"s","c":"« Hier » : action ponctuelle passée et achevée → passé composé"},
     ],
     'ind.imparfait': [
       {"t":"Quand tu travaillais à l'hôpital, tu ___ le personnel malgré un salaire bas.","v":"soutenir","p":1,"n":"s","c":"« Quand tu travaillais » : habitude passée → imparfait"},
@@ -51,9 +51,8 @@ export default {
       {"t":"Bien que j'___ le projet du lac hier, la mairie n'a pas donné d'argent.","v":"soutenir","p":0,"n":"s","c":"« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"},
     ],
     'cond.present': [
-      {"t":"Avec plus de moyens, est-ce que les bénévoles ___ la rénovation du patrimoine de l'hôpital ?","v":"soutenir","p":5,"n":"p","c":"« Avec plus de moyens » : hypothèse irréelle → conditionnel présent"},
       {"t":"Si je pouvais, je ___ mes parents dans leur projet de jardin.","v":"soutenir","p":0,"n":"s","c":"« Si » + imparfait (« pouvais ») : hypothèse → conditionnel présent"},
-      {"t":"Avec un peu plus de moyens, est-ce que nous ___ le musée proche de chez nous ?","v":"soutenir","p":3,"n":"p","c":"« Avec un peu plus de » : condition irréelle → conditionnel présent"},
+      {"t":"Au cas où le conseil refuserait, nous ne ___ pas le grand projet de bibliothèque.","v":"soutenir","p":3,"n":"p","c":"« Au cas où » : hypothèse → conditionnel présent"},
       {"t":"Au cas où le pont serait fermé, est-ce que le maire ___ les commerçants pour l'avenir ?","v":"soutenir","p":2,"g":"m","n":"s","c":"« Au cas où » : hypothèse éventuelle → conditionnel présent"},
       {"t":"Si la montagne et la forêt étaient menacées, vous ___ la pétition des habitants.","v":"soutenir","p":4,"c":"« Si » + imparfait : hypothèse → conditionnel présent"},
     ],

@@ -123,23 +123,20 @@
    *prendre · 3p · « Ça m'étonnerait que » + « hier » : doute sur un fait passé → subjonctif passé*  
    `prendre.subj.passe.r3.01` · rendez-vous, patron
 
-## Conditionnel · Présent (6)
+## Conditionnel · Présent (5)
 
-1. Sans mes collègues, je **prendrais** le risque de quitter la ville.  
-   *prendre · 1s · « Sans » + « mes collègues » : hypothèse irréelle → conditionnel présent*  
-   `prendre.cond.present.r1.06` · collègue, ville
-2. Dans un monde idéal, le directeur **prendrait** le temps de préparer le colloque.  
+1. Dans un monde idéal, le directeur **prendrait** le temps de préparer le colloque.  
    *prendre · 3s · « Dans un monde idéal » : situation irréelle → conditionnel présent*  
    `prendre.cond.present.r1.01` · directeur, temps, colloque
-3. Si mes amies avaient plus de temps, elles **prendraient** une décision mieux réfléchie pour leur avenir.  
+2. Si mes amies avaient plus de temps, elles **prendraient** une décision mieux réfléchie pour leur avenir.  
    *prendre · 3p · « Si » + imparfait (« avaient ») : hypothèse → conditionnel présent*  
    `prendre.cond.present.r4.05` · décision, avenir
-4. Si tu avais une soirée libre, est-ce que tu **prendrais** un verre de vin avec moi ?  
+3. Si tu avais une soirée libre, est-ce que tu **prendrais** un verre de vin avec moi ?  
    *prendre · 2s · « Si » + imparfait (« avais ») : hypothèse → conditionnel présent*  
    `prendre.cond.present.r4.04` · libre, vin
-5. Bon, au cas où le pont serait fermé, nous **prendrions** un nouveau chemin.  
+4. Bon, au cas où le pont serait fermé, nous **prendrions** un nouveau chemin.  
    *prendre · 1p · « au cas où » : hypothèse éventuelle → conditionnel présent*  
    `prendre.cond.present.r4.06` · pont, nouveau
-6. Avec un peu plus de temps, vous **prendriez** votre dîner calmement.  
-   *prendre · 2p · « Avec un peu plus de temps » : hypothèse → conditionnel présent*  
-   `prendre.cond.present.r3.02.fix` · dîner, calmement
+5. Franchement, à ma place, vous **prendriez** le journal du matin.  
+   *prendre · 2p · « à ma place » : conseil hypothétique → conditionnel présent*  
+   `prendre.cond.present.r2.05` · journal, matin

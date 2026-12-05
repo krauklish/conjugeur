@@ -531,19 +531,19 @@
   ],
   "cond.present": [
    {
-    "id": "venir.cond.present.r1.07",
-    "text": "Avec un peu plus de temps, je ___ au palais avec mon ami et ma grand-mère.",
+    "id": "venir.cond.present.r2.02",
+    "text": "À ta place, je ___ au repas, c'est un bon conseil.",
     "verb": "venir",
     "person": 0,
     "subject": "je",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "palais",
-     "grand-mère",
-     "ami"
+     "repas",
+     "bon",
+     "conseil"
     ],
-    "cue": "« Avec un peu plus de temps » : hypothèse irréelle → conditionnel présent"
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
    },
    {
     "id": "venir.cond.present.r1.11",

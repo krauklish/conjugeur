@@ -524,20 +524,6 @@
   ],
   "cond.present": [
    {
-    "id": "prendre.cond.present.r1.06",
-    "text": "Sans mes collègues, je ___ le risque de quitter la ville.",
-    "verb": "prendre",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "collègue",
-     "ville"
-    ],
-    "cue": "« Sans » + « mes collègues » : hypothèse irréelle → conditionnel présent"
-   },
-   {
     "id": "prendre.cond.present.r1.01",
     "text": "Dans un monde idéal, le directeur ___ le temps de préparer le colloque.",
     "verb": "prendre",
@@ -595,18 +581,18 @@
     "cue": "« au cas où » : hypothèse éventuelle → conditionnel présent"
    },
    {
-    "id": "prendre.cond.present.r3.02.fix",
-    "text": "Avec un peu plus de temps, vous ___ votre dîner calmement.",
+    "id": "prendre.cond.present.r2.05",
+    "text": "Franchement, à ma place, vous ___ le journal du matin.",
     "verb": "prendre",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "dîner",
-     "calmement"
+     "journal",
+     "matin"
     ],
-    "cue": "« Avec un peu plus de temps » : hypothèse → conditionnel présent"
+    "cue": "« à ma place » : conseil hypothétique → conditionnel présent"
    }
   ]
  }

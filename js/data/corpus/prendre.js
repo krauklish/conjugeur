@@ -52,12 +52,11 @@ export default {
       {"t":"Ça m'étonnerait que mes collègues ___ rendez-vous avec le patron hier.","v":"prendre","p":5,"n":"p","c":"« Ça m'étonnerait que » + « hier » : doute sur un fait passé → subjonctif passé"},
     ],
     'cond.present': [
-      {"t":"Sans mes collègues, je ___ le risque de quitter la ville.","v":"prendre","p":0,"n":"s","c":"« Sans » + « mes collègues » : hypothèse irréelle → conditionnel présent"},
       {"t":"Dans un monde idéal, le directeur ___ le temps de préparer le colloque.","v":"prendre","p":2,"g":"m","n":"s","c":"« Dans un monde idéal » : situation irréelle → conditionnel présent"},
       {"t":"Si mes amies avaient plus de temps, elles ___ une décision mieux réfléchie pour leur avenir.","v":"prendre","p":5,"g":"f","n":"p","c":"« Si » + imparfait (« avaient ») : hypothèse → conditionnel présent"},
       {"t":"Si tu avais une soirée libre, est-ce que tu ___ un verre de vin avec moi ?","v":"prendre","p":1,"n":"s","c":"« Si » + imparfait (« avais ») : hypothèse → conditionnel présent"},
       {"t":"Bon, au cas où le pont serait fermé, nous ___ un nouveau chemin.","v":"prendre","p":3,"n":"p","c":"« au cas où » : hypothèse éventuelle → conditionnel présent"},
-      {"t":"Avec un peu plus de temps, vous ___ votre dîner calmement.","v":"prendre","p":4,"c":"« Avec un peu plus de temps » : hypothèse → conditionnel présent"},
+      {"t":"Franchement, à ma place, vous ___ le journal du matin.","v":"prendre","p":4,"c":"« à ma place » : conseil hypothétique → conditionnel présent"},
     ],
   },
 };

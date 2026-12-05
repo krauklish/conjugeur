@@ -133,18 +133,19 @@
     "cue": "« Une seule fois » : fait unique et borné → passé composé"
    },
    {
-    "id": "soutenir.ind.pc.r4.05",
-    "text": "Dis donc, hier, tu ___ ton avis devant tout le monde, quel beau geste !",
+    "id": "soutenir.ind.pc.r1.01",
+    "text": "Hier, au colloque, tu ___ ce présentateur ukrainien devant tout le monde.",
     "verb": "soutenir",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "avis",
-     "beau"
+     "colloque",
+     "présentateur",
+     "ukrainien"
     ],
-    "cue": "« hier » : action unique et datée → passé composé"
+    "cue": "« Hier » : action ponctuelle passée et achevée → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -500,20 +501,6 @@
   ],
   "cond.present": [
    {
-    "id": "soutenir.cond.present.r1.05",
-    "text": "Avec plus de moyens, est-ce que les bénévoles ___ la rénovation du patrimoine de l'hôpital ?",
-    "verb": "soutenir",
-    "person": 5,
-    "subject": "les bénévoles",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "patrimoine",
-     "hôpital"
-    ],
-    "cue": "« Avec plus de moyens » : hypothèse irréelle → conditionnel présent"
-   },
-   {
     "id": "soutenir.cond.present.r3.02",
     "text": "Si je pouvais, je ___ mes parents dans leur projet de jardin.",
     "verb": "soutenir",
@@ -528,18 +515,19 @@
     "cue": "« Si » + imparfait (« pouvais ») : hypothèse → conditionnel présent"
    },
    {
-    "id": "soutenir.cond.present.r3.07",
-    "text": "Avec un peu plus de moyens, est-ce que nous ___ le musée proche de chez nous ?",
+    "id": "soutenir.cond.present.r2.06",
+    "text": "Au cas où le conseil refuserait, nous ne ___ pas le grand projet de bibliothèque.",
     "verb": "soutenir",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "musée",
-     "proche"
+     "conseil",
+     "grand",
+     "bibliothèque"
     ],
-    "cue": "« Avec un peu plus de » : condition irréelle → conditionnel présent"
+    "cue": "« Au cas où » : hypothèse → conditionnel présent"
    },
    {
     "id": "soutenir.cond.present.r4.06",

@@ -7,7 +7,7 @@ export default {
     'ind.present': [
       {"t":"Quand il fait beau, vous ___ des fleurs près du grand puits, c'est toujours pareil.","v":"cueillir","p":4,"c":"« Quand il fait beau » : fait habituel, vrai maintenant → présent"},
       {"t":"Quand je vais en forêt, je ___ des fougères selon la méthode de mon grand-père.","v":"cueillir","p":0,"n":"s","c":"« Quand je vais en forêt » : habitude actuelle → présent"},
-      {"t":"En ce moment, les gamins ___ des mûres : c'est bon, ton conseil marche.","v":"cueillir","p":5,"n":"p","c":"« En ce moment » : action en cours → présent"},
+      {"t":"En ce moment, les enfants ___ des baies sucrées dans le bois près du parc.","v":"cueillir","p":5,"n":"p","c":"« En ce moment » : action en cours → présent"},
       {"t":"En ce moment, Léa ___ du romarin sur la branche pour ses pâtes.","v":"cueillir","p":2,"g":"f","n":"s","c":"« En ce moment » : action en cours → présent"},
     ],
     'ind.pc': [

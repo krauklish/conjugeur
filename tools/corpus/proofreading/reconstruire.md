@@ -39,7 +39,7 @@
    *prédire · 1s · « d'hier » : événement passé daté et terminé → passé composé*  
    `reconstruire.ind.pc.r4.01` · randonnée, message
 
-## Imparfait (6)
+## Imparfait (5)
 
 1. Autrefois, le chômeur de la plage **prédisait** la pluie aux touristes.  
    *prédire · 3s · « Autrefois » : habitude passée → imparfait*  
@@ -56,9 +56,6 @@
 5. — À l'époque, nous **reconstruisions** souvent ce vieux mur en pierre, c'était ennuyeux.  
    *reconstruire · 1p · « À l'époque » : habitude passée → imparfait*  
    `reconstruire.ind.imparfait.r3.02` · souvent, pierre, ennuyeux
-6. — À l'époque, tu **prédisais** toujours la météo avant la randonnée, mon vieux.  
-   *prédire · 2s · « À l'époque » : habitude passée → imparfait*  
-   `reconstruire.ind.imparfait.r4.02` · randonnée, vieux
 
 ## Futur simple (5)
 

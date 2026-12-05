@@ -163,20 +163,6 @@
      "ennuyeux"
     ],
     "cue": "« À l'époque » : habitude passée → imparfait"
-   },
-   {
-    "id": "reconstruire.ind.imparfait.r4.02",
-    "text": "— À l'époque, tu ___ toujours la météo avant la randonnée, mon vieux.",
-    "verb": "prédire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "randonnée",
-     "vieux"
-    ],
-    "cue": "« À l'époque » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [

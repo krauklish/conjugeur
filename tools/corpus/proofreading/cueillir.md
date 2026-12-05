@@ -8,9 +8,9 @@
 2. Quand je vais en forêt, je **cueille** des fougères selon la méthode de mon grand-père.  
    *cueillir · 1s · « Quand je vais en forêt » : habitude actuelle → présent*  
    `cueillir.ind.present.r3.03` · fougère, méthode
-3. En ce moment, les gamins **cueillent** des mûres : c'est bon, ton conseil marche.  
+3. En ce moment, les enfants **cueillent** des baies sucrées dans le bois près du parc.  
    *cueillir · 3p · « En ce moment » : action en cours → présent*  
-   `cueillir.ind.present.r2.09` · bon, conseil
+   `cueillir.ind.present.r1.06` · sucré, bois, parc
 4. En ce moment, Léa **cueille** du romarin sur la branche pour ses pâtes.  
    *cueillir · 3s · « En ce moment » : action en cours → présent*  
    `cueillir.ind.present.r4.01` · branche, pâtes

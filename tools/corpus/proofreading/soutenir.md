@@ -32,9 +32,9 @@
 3. Une seule fois, vous **avez soutenu** un bon projet de puits.  
    *soutenir · 2p · « Une seule fois » : fait unique et borné → passé composé*  
    `soutenir.ind.pc.r2.05` · bon, puits
-4. Dis donc, hier, tu **as soutenu** ton avis devant tout le monde, quel beau geste !  
-   *soutenir · 2s · « hier » : action unique et datée → passé composé*  
-   `soutenir.ind.pc.r4.05` · avis, beau
+4. Hier, au colloque, tu **as soutenu** ce présentateur ukrainien devant tout le monde.  
+   *soutenir · 2s · « Hier » : action ponctuelle passée et achevée → passé composé*  
+   `soutenir.ind.pc.r1.01` · colloque, présentateur, ukrainien
 
 ## Imparfait (6)
 
@@ -120,20 +120,17 @@
    *soutenir · 1s · « Bien que » + « hier » : concession sur un fait passé → subjonctif passé*  
    `soutenir.subj.passe.r4.03` · lac, argent
 
-## Conditionnel · Présent (5)
+## Conditionnel · Présent (4)
 
-1. Avec plus de moyens, est-ce que les bénévoles **soutiendraient** la rénovation du patrimoine de l'hôpital ?  
-   *soutenir · 3p · « Avec plus de moyens » : hypothèse irréelle → conditionnel présent*  
-   `soutenir.cond.present.r1.05` · patrimoine, hôpital
-2. Si je pouvais, je **soutiendrais** mes parents dans leur projet de jardin.  
+1. Si je pouvais, je **soutiendrais** mes parents dans leur projet de jardin.  
    *soutenir · 1s · « Si » + imparfait (« pouvais ») : hypothèse → conditionnel présent*  
    `soutenir.cond.present.r3.02` · parents, jardin
-3. Avec un peu plus de moyens, est-ce que nous **soutiendrions** le musée proche de chez nous ?  
-   *soutenir · 1p · « Avec un peu plus de » : condition irréelle → conditionnel présent*  
-   `soutenir.cond.present.r3.07` · musée, proche
-4. Au cas où le pont serait fermé, est-ce que le maire **soutiendrait** les commerçants pour l'avenir ?  
+2. Au cas où le conseil refuserait, nous ne **soutiendrions** pas le grand projet de bibliothèque.  
+   *soutenir · 1p · « Au cas où » : hypothèse → conditionnel présent*  
+   `soutenir.cond.present.r2.06` · conseil, grand, bibliothèque
+3. Au cas où le pont serait fermé, est-ce que le maire **soutiendrait** les commerçants pour l'avenir ?  
    *soutenir · 3s · « Au cas où » : hypothèse éventuelle → conditionnel présent*  
    `soutenir.cond.present.r4.06` · pont, avenir
-5. Si la montagne et la forêt étaient menacées, vous **soutiendriez** la pétition des habitants.  
+4. Si la montagne et la forêt étaient menacées, vous **soutiendriez** la pétition des habitants.  
    *soutenir · 2p · « Si » + imparfait : hypothèse → conditionnel présent*  
    `soutenir.cond.present.r4.01` · montagne, forêt

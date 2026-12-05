@@ -9,7 +9,6 @@ export default {
       {"t":"En ce moment, il ___ le journal de côté, sur le conseil de sa nouvelle femme.","v":"mettre","p":2,"g":"m","n":"s","c":"« En ce moment » : action en cours → présent"},
       {"t":"Quand vous êtes fatigués, vous ___ de la crème et vous êtes prêts à dormir.","v":"mettre","p":4,"n":"p","c":"« Quand vous êtes fatigués » : habitude actuelle → présent"},
       {"t":"En ce moment, les adolescents ___ leur santé en danger, c'est sérieux.","v":"mettre","p":5,"n":"p","c":"« En ce moment » : action en cours → présent"},
-      {"t":"Ben quoi, tu ___ le vin au frigo maintenant, non ?","v":"mettre","p":1,"n":"s","c":"« maintenant » : action en cours → présent"},
       {"t":"Ces jours-ci, je ___ mes cours de droit dans un classeur.","v":"mettre","p":0,"n":"s","c":"« Ces jours-ci » : situation actuelle → présent"},
     ],
     'ind.pc': [

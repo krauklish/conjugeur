@@ -1,6 +1,6 @@
 # mettre
 
-## Présent (6)
+## Présent (5)
 
 1. Tous les matins, nous **mettons** un t-shirt propre avant de voir nos collègues.  
    *mettre · 1p · « Tous les matins » : habitude répétée → présent*  
@@ -14,10 +14,7 @@
 4. En ce moment, les adolescents **mettent** leur santé en danger, c'est sérieux.  
    *mettre · 3p · « En ce moment » : action en cours → présent*  
    `mettre.ind.present.r2.14` · adolescent, santé, sérieux
-5. Ben quoi, tu **mets** le vin au frigo maintenant, non ?  
-   *mettre · 2s · « maintenant » : action en cours → présent*  
-   `mettre.ind.present.r4.01` · vin, frigo
-6. Ces jours-ci, je **mets** mes cours de droit dans un classeur.  
+5. Ces jours-ci, je **mets** mes cours de droit dans un classeur.  
    *mettre · 1s · « Ces jours-ci » : situation actuelle → présent*  
    `mettre.ind.present.r4.08` · cours, droit
 

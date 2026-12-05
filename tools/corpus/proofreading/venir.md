@@ -128,9 +128,9 @@
 
 ## Conditionnel · Présent (6)
 
-1. Avec un peu plus de temps, je **viendrais** au palais avec mon ami et ma grand-mère.  
-   *venir · 1s · « Avec un peu plus de temps » : hypothèse irréelle → conditionnel présent*  
-   `venir.cond.present.r1.07` · palais, grand-mère, ami
+1. À ta place, je **viendrais** au repas, c'est un bon conseil.  
+   *venir · 1s · « À ta place » : conseil hypothétique → conditionnel présent*  
+   `venir.cond.present.r2.02` · repas, bon, conseil
 2. Au cas où il neigerait, vous **viendriez** chercher du bois avec un manteau chaud.  
    *venir · 2p · « Au cas où » : éventualité → conditionnel présent*  
    `venir.cond.present.r1.11` · bois, manteau

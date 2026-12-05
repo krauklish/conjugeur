@@ -32,16 +32,17 @@
     "cue": "« Quand je vais en forêt » : habitude actuelle → présent"
    },
    {
-    "id": "cueillir.ind.present.r2.09",
-    "text": "En ce moment, les gamins ___ des mûres : c'est bon, ton conseil marche.",
+    "id": "cueillir.ind.present.r1.06",
+    "text": "En ce moment, les enfants ___ des baies sucrées dans le bois près du parc.",
     "verb": "cueillir",
     "person": 5,
-    "subject": "les gamins",
+    "subject": "les enfants",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "bon",
-     "conseil"
+     "sucré",
+     "bois",
+     "parc"
     ],
     "cue": "« En ce moment » : action en cours → présent"
    },

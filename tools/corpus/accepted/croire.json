@@ -176,18 +176,18 @@
     "cue": "« Quand vous étiez » : description ou habitude passée → imparfait"
    },
    {
-    "id": "croire.ind.imparfait.r2.04",
-    "text": "Avant, ce gamin timide ___ à tout, même à la lampe magique.",
+    "id": "croire.ind.imparfait.r1.02",
+    "text": "Quand ma sœur vivait en banlieue, elle ne ___ pas les lettres du maire.",
     "verb": "croire",
     "person": 2,
-    "subject": "ce gamin timide",
-    "gender": "m",
+    "subject": "elle",
+    "gender": "f",
     "number": "s",
     "lemmas": [
-     "timide",
-     "lampe"
+     "banlieue",
+     "lettre"
     ],
-    "cue": "« Avant » : habitude passée, état d'un temps révolu → imparfait"
+    "cue": "« Quand » + imparfait : situation passée décrite, habitude → imparfait"
    },
    {
     "id": "croire.ind.imparfait.r3.03.fix",
