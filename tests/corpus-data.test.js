@@ -34,13 +34,17 @@ test('every shipped sentence builds an exercise the checker accepts', () => {
   }
 });
 
-test('a pattern with a corpus has every form, and each of its verbs in every form', () => {
+test('a pattern with a corpus has every form with 6 sentences, one of each person, and every verb in some form', () => {
   for (const p of acceptedPatterns()) {
     const acc = loadAccepted(p);
+    const met = new Set();
     for (const { id } of FORMS) {
-      const verbs = new Set((acc.forms[id] ?? []).map((s) => s.verb));
-      // Otherwise a learner who keeps only that verb would silently get generated sentences.
-      for (const v of patterns.verbsOf(p)) assert.ok(verbs.has(v), `${p} ${id}: no sentence with ${v}`);
+      const list = acc.forms[id] ?? [];
+      assert.equal(list.length, 6, `${p} ${id}: ${list.length} sentences`);
+      for (const s of list) met.add(s.verb);
     }
+    // An item is too short for a pattern of 20 verbs: the seven forms together must show them all,
+    // otherwise a learner who keeps only that verb would never see a written sentence of it.
+    for (const v of patterns.verbsOf(p)) assert.ok(met.has(v), `${p}: no sentence with ${v}`);
   }
 });

@@ -1,7 +1,7 @@
 # Sentence corpus: how it is made
 
 The corpus is the set of pre-written practice sentences that ship with the app
-(`js/data/corpus/`), 60 per conjugation pattern × form. They are written, tested and reviewed by
+(`js/data/corpus/`), 6 per conjugation pattern × form (`ITEM_SIZE`; the first 8 patterns were written at 60 and cut to 6). They are written, tested and reviewed by
 Claude subagents **inside a Claude Code session**; no script calls a model, and the app never
 does. This folder holds everything needed to do it again for the next patterns:
 
@@ -31,7 +31,7 @@ work/                     hand-over files to and from subagents (git-ignored)
 4. **Nobody grades their own work.** Writer, solver and reviewer are three different subagents;
    the solver sees only the blanked sentence and the infinitive. A sentence corrected by a reviewer
    is a new candidate and is solved and reviewed again, by others.
-5. **Reject rather than lower the bar.** If an item cannot reach 60 good sentences, it ships with
+5. **Reject rather than lower the bar.** If an item cannot reach 6 good sentences, it ships with
    fewer and the report says so.
 
 ## Procedure for a pattern
@@ -41,7 +41,7 @@ work/                     hand-over files to and from subagents (git-ignored)
 `node tools/corpus/pipeline.mjs <command>`.
 
 1. **Plan.** `npm run corpus -- plan --pattern <model> --round 1`
-   writes one slots file per form to `work/<model>/r1/<form>.slots.json`: 72 slots (60 plus 20 %),
+   writes one slots file per form to `work/<model>/r1/<form>.slots.json`: 9 slots by default (6 plus 50 %: a third to a half of the candidates are rejected),
    each with a verb of the pattern, a person and a menu of 8 lemmas (4 lesson words, 4 everyday
    ones, the least offered so far first). Verbs and persons are spread evenly.
 2. **Write.** One subagent per form (general-purpose, fresh context, run in parallel). Prompt:
@@ -67,13 +67,17 @@ work/                     hand-over files to and from subagents (git-ignored)
    (`<id>.fix`) that goes through steps 3 to 5 again.
 6. **Top up.** `npm run corpus -- status` shows what each item has. `plan --round 2` (then 3…)
    writes slots only for what is missing, with persons and verbs chosen to fill the gaps; repeat
-   steps 2 to 5 with new tags until every item has 60 `ok`, or it is clear it will not.
-7. **Accept and build.** `npm run corpus -- accept` chooses up to 60 per item (persons and verbs
-   even, no more than 5 sentences with the same three first words, no more than 8 cues with the
-   same trigger), puts them in their final order (verb, person, lemmas and openings interleaved)
-   and writes `accepted/<model>.json`; spare `ok` sentences stay in the state. Then
-   `npm run corpus -- build` (writes `js/data/corpus/` and `proofreading/`), `npm run validate`,
-   `npm test`, `npm run sw`.
+   steps 2 to 5 with new tags until every item has 6 `ok` sentences of the persons it still lacks, or it is clear it will not.
+7. **Accept and build.** `npm run corpus -- accept` chooses 6 per item: one of each person (« il »
+   only for falloir), no verb more than its even share (a pattern of 20 verbs shows each verb at
+   most once per item), no more than 2 sentences with the same three first words or the same cue
+   trigger, preferring verbs not yet met in the pattern's other forms, lemmas used least in the
+   rest of the corpus and sentences the solver did not hesitate about. It puts them in their final
+   order (verb, person, lemmas and openings interleaved) and writes `accepted/<model>.json`; spare
+   `ok` sentences stay in the state. If the limits leave no candidate it stops short of 6 and says
+   so: plan another round for the persons it lacks. Then `npm run corpus -- build` (writes
+   `js/data/corpus/` and `proofreading/`), `npm run validate`, `npm test`, `npm run sw`.
+   (`npm run corpus -- crop` cuts accepted items down to 6; it was run once for the first 8 patterns.)
 8. **Report** `npm run corpus -- stats`: written, rejected at each stage and why, accepted.
 
 ## After proofreading

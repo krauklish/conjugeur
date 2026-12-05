@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { checkSentence, checkSet, splitMarked, slugOf, triggerOf } from '../tools/corpus/lib.mjs';
 import { hasLemma, VOCAB } from '../tools/corpus/vocab.mjs';
-import { patterns, conj, renderModule, personsOf, chooseWithin } from '../tools/corpus/pipeline.mjs';
+import { patterns, conj, renderModule, personsOf, choose } from '../tools/corpus/pipeline.mjs';
 
 const ctx = { conj, patterns };
 const good = {
@@ -179,14 +179,57 @@ test('reflexive verbs: the pronoun is inside the blank and the answer', () => {
   assert.deepEqual(checkSentence({ ...lever, pattern: "~s'arrêter", verb: "s'arrêter", answer: "m'arrête", text: 'Le soir, je ___ de travailler à dix-huit heures précises.', lemmas: ['soir', 'travail'], cue: '« Le soir » : habitude → présent' }, ctx).filter((p) => !/^lemmas/.test(p)), []);
 });
 
-test('accept picks within the variety caps of the size it ends up with', () => {
-  // 30 candidates, 24 of them quoting « si »: a full item (60) would allow 8 of those, but an item
-  // that can only hold the 6 other cues plus some « si » must obey the caps scaled to its own size.
+test('choose fills an item of 6: one of each person, no verb twice in a big pattern, caps on openings and triggers', () => {
+  const verbs = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
   const cands = [];
-  for (let i = 0; i < 24; i++) cands.push({ verb: 'parler', person: i % 6, text: `Phrase ${i} sur un sujet ${'x'.repeat(i + 1)} ___ ici.`, lemmas: [`a${i}`], cue: `« Si » + imparfait : hypothèse → conditionnel présent` });
-  for (let i = 0; i < 6; i++) cands.push({ verb: 'parler', person: i % 6, text: `Autre ${i} sujet ${'y'.repeat(i + 1)} ___ là.`, lemmas: [`b${i}`], cue: `« à ta place${i} » : conseil → conditionnel présent` });
-  const picked = chooseWithin(cands, 60, ['parler']);
-  const si = picked.filter((c) => triggerOf(c.cue) === 'si').length;
-  assert.ok(si <= Math.max(2, Math.ceil((8 * picked.length) / 60)), `${si} « si » cues in ${picked.length}`);
-  assert.ok(picked.length >= 6 && picked.length < 30);
+  // 48 candidates: persons and verbs cycle; 36 of them quote the same trigger; 6 sentences open alike.
+  for (let i = 0; i < 48; i++) cands.push({ id: `c${i}`, verb: verbs[(i < 36 ? i : i + 3) % 8], person: i % 6, text: `Début${Math.floor(i / 6)} mot encore, ils ___ ${'x'.repeat(i + 1)} ici.`, lemmas: [`l${i}`], cue: i < 36 ? '« Si » : hypothèse → conditionnel présent' : `« t${i} » : x → conditionnel présent` });
+  const picked = choose([], cands, 6, { verbs, persons: [0, 1, 2, 3, 4, 5] });
+  assert.equal(picked.length, 6);
+  assert.deepEqual(picked.map((c) => c.person).sort(), [0, 1, 2, 3, 4, 5]);
+  assert.equal(new Set(picked.map((c) => c.verb)).size, 6, 'no verb twice while 8 verbs are available');
+  assert.ok(picked.filter((c) => triggerOf(c.cue) === 'si').length <= 2);
+  assert.ok(picked.every((c, i) => i === 0 || cands.indexOf(c) > cands.indexOf(picked[i - 1])), 'returned in the pool\'s order');
+});
+
+test('choose prefers verbs not yet met in the pattern\'s other forms, and lemmas used least', () => {
+  const verbs = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
+  const cands = [];
+  for (let i = 0; i < 16; i++) cands.push({ id: `c${i}`, verb: verbs[i % 8], person: i % 6, text: `Phrase ${i} ${'x'.repeat(i + 1)} ___ ${'y'.repeat(i + 1)}.`, lemmas: [`l${i}`], cue: `« t${i} » : x → présent` });
+  const verbUse = new Map([['a', 1], ['b', 1], ['c', 1], ['d', 1]]);
+  const picked = choose([], cands, 6, { verbs, persons: [0, 1, 2, 3, 4, 5], verbUse });
+  assert.equal(picked.filter((c) => ['e', 'f', 'g', 'h'].includes(c.verb)).length, 4, 'the four unmet verbs are taken first');
+  // Two candidates per person, same verb, one with lemmas used a lot elsewhere: the fresh ones win.
+  const twins = [];
+  for (let p = 0; p < 6; p++) for (const kind of ['worn', 'fresh']) twins.push({ id: `${kind}${p}`, verb: 'a', person: p, text: `Phrase ${kind}${p} ${'x'.repeat(p + 1)} ___ ici.`, lemmas: [`${kind}${p}`], cue: `« t${kind}${p} » : x → présent` });
+  const lemmaUse = new Map(twins.filter((c) => c.id.startsWith('worn')).map((c) => [c.lemmas[0], 9]));
+  const again = choose([], twins, 6, { verbs: ['a'], persons: [0, 1, 2, 3, 4, 5], lemmaUse });
+  assert.ok(again.every((c) => c.id.startsWith('fresh')), 'lemmas used least come first');
+});
+
+test('choose keeps what is there, stops short rather than break a limit, and handles one-person verbs', () => {
+  const only = (n) => Array.from({ length: n }, (_, i) => ({ id: `c${i}`, verb: 'falloir', person: 2, text: `Phrase ${i} ${'x'.repeat(i + 1)} ___ ${'y'.repeat(i + 1)}.`, lemmas: [`l${i}`], cue: `« t${i} » : x → présent` }));
+  assert.equal(choose([], only(20), 6, { verbs: ['falloir'], persons: [2] }).length, 6);
+  const kept = only(2);
+  assert.equal(choose(kept, only(20).slice(2), 6, { verbs: ['falloir'], persons: [2] }).length, 4);
+  // Only 3 persons in the pool: an item of 6 cannot be filled without a person twice, so it stays short.
+  const few = Array.from({ length: 12 }, (_, i) => ({ id: `c${i}`, verb: 'parler', person: i % 3, text: `Phrase ${i} ${'x'.repeat(i + 1)} ___ ${'y'.repeat(i + 1)}.`, lemmas: [`l${i}`], cue: `« t${i} » : x → présent` }));
+  assert.equal(choose([], few, 6, { verbs: ['parler'], persons: [0, 1, 2, 3, 4, 5] }).length, 3);
+});
+
+test('every verb of a pattern must turn up somewhere in its seven forms', () => {
+  const mk = (id, verb, person, form) => ({ ...good, id, form, verb, person, pattern: '~parler', text: `Phrase ${id} ${'x'.repeat(person + 3)} ___ ici encore.`, lemmas: [`l${id}`], cue: `« t${id} » : x → passé composé` });
+  const list = ['discuter', 'parler'].flatMap((v, k) => [0, 1, 2, 3, 4, 5].map((p) => mk(`${v}${p}`, v, p, k ? 'ind.pc' : 'ind.present')));
+  const none = checkSet(list.filter((s) => s.verb === 'parler'), { verbsOf: () => ['discuter', 'parler'], personsOf: () => [0, 1, 2, 3, 4, 5] });
+  has(none, /verb discuter has no sentence in any form/);
+  assert.deepEqual(checkSet(list, { verbsOf: () => ['discuter', 'parler'], personsOf: () => [0, 1, 2, 3, 4, 5] }).filter((p) => /no sentence in any form/.test(p)), []);
+});
+
+test('choose spreads an item over the persons a pattern has even when the cap would allow a lopsided one', () => {
+  // 5 persons, 6 sentences: the cap is 2 each, so 2, 2, 2, 0, 0 would respect it; evenness needs 2, 1, 1, 1, 1.
+  const pool = Array.from({ length: 20 }, (_, i) => ({ id: `c${i}`, verb: 'parler', person: [0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 3, 4, 4][i % 13] ?? 0, text: `Phrase ${i} ${'x'.repeat(i + 1)} ___ ${'y'.repeat(i + 1)}.`, lemmas: [`l${i}`], cue: `« t${i} » : x → présent` }));
+  const picked = choose([], pool, 6, { verbs: ['parler'], persons: [0, 1, 2, 3, 4] });
+  const per = [0, 1, 2, 3, 4].map((p) => picked.filter((c) => c.person === p).length);
+  assert.equal(picked.length, 6);
+  assert.ok(per.every((k) => k >= 1 && k <= 2), `persons ${per}`);
 });
