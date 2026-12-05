@@ -288,6 +288,21 @@
      "propre"
     ],
     "cue": "« Quand Marc aura réussi » : événement futur → futur simple"
+   },
+   {
+    "id": "congeler.ind.futur.r4.02",
+    "text": "Quand je serai expatrié, je ___ les fruits de mer que je ne trouve jamais.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "mer",
+     "jamais"
+    ],
+    "cue": "« Quand je serai expatrié » : action future après un changement à venir → futur simple"
    }
   ],
   "subj.present": [
@@ -360,6 +375,21 @@
      "famille"
     ],
     "cue": "« il faut que » + « Ce soir » : obligation présente → subjonctif présent"
+   },
+   {
+    "id": "congeler.subj.present.r4.01",
+    "text": "Il faut que nous ___ la soupe demain, sur le conseil de mon neveu expatrié.",
+    "verb": "congeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conseil",
+     "neveu",
+     "expatrié"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation à venir → subjonctif présent"
    }
   ],
   "subj.passe": [

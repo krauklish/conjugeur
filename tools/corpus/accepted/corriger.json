@@ -57,6 +57,36 @@
      "table"
     ],
     "cue": "« Actuellement » : action en cours au moment présent → présent"
+   },
+   {
+    "id": "corriger.ind.present.r4.03",
+    "text": "Tu es toujours en retard et tu ne ___ jamais tes erreurs devant l'équipe.",
+    "verb": "corriger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "retard",
+     "jamais",
+     "équipe"
+    ],
+    "cue": "« ne… jamais » : fait habituel, vrai en général → présent"
+   },
+   {
+    "id": "corriger.ind.present.r4.06",
+    "text": "Chaque fois que je suis libre, je ___ l'huile, puis je regarde un film.",
+    "verb": "ranger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "libre",
+     "huile",
+     "film"
+    ],
+    "cue": "« Chaque fois que » : habitude répétée → présent"
    }
   ],
   "ind.pc": [
@@ -492,6 +522,21 @@
      "lundi"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "corriger.cond.present.r4.07",
+    "text": "Au cas où votre mère viendrait, vous ___ la télé avec vos fils.",
+    "verb": "partager",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mère",
+     "télé",
+     "fils"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
    }
   ]
  }

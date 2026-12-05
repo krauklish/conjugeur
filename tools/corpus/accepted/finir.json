@@ -71,6 +71,21 @@
      "travail"
     ],
     "cue": "« Chaque fois qu'un problème » : répétition, habitude → présent"
+   },
+   {
+    "id": "finir.ind.present.r4.03",
+    "text": "Est-ce que tu ___ toujours les films politiques avec ton neveu ?",
+    "verb": "finir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "film",
+     "politique",
+     "neveu"
+    ],
+    "cue": "« toujours » : habitude → présent"
    }
   ],
   "ind.pc": [
@@ -315,6 +330,21 @@
      "plage"
     ],
     "cue": "« un jour » : échéance non datée, question → futur simple"
+   },
+   {
+    "id": "finir.ind.futur.r4.04",
+    "text": "Un jour, tu ___ ton tour du monde, et ton neveu ira vivre à l'étranger.",
+    "verb": "finir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tour",
+     "neveu",
+     "étranger"
+    ],
+    "cue": "« Un jour » : projet lointain, prédiction → futur simple"
    }
   ],
   "subj.present": [

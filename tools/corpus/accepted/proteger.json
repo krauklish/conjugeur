@@ -143,6 +143,21 @@
      "randonnée"
     ],
     "cue": "« a surgi » + « puis » : événements uniques et successifs → passé composé"
+   },
+   {
+    "id": "proteger.ind.pc.r4.04",
+    "text": "Soudain, le chat a sauté : par chance, j'___ le modèle de mon neveu.",
+    "verb": "protéger",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chance",
+     "modèle",
+     "neveu"
+    ],
+    "cue": "« Soudain » : action brusque et ponctuelle → passé composé"
    }
   ],
   "ind.imparfait": [

@@ -157,6 +157,21 @@
      "norvégien"
     ],
     "cue": "« Trois fois » : nombre précis d'essais, achevés → passé composé"
+   },
+   {
+    "id": "essayer.ind.pc.r4.02",
+    "text": "Une fois, tu ___ ta chance en politique, comme ton neveu.",
+    "verb": "essayer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chance",
+     "politique",
+     "neveu"
+    ],
+    "cue": "« Une fois » : action unique et bornée → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -229,6 +244,21 @@
      "question"
     ],
     "cue": "« Quand tu étais étudiant » : période passée, habitude → imparfait"
+   },
+   {
+    "id": "essayer.ind.imparfait.r4.01",
+    "text": "Quand mes amis étaient à l'université, ils ___ de faire de la politique chaque automne.",
+    "verb": "essayer",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "université",
+     "politique",
+     "automne"
+    ],
+    "cue": "« chaque automne » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -301,6 +331,21 @@
      "parents"
     ],
     "cue": "« Quand vous déménagerez » : moment futur, pas encore arrivé → futur simple"
+   },
+   {
+    "id": "essayer.ind.futur.r4.03",
+    "text": "Quand notre neveu sera expatrié, est-ce que nous ___ de prendre un rendez-vous avec lui ?",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "expatrié",
+     "rendez-vous"
+    ],
+    "cue": "« Quand notre neveu sera » : action future après « quand » → futur simple"
    }
   ],
   "subj.present": [
@@ -446,6 +491,36 @@
      "projet"
     ],
     "cue": "« C'est dommage que » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "essayer.subj.passe.r4.02",
+    "text": "Tu es surpris que nous ___ de repeindre la chambre de ma mère l'automne dernier ?",
+    "verb": "essayer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chambre",
+     "mère",
+     "automne"
+    ],
+    "cue": "« surpris que » + « l'automne dernier » : étonnement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "essayer.subj.passe.r4.01",
+    "text": "Bien que j'___ le remède du médecin hier soir, je n'ai pas changé d'avis.",
+    "verb": "essayer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "médecin",
+     "soir",
+     "avis"
+    ],
+    "cue": "« Bien que » + « hier soir » : concession sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

@@ -130,6 +130,21 @@
      "rue"
     ],
     "cue": "« Hier » : événement daté et terminé → passé composé"
+   },
+   {
+    "id": "s-arreter.ind.pc.r4.06",
+    "text": "Mon neveu ? Figure-toi qu'il ___ de la politique après sa visite chez le médecin.",
+    "verb": "se distancier",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "politique",
+     "médecin"
+    ],
+    "cue": "« après sa visite chez le médecin » : changement ponctuel, fait accompli → passé composé"
    }
   ],
   "ind.imparfait": [

@@ -44,6 +44,35 @@
      "année"
     ],
     "cue": "« encore » : souvenir qui dure aujourd'hui → présent"
+   },
+   {
+    "id": "se-rappeler.ind.present.r3.02.fix",
+    "text": "Mes cousins ___ encore aujourd'hui le sentier du lac : nous avons bien ri ensemble !",
+    "verb": "se rappeler",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sentier",
+     "ensemble"
+    ],
+    "cue": "« encore aujourd'hui » : souvenir qui dure jusqu'à maintenant → présent"
+   },
+   {
+    "id": "se-rappeler.ind.present.r4.05",
+    "text": "Est-ce que vous ___ encore le film de la télé ?",
+    "verb": "se rappeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "film",
+     "télé",
+     "encore"
+    ],
+    "cue": "« encore » : ce qui dure encore aujourd'hui → présent"
    }
   ],
   "ind.pc": [
@@ -102,6 +131,20 @@
      "ordinateur"
     ],
     "cue": "« Après des heures de recherche » : durée bornée, résultat final → passé composé"
+   },
+   {
+    "id": "se-rappeler.ind.pc.r4.03",
+    "text": "Tout à coup, en voyant la mer, je ___ mon retard au travail.",
+    "verb": "se rappeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mer",
+     "retard"
+    ],
+    "cue": "« Tout à coup » : événement soudain et borné → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -419,6 +462,20 @@
      "samedi"
     ],
     "cue": "« est possible que » + « samedi dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-rappeler.subj.passe.r4.01",
+    "text": "Je ne crois pas que je ___ l'avis du médecin hier.",
+    "verb": "se rappeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "médecin"
+    ],
+    "cue": "« Je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -449,6 +506,20 @@
      "rue"
     ],
     "cue": "« Si » + imparfait : hypothèse dans une question → conditionnel présent"
+   },
+   {
+    "id": "se-rappeler.cond.present.r4.01",
+    "text": "Si on lui demandait le nom du magasin près de l'arbre, il ne ___ pas.",
+    "verb": "se rappeler",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "magasin",
+     "arbre"
+    ],
+    "cue": "« Si » + imparfait : hypothèse, réponse imaginée → conditionnel présent"
    }
   ]
  }

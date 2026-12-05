@@ -115,6 +115,21 @@
      "mot"
     ],
     "cue": "« puis » : suite d'actions uniques → passé composé"
+   },
+   {
+    "id": "se-lever.ind.pc.r4.02",
+    "text": "Épuisée par le film d'hier soir, je ___ tôt pour aider mon équipe.",
+    "verb": "se lever",
+    "person": 0,
+    "subject": "je",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "film",
+     "soir",
+     "équipe"
+    ],
+    "cue": "« d'hier soir » : événement passé unique et daté → passé composé"
    }
   ],
   "ind.imparfait": [

@@ -144,6 +144,36 @@
      "peur"
     ],
     "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "sentir.ind.imparfait.r4.02",
+    "text": "Quand tu payais le loyer, est-ce que l'immeuble ___ parfois les ordures ?",
+    "verb": "sentir",
+    "person": 2,
+    "subject": "l'immeuble",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "loyer",
+     "parfois",
+     "ordures"
+    ],
+    "cue": "« parfois » : habitude passée répétée → imparfait"
+   },
+   {
+    "id": "sentir.ind.imparfait.r4.04",
+    "text": "Quand je rentrais de l'étranger, je ___ encore l'odeur de ma valise.",
+    "verb": "sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "étranger",
+     "encore",
+     "valise"
+    ],
+    "cue": "« Quand je rentrais » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -347,6 +377,21 @@
      "problème"
     ],
     "cue": "« Bien que » + « l'an dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "sentir.subj.passe.r4.03",
+    "text": "Est-ce qu'il est possible que vous ___ la cendre lundi dernier dans la chambre ?",
+    "verb": "sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "cendre",
+     "chambre",
+     "lundi"
+    ],
+    "cue": "« il est possible que » + « lundi dernier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -449,6 +494,21 @@
      "argent"
     ],
     "cue": "« Soudain » : fait soudain, ponctuel → passé composé"
+   },
+   {
+    "id": "sentir.ind.pc.r4.08",
+    "text": "Une seule fois, à l'étranger, vous ___ que votre avis comptait malgré le retard.",
+    "verb": "sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "étranger",
+     "avis",
+     "retard"
+    ],
+    "cue": "« Une seule fois » : événement unique → passé composé"
    }
   ]
  }

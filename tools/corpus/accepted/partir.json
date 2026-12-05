@@ -550,6 +550,20 @@
      "vraiment"
     ],
     "cue": "« Si cette cloison nous gênait » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "partir.cond.present.r3.01.fix",
+    "text": "Si le chef le demandait, Hugo ___ avec l'équipe, tous ensemble.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "Hugo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "ensemble"
+    ],
+    "cue": "« Si » + imparfait (« demandait ») : hypothèse → conditionnel présent"
    }
   ]
  }

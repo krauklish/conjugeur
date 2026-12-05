@@ -57,6 +57,21 @@
      "randonnée"
     ],
     "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "commencer.ind.present.r4.06",
+    "text": "Chaque automne, nous ___ un plan et nous demandons l'avis de l'équipe.",
+    "verb": "tracer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "automne",
+     "avis",
+     "équipe"
+    ],
+    "cue": "« Chaque automne » : habitude présente → présent"
    }
   ],
   "ind.pc": [
@@ -187,6 +202,21 @@
      "ennuyeux"
     ],
     "cue": "« Quand tu étais jeune » : habitude passée → imparfait"
+   },
+   {
+    "id": "commencer.ind.imparfait.r4.03",
+    "text": "« Le film ___ déjà à la télé quand ton neveu est arrivé ! »",
+    "verb": "commencer",
+    "person": 2,
+    "subject": "Le film",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "film",
+     "télé",
+     "neveu"
+    ],
+    "cue": "« quand ton neveu est arrivé » : événement qui interrompt une action en cours → imparfait"
    }
   ],
   "ind.futur": [

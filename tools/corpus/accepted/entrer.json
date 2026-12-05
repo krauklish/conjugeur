@@ -71,6 +71,21 @@
      "toujours"
     ],
     "cue": "« D'habitude » : habitude actuelle → présent"
+   },
+   {
+    "id": "entrer.ind.present.r4.05",
+    "text": "Tous les samedis, tu ___ dans la forêt avec l'équipe quand tu es libre.",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "forêt",
+     "équipe",
+     "libre"
+    ],
+    "cue": "« Tous les samedis » : habitude → présent"
    }
   ],
   "ind.pc": [

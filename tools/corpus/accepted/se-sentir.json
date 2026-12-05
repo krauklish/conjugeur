@@ -243,6 +243,21 @@
      "citoyen"
     ],
     "cue": "« Quand » + futur : événement à venir, la suite aussi → futur simple"
+   },
+   {
+    "id": "se-sentir.ind.futur.r4.04",
+    "text": "Quand Inès verra la mer, elle ___ soulagée et avancera lentement avec sa valise.",
+    "verb": "se sentir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mer",
+     "lentement",
+     "valise"
+    ],
+    "cue": "« Quand Inès verra » : événement futur, quand + futur → futur simple"
    }
   ],
   "subj.present": [
@@ -476,6 +491,51 @@
      "langue"
     ],
     "cue": "« Tout à coup » : changement soudain, moment précis → passé composé"
+   },
+   {
+    "id": "se-sentir.ind.pc.r4.05",
+    "text": "Ma chérie, d'un coup, tu ___ étrangère dans ce bâtiment, toi qui étais si tranquille.",
+    "verb": "se sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "étranger",
+     "bâtiment",
+     "tranquille"
+    ],
+    "cue": "« d'un coup » : changement soudain à un moment précis → passé composé"
+   },
+   {
+    "id": "se-sentir.ind.pc.r4.07",
+    "text": "Trois fois, sous l'arbre, nous ___ libres de parler politique, mes frères et moi.",
+    "verb": "se sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "arbre",
+     "libre",
+     "politique"
+    ],
+    "cue": "« Trois fois » : nombre précis d'événements bornés → passé composé"
+   },
+   {
+    "id": "se-sentir.ind.pc.r4.04",
+    "text": "Les gosses, tranquilles, regardaient un film à la télé, et d'un coup ils ___ mal.",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "tranquille",
+     "film",
+     "télé"
+    ],
+    "cue": "« d'un coup » : changement soudain à un moment précis → passé composé"
    }
   ]
  }
