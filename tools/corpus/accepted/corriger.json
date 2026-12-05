@@ -306,16 +306,16 @@
     "cue": "« quand ils arriveront » : action future liée à une arrivée future → futur simple"
    },
    {
-    "id": "corriger.ind.futur.r3.01",
-    "text": "Dès que Léa commencera son stage, elle ___ son bureau avec le chef d'équipe.",
+    "id": "corriger.ind.futur.r3.05",
+    "text": "Dès que vous aurez un appartement, vous ___ les charges avec un infirmier.",
     "verb": "partager",
-    "person": 2,
-    "subject": "elle",
-    "gender": "f",
-    "number": "s",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
     "lemmas": [
-     "stage",
-     "chef"
+     "appartement",
+     "infirmier"
     ],
     "cue": "« Dès que » + futur : action à venir, après un autre événement → futur simple"
    }
@@ -336,20 +336,6 @@
     "cue": "« Il faut bien que » : obligation à venir → subjonctif présent"
    },
    {
-    "id": "corriger.subj.present.r1.05",
-    "text": "Il faut que je ___ le bois avec mon voisin cet hiver.",
-    "verb": "partager",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "bois",
-     "voisin"
-    ],
-    "cue": "« Il faut que » : obligation à venir → subjonctif présent"
-   },
-   {
     "id": "corriger.subj.present.r2.07",
     "text": "Il est important que vous ___ la salle maintenant, avant le rendez-vous avec le boulanger.",
     "verb": "ranger",
@@ -365,21 +351,6 @@
     "cue": "« Il est important que » + « maintenant » : nécessité présente → subjonctif présent"
    },
    {
-    "id": "corriger.subj.present.r2.04",
-    "text": "Il est possible que le conseil ___ ses calculs de salaire maintenant, avant la réunion.",
-    "verb": "corriger",
-    "person": 2,
-    "subject": "le conseil",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "conseil",
-     "salaire",
-     "réunion"
-    ],
-    "cue": "« Il est possible que » + « maintenant » : doute sur un fait présent → subjonctif présent"
-   },
-   {
     "id": "corriger.subj.present.r3.02",
     "text": "Est-ce qu'il faut que tu ___ ce rapport plein de fautes au bureau, maintenant ?",
     "verb": "corriger",
@@ -392,6 +363,35 @@
      "bureau"
     ],
     "cue": "« il faut que » : obligation présente, maintenant → subjonctif présent"
+   },
+   {
+    "id": "corriger.subj.present.r3.05",
+    "text": "Il est possible que je ___ le rapport samedi.",
+    "verb": "corriger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "possible",
+     "samedi"
+    ],
+    "cue": "« Il est possible que » : possibilité, expression qui veut le subjonctif → subjonctif présent"
+   },
+   {
+    "id": "corriger.subj.present.r4.04",
+    "text": "Il est possible que ma mère ___ son avis lundi prochain.",
+    "verb": "partager",
+    "person": 2,
+    "subject": "ma mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "avis",
+     "lundi"
+    ],
+    "cue": "« Il est possible que » + « lundi prochain » : éventualité future → subjonctif présent"
    }
   ],
   "subj.passe": [

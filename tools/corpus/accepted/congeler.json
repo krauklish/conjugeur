@@ -76,34 +76,6 @@
     "cue": "« Dimanche dernier » : action passée datée → passé composé"
    },
    {
-    "id": "congeler.ind.pc.r1.07",
-    "text": "Hier, tu ___ le gâteau du professeur pour la classe.",
-    "verb": "congeler",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "professeur",
-     "classe"
-    ],
-    "cue": "« Hier » : action passée terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "congeler.ind.pc.r1.02",
-    "text": "Il y a trois jours, mes nièces ___ des sandwichs avant le train.",
-    "verb": "congeler",
-    "person": 5,
-    "subject": "mes nièces",
-    "gender": "f",
-    "number": "p",
-    "lemmas": [
-     "nièce",
-     "train"
-    ],
-    "cue": "« Il y a trois jours » : action passée datée → passé composé"
-   },
-   {
     "id": "congeler.ind.pc.r1.10",
     "text": "Hier, après l'examen, nous ___ la soupe avant le voyage.",
     "verb": "congeler",
@@ -130,6 +102,34 @@
      "frère"
     ],
     "cue": "« Ce matin » : événement unique et borné → passé composé"
+   },
+   {
+    "id": "congeler.ind.pc.r2.05",
+    "text": "Après la réunion, les collègues ___ le gâteau puis sont partis.",
+    "verb": "congeler",
+    "person": 5,
+    "subject": "les collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "parti"
+    ],
+    "cue": "« Après la réunion » : événement unique et terminé → passé composé"
+   },
+   {
+    "id": "congeler.ind.pc.r3.05",
+    "text": "Est-ce que Léa ___ le gâteau du bureau hier, dans la cuisine ?",
+    "verb": "congeler",
+    "person": 2,
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "bureau",
+     "cuisine"
+    ],
+    "cue": "« hier » : action passée bien délimitée → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -494,20 +494,6 @@
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    },
    {
-    "id": "congeler.cond.present.r1.05",
-    "text": "Sans ton aide, je ne ___ pas mes repas du mois.",
-    "verb": "congeler",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "repas",
-     "mois"
-    ],
-    "cue": "« Sans ton aide » : hypothèse → conditionnel présent"
-   },
-   {
     "id": "congeler.cond.present.r1.02",
     "text": "Si le congélateur en acier n'avait aucun défaut, nous ___ la soupe.",
     "verb": "congeler",
@@ -520,6 +506,20 @@
      "défaut"
     ],
     "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "congeler.cond.present.r2.05",
+    "text": "Au cas où le client annulerait, je ___ le dîner.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "client",
+     "dîner"
+    ],
+    "cue": "« Au cas où » : précaution, hypothèse → conditionnel présent"
    }
   ]
  }

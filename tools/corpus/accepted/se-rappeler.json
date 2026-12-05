@@ -31,21 +31,6 @@
     "cue": "« Quand je suis triste » : habitude, fait général → présent"
    },
    {
-    "id": "se-rappeler.ind.present.r3.10",
-    "text": "Mon frère ___ encore le choix de sa première année, ça le fait rire.",
-    "verb": "se rappeler",
-    "person": 2,
-    "subject": "Mon frère",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "frère",
-     "choix",
-     "année"
-    ],
-    "cue": "« encore » : souvenir qui dure aujourd'hui → présent"
-   },
-   {
     "id": "se-rappeler.ind.present.r3.02.fix",
     "text": "Mes cousins ___ encore aujourd'hui le sentier du lac : nous avons bien ri ensemble !",
     "verb": "se rappeler",
@@ -73,23 +58,24 @@
      "encore"
     ],
     "cue": "« encore » : ce qui dure encore aujourd'hui → présent"
+   },
+   {
+    "id": "se-rappeler.ind.present.r4.06",
+    "text": "Franchement, Marc, il ne ___ jamais les débats politiques du soir à la télé.",
+    "verb": "se rappeler",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "politique",
+     "soir",
+     "télé"
+    ],
+    "cue": "« ne… jamais » : fait habituel, vrai en général → présent"
    }
   ],
   "ind.pc": [
-   {
-    "id": "se-rappeler.ind.pc.r1.01",
-    "text": "Tout à coup, nous ___ cette émission qui faisait peur aux enfants.",
-    "verb": "se rappeler",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "émission",
-     "peur"
-    ],
-    "cue": "« Tout à coup » : souvenir soudain à un moment précis → passé composé"
-   },
    {
     "id": "se-rappeler.ind.pc.r2.10",
     "text": "Hier, à la bibliothèque, vous ___ soudain le nom du client.",
@@ -145,6 +131,20 @@
      "retard"
     ],
     "cue": "« Tout à coup » : événement soudain et borné → passé composé"
+   },
+   {
+    "id": "se-rappeler.ind.pc.r4.01",
+    "text": "Soudain, au dessert, nous ___ le vin que notre neveu avait apporté.",
+    "verb": "se rappeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vin",
+     "neveu"
+    ],
+    "cue": "« Soudain » : moment précis, événement soudain et borné → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -177,20 +177,6 @@
     "cue": "« Autrefois » : passé habituel → imparfait"
    },
    {
-    "id": "se-rappeler.ind.imparfait.r1.01",
-    "text": "À l'époque, est-ce que tu ___ chaque semaine les devoirs de ta classe ?",
-    "verb": "se rappeler",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "classe",
-     "semaine"
-    ],
-    "cue": "« À l'époque » : habitude passée → imparfait"
-   },
-   {
     "id": "se-rappeler.ind.imparfait.r1.03",
     "text": "Pendant que le bus roulait, mes collègues ___ leur école et le musée d'histoire.",
     "verb": "se rappeler",
@@ -217,6 +203,21 @@
      "randonnée"
     ],
     "cue": "« Quand je travaillais » : contexte passé, habitude → imparfait"
+   },
+   {
+    "id": "se-rappeler.ind.imparfait.r4.01",
+    "text": "À l'époque, tu ne ___ pas le rendez-vous du lundi avec l'équipe.",
+    "verb": "se rappeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "rendez-vous",
+     "lundi",
+     "équipe"
+    ],
+    "cue": "« À l'époque » : état passé, description d'un passé habituel → imparfait"
    }
   ],
   "ind.futur": [

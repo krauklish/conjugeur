@@ -351,34 +351,6 @@
   ],
   "subj.present": [
    {
-    "id": "entrer.subj.present.r1.01",
-    "text": "Il faut que nous ___ maintenant : le colloque commence et les enfants attendent.",
-    "verb": "entrer",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "colloque",
-     "enfant"
-    ],
-    "cue": "« Il faut que » : obligation immédiate → subjonctif présent"
-   },
-   {
-    "id": "entrer.subj.present.r1.12",
-    "text": "Est-ce que tu veux que l'enfant ___ seul dans la classe maintenant ?",
-    "verb": "entrer",
-    "person": 2,
-    "subject": "l'enfant",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "enfant",
-     "classe"
-    ],
-    "cue": "« tu veux que » : souhait, action immédiate → subjonctif présent"
-   },
-   {
     "id": "entrer.subj.present.r1.04",
     "text": "Il faut que les candidats ___ par la porte maintenant pour passer l'examen.",
     "verb": "entrer",
@@ -419,53 +391,52 @@
      "parents"
     ],
     "cue": "« je veux que » + « Ce soir » : souhait pour ce soir → subjonctif présent"
-   }
-  ],
-  "subj.passe": [
-   {
-    "id": "entrer.subj.passe.r1.09",
-    "text": "Il se peut que mon voisin ___ en ville la semaine dernière.",
-    "verb": "entrer",
-    "person": 2,
-    "subject": "mon voisin",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "voisin",
-     "ville",
-     "semaine"
-    ],
-    "cue": "« la semaine dernière » : passé daté, action achevée → subjonctif passé"
    },
    {
-    "id": "entrer.subj.passe.r1.02",
-    "text": "Il est dommage que nous ___ au musée le week-end dernier, sans réserver.",
+    "id": "entrer.subj.present.r2.06",
+    "text": "Il faut que tu ___ maintenant, la table est mise !",
+    "verb": "entrer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maintenant",
+     "table"
+    ],
+    "cue": "« Il faut que » + « maintenant » : nécessité immédiate → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r2.05",
+    "text": "Il est important que la nouvelle loi ___ maintenant en vigueur pour les clients.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "la nouvelle loi",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "loi",
+     "client"
+    ],
+    "cue": "« il est important que » + « maintenant » : nécessité actuelle → subjonctif présent"
+   },
+   {
+    "id": "entrer.subj.present.r4.01",
+    "text": "Est-ce que le médecin veut que nous ___ dans le bâtiment avec nos chaussures ?",
     "verb": "entrer",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "musée",
-     "week-end"
+     "médecin",
+     "bâtiment",
+     "chaussures"
     ],
-    "cue": "« Il est dommage que » : regret sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "entrer.subj.passe.r1.12",
-    "text": "J'ai peur que vous et votre cousin ___ dans le pays le mois dernier.",
-    "verb": "entrer",
-    "person": 4,
-    "subject": "vous et votre cousin",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "pays",
-     "mois",
-     "cousin"
-    ],
-    "cue": "« le mois dernier » : passé daté, action achevée → subjonctif passé"
-   },
+    "cue": "« veut que » : souhait pour une action présente ou à venir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
    {
     "id": "entrer.subj.passe.r2.08",
     "text": "Je suis surpris que les étudiants ___ dans une petite université l'an dernier.",
@@ -493,23 +464,53 @@
      "café"
     ],
     "cue": "« je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
-   }
-  ],
-  "cond.present": [
+   },
    {
-    "id": "entrer.cond.present.r1.07",
-    "text": "Au cas où la station proche serait fermée, nous ___ en ville à pied.",
+    "id": "entrer.subj.passe.r2.05",
+    "text": "Je suis ravi que nous ___ dans la bibliothèque de la banlieue hier.",
     "verb": "entrer",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "station",
-     "proche"
+     "banlieue",
+     "bibliothèque",
+     "hier"
     ],
-    "cue": "« Au cas où » : hypothèse peu probable → conditionnel présent"
+    "cue": "« Je suis ravi que » + « hier » : émotion sur un fait passé → subjonctif passé"
    },
+   {
+    "id": "entrer.subj.passe.r4.05",
+    "text": "Il est possible que ma voisine, expatriée, ___ à l'université l'an dernier pour devenir médecin.",
+    "verb": "entrer",
+    "person": 2,
+    "subject": "ma voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "université",
+     "médecin"
+    ],
+    "cue": "« Il est possible que » + « l'an dernier » : fait passé incertain → subjonctif passé"
+   },
+   {
+    "id": "entrer.subj.passe.r2.03",
+    "text": "C'est dommage que vous ___ pendant le match, après le dîner, hier soir !",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "match",
+     "dîner"
+    ],
+    "cue": "« C'est dommage que » + « hier soir » : regret d'un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
    {
     "id": "entrer.cond.present.r1.04",
     "text": "Sans ce retard, Léo, fatigué, ___ dans le train tout de suite.",
@@ -539,32 +540,46 @@
     "cue": "« Sans » + nom : hypothèse non réalisée → conditionnel présent"
    },
    {
-    "id": "entrer.cond.present.r1.01",
-    "text": "Si la classe était vide, j'___ sans frapper pour reprendre mon sac oublié.",
+    "id": "entrer.cond.present.r2.05",
+    "text": "Avec un peu plus de temps, Léa et moi ___ dans notre club d'escalade préféré.",
+    "verb": "entrer",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "préféré"
+    ],
+    "cue": "« Avec un peu plus de temps » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "entrer.cond.present.r3.02",
+    "text": "Si vous mangiez moins de pain et plus sain, vous ___ à nouveau dans vos pantalons.",
+    "verb": "entrer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pain",
+     "sain"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "entrer.cond.present.r1.10",
+    "text": "Si la réserve était sale, est-ce que j'___ quand même ?",
     "verb": "entrer",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "classe",
-     "vide"
+     "réserve",
+     "sale"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
-   },
-   {
-    "id": "entrer.cond.present.r2.01",
-    "text": "Si l'été était plus frais, tu ___ dans la forêt.",
-    "verb": "entrer",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "été",
-     "forêt"
-    ],
-    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

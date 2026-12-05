@@ -104,20 +104,6 @@
     "cue": "« Quand tu as vu » : action soudaine, événement ponctuel → passé composé"
    },
    {
-    "id": "s-arreter.ind.pc.r2.03",
-    "text": "Tout à coup, dans l'avion, je ___ sur mon travail.",
-    "verb": "se concentrer",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "avion",
-     "travail"
-    ],
-    "cue": "« Tout à coup » : événement soudain et unique → passé composé"
-   },
-   {
     "id": "s-arreter.ind.pc.r2.05",
     "text": "Hier, les voisins ___ de vieux meubles qui encombraient la rue.",
     "verb": "se débarrasser",
@@ -145,6 +131,21 @@
      "médecin"
     ],
     "cue": "« après sa visite chez le médecin » : changement ponctuel, fait accompli → passé composé"
+   },
+   {
+    "id": "s-arreter.ind.pc.r4.04",
+    "text": "Une seule fois, je ___ de mon neveu pendant que l'équipe regardait la télé.",
+    "verb": "s'occuper",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "équipe",
+     "télé"
+    ],
+    "cue": "« Une seule fois » : événement unique, non répété → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -379,20 +380,6 @@
   ],
   "subj.passe": [
    {
-    "id": "s-arreter.subj.passe.r1.10",
-    "text": "Je suis content que les étudiants ___ du jardin hier.",
-    "verb": "s'occuper",
-    "person": 5,
-    "subject": "les étudiants",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "jardin",
-     "content"
-    ],
-    "cue": "« Je suis content que » + « hier » : soulagement sur un fait passé → subjonctif passé"
-   },
-   {
     "id": "s-arreter.subj.passe.r1.02",
     "text": "Je suis surpris que ma sœur ___ tard hier, la maison était vide.",
     "verb": "se réveiller",
@@ -433,23 +420,23 @@
      "lait"
     ],
     "cue": "« Il est possible que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "s-arreter.subj.passe.r3.01",
+    "text": "Il est dommage que les étudiantes ___ au stage seulement l'année dernière.",
+    "verb": "s'intéresser",
+    "person": 5,
+    "subject": "les étudiantes",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "stage",
+     "année"
+    ],
+    "cue": "« Il est dommage que » + « l'année dernière » : regret sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
-   {
-    "id": "s-arreter.cond.present.r1.01",
-    "text": "Si j'étais maire, je ___ de la politique du département.",
-    "verb": "se distancier",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "politique",
-     "département"
-    ],
-    "cue": "« Si » + imparfait (« étais ») : hypothèse irréelle → conditionnel présent"
-   },
    {
     "id": "s-arreter.cond.present.r1.07",
     "text": "Les parents ont dit que les enfants ___ de la lampe du salon, le lendemain.",
@@ -493,16 +480,30 @@
     "cue": "« Avec un peu plus d'argent » : condition irréelle → conditionnel présent"
    },
    {
-    "id": "s-arreter.cond.present.r3.01",
-    "text": "Au cas où sa trottinette tomberait en panne, Léa ___ devant l'appartement de son amie.",
+    "id": "s-arreter.cond.present.r3.02",
+    "text": "À ta place, je ___ à la boulangerie samedi matin pour acheter du pain.",
     "verb": "s'arrêter",
-    "person": 2,
-    "subject": "Léa",
-    "gender": "f",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
     "number": "s",
     "lemmas": [
-     "trottinette",
-     "appartement"
+     "samedi",
+     "pain"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "s-arreter.cond.present.r3.06",
+    "text": "Au cas où le restaurant fermerait, Marc ___ à un stage de cuisine.",
+    "verb": "s'intéresser",
+    "person": 2,
+    "subject": "Marc",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "cuisine"
     ],
     "cue": "« Au cas où » : éventualité non réalisée → conditionnel présent"
    }

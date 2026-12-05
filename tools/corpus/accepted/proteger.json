@@ -248,35 +248,6 @@
   ],
   "ind.futur": [
    {
-    "id": "proteger.ind.futur.r1.10",
-    "text": "Quand le colloque sera fini, nous ___ la réserve et son histoire.",
-    "verb": "protéger",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "colloque",
-     "réserve",
-     "histoire"
-    ],
-    "cue": "« Quand le colloque sera fini » : condition future → futur simple"
-   },
-   {
-    "id": "proteger.ind.futur.r1.06",
-    "text": "Quand leurs enfants seront grands, les voisins ___ le patrimoine du village.",
-    "verb": "protéger",
-    "person": 5,
-    "subject": "les voisins",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "voisin",
-     "patrimoine"
-    ],
-    "cue": "« Quand leurs enfants seront grands » : condition future → futur simple"
-   },
-   {
     "id": "proteger.ind.futur.r1.08",
     "text": "Quand vous prendrez le bus en ville, vous ___ votre sac.",
     "verb": "protéger",
@@ -317,6 +288,35 @@
      "été"
     ],
     "cue": "« Quand l'été arrivera » : moment futur, prévision → futur simple"
+   },
+   {
+    "id": "proteger.ind.futur.r3.03",
+    "text": "Dans quelques années, nous ___ ensemble notre petit frère.",
+    "verb": "protéger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "année",
+     "frère",
+     "ensemble"
+    ],
+    "cue": "« Dans quelques années » : avenir lointain, projet → futur simple"
+   },
+   {
+    "id": "proteger.ind.futur.r3.02",
+    "text": "Quand les filles auront un jardin, elles ___ le bouleau et la fougère du gel.",
+    "verb": "protéger",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "bouleau",
+     "fougère"
+    ],
+    "cue": "« Quand les filles auront » : action future liée à un moment futur → futur simple"
    }
   ],
   "subj.present": [
@@ -463,18 +463,18 @@
     "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
    },
    {
-    "id": "proteger.subj.passe.r2.04",
-    "text": "Je ne crois pas qu'il ___ son sapin norvégien du gel, hier soir.",
+    "id": "proteger.subj.passe.r3.02",
+    "text": "Je suis ravie que ma sœur ___ le puits du village samedi dernier.",
     "verb": "protéger",
     "person": 2,
-    "subject": "il",
-    "gender": "m",
+    "subject": "ma sœur",
+    "gender": "f",
     "number": "s",
     "lemmas": [
-     "sapin",
-     "norvégien"
+     "puits",
+     "samedi"
     ],
-    "cue": "« Je ne crois pas » + « hier soir » : doute sur un fait passé → subjonctif passé"
+    "cue": "« Je suis ravie que » + « samedi dernier » : émotion sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

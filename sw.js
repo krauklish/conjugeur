@@ -3,7 +3,7 @@
 // do not edit them by hand. tests/sw.test.js fails when they are stale.
 
 // <generated>
-const VERSION = 'f9d6745b4345';
+const VERSION = '6e593417e21e';
 const PRECACHE = [
   './',
   'css/app.css',
@@ -29,12 +29,26 @@ const PRECACHE = [
   'js/data/complements.js',
   'js/data/corpus/aller.js',
   'js/data/corpus/avoir.js',
+  'js/data/corpus/commencer.js',
+  'js/data/corpus/congeler.js',
+  'js/data/corpus/corriger.js',
   'js/data/corpus/dire.js',
+  'js/data/corpus/entrer.js',
+  'js/data/corpus/essayer.js',
   'js/data/corpus/etre.js',
   'js/data/corpus/faire.js',
+  'js/data/corpus/finir.js',
   'js/data/corpus/index.js',
+  'js/data/corpus/jeter.js',
   'js/data/corpus/parler.js',
+  'js/data/corpus/partir.js',
   'js/data/corpus/pouvoir.js',
+  'js/data/corpus/proteger.js',
+  'js/data/corpus/s-arreter.js',
+  'js/data/corpus/se-lever.js',
+  'js/data/corpus/se-rappeler.js',
+  'js/data/corpus/se-sentir.js',
+  'js/data/corpus/sentir.js',
   'js/data/corpus/vouloir.js',
   'js/data/forms.js',
   'js/data/frames.js',

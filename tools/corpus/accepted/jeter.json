@@ -433,91 +433,78 @@
   ],
   "subj.passe": [
    {
-    "id": "jeter.subj.passe.r1.07",
-    "text": "Je ne suis pas content que tu ___ ton yaourt hier.",
-    "verb": "jeter",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "content",
-     "yaourt"
-    ],
-    "cue": "« Je ne suis pas content que » : émotion sur un fait passé et daté → subjonctif passé"
-   },
-   {
-    "id": "jeter.subj.passe.r1.05",
-    "text": "C'est dommage que vous ___ la facture du patron hier.",
+    "id": "jeter.subj.passe.r4.05",
+    "text": "Je suis surpris que vous ___ la télé hier soir, vous adoriez ce film.",
     "verb": "jeter",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "facture",
-     "patron"
+     "télé",
+     "soir",
+     "film"
     ],
-    "cue": "« C'est dommage que » : regret sur un fait passé et daté → subjonctif passé"
+    "cue": "« Je suis surpris que » + « hier soir » : surprise sur un fait passé → subjonctif passé"
    },
    {
-    "id": "jeter.subj.passe.r1.04",
-    "text": "Je ne pense pas que les ouvriers du département ___ les pierres hier.",
-    "verb": "jeter",
-    "person": 5,
-    "subject": "les ouvriers du département",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "pierre",
-     "département"
-    ],
-    "cue": "« Je ne pense pas que » : doute sur un fait passé et daté → subjonctif passé"
-   },
-   {
-    "id": "jeter.subj.passe.r1.06",
-    "text": "Il est possible que nous ___ le repas et la soupe hier.",
+    "id": "jeter.subj.passe.r2.02",
+    "text": "Je ne crois pas que nous ___ nos photos en quittant la banlieue l'an dernier.",
     "verb": "jeter",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "repas",
-     "soupe"
+     "photo",
+     "banlieue"
     ],
-    "cue": "« Il est possible que » : hypothèse sur un fait passé et daté → subjonctif passé"
+    "cue": "« Je ne crois pas que » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
    },
    {
-    "id": "jeter.subj.passe.r1.09",
-    "text": "Est-ce que tu doutes que ta fille ___ tes écouteurs hier ?",
+    "id": "jeter.subj.passe.r3.02",
+    "text": "Il est possible que tu ___ le lait la semaine dernière, en nettoyant la cuisine.",
     "verb": "jeter",
-    "person": 2,
-    "subject": "ta fille",
-    "gender": "f",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
     "number": "s",
     "lemmas": [
-     "fille",
-     "écouteurs"
+     "lait",
+     "cuisine"
     ],
-    "cue": "« tu doutes que » : doute sur un fait passé et daté → subjonctif passé"
+    "cue": "« Il est possible que » + « la semaine dernière » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "jeter.subj.passe.r2.03",
+    "text": "Bien que mon voisin ___ l'éponge hier face au problème, il est heureux.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "problème",
+     "heureux"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "jeter.subj.passe.r3.04",
+    "text": "C'est dommage que les garçons ___ la fougère du bureau hier.",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "les garçons",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fougère",
+     "bureau"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret d'un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
-   {
-    "id": "jeter.cond.present.r1.02",
-    "text": "Dans un monde idéal, les gardiens du parc ___ moins de branches.",
-    "verb": "jeter",
-    "person": 5,
-    "subject": "les gardiens du parc",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "gardien",
-     "branche"
-    ],
-    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
-   },
    {
     "id": "jeter.cond.present.r1.10",
     "text": "Avec un frigo plus grand, Karim et toi ___ moins de soupe.",
@@ -573,6 +560,20 @@
      "lierre"
     ],
     "cue": "« Dans un monde idéal » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "jeter.cond.present.r3.04",
+    "text": "Si la récolte était mauvaise, est-ce que mes frères ___ les prunes abîmées ?",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "prune",
+     "frère"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

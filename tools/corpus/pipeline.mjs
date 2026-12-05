@@ -12,6 +12,7 @@
 //   review-merge reviewers' verdicts -> state
 //   accept       the ITEM_SIZE sentences of each item, in their final order -> accepted/<pattern>.json
 //   crop         cuts accepted items down to ITEM_SIZE (once, for the first 8 patterns)
+//   rebalance    re-picks items that ship short so that they are balanced for their own length
 //   build        accepted/ -> js/data/corpus/*.js and the proofreading file
 //   status       counts per item;  stats: counts per stage and reason
 //
@@ -428,6 +429,18 @@ export function choose(kept, pool, target, ctx) {
   }
   return best.sort((a, b) => pool.indexOf(a) - pool.indexOf(b));
 }
+// An item that cannot reach `target` ships shorter, and then the caps (no verb or person above
+// its even share) must hold for the length it ships, not for 6: a cap of 3 per verb on an item of
+// 4 with 2 verbs lets one verb take 3 of 4. So when the pick falls short, pick again for each
+// smaller size until one is reached in full. Returns the sentences chosen, in the order of `pool`.
+export function chooseShort(pool, target, ctx) {
+  for (let t = Math.min(target, pool.length); t > 0; t--) {
+    const got = choose([], pool, t, ctx);
+    if (got.length === t) return got;
+  }
+  return [];
+}
+
 // A greedy pick can paint itself into a corner (two sentences taking the two allowed « si » cues
 // that another person needed). The first attempt is plain greedy; if it ends short, later ones
 // shake the scores a little (deterministically) and the best result is kept.
@@ -524,6 +537,35 @@ function accept(args) {
     }
     writeJson(acceptedPath(pattern), acc);
     console.log(`${patterns.model(pattern)}\n  ${lines.join('\n  ')}`);
+  }
+}
+
+// Re-picks every accepted item shorter than `target` from its accepted sentences and the spares,
+// with chooseShort, so that a short item is balanced for its own length. Survivors keep their
+// order; sentences taken from the spares go after them. Used once before the first release of a
+// pattern: afterwards positions are the learner's cursors and nothing is re-picked.
+function rebalance(args) {
+  const target = Number(args.target ?? ITEM_SIZE);
+  const lemmaUse = lemmaUseOf(acceptedPatterns());
+  for (const pattern of args.pattern ? [requirePattern(args.pattern)] : acceptedPatterns()) {
+    const acc = loadAccepted(pattern);
+    const state = loadState(pattern);
+    const byId = new Map(state.map((c) => [c.id, c]));
+    const lines = [];
+    for (const form of FORM_IDS) {
+      const have = acc.forms[form] ?? [];
+      if (!have.length || have.length >= target) continue;
+      const haveIds = new Set(have.map((s) => s.id));
+      const pool = [...have.map((s) => byId.get(s.id) ?? s), ...state.filter((c) => c.form === form && c.status === 'ok' && !haveIds.has(c.id))];
+      const ctx = { verbs: patterns.verbsOf(pattern), persons: personsOf(pattern), verbUse: verbUseOf(acc, form), lemmaUse };
+      const keep = chooseShort(pool, target, ctx);
+      if (!keep.length) continue;
+      const kept = have.filter((s) => keep.some((c) => c.id === s.id));
+      const added = arrange(keep.filter((c) => !haveIds.has(c.id)), rng(`${pattern}/${form}/rebalance`)).map(shipFields);
+      acc.forms[form] = [...kept, ...added];
+      lines.push(`${form}: ${have.length} -> ${acc.forms[form].length}`);
+    }
+    if (lines.length) { writeJson(acceptedPath(pattern), acc); console.log(`${patterns.model(pattern)}  ${lines.join('  ')}`); }
   }
 }
 
@@ -668,7 +710,7 @@ function printStats() {
 
 const COMMANDS = {
   plan, ingest, 'solve-prep': solvePrep, 'solve-merge': solveMerge, 'review-prep': reviewPrep, 'review-merge': reviewMerge,
-  accept, crop, build, status, stats: printStats,
+  accept, crop, rebalance, build, status, stats: printStats,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

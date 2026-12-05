@@ -206,20 +206,6 @@
     "cue": "« Dès que » + futur : action future liée à un moment → futur simple"
    },
    {
-    "id": "sentir.ind.futur.r1.05",
-    "text": "Quand vous arriverez au Royaume-Uni, vous ___ le froid.",
-    "verb": "sentir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "Royaume-Uni",
-     "froid"
-    ],
-    "cue": "« Quand » + futur : action future liée à un moment → futur simple"
-   },
-   {
     "id": "sentir.ind.futur.r2.05",
     "text": "Quand le présentateur parlera de la nouvelle loi, il ___ la colère du public.",
     "verb": "sentir",
@@ -246,6 +232,35 @@
      "argent"
     ],
     "cue": "« Quand je serai programmeur » : situation future, prédiction → futur simple"
+   },
+   {
+    "id": "sentir.ind.futur.r4.01",
+    "text": "Quand tu habiteras à l'étranger, tu ___ le poids du loyer, comme ta mère.",
+    "verb": "sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "étranger",
+     "loyer",
+     "mère"
+    ],
+    "cue": "« Quand » + futur : action future liée à une autre → futur simple"
+   },
+   {
+    "id": "sentir.ind.futur.r2.07",
+    "text": "Quand vous vivrez près de la mer, vous serez heureux, vous ne ___ plus la fatigue.",
+    "verb": "sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mer",
+     "heureux"
+    ],
+    "cue": "« Quand vous vivrez » : situation future, prédiction → futur simple"
    }
   ],
   "subj.present": [
@@ -322,34 +337,6 @@
   ],
   "subj.passe": [
    {
-    "id": "sentir.subj.passe.r1.02",
-    "text": "Je doute que j'___ l'odeur de l'huile hier, dans le train.",
-    "verb": "sentir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "huile",
-     "train"
-    ],
-    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "sentir.subj.passe.r1.11",
-    "text": "Il est possible que le gardien ___ la fumée l'automne dernier.",
-    "verb": "sentir",
-    "person": 2,
-    "subject": "le gardien",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "gardien",
-     "automne"
-    ],
-    "cue": "« Il est possible que » + « l'automne dernier » : doute sur un fait passé → subjonctif passé"
-   },
-   {
     "id": "sentir.subj.passe.r1.10",
     "text": "Je regrette que tu ___ l'odeur du mégot pendant la fête hier soir.",
     "verb": "sentir",
@@ -392,23 +379,38 @@
      "lundi"
     ],
     "cue": "« il est possible que » + « lundi dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "sentir.subj.passe.r4.04",
+    "text": "Je suis désolé que mon neveu ___ la fumée au parc hier, il était fatigué.",
+    "verb": "sentir",
+    "person": 2,
+    "subject": "mon neveu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "parc",
+     "fatigué"
+    ],
+    "cue": "« Je suis désolé que » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "sentir.subj.passe.r2.02",
+    "text": "Il est dommage que j'___ hier que mon avis de programmeur comptait peu.",
+    "verb": "sentir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "programmeur"
+    ],
+    "cue": "« Il est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
-   {
-    "id": "sentir.cond.present.r1.03",
-    "text": "Si un inconnu rôdait devant chez vous tard le soir, vous ___ le danger.",
-    "verb": "sentir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "inconnu",
-     "tard"
-    ],
-    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
-   },
    {
     "id": "sentir.cond.present.r1.07",
     "text": "Dans un monde idéal, nous ne ___ pas les ordures du quartier.",
@@ -450,6 +452,20 @@
      "salaire"
     ],
     "cue": "« À leur place » : hypothèse imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "sentir.cond.present.r2.02",
+    "text": "Si j'étais expatrié, je ne ___ pas le manque de mon vélo.",
+    "verb": "sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "vélo"
+    ],
+    "cue": "« Si » + imparfait (« étais ») : hypothèse irréelle → conditionnel présent"
    }
   ],
   "ind.pc": [

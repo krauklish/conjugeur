@@ -132,7 +132,11 @@ For the conjugation patterns that have one, the practice view shows **pre-writte
 instead of generated ones: 6 per pattern × form (since 2026-12-05; written at 60, then cut), written in advance and shipped with the app, so
 they work offline and the app never calls a model. Which patterns have a corpus is what `js/data/corpus/`
 holds (the pilot of 2026-12-04, `parler` and `être`, then `avoir`, `aller`, `faire`, `dire`, `pouvoir`,
-`vouloir`; the rest are being added); every other pattern still uses the generator above.
+`vouloir`, and batch A of 2026-12-05: `entrer`, `s'arrêter`, `corriger`, `commencer`, `jeter`, `congeler`,
+`protéger`, `essayer`, `se lever`, `se rappeler`, `finir`, `partir`, `sentir`, `se sentir`; the rest are
+being added); every other pattern still uses the generator above. An item that could not reach 6
+sentences after four writing rounds ships with fewer (3 at the least), and the pull request that added it
+says which.
 
 **Format.** `js/data/corpus/<pattern>.js` exports `{ pattern, forms: { <formId>: [sentence…] } }`,
 a sentence being `{ t, v, p, x?, g?, n?, c }`: the text with one blank `___`, the verb, the subject's
@@ -152,9 +156,10 @@ none of the pattern's selected verbs has a sentence, the generator is used.
 
 **How they are made** (`tools/corpus/README.md` is the full procedure). Inside a Claude Code
 session, never by a script calling an API: writer subagents get slots (verb, person, a menu of
-vocabulary) and a brief; a program checks what can be checked for certain; **blind solvers**, who
-see only the blanked sentence and the infinitive, must find the target form and name no other
-trained form as equally acceptable; **reviewers** check grammar, naturalness, level and the cue;
+vocabulary) and a brief; a program checks what can be checked for certain; **two independent blind
+solvers** (different batches and shuffles), who see only the blanked sentence and the infinitive, must
+both find the target form and name no other trained form as equally acceptable; **reviewers** check
+grammar, naturalness, level and the cue;
 rejected sentences are replaced in further rounds. Nobody grades their own work. Vocabulary comes
 from `tools/corpus/vocab.mjs` (the owner's lesson words from `french-base` plus everyday B1 words):
 each sentence is built around 2–3 of its lemmas and no combination of lemmas is used twice.
@@ -177,6 +182,7 @@ the shipped modules). Corrections go into `tools/corpus/accepted/<pattern>.json`
 - [x] 5. Settings, progress, scheduler (tested in a desktop browser at phone width, not yet on a phone). Review items by conjugation pattern (2026-12-04): exercised in headless Chromium at 390 px with legacy verb-keyed statistics. The pattern labels (« parler et 19 autres ») make the first column of the progress matrix wider, so it scrolls sideways a little further than before (472 px in a 350 px column at 390 px)
 - [x] 6. Offline: service worker, manifest, icons, automatic updates (verified offline in desktop Chrome; not yet installed on a phone)
 - [x] 6b. Sentence corpus, pilot (`parler`, `être`: 840 sentences). Checked: mechanical validation (0 errors), blind solve and language review of every shipped sentence by subagents, about 110 sentences read by the session's main agent. In headless Chromium at 390 px: 520 `être` exercises all from the corpus, each item in order and none twice before the item was used up; with 3 of the 20 `parler` verbs on, only their sentences; the cursor continued after a reload; `aller` + `finir` still generated; two devices synced through `sync/dev-server.mjs` ended with the larger cursor of each item. **Not checked**: owner proofreading (`tools/corpus/proofreading/`), a real phone (the longest sentence, 99 characters, fits a 844 px screen without the keyboard; with the keyboard open it was not tried)
+- [x] 6c. Sentence corpus, batch A (2026-12-05): `entrer`, `s'arrêter`, `corriger`, `commencer`, `jeter`, `congeler`, `protéger`, `essayer`, `se lever`, `se rappeler`, `finir`, `partir`, `sentir`, `se sentir`: 524 of 588 sentences (45 of 98 items under 6, the shortest at 3). Checked: mechanical validation, two blind Haiku solves of every sentence (both must pass), Sonnet language review, 70 sentences read by the session's main agent, a Fo review of the pull request. **Not checked**: no human has read them, nothing was tried in a browser
 - [ ] 7. Device testing and deployment
 
 ## Decision log
@@ -266,6 +272,9 @@ the shipped modules). Corrections go into `tools/corpus/accepted/<pattern>.json`
 | 2026-12-05 | Corpus beyond the pilot: a sentence may carry `x` (`être` / `avoir`), required by the validator for `passer` in compound forms and refused elsewhere, passed to the conjugator as `opts.aux` and shown as `aux` in the exercise, so the checker reports a wrong auxiliary exactly as for a generated sentence. Writers receive the auxiliary in the slot and the meaning must force it; the blind solver gets no hint, and its answer must carry the same auxiliary | `passer` « a passé un examen » / « est passé par Paris » is the one verb whose auxiliary is part of the exercise (`PATTERN_ALONE`). Both auxiliaries must be at least 30 % of a compound item |
 | 2026-12-05 | The person balance of an item uses the persons the pattern's verbs have (`falloir`: « il » only); a sentence with a person the pattern lacks is an error. Other patterns are checked as before | The conjugator returns null for missing persons; six balanced persons were a pilot assumption |
 | 2026-12-05 | Reflexive verbs: the pronoun is inside the blank and the answer (« me lève », « nous levons », « s'est arrêtée »), after the subject word; a clitic (me, te, se, le, y, en…) directly before the blank is refused | Otherwise the learner would see the pronoun twice, or an object pronoun inside the blank |
+| 2026-12-05 | **Every sentence is solved by two independent solvers** (different batches, shuffles and tags) and is kept only if both pass; a solver that hesitates between two forms rejects it. `judgeSolves` in `tools/corpus/pipeline.mjs` | Batch A was written and solved by Haiku. Calibration on 30 known-ambiguous and 30 accepted sentences: one Haiku solver flagged 77 % and 63 % of the ambiguous ones and wrongly flagged 10 % of the accepted; the two together 80 % and 13 %; a Sonnet solver only 50 % and 7 %. So Haiku solves, twice |
+| 2026-12-05 | Reviewers are Sonnet, not Haiku | A Haiku reviewer flagged 0 of 10 known-bad sentences; Sonnet flagged 7 of 10 with no false flag on 10 good ones |
+| 2026-12-05 | An item that cannot reach 6 sentences after four writing rounds ships short, never lower in quality; `rebalance` re-picks it so that persons and verbs are balanced for the length it ships, and the data test accepts 3 to 6 | The bar is the quality checks, not the count. The shortage is listed in the pull request that adds the pattern. Cursors work modulo the item's length, so a short item only repeats sooner |
 | 2026-12-04 | Visual design follows the owner's Figma file (`conj`, frames « Exercice — aucun exercice », « Réglages », « Progrès »): a third type style, caption 16/20 Medium lowercase, for the progress lists, the matrix and the sync block; 36px between blocks, 16px between a section title and its content (8px on the progress view and the sync section); rows 39px (9 + 20 + 9 + 1px rule, no top rule); matrix columns 42px | Figma wins over the earlier « small text uses body » rule |
 | 2026-12-04 | Links are underlined text (from-font thickness and position), not a 1px rule under the box; in the progress list the verb and the percentage are accent | As drawn in Figma |
 | 2026-12-04 | Settings shows the forms as one flat set of chips, the mood as a prefix (« Subj. présent », « Cond. présent »), instead of one group per mood | As drawn in Figma |

@@ -51,7 +51,13 @@ work/                     hand-over files to and from subagents (git-ignored)
 3. **Ingest.** `npm run corpus -- ingest --pattern <model> --round 1`
    runs the mechanical checks (`lib.mjs`) and records every candidate in `state/`:
    `mech-ok` or `rej-mech` with the reasons.
-4. **Blind solve.** `npm run corpus -- solve-prep --private <dir outside the repo> --tag solve1`
+4. **Blind solve, twice.** Every sentence is solved by two independent solvers: run `solve-prep`
+   twice with two tags (`--tag solve1`, `--tag solve2`: different batches and shuffles), and merge
+   both with `solve-merge --tag solve1,solve2`; a sentence is kept only if both pass, and one that
+   either leaves undecided is rejected. (Calibrated before use: Haiku solvers flagged 77 % and 63 % of
+   30 known-ambiguous sentences and wrongly flagged 10 % of 30 accepted ones, 80 % and 13 % together;
+   Sonnet as solver only 50 % and 7 %. Reviewers are Sonnet: Haiku flagged 0 of 10 known-bad.)
+   `npm run corpus -- solve-prep --private <dir outside the repo> --tag solve1`
    shuffles all `mech-ok` candidates of all patterns and forms together and writes batches of 90
    (`work/solve1/batchNN.in.json`: opaque id, blanked sentence, infinitive). The id map goes to
    the private directory. One fresh subagent per batch: read `briefs/solver.md`, input file X,
@@ -68,6 +74,8 @@ work/                     hand-over files to and from subagents (git-ignored)
 6. **Top up.** `npm run corpus -- status` shows what each item has. `plan --round 2` (then 3…)
    writes slots only for what is missing, with persons and verbs chosen to fill the gaps; repeat
    steps 2 to 5 with new tags until every item has 6 `ok` sentences of the persons it still lacks, or it is clear it will not.
+   After round 4 an item that is still short ships short: `npm run corpus -- rebalance` re-picks it
+   so that persons and verbs are balanced for the length it ships, and the pull request lists it.
 7. **Accept and build.** `npm run corpus -- accept` chooses 6 per item: one of each person (« il »
    only for falloir), no verb more than its even share (a pattern of 20 verbs shows each verb at
    most once per item), no more than 2 sentences with the same three first words or the same cue

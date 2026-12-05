@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { checkSentence, checkSet, splitMarked, slugOf, triggerOf } from '../tools/corpus/lib.mjs';
 import { hasLemma, VOCAB } from '../tools/corpus/vocab.mjs';
-import { patterns, conj, renderModule, personsOf, choose } from '../tools/corpus/pipeline.mjs';
+import { patterns, conj, renderModule, personsOf, choose, chooseShort } from '../tools/corpus/pipeline.mjs';
 
 const ctx = { conj, patterns };
 const good = {
@@ -257,4 +257,18 @@ test('two solvers: a missing answer leaves the candidate undecided, unless the o
   assert.deepEqual(judgeSolves(cand, [said('ind.futur', 'discuterons'), undefined], ['a', 'b']), ['a: solver chose ind.futur']);
   // A single solver keeps the plain reasons.
   assert.deepEqual(judgeSolves(cand, [said('ind.pc', 'avons discuté', ['ind.present'])]), ['solver also accepts ind.present']);
+});
+
+test('chooseShort balances an item that cannot reach 6 for the length it ships', () => {
+  // 3 sentences of verb a (persons 0-2) and 1 of verb b: choose(…, 6) takes all four, and then
+  // verb a has 3 of 4 sentences while its even share is 2. chooseShort falls back to a size it
+  // can fill within the caps: 3 sentences, 2 of a and 1 of b.
+  const mk = (id, verb, person) => ({ id, verb, person, text: `Phrase ${id} ${'x'.repeat(person + 1)} ___ ${'y'.repeat(person + 2)}.`, lemmas: [`l${id}`], cue: `« t${id} » : x → présent` });
+  const pool = [mk('a0', 'a', 0), mk('a1', 'a', 1), mk('a2', 'a', 2), mk('b3', 'b', 3)];
+  const ctx = { verbs: ['a', 'b'], persons: [0, 1, 2, 3, 4, 5] };
+  assert.equal(choose([], pool, 6, ctx).length, 4, 'the plain pick ships 4, with verb a three times');
+  const got = chooseShort(pool, 6, ctx);
+  assert.equal(got.length, 3);
+  assert.ok(got.filter((c) => c.verb === 'a').length <= 2);
+  assert.deepEqual(chooseShort([], 6, ctx), []);
 });

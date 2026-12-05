@@ -290,46 +290,46 @@
     "cue": "« Pour que » : but, action présente → subjonctif présent"
    },
    {
-    "id": "se-sentir.subj.present.r1.08",
-    "text": "Je veux que vous ___ importants dans ce cours, maintenant.",
+    "id": "se-sentir.subj.present.r2.01",
+    "text": "Demain, votre fils part en Hongrie, et il faut que vous ___ tranquilles.",
     "verb": "se sentir",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "cours",
-     "important"
+     "Hongrie",
+     "fils"
     ],
-    "cue": "« Je veux que » : souhait, action présente → subjonctif présent"
+    "cue": "« Il faut que » + « Demain » : obligation, fait à venir → subjonctif présent"
    },
    {
-    "id": "se-sentir.subj.present.r1.07",
-    "text": "Il faut que les élèves ___ moins timides en classe.",
-    "verb": "se sentir",
-    "person": 5,
-    "subject": "les élèves",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "timide",
-     "classe"
-    ],
-    "cue": "« Il faut que » : obligation pour l'avenir → subjonctif présent"
-   },
-   {
-    "id": "se-sentir.subj.present.r2.06",
-    "text": "Il faut que je ___ franchement mieux avant de partir pour l'aéroport.",
+    "id": "se-sentir.subj.present.r3.01",
+    "text": "Mon médecin veut que je ___ bien dès demain matin, avec ce nouveau traitement.",
     "verb": "se sentir",
     "person": 0,
     "subject": "je",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "franchement",
-     "aéroport"
+     "matin",
+     "nouveau"
     ],
-    "cue": "« Il faut que » + « avant de partir » : obligation future → subjonctif présent"
+    "cue": "« veut que » + « dès demain matin » : souhait pour un moment à venir → subjonctif présent"
+   },
+   {
+    "id": "se-sentir.subj.present.r3.03",
+    "text": "Est-ce qu'il est possible que les candidats ___ prêts pour le concours demain matin ?",
+    "verb": "se sentir",
+    "person": 5,
+    "subject": "les candidats",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "concours",
+     "matin"
+    ],
+    "cue": "« il est possible que » + « demain matin » : doute sur un fait à venir → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -448,21 +448,6 @@
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    },
    {
-    "id": "se-sentir.cond.present.r2.04",
-    "text": "Au cas où la conférence se prolongerait, je ___ vraiment agité.",
-    "verb": "se sentir",
-    "person": 0,
-    "subject": "je",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "conférence",
-     "agité",
-     "vraiment"
-    ],
-    "cue": "« Au cas où » : éventualité imaginée → conditionnel présent"
-   },
-   {
     "id": "se-sentir.cond.present.r2.03",
     "text": "Si vous preniez des cours de musique, vous ___ moins débutants.",
     "verb": "se sentir",
@@ -475,6 +460,20 @@
      "débutant"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "se-sentir.cond.present.r2.01.fix",
+    "text": "À ta place, je ___ coupable de rater le dîner avec ta mère !",
+    "verb": "se sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dîner",
+     "mère"
+    ],
+    "cue": "« À ta place » : conseil, hypothèse → conditionnel présent"
    }
   ],
   "ind.pc": [

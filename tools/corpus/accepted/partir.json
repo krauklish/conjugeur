@@ -90,20 +90,6 @@
   ],
   "ind.pc": [
    {
-    "id": "partir.ind.pc.r1.04",
-    "text": "Hier, il faisait beau, alors Karim et toi ___ de la gare à pied.",
-    "verb": "partir",
-    "person": 4,
-    "subject": "Karim et toi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "beau",
-     "gare"
-    ],
-    "cue": "« Hier » : départ ponctuel déjà terminé → passé composé"
-   },
-   {
     "id": "partir.ind.pc.r1.03",
     "text": "Vendredi dernier, mes collègues ___ au Royaume-Uni, parce que le billet était bon marché.",
     "verb": "partir",
@@ -118,34 +104,6 @@
     "cue": "« Vendredi dernier » : départ unique à une date passée → passé composé"
    },
    {
-    "id": "partir.ind.pc.r1.01",
-    "text": "Ce matin, à huit heures, ma nièce ___ avec les enfants du voisin.",
-    "verb": "partir",
-    "person": 2,
-    "subject": "ma nièce",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "nièce",
-     "enfant"
-    ],
-    "cue": "« Ce matin » : départ unique, terminé à un moment précis → passé composé"
-   },
-   {
-    "id": "partir.ind.pc.r1.11",
-    "text": "Hier, nous ___ au concert, car le prix était raisonnable.",
-    "verb": "partir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "concert",
-     "prix"
-    ],
-    "cue": "« Hier » : sortie ponctuelle, terminée → passé composé"
-   },
-   {
     "id": "partir.ind.pc.r2.05",
     "text": "Après la photo de l'escalade, je ___ seul, sans rien dire.",
     "verb": "partir",
@@ -158,6 +116,64 @@
      "escalade"
     ],
     "cue": "« Après la photo de l'escalade » : enchaînement d'un événement unique → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r2.01",
+    "text": "Vendredi dernier, vous ___ en urgence avec le client norvégien, laissant le débutant seul.",
+    "verb": "partir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "norvégien",
+     "débutant"
+    ],
+    "cue": "« Vendredi dernier » : départ unique à une date précise → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r4.02",
+    "text": "Hier soir, nous ___ tôt, car le médecin de l'équipe était malade.",
+    "verb": "partir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soir",
+     "médecin",
+     "équipe"
+    ],
+    "cue": "« Hier soir » : événement unique et daté dans le passé → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r4.04",
+    "text": "Hier, tu ___ en retard, sans sortir les ordures ni dire bonjour à ton neveu.",
+    "verb": "partir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "retard",
+     "ordures",
+     "neveu"
+    ],
+    "cue": "« Hier » : départ unique, achevé hier → passé composé"
+   },
+   {
+    "id": "partir.ind.pc.r1.10",
+    "text": "Hier, mon fils ___ passer son examen de droit.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "examen",
+     "droit"
+    ],
+    "cue": "« Hier » : départ ponctuel déjà terminé → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -276,21 +292,6 @@
     "cue": "« Je te promets que » : promesse pour plus tard → futur simple"
    },
    {
-    "id": "partir.ind.futur.r1.02",
-    "text": "Dès que le marché sera fini, le gardien ___ en vacances.",
-    "verb": "partir",
-    "person": 2,
-    "subject": "le gardien",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "marché",
-     "gardien",
-     "vacances"
-    ],
-    "cue": "« Dès que le marché sera fini » : événement futur qui déclenche l'action → futur simple"
-   },
-   {
     "id": "partir.ind.futur.r2.03",
     "text": "Dès que la réunion sera finie, nous ___ en avion pour la Hongrie.",
     "verb": "partir",
@@ -318,6 +319,21 @@
      "possible"
     ],
     "cue": "« quand ce sera possible » : moment à venir, dans une subordonnée → futur simple"
+   },
+   {
+    "id": "partir.ind.futur.r4.04",
+    "text": "Dès que sa valise sera prête, l'expatrié ___ et ne reviendra jamais.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "l'expatrié",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "valise",
+     "expatrié",
+     "jamais"
+    ],
+    "cue": "« Dès que » : départ futur, après un événement à venir → futur simple"
    }
   ],
   "subj.present": [
@@ -408,20 +424,6 @@
   ],
   "subj.passe": [
    {
-    "id": "partir.subj.passe.r1.05",
-    "text": "Il est possible que le directeur ___ à la gare hier, avant la réunion.",
-    "verb": "partir",
-    "person": 2,
-    "subject": "le directeur",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "directeur",
-     "gare"
-    ],
-    "cue": "« Il est possible que » + « hier » : possibilité sur un fait passé → subjonctif passé"
-   },
-   {
     "id": "partir.subj.passe.r1.04",
     "text": "Je doute que vous ___ au marché hier sans acheter le cadeau.",
     "verb": "partir",
@@ -436,35 +438,6 @@
     "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
    },
    {
-    "id": "partir.subj.passe.r1.11",
-    "text": "Léa, je suis contente que tu ___ au jardin hier, après le petit-déjeuner.",
-    "verb": "partir",
-    "person": 1,
-    "subject": "tu",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "content",
-     "jardin",
-     "petit-déjeuner"
-    ],
-    "cue": "« je suis contente que » + « hier » : émotion sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "partir.subj.passe.r1.12",
-    "text": "Il est dommage que les enfants ___ au Royaume-Uni le week-end dernier.",
-    "verb": "partir",
-    "person": 5,
-    "subject": "les enfants",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "Royaume-Uni",
-     "week-end"
-    ],
-    "cue": "« Il est dommage que » + « le week-end dernier » : regret sur un fait passé → subjonctif passé"
-   },
-   {
     "id": "partir.subj.passe.r1.08",
     "text": "Je doute que nous ___ à la station hier, avec ce froid.",
     "verb": "partir",
@@ -477,6 +450,48 @@
      "froid"
     ],
     "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "partir.subj.passe.r3.01.fix",
+    "text": "C'est dommage que mes frères ___ hier avant le début du repas festif.",
+    "verb": "partir",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "festif"
+    ],
+    "cue": "« Hier » + « c'est dommage que » : regret d'un fait passé → subjonctif passé"
+   },
+   {
+    "id": "partir.subj.passe.r3.03",
+    "text": "Il est possible qu'elle ___ hier matin sans prendre sa clé.",
+    "verb": "partir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "clé"
+    ],
+    "cue": "« Il est possible qu'elle » + « hier matin » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "partir.subj.passe.r1.07",
+    "text": "Thomas, il est possible que tu ___ au concert hier avec ton cousin.",
+    "verb": "partir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "concert",
+     "cousin"
+    ],
+    "cue": "« Il est possible que » + « hier » : possibilité sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

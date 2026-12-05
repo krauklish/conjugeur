@@ -3,20 +3,6 @@
  "forms": {
   "ind.present": [
    {
-    "id": "commencer.ind.present.r1.01",
-    "text": "En ce moment, je ___ à regretter ma décision de partir en vacances.",
-    "verb": "commencer",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "décision",
-     "vacances"
-    ],
-    "cue": "« En ce moment » : situation actuelle → présent"
-   },
-   {
     "id": "commencer.ind.present.r1.03",
     "text": "Depuis dix ans, mon grand-père ___ les chemins de la campagne.",
     "verb": "tracer",
@@ -29,34 +15,6 @@
      "campagne"
     ],
     "cue": "« Depuis dix ans » : durée encore valable → présent"
-   },
-   {
-    "id": "commencer.ind.present.r1.12",
-    "text": "Ces temps-ci, les étudiants en architecture ___ à trouver les cours difficiles.",
-    "verb": "commencer",
-    "person": 5,
-    "subject": "les étudiants en architecture",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "architecture",
-     "difficile"
-    ],
-    "cue": "« Ces temps-ci » : situation actuelle → présent"
-   },
-   {
-    "id": "commencer.ind.present.r3.01",
-    "text": "En ce moment, vous ___ un itinéraire de randonnée près du bouleau.",
-    "verb": "tracer",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "bouleau",
-     "randonnée"
-    ],
-    "cue": "« En ce moment » : action en cours → présent"
    },
    {
     "id": "commencer.ind.present.r4.06",
@@ -72,6 +30,49 @@
      "équipe"
     ],
     "cue": "« Chaque automne » : habitude présente → présent"
+   },
+   {
+    "id": "commencer.ind.present.r2.01",
+    "text": "Les géomètres ___ en ce moment une nouvelle rue, et les habitants suivent cela avec intérêt.",
+    "verb": "tracer",
+    "person": 5,
+    "subject": "Les géomètres",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rue",
+     "intérêt"
+    ],
+    "cue": "« en ce moment » : action en cours au moment présent → présent"
+   },
+   {
+    "id": "commencer.ind.present.r4.03",
+    "text": "Chaque soir, quand vous rentrez, vous ___ par sortir les ordures, c'est votre tour.",
+    "verb": "commencer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "soir",
+     "ordures",
+     "tour"
+    ],
+    "cue": "« Chaque soir » : habitude présente → présent"
+   },
+   {
+    "id": "commencer.ind.present.r3.04",
+    "text": "En ce moment, je ___ à chercher un stage pour mon avenir.",
+    "verb": "commencer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avenir",
+     "stage"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
    }
   ],
   "ind.pc": [
@@ -86,34 +87,6 @@
     "lemmas": [
      "Royaume-Uni",
      "voiture"
-    ],
-    "cue": "« Hier » : action passée achevée à un moment précis → passé composé"
-   },
-   {
-    "id": "commencer.ind.pc.r1.06",
-    "text": "Tout à coup, les enfants ___ à avoir peur de cette histoire.",
-    "verb": "commencer",
-    "person": 5,
-    "subject": "les enfants",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "peur",
-     "histoire"
-    ],
-    "cue": "« Tout à coup » : changement soudain → passé composé"
-   },
-   {
-    "id": "commencer.ind.pc.r1.04",
-    "text": "Hier, j'___ le plan du musée pour ma classe.",
-    "verb": "tracer",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "musée",
-     "classe"
     ],
     "cue": "« Hier » : action passée achevée à un moment précis → passé composé"
    },
@@ -144,51 +117,54 @@
      "petit"
     ],
     "cue": "« D'abord » + « puis » : suite d'événements bornés → passé composé"
-   }
-  ],
-  "ind.imparfait": [
+   },
    {
-    "id": "commencer.ind.imparfait.r1.10",
-    "text": "À l'époque, les étudiants en architecture ___ les plans de la ville à la main.",
+    "id": "commencer.ind.pc.r4.04",
+    "text": "Est-ce que les membres de l'équipe ___ l'arbre de décision du nouveau modèle hier ?",
     "verb": "tracer",
     "person": 5,
-    "subject": "les étudiants",
+    "subject": "les membres de l'équipe",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "architecture",
-     "ville"
+     "équipe",
+     "arbre",
+     "modèle"
     ],
-    "cue": "« À l'époque » : passé descriptif → imparfait"
+    "cue": "« hier » : travail achevé à une date précise → passé composé"
    },
    {
-    "id": "commencer.ind.imparfait.r1.07",
-    "text": "Quand j'étais enfant, je ___ toujours mon repas par le gâteau.",
+    "id": "commencer.ind.pc.r2.06",
+    "text": "Une seule fois, mon mari ___ à parler du problème avec ses parents.",
     "verb": "commencer",
+    "person": 2,
+    "subject": "mon mari",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "problème",
+     "parents"
+    ],
+    "cue": "« Une seule fois » : événement unique, non répété → passé composé"
+   },
+   {
+    "id": "commencer.ind.pc.r4.01",
+    "text": "Hier matin, j'___ le plan du bâtiment, puis j'ai oublié mes chaussures à l'université.",
+    "verb": "tracer",
     "person": 0,
-    "subject": "je",
+    "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "enfant",
-     "gâteau"
+     "bâtiment",
+     "chaussures",
+     "université"
     ],
-    "cue": "« Quand j'étais enfant » : habitude passée → imparfait"
-   },
-   {
-    "id": "commencer.ind.imparfait.r1.02",
-    "text": "Au collège, en classe, vous ___ toujours des lignes droites.",
-    "verb": "tracer",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "classe",
-     "droit"
-    ],
-    "cue": "« Au collège » : habitude passée → imparfait"
-   },
+    "cue": "« Hier matin » : action bornée et achevée dans le passé → passé composé"
+   }
+  ],
+  "ind.imparfait": [
    {
     "id": "commencer.ind.imparfait.r2.05",
     "text": "Quand tu étais jeune, tu ___ des cercles sur tes cahiers, c'était ennuyeux.",
@@ -204,19 +180,60 @@
     "cue": "« Quand tu étais jeune » : habitude passée → imparfait"
    },
    {
-    "id": "commencer.ind.imparfait.r4.03",
-    "text": "« Le film ___ déjà à la télé quand ton neveu est arrivé ! »",
+    "id": "commencer.ind.imparfait.r1.05",
+    "text": "À l'époque, vous ___ fort, même si la journée était difficile.",
     "verb": "commencer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "fort",
+     "difficile"
+    ],
+    "cue": "« À l'époque » : passé descriptif → imparfait"
+   },
+   {
+    "id": "commencer.ind.imparfait.r3.01",
+    "text": "Quand j'étais enfant, chaque samedi, mon oncle ___ un itinéraire de randonnée.",
+    "verb": "tracer",
     "person": 2,
-    "subject": "Le film",
+    "subject": "mon oncle",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "film",
-     "télé",
-     "neveu"
+     "samedi",
+     "randonnée"
     ],
-    "cue": "« quand ton neveu est arrivé » : événement qui interrompt une action en cours → imparfait"
+    "cue": "« chaque samedi » : habitude répétée dans le passé → imparfait"
+   },
+   {
+    "id": "commencer.ind.imparfait.r2.01",
+    "text": "À l'époque, les immigrés ___ à travailler dès le début de l'été.",
+    "verb": "commencer",
+    "person": 5,
+    "subject": "les immigrés",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "immigré",
+     "été"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "commencer.ind.imparfait.r2.02",
+    "text": "Quand j'étais étudiant, je ___ toujours mes exposés par la théorie.",
+    "verb": "commencer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "théorie",
+     "toujours"
+    ],
+    "cue": "« Quand j'étais étudiant » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -465,20 +482,6 @@
   ],
   "cond.present": [
    {
-    "id": "commencer.cond.present.r1.09",
-    "text": "Au cas où il pleuvrait, vous ___ la cueillette la semaine suivante.",
-    "verb": "commencer",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "cueillette",
-     "semaine"
-    ],
-    "cue": "« Au cas où » : éventualité (« pleuvrait », conditionnel) → conditionnel présent"
-   },
-   {
     "id": "commencer.cond.present.r1.11",
     "text": "Sans l'aide de mon grand-père, je ne ___ jamais les pistes de la station.",
     "verb": "tracer",
@@ -493,20 +496,6 @@
     "cue": "« Sans l'aide de mon grand-père » : hypothèse → conditionnel présent"
    },
    {
-    "id": "commencer.cond.present.r1.04",
-    "text": "Au cas où le marché serait vide, nous ___ à chercher ailleurs.",
-    "verb": "commencer",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "marché",
-     "vide"
-    ],
-    "cue": "« Au cas où » : éventualité (« serait », conditionnel) → conditionnel présent"
-   },
-   {
     "id": "commencer.cond.present.r3.05",
     "text": "Avec un chef plus souple, les cuisiniers ___ le travail à six heures du matin.",
     "verb": "commencer",
@@ -519,6 +508,34 @@
      "matin"
     ],
     "cue": "« Avec un chef plus souple » : hypothèse sur un changement → conditionnel présent"
+   },
+   {
+    "id": "commencer.cond.present.r2.01",
+    "text": "Si nous avions une idée claire, nous ___ la visite par la banlieue.",
+    "verb": "commencer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "idée",
+     "banlieue"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "commencer.cond.present.r2.02",
+    "text": "Si le bâtiment était fermé, vous ___ un itinéraire à vélo.",
+    "verb": "tracer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bâtiment",
+     "vélo"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

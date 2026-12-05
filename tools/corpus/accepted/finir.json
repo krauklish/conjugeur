@@ -435,34 +435,6 @@
   ],
   "subj.passe": [
    {
-    "id": "finir.subj.passe.r1.04",
-    "text": "Je doute que les ouvriers ___ la moitié du travail le week-end dernier.",
-    "verb": "finir",
-    "person": 5,
-    "subject": "les ouvriers",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "moitié",
-     "week-end"
-    ],
-    "cue": "« Je doute que » + « le week-end dernier » : doute sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "finir.subj.passe.r1.11",
-    "text": "Ça m'étonne que nous ___ le parcours hier, avec ce froid !",
-    "verb": "finir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "parcours",
-     "froid"
-    ],
-    "cue": "« Ça m'étonne que » + « hier » : étonnement sur un fait passé → subjonctif passé"
-   },
-   {
     "id": "finir.subj.passe.r2.02",
     "text": "Je suis content que tu ___ de décorer le sapin hier avec ta grand-mère.",
     "verb": "finir",
@@ -501,6 +473,34 @@
     "lemmas": [
      "frère",
      "chef"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "finir.subj.passe.r2.06",
+    "text": "Est-ce qu'il est possible que les clients ___ de lire la pancarte hier soir ?",
+    "verb": "finir",
+    "person": 5,
+    "subject": "les clients",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "client",
+     "pancarte"
+    ],
+    "cue": "« Est-ce qu'il est possible que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "finir.subj.passe.r2.03",
+    "text": "Bien que nous ___ les formalités à l'aéroport hier, nous avons raté le match.",
+    "verb": "finir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "aéroport",
+     "match"
     ],
     "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
    }
