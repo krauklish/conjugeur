@@ -167,7 +167,11 @@ function plan(args) {
   for (const p of statePatterns()) for (const c of loadState(p)) for (const l of c.menu ?? []) offers.set(l, (offers.get(l) ?? 0) + 1);
   const written = [];
   for (const form of forms) {
-    const kept = state.filter((c) => c.form === form && alive(c));
+    // What the item has: once an item has been through `accept`, what ships plus what is still in
+    // the pipeline. Spare `ok` sentences the variety caps left out do not count: they are what the
+    // writers were not asked for (e.g. forty « si » + imparfait cues, only eight of which may ship).
+    const shipped = new Set((loadAccepted(pattern).forms[form] ?? []).map((s) => s.id));
+    const kept = state.filter((c) => c.form === form && alive(c) && (shipped.size === 0 || shipped.has(c.id) || c.status !== 'ok'));
     const need = Math.max(0, target - kept.length);
     if (need === 0) continue;
     const n = Math.ceil(need * extra) + (round > 1 ? 2 : 0);

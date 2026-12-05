@@ -1,0 +1,5857 @@
+{
+ "pattern": "~pouvoir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "pouvoir.ind.present.r1.40",
+    "text": "Si le boulanger et moi ___ prendre le bus de sept heures, nous arriverons à l'heure.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "le boulanger et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "boulanger",
+     "bus"
+    ],
+    "cue": "« Si » + futur (« arriverons ») : condition réelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.19",
+    "text": "Dans ce refuge, vous ___ écouter de la musique le soir après la randonnée, c'est permis.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "musique",
+     "soir",
+     "randonnée"
+    ],
+    "cue": "« c'est permis » : règle actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.20",
+    "text": "Quand ma nièce vient me voir, je ___ l'emmener marcher sur le sentier de la plage.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "sentier",
+     "plage"
+    ],
+    "cue": "« Quand » + « vient » : habitude, verbe au présent → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.63",
+    "text": "Le samedi, tu ___ laisser ton vélo dans la maison, parce que ma mère n'est pas là.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "samedi",
+     "vélo",
+     "maison"
+    ],
+    "cue": "« Le samedi » : habitude hebdomadaire → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.30",
+    "text": "Aujourd'hui, les présentateurs ___ prévoir le temps à dix jours, mais ils se trompent.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les présentateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "temps",
+     "aujourd'hui"
+    ],
+    "cue": "« Aujourd'hui » + « se trompent » : constat actuel → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.50",
+    "text": "Comme la pancarte le dit, nous ne ___ pas fumer dans le train.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pancarte",
+     "train"
+    ],
+    "cue": "« Comme la pancarte le dit » : règle affichée, valable maintenant → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.12",
+    "text": "D'habitude, vous ___ choisir un dessert sucré dans ce restaurant, mais pas ce soir.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "restaurant",
+     "sucré"
+    ],
+    "cue": "« D'habitude » : habitude générale → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.19",
+    "text": "— Je ne ___ pas te parler tout de suite, je prépare la purée de mon neveu !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "purée",
+     "neveu"
+    ],
+    "cue": "« tout de suite » + « je prépare » : situation du moment → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.08",
+    "text": "Depuis que tu as ce nouveau travail, tu ___ lire ton journal au parc chaque soir.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "journal",
+     "parc",
+     "soir"
+    ],
+    "cue": "« Depuis que tu as » : situation qui dure → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.54",
+    "text": "À l'ambassade, ils ne ___ rien dire du secret : c'est la règle.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ambassade",
+     "secret"
+    ],
+    "cue": "« c'est la règle » : règle valable maintenant → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.25",
+    "text": "Depuis les travaux, ma mère et moi ___ tout éteindre dans l'appartement avec un interrupteur.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "ma mère et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "appartement",
+     "interrupteur"
+    ],
+    "cue": "« Depuis les travaux » : situation qui dure → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.21",
+    "text": "Depuis la nouvelle loi, vous ___ contester la décision sur votre salaire.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "décision",
+     "salaire"
+    ],
+    "cue": "« Depuis la nouvelle loi » : droit en vigueur → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.29",
+    "text": "Chez ma tante, la règle est simple : je ___ boire du thé, mais pas de café.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "règle",
+     "thé"
+    ],
+    "cue": "« la règle est simple » : règle valable maintenant → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r3.03",
+    "text": "Aujourd'hui, tu ne ___ plus faire ce voyage au Royaume-Uni sans passeport.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aujourd'hui",
+     "voyage",
+     "Royaume-Uni"
+    ],
+    "cue": "« Aujourd'hui » : règle valable maintenant → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.01",
+    "text": "Chaque hiver, quand le lac gèle, mes cousins de Hongrie ne ___ pas pêcher.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes cousins de Hongrie",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "lac",
+     "Hongrie"
+    ],
+    "cue": "« Chaque hiver » + « gèle » : fait habituel au présent → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.06",
+    "text": "Quand il fait beau, Léa et moi ___ faire de l'escalade avec nos amis.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "ami"
+    ],
+    "cue": "« Quand il fait beau » : habitude générale → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.65",
+    "text": "En général, un yaourt ___ rester au congélateur plusieurs mois sans danger.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "un yaourt",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "yaourt",
+     "congélateur"
+    ],
+    "cue": "« En général » : vérité générale → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r3.06",
+    "text": "D'habitude, vous ___ laisser vos clés chez le gardien, mais ce week-end il est absent.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "gardien",
+     "week-end"
+    ],
+    "cue": "« D'habitude » : fait habituel → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.20",
+    "text": "En ce moment, le matin, tu ___ rester tranquille : ta mère dort jusqu'à dix heures.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "tranquille",
+     "mère"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.34",
+    "text": "Quand la rue est calme le soir, les citoyens ___ dormir la fenêtre ouverte.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les citoyens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "rue",
+     "calme",
+     "citoyen"
+    ],
+    "cue": "« Quand » + « est calme » : fait habituel → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.16",
+    "text": "Mon mari travaille près de l'aéroport : parfois, nous ___ prendre l'avion ensemble pour le week-end.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "parfois",
+     "avion"
+    ],
+    "cue": "« travaille » + « parfois » : habitude actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.58",
+    "text": "Ma fille a quatorze ans : elle ___ regarder cette émission seule.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "émission"
+    ],
+    "cue": "« a quatorze ans » : âge actuel → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.21",
+    "text": "Depuis que j'habite en banlieue, je ___ aller à l'université en trottinette.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "université",
+     "trottinette"
+    ],
+    "cue": "« Depuis que j'habite » : situation qui dure → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.11",
+    "text": "Le dimanche, tu ___ te lever tôt pour une promenade, mais moi je préfère dormir.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tôt",
+     "promenade"
+    ],
+    "cue": "« Le dimanche » + « je préfère » : habitude actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.04",
+    "text": "— Dans le quartier, ils ne ___ plus rouler à vélo sans casque, maintenant !",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "quartier",
+     "vélo"
+    ],
+    "cue": "« maintenant » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.11",
+    "text": "Depuis le Brexit, est-ce que nous ___ encore aller au Royaume-Uni en train sans passeport ?",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Royaume-Uni",
+     "train"
+    ],
+    "cue": "« Depuis le Brexit » : situation qui dure encore → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.36",
+    "text": "Quand la réunion finit tard, on ___ toujours manger à la cuisine du bureau.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "réunion",
+     "cuisine"
+    ],
+    "cue": "« Quand » + « toujours » : habitude générale → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.52",
+    "text": "Je ne ___ jamais courir sans écouteurs : je les garde toujours dans mon sac.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "Je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "écouteurs",
+     "jamais",
+     "sac"
+    ],
+    "cue": "« jamais » + « toujours » : habitude générale → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.09",
+    "text": "Si tu ___ me donner ta réponse demain, viens prendre un thé avec nous.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "réponse",
+     "thé"
+    ],
+    "cue": "« Si » + impératif (« viens ») : condition réelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.68",
+    "text": "Dans ce club, les débutants ___ prendre rendez-vous avec un coach tous les lundis.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les débutants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "débutant",
+     "rendez-vous"
+    ],
+    "cue": "« tous les lundis » : habitude répétée → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.26",
+    "text": "Comme vos voisins sont souvent agités le week-end, vous ne ___ jamais dormir tranquillement.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voisin",
+     "agité",
+     "souvent"
+    ],
+    "cue": "« Comme » + « sont souvent » : habitude actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.55",
+    "text": "Mon neveu ne ___ plus faire de voyage depuis trois ans.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "Mon neveu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "voyage"
+    ],
+    "cue": "« depuis trois ans » : situation toujours vraie → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.31",
+    "text": "Tous les samedis, ma femme et moi ___ acheter du fromage au marché, car on finit tôt.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "ma femme et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fromage",
+     "marché"
+    ],
+    "cue": "« Tous les samedis » : habitude répétée → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.23",
+    "text": "Maintenant, ton patron te surveille : tu ne ___ plus prendre de café sucré au bureau !",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "sucré"
+    ],
+    "cue": "« Maintenant » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.16",
+    "text": "D'habitude, à la bibliothèque, je ne ___ pas répondre au téléphone ; j'envoie un message.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "téléphone",
+     "message"
+    ],
+    "cue": "« D'habitude » : habitude générale → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r3.02",
+    "text": "Ah non, aujourd'hui vous ne ___ pas nager dans le lac, c'est interdit !",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "aujourd'hui",
+     "lac"
+    ],
+    "cue": "« aujourd'hui » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.47",
+    "text": "Quand le pont est fermé, mon ami Paul ___ arriver très en retard en classe.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon ami Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "pont",
+     "ami",
+     "classe"
+    ],
+    "cue": "« Quand » + « est fermé » : fait habituel → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.41",
+    "text": "Puisque nous avons perdu la clé, nous ne ___ plus ouvrir la valise.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "clé",
+     "valise"
+    ],
+    "cue": "« Puisque nous avons perdu » : cause passée, conséquence actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r3.01",
+    "text": "Si tu ___ passer au marché, rapporte-moi du fromage pour le frigo.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "marché",
+     "frigo"
+    ],
+    "cue": "« Si » + impératif : condition réelle au présent → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.02",
+    "text": "Je suis chômeur depuis un an : je ne ___ pas aller au mariage de Paul.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "mariage"
+    ],
+    "cue": "« depuis un an » : situation qui dure encore → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.12",
+    "text": "En ce moment, est-ce que vous ___ rencontrer l'équipe le lundi à l'université ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "équipe",
+     "lundi",
+     "université"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.07",
+    "text": "Mes sœurs ? Elles ___ être insupportables parfois, mais bon, c'est la famille.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "Elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "parfois"
+    ],
+    "cue": "« parfois » + « c'est » : fait habituel actuel → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.71",
+    "text": "Parce que nous sommes sportifs, ma sœur et moi ___ monter à pied jusqu'à la station.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sportif",
+     "station"
+    ],
+    "cue": "« Parce que » + « sommes » : cause actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.67",
+    "text": "— Tu ne ___ pas mettre tes plantes dans ma chambre : on a la serre pour ça !",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chambre",
+     "serre"
+    ],
+    "cue": "« on a la serre » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.43",
+    "text": "Franchement, avec ces ordures devant ma porte, je ne ___ plus ouvrir la fenêtre !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "ordures"
+    ],
+    "cue": "« avec ces ordures devant ma porte » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.07",
+    "text": "En ce moment, on ne ___ pas entrer au musée avec des chaussures sales.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "musée",
+     "chaussures"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.17",
+    "text": "Quand vous ___ choisir, vous préférez toujours une lettre à un message sur ordinateur.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "lettre",
+     "ordinateur"
+    ],
+    "cue": "« Quand » + « toujours » : habitude générale → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.02",
+    "text": "— Depuis la nouvelle règle, nous ne ___ plus jeter nos mégots devant le bâtiment !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mégot",
+     "bâtiment"
+    ],
+    "cue": "« Depuis la nouvelle règle » : situation qui dure encore → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.23",
+    "text": "Ton mari a réparé ta trottinette, donc tu ___ aller en forêt tous les week-ends maintenant.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "trottinette",
+     "forêt"
+    ],
+    "cue": "« maintenant » : conséquence actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.49",
+    "text": "Mon frère habite en Corée, mais je ___ lui parler tous les jours en vidéo.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "Corée"
+    ],
+    "cue": "« tous les jours » + « habite » : habitude actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r3.07",
+    "text": "En ce moment, le patron ne ___ pas rester longtemps debout à cause de son dos.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le patron",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "longtemps"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.14",
+    "text": "Si vous ___ accueillir mon voisin dans votre chambre d'amis, il paiera la nuit.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voisin",
+     "chambre"
+    ],
+    "cue": "« Si » + futur (« paiera ») : condition réelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.13",
+    "text": "Depuis que les voisins sont partis, ma sœur et moi ___ enfin regarder un film tranquilles.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "film",
+     "tranquille"
+    ],
+    "cue": "« Depuis que » : situation qui dure maintenant → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.38",
+    "text": "Quand mes fils n'ont pas cours, ils ___ réviser à la bibliothèque jusqu'à dix-neuf heures.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fils",
+     "cours",
+     "bibliothèque"
+    ],
+    "cue": "« Quand » + « n'ont pas cours » : habitude, verbe au présent → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.09",
+    "text": "Ma nièce étudie la gestion à l'université, mais elle ___ aussi travailler à l'hôpital le week-end.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "gestion",
+     "université",
+     "hôpital"
+    ],
+    "cue": "« étudie » : situation actuelle, habitude → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.10.fix",
+    "text": "Est-ce que tes frères ___ grimper en montagne en ce moment, avec leurs plâtres ?",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "tes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "montagne"
+    ],
+    "cue": "« en ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.28",
+    "text": "Comme la facture du projet est déjà énorme, le directeur ne ___ plus payer les ouvriers.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "facture",
+     "projet",
+     "directeur"
+    ],
+    "cue": "« Comme » + « est déjà » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r1.25",
+    "text": "Mes parents ne ___ plus payer la chambre de ma sœur : ils n'ont plus d'argent.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "Mes parents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chambre",
+     "argent"
+    ],
+    "cue": "« ils n'ont plus d'argent » : situation actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.05",
+    "text": "Chaque fois que mon collègue est malade, sa sœur ___ le remplacer au bureau.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "sa sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "malade",
+     "sœur"
+    ],
+    "cue": "« Chaque fois que » + « est » : habitude actuelle → présent"
+   },
+   {
+    "id": "pouvoir.ind.present.r2.06",
+    "text": "Tous les dimanches, les adolescents ___ faire une promenade en forêt s'ils ont fini leurs devoirs.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "promenade"
+    ],
+    "cue": "« Tous les dimanches » : habitude actuelle → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "pouvoir.ind.pc.r1.11",
+    "text": "Lors du déménagement de samedi dernier, vous ___ porter le canapé seuls ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "déménagement",
+     "canapé"
+    ],
+    "cue": "« samedi dernier » : événement précis terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.34",
+    "text": "Après deux ans, le chômeur ___ passer un entretien, puis il a signé son contrat.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le chômeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "entretien"
+    ],
+    "cue": "« puis il a signé » : événements terminés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.49",
+    "text": "Alors, tu ___ avoir une réponse de ta mère la semaine dernière ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "réponse",
+     "mère",
+     "semaine"
+    ],
+    "cue": "« la semaine dernière » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.72",
+    "text": "Hier, les habitants du quartier ___ visiter la vieille prison pendant les Journées du patrimoine.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les habitants du quartier",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "quartier",
+     "prison",
+     "patrimoine"
+    ],
+    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.32",
+    "text": "Après la randonnée, mon cousin et moi ___ parler au serveur, puis nous avons commandé.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "mon cousin et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "randonnée",
+     "cousin",
+     "serveur"
+    ],
+    "cue": "« puis nous avons commandé » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.28",
+    "text": "Ce matin, est-ce que vous ___ joindre le programmeur, puis lui annoncer la nouvelle ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "matin",
+     "programmeur",
+     "nouvelle"
+    ],
+    "cue": "« Ce matin » + « puis » : actions terminées enchaînées → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.20",
+    "text": "Samedi dernier, Inès ___ poser sa question à ses parents pendant la cueillette.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "question",
+     "parents",
+     "cueillette"
+    ],
+    "cue": "« Samedi dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.36",
+    "text": "Lundi dernier, tu ___ montrer ton village à ton fils ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lundi",
+     "village",
+     "fils"
+    ],
+    "cue": "« Lundi dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.57",
+    "text": "Est-ce que les adolescents ___ acheter un billet hier malgré le retard du train ?",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "billet",
+     "retard"
+    ],
+    "cue": "« hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.25",
+    "text": "Hier soir, Lucas et moi ___ assister au concert à moitié prix.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Lucas et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "concert",
+     "moitié"
+    ],
+    "cue": "« Hier soir » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.43",
+    "text": "Ce matin, j'___ expliquer à mon collègue comment changer un interrupteur.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "interrupteur"
+    ],
+    "cue": "« Ce matin » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.36",
+    "text": "Après le match, l'entraîneur ___ expliquer sa décision, puis il est parti.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "l'entraîneur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "match",
+     "décision"
+    ],
+    "cue": "« puis il est parti » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.10",
+    "text": "Après ta randonnée, tu ___ retrouver le silence de l'appartement, puis tu as dormi.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "silence",
+     "appartement"
+    ],
+    "cue": "« puis tu as dormi » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.07",
+    "text": "Hier, les adolescents ___ lire la pancarte, puis ils ont fait demi-tour.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "pancarte"
+    ],
+    "cue": "« Hier » + « puis ils ont fait » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.64",
+    "text": "Ouf, nous ___ retrouver la clé de la chambre, elle était au café !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "clé",
+     "chambre",
+     "café"
+    ],
+    "cue": "« Ouf » : succès ponctuel dans le passé, résultat acquis → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.31",
+    "text": "L'an dernier, pendant mon voyage, j'___ revoir un ami de l'école.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "ami",
+     "école"
+    ],
+    "cue": "« L'an dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.05",
+    "text": "Hier soir, mon frère ___ réparer la lampe grâce à un câble neuf.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "lampe",
+     "câble"
+    ],
+    "cue": "« Hier soir » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.05",
+    "text": "Ce matin, tu ___ faire du sport, puis tu as appelé ta mère.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sport",
+     "mère"
+    ],
+    "cue": "« Ce matin » + « puis » : actions terminées enchaînées → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.08",
+    "text": "Deux immigrés ___ passer un entretien hier.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "Deux immigrés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "immigré",
+     "entretien"
+    ],
+    "cue": "« hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.08",
+    "text": "Samedi dernier, mon mari et moi ___ monter la cloison, puis nous avons fêté ça.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "cloison"
+    ],
+    "cue": "« Samedi dernier » + « puis » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.27",
+    "text": "Lundi dernier, dès que le professeur est sorti, vous ___ écouter de la musique.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "lundi",
+     "musique"
+    ],
+    "cue": "« dès que » + passé composé : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.04",
+    "text": "Enfin, notre équipe ___ publier sa théorie dans le journal, puis elle a trinqué.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "notre équipe",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "théorie",
+     "journal"
+    ],
+    "cue": "« puis elle a trinqué » : événements enchaînés dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.12",
+    "text": "Hier soir, après le cours, tu ___ résoudre ton problème, puis tu as mangé.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soir",
+     "cours",
+     "problème"
+    ],
+    "cue": "« Hier soir » + « puis tu as mangé » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.20",
+    "text": "Ce matin, j'___ faire le tour de la forêt, puis j'ai déjeuné.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tour",
+     "forêt"
+    ],
+    "cue": "« Ce matin » + « puis j'ai déjeuné » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.59",
+    "text": "Hier, les plombiers ___ installer la baignoire dans la maison.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les plombiers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "baignoire",
+     "maison"
+    ],
+    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.02",
+    "text": "Après la conférence, Léa et moi ___ boire un café, puis nous avons payé.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conférence",
+     "café"
+    ],
+    "cue": "« puis nous avons payé » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.44",
+    "text": "L'hiver dernier, mon présentateur préféré ___ interviewer le maire en direct.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon présentateur préféré",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "présentateur",
+     "préféré"
+    ],
+    "cue": "« L'hiver dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.21",
+    "text": "Samedi dernier, est-ce que tu ___ faire du sport, puis poser ta question ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sport",
+     "question"
+    ],
+    "cue": "« Samedi dernier » + « puis » : actions terminées enchaînées → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.12",
+    "text": "Hier soir, j'___ offrir un repas chaud à un inconnu dans la rue.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "repas",
+     "inconnu"
+    ],
+    "cue": "« Hier soir » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.25",
+    "text": "Les élèves de ma classe ___ visiter la prison, puis ils ont écrit un texte.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "Les élèves de ma classe",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "classe",
+     "prison"
+    ],
+    "cue": "« puis ils ont écrit » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.61",
+    "text": "Hier, un client et moi ___ monter dans le train malgré la foule.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "un client et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "client",
+     "train"
+    ],
+    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.09",
+    "text": "Ce matin, ma sœur ___ cueillir des prunes, puis elle a fait de la confiture.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "prune",
+     "matin"
+    ],
+    "cue": "« Ce matin » + « puis elle a fait » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.16",
+    "text": "Au colloque de mardi, tu ___ raconter l'histoire du film, puis la salle a applaudi.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "histoire",
+     "film"
+    ],
+    "cue": "« puis la salle a applaudi » : événements terminés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.19",
+    "text": "Hier soir, vous ___ prendre l'avion de justesse, puis vous êtes arrivés à la maison.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soir",
+     "avion",
+     "maison"
+    ],
+    "cue": "« Hier soir » + « puis vous êtes arrivés » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.17",
+    "text": "Le week-end dernier, j'___ assister à la rencontre malgré le retard de mon train.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "week-end",
+     "rencontre",
+     "retard"
+    ],
+    "cue": "« Le week-end dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.13",
+    "text": "L'an dernier, Léa et moi ___ visiter l'ancienne prison, puis nous avons laissé un avis.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "prison",
+     "avis"
+    ],
+    "cue": "« L'an dernier » + « puis » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.63",
+    "text": "Samedi dernier, mes sœurs ___ traverser la forêt jusqu'à la gare.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "forêt",
+     "gare"
+    ],
+    "cue": "« Samedi dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.32",
+    "text": "Noël dernier, tu ___ offrir un cadeau à chacun : quelle chance !",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cadeau",
+     "chance"
+    ],
+    "cue": "« Noël dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.46",
+    "text": "Hier, vous ___ réparer la table de votre fils ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "table",
+     "fils"
+    ],
+    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.19",
+    "text": "Tu sais quoi ? Ce matin, j'___ parler en classe sans avoir peur !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "classe",
+     "peur"
+    ],
+    "cue": "« Ce matin » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.18",
+    "text": "Super, le gardien ___ nous laisser entrer dans le parc hier soir !",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le gardien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "parc"
+    ],
+    "cue": "« hier soir » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.68",
+    "text": "L'an dernier, trois chômeurs ___ monter un projet ensemble.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "trois chômeurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chômeur",
+     "projet",
+     "ensemble"
+    ],
+    "cue": "« L'an dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.11",
+    "text": "Le mois dernier, après trois jours à l'hôpital, tu ___ rentrer et manger un gâteau.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "gâteau"
+    ],
+    "cue": "« Le mois dernier » : événement passé terminé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.33",
+    "text": "Votre enfant était malade, mais vous ___ assister au cours, puis vous êtes rentrés.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "malade",
+     "cours"
+    ],
+    "cue": "« puis vous êtes rentrés » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.53",
+    "text": "Ce matin, j'___ lire le journal en silence avant la réunion.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "journal",
+     "silence",
+     "réunion"
+    ],
+    "cue": "« Ce matin » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.17",
+    "text": "Lundi dernier, tu ___ faire une promenade en trottinette, puis tu as acheté du pain.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "promenade",
+     "trottinette",
+     "lundi"
+    ],
+    "cue": "« Lundi dernier » + « puis » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.06",
+    "text": "L'automne dernier, Karim et toi ___ visiter le bâtiment de l'école d'architecture.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "automne",
+     "bâtiment",
+     "architecture"
+    ],
+    "cue": "« L'automne dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.07",
+    "text": "Hier soir, bien que fatigué, j'___ sortir les ordures.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fatigué",
+     "ordures"
+    ],
+    "cue": "« Hier soir » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.24",
+    "text": "Après ton cours, tu ___ prendre le bus, puis tu as lu sur le canapé.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cours",
+     "bus",
+     "canapé"
+    ],
+    "cue": "« puis tu as lu » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.06",
+    "text": "Alors, ce matin, vous ___ entrer à l'ambassade, puis poser votre question ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ambassade",
+     "question"
+    ],
+    "cue": "« ce matin » + « puis » : actions terminées enchaînées → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.48",
+    "text": "Hier, au mariage, j'___ danser sur ma musique préférée.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mariage",
+     "musique"
+    ],
+    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "pouvoir.ind.imparfait.r1.60",
+    "text": "Quand ils étaient petits, mes cousins ___ regarder un match dans ma chambre jusqu'à minuit.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "match",
+     "chambre"
+    ],
+    "cue": "« Quand ils étaient petits » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.18",
+    "text": "Quand vous étiez adolescents, ton frère et toi, vous ___ marcher des heures sans avoir froid.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "frère",
+     "froid"
+    ],
+    "cue": "« Quand vous étiez adolescents » : état habituel passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.44",
+    "text": "Quand nous étions enfants, nous ___ voir passer le train depuis la maison de nos parents.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "train",
+     "parents"
+    ],
+    "cue": "« Quand nous étions enfants » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.33",
+    "text": "Avant, tu ne ___ jamais courir aussi vite.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jamais",
+     "vite"
+    ],
+    "cue": "« Avant » : état habituel passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.52",
+    "text": "Quand j'habitais en Corée, je ne ___ dire que trois mots.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "mot"
+    ],
+    "cue": "« Quand j'habitais » : état passé prolongé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.39",
+    "text": "Quand ils étaient petits, est-ce que tes cousins ___ parfois dormir sur le canapé ?",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "tes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "parfois",
+     "canapé"
+    ],
+    "cue": "« Quand ils étaient petits » + « parfois » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.68",
+    "text": "Quand vous travailliez à l'hôpital, vous ___ prendre vos samedis, et vous étiez heureux.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hôpital",
+     "samedi",
+     "heureux"
+    ],
+    "cue": "« Quand vous travailliez » + « étiez » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.03",
+    "text": "Quand nous étions à l'école, nous ___ faire de l'escalade le dimanche matin.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "école",
+     "dimanche"
+    ],
+    "cue": "« Quand nous étions à l'école » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.51",
+    "text": "Autrefois, Lola ___ lire un livre le soir.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "Lola",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "livre",
+     "soir"
+    ],
+    "cue": "« Autrefois » + « le soir » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.72",
+    "text": "Quand tu étais timide, est-ce que tu ___ parler à un étranger ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "timide",
+     "étranger"
+    ],
+    "cue": "« Quand tu étais timide » : état passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.16",
+    "text": "À l'époque, dans mon pays, je ne ___ pas voyager sans l'accord de ma mère.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pays",
+     "mère"
+    ],
+    "cue": "« À l'époque » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.04",
+    "text": "Quand vous étiez petits, vous ___ préparer un repas tout seuls, et vos parents étaient contents.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "seul",
+     "content"
+    ],
+    "cue": "« Quand vous étiez petits » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.57",
+    "text": "Dans notre ancienne rue, nous ne ___ jamais prendre le petit-déjeuner au calme.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rue",
+     "petit-déjeuner"
+    ],
+    "cue": "« ancienne rue » + « jamais » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.19",
+    "text": "Autrefois, les passagers ___ boire du vin à volonté dans l'avion.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les passagers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "vin",
+     "avion"
+    ],
+    "cue": "« Autrefois » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.21",
+    "text": "Quand il était petit, au bord du lac, le moindre bruit ___ le rendre inquiet.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le moindre bruit",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "lac",
+     "bruit",
+     "inquiet"
+    ],
+    "cue": "« Quand il était petit » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.63",
+    "text": "Petit, dans ton pays, tu ___ marcher en forêt même quand il faisait froid.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "pays",
+     "forêt",
+     "froid"
+    ],
+    "cue": "« Petit » + « faisait » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.49",
+    "text": "Quand vous travailliez à l'ambassade, vous ne ___ jamais partir en automne, c'était trop chargé.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ambassade",
+     "automne"
+    ],
+    "cue": "« Quand vous travailliez » + « c'était » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.01",
+    "text": "Tu te rappelles ? Quand on était jeunes, nous ___ dormir la moitié du dimanche !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "moitié"
+    ],
+    "cue": "« Quand on était jeunes » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.02",
+    "text": "Avant, les gardiens ___ parfois dormir au travail.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les gardiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "parfois"
+    ],
+    "cue": "« Avant » + « parfois » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.10",
+    "text": "À l'époque, le boulanger du coin ___ rester ouvert très tard.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le boulanger du coin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "boulanger",
+     "tard"
+    ],
+    "cue": "« À l'époque » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.45",
+    "text": "— Quand j'étais gamin, je ___ passer des heures à regarder les bus par la fenêtre !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "bus",
+     "fenêtre"
+    ],
+    "cue": "« Quand j'étais gamin » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.23",
+    "text": "Quand vous êtes arrivés à l'étranger, vous ne ___ pas encore parler la langue.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "étranger",
+     "langue"
+    ],
+    "cue": "« Quand vous êtes arrivés » : état en cours au moment d'un événement passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r2.01",
+    "text": "Quand tu étais à l'université, tu ___ aller à un concert presque chaque semaine.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "université",
+     "concert"
+    ],
+    "cue": "« Quand tu étais » + « presque chaque semaine » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.35",
+    "text": "Quand ils étaient à la retraite, mes parents ___ lire le journal au café tous les matins.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes parents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "journal",
+     "café"
+    ],
+    "cue": "« Quand ils étaient » + « tous les matins » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.11",
+    "text": "Dans les années cinquante, on ___ écouter le match du soir à la radio.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "match",
+     "soir"
+    ],
+    "cue": "« Dans les années cinquante » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r2.03",
+    "text": "Tu sais, dans ma famille, quand j'étais gamin, je ___ manger des prunes à volonté.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "prune"
+    ],
+    "cue": "« quand j'étais gamin » : habitude dans l'enfance → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.17",
+    "text": "Avant, toi et ta fille ___ entrer dans ce palais sans payer.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "toi et ta fille",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fille",
+     "palais"
+    ],
+    "cue": "« Avant » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r2.04",
+    "text": "À l'époque, à l'hôpital, quand tu étais malade, tu ne ___ pas manger de fromage.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "malade",
+     "fromage"
+    ],
+    "cue": "« À l'époque » + « quand tu étais malade » : état passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.08",
+    "text": "Il y a dix ans, nous ___ encore faire une randonnée difficile sans nous arrêter.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "randonnée",
+     "difficile"
+    ],
+    "cue": "« Il y a dix ans » + « encore » : état passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.58",
+    "text": "Quand Marc travaillait en banlieue, il ___ rentrer tôt et acheter du pain.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "tôt",
+     "pain"
+    ],
+    "cue": "« Quand Marc travaillait » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r2.05",
+    "text": "Au collège, mes cousins ___ lire le journal de la classe tous les matins.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "journal",
+     "classe"
+    ],
+    "cue": "« Au collège » + « tous les matins » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.67",
+    "text": "Le week-end, quand j'étais petit, je ___ regarder des dessins animés jusqu'à midi.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "week-end",
+     "petit"
+    ],
+    "cue": "« quand j'étais petit » + « Le week-end » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.55",
+    "text": "Quand tu tenais un stand au marché, tu ___ toujours goûter les yaourts.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "marché",
+     "yaourt",
+     "toujours"
+    ],
+    "cue": "« Quand tu tenais » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.26",
+    "text": "Chaque fois que le professeur était absent, nous ___ utiliser son bureau pour réviser.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "bureau"
+    ],
+    "cue": "« Chaque fois que » + « était » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.29",
+    "text": "Si mon ami ___ venir au dîner, il nous apporterait les billets du concert.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon ami",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "dîner",
+     "billet"
+    ],
+    "cue": "« Si » + conditionnel (« apporterait ») : hypothèse irréelle → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.25",
+    "text": "Avant, les sportifs ___ manger gratuitement à l'université.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les sportifs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "sportif",
+     "université"
+    ],
+    "cue": "« Avant » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.59",
+    "text": "Quand j'étais malade, je ne ___ même pas décrocher le téléphone.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "malade",
+     "téléphone"
+    ],
+    "cue": "« Quand j'étais malade » : état passé prolongé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r2.02",
+    "text": "Quand tu étais expatrié, tu ___ prendre l'avion pour voir tes collègues tous les mois.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "avion",
+     "collègue"
+    ],
+    "cue": "« Quand tu étais » + « tous les mois » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.41",
+    "text": "Quand nous habitions au village, nous ___ tout faire sans voiture.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "voiture"
+    ],
+    "cue": "« Quand nous habitions » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.65",
+    "text": "Quand ma sœur partait en voyage en Corée, elle ___ toujours loger chez une amie.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "Corée"
+    ],
+    "cue": "« Quand ma sœur partait » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.06",
+    "text": "Autrefois, chaque automne, les ouvriers du domaine ___ cueillir des pommes gratuitement.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les ouvriers du domaine",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "automne",
+     "domaine"
+    ],
+    "cue": "« Autrefois, chaque automne » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.09",
+    "text": "Quand vous habitiez chez votre grand-mère, vous ___ manger des pâtes tous les samedis soir.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "grand-mère",
+     "pâtes",
+     "samedi"
+    ],
+    "cue": "« Quand vous habitiez » + « tous les samedis soir » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.31",
+    "text": "Quand tu travaillais pour ce directeur, tu ne ___ même pas boire un verre d'eau en paix.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "eau"
+    ],
+    "cue": "« Quand tu travaillais » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.54",
+    "text": "Autrefois, le matin, nous ___ aller au travail en trottinette.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "matin",
+     "trottinette"
+    ],
+    "cue": "« Autrefois, le matin » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.22",
+    "text": "À l'époque, son salaire ne ___ pas nourrir un enfant.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "son salaire",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "enfant"
+    ],
+    "cue": "« À l'époque » : situation passée, état → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.36",
+    "text": "Avant mon mariage, je ___ faire du vélo tous les matins.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mariage",
+     "vélo"
+    ],
+    "cue": "« Avant mon mariage » + « tous les matins » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.70",
+    "text": "Quand vous faisiez votre stage, vous ___ toujours prendre le bon train à la gare.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "stage",
+     "bon",
+     "gare"
+    ],
+    "cue": "« Quand vous faisiez » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.15",
+    "text": "Quand tu faisais du sport tous les jours, tu ___ manger un gâteau entier sans grossir.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sport",
+     "gâteau"
+    ],
+    "cue": "« Quand tu faisais » + « tous les jours » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.05",
+    "text": "Quand nous habitions près de l'usine, nous ne ___ pas ouvrir la fenêtre à cause des cendres.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fenêtre",
+     "cendre"
+    ],
+    "cue": "« Quand nous habitions » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.32",
+    "text": "Quand Nina arrivait en retard, elle ___ toujours se glisser par la cuisine.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "retard",
+     "cuisine"
+    ],
+    "cue": "« Quand Nina arrivait » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.66",
+    "text": "Enfant, j'avais tellement peur que je ne ___ pas rester calme.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "peur",
+     "calme"
+    ],
+    "cue": "« Enfant » + « avais » : état passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.47",
+    "text": "Dans votre ancien quartier, Mélanie et toi ___ courir sur un sentier tous les matins.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "Mélanie et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "quartier",
+     "sentier"
+    ],
+    "cue": "« ancien quartier » + « tous les matins » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.62",
+    "text": "Quand ils préparaient leurs examens, mes frères ___ souvent travailler avec la musique à fond.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "examen",
+     "souvent",
+     "musique"
+    ],
+    "cue": "« Quand ils préparaient » + « souvent » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.64",
+    "text": "Quand le projet a démarré, nous ___ encore changer d'avis.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "avis"
+    ],
+    "cue": "« Quand » + passé composé (« a démarré ») : état en cours → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.14",
+    "text": "Quand elle étudiait à Lyon, Inès ___ rester longtemps en cours d'architecture sans bâiller.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "cours",
+     "architecture",
+     "longtemps"
+    ],
+    "cue": "« Quand elle étudiait » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.43",
+    "text": "À l'époque, mon voisin faisait tant de bruit que je ne ___ pas rester tranquille.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "tranquille"
+    ],
+    "cue": "« À l'époque » + « faisait » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.34",
+    "text": "Quand vous étiez étudiants, vous ___ passer l'après-midi dans le parc.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "parc"
+    ],
+    "cue": "« Quand vous étiez étudiants » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.48",
+    "text": "Chaque été, quand tu passais deux semaines à la montagne, tu ___ oublier ton travail d'infirmier.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "été",
+     "montagne",
+     "infirmier"
+    ],
+    "cue": "« Chaque été, quand tu passais » : habitude passée → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.42",
+    "text": "Tu te rappelles ? Avant, nous ___ rester longtemps au musée sans payer !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "longtemps"
+    ],
+    "cue": "« Avant » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "pouvoir.ind.imparfait.r1.24",
+    "text": "Quand j'étais expatrié à Dakar, je ___ parler à ma mère tous les soirs sur l'ordinateur.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "ordinateur"
+    ],
+    "cue": "« Quand j'étais » + « tous les soirs » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "pouvoir.ind.futur.r2.26",
+    "text": "Dans trente ans, vous serez vieux et vous ___ raconter ce match aux gens.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "vieux",
+     "match",
+     "gens"
+    ],
+    "cue": "« Dans trente ans » + « serez » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.11",
+    "text": "Je suis sûr que les citoyens ___ bientôt écouter de la musique dans le palais.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les citoyens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "citoyen",
+     "palais",
+     "musique"
+    ],
+    "cue": "« bientôt » : prédiction pour l'avenir → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.42",
+    "text": "Lorsque mon téléphone sera réparé, je ___ enfin lire tous ces messages.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "téléphone",
+     "message"
+    ],
+    "cue": "« Lorsque » + « sera réparé » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.03",
+    "text": "Dans dix ans, nous serons professeurs et nous ___ aider les débutants.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "débutant"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.53",
+    "text": "Si Camille oublie sa clé ce soir, elle ne ___ pas entrer pour regarder la télé.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "clé",
+     "télé"
+    ],
+    "cue": "« Si » + présent + « ce soir » : condition et futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.07",
+    "text": "Quand le patron verra le prix de la conférence, vous ne ___ plus la reporter.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "patron",
+     "prix",
+     "conférence"
+    ],
+    "cue": "« Quand » + « verra » : conséquence future d'un événement à venir → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.20",
+    "text": "Un jour, les chômeurs ___ entrer gratuitement au concert.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les chômeurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chômeur",
+     "concert"
+    ],
+    "cue": "« Un jour » : futur indéfini → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.22",
+    "text": "Tu verras, avec trois adolescents dans l'appartement, tu ne ___ plus réviser tes cours.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "appartement",
+     "cours"
+    ],
+    "cue": "« Tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.10",
+    "text": "Dès que le prêt sera accordé, nous ___ abattre cette cloison !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "prêt",
+     "cloison"
+    ],
+    "cue": "« Dès que » + « sera accordé » : futur après dès que → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.24",
+    "text": "Bientôt, avec le printemps, mon grand-père ___ enfin sortir sans son manteau.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "printemps",
+     "grand-père",
+     "manteau"
+    ],
+    "cue": "« Bientôt » : événement proche à venir → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.06",
+    "text": "Tôt ou tard, vous ___ visiter cet archipel ensoleillé sans guide.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "archipel",
+     "ensoleillé"
+    ],
+    "cue": "« Tôt ou tard » : événement futur certain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.33",
+    "text": "Dans dix ans, ces lois ___ protéger la mer, j'espère.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "ces lois",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "loi",
+     "mer"
+    ],
+    "cue": "« Dans dix ans » + « j'espère » : espoir lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.17",
+    "text": "Quand tu seras plus vieux, tu ___ aller seul en forêt en trottinette.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vieux",
+     "forêt",
+     "trottinette"
+    ],
+    "cue": "« Quand » + « tu seras » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.12",
+    "text": "J'espère que dans dix ans nous ___ avoir un jardin et un grand canapé.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jardin",
+     "canapé"
+    ],
+    "cue": "« J'espère que » + « dans dix ans » : espoir lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.05",
+    "text": "Dans quelques années, cet enfant ___ lire ce livre sans aide.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "cet enfant",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "enfant",
+     "livre"
+    ],
+    "cue": "« Dans quelques années » : futur indéterminé → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.21",
+    "text": "Dans trois mois, votre mère sera guérie et vous ___ faire une promenade ensemble.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mère",
+     "promenade"
+    ],
+    "cue": "« Dans trois mois » + « sera guérie » : futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.50",
+    "text": "Dès que la direction aura installé les caméras, les gardiens ___ surveiller seuls le bureau.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les gardiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "seul",
+     "bureau"
+    ],
+    "cue": "« Dès que » + « aura installé » : action future → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.34",
+    "text": "Dans six mois, après mon rendez-vous à l'ambassade, je ___ voyager sans visa.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "rendez-vous",
+     "ambassade"
+    ],
+    "cue": "« Dans six mois » + « après » : suite d'événements futurs → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.32",
+    "text": "Plus tard, tu ne ___ plus raconter l'histoire de l'aéroport sans rire.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "histoire",
+     "aéroport"
+    ],
+    "cue": "« Plus tard » : prédiction → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.46",
+    "text": "Lorsque les enfants seront grands, ma famille et moi ___ regarder la télé sans cris.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "ma famille et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "famille",
+     "télé"
+    ],
+    "cue": "« Lorsque » + « seront grands » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r3.03",
+    "text": "Dans trois mois, quand le pont sera rouvert, le directeur ___ rentrer plus vite.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mois",
+     "pont",
+     "directeur"
+    ],
+    "cue": "« Dans trois mois » + « sera » : futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.38",
+    "text": "Dès que le projet sera validé, mes collègues ___ enfin faire du sport pendant la pause.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "collègue",
+     "sport"
+    ],
+    "cue": "« Dès que » + « sera validé » : action future → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.04",
+    "text": "Dans vingt ans, j'aurai une maison à la campagne et je ___ couper mon bois.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maison",
+     "bois"
+    ],
+    "cue": "« Dans vingt ans » + « j'aurai » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.24",
+    "text": "Dans dix ans, vous ___ poser vos questions en norvégien sans traducteur.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "question",
+     "norvégien"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.13",
+    "text": "D'ici vingt ans, mon mari et moi ___ prendre la décision de partir.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "décision"
+    ],
+    "cue": "« D'ici vingt ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.22",
+    "text": "Lucas aura payé ses factures en juin et ___ enfin offrir un cadeau à ses parents.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "Lucas",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "facture",
+     "cadeau",
+     "parents"
+    ],
+    "cue": "« aura payé » : futur antérieur, la suite est au futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.20",
+    "text": "D'ici deux ans, mes clients du Royaume-Uni ___ suivre nos conférences depuis leur bureau.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes clients du Royaume-Uni",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "Royaume-Uni",
+     "conférence",
+     "bureau"
+    ],
+    "cue": "« D'ici deux ans » : prévision pour l'avenir → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.70",
+    "text": "Le jour où tu auras ton diplôme, tu ___ voyager calmement dans n'importe quel pays.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pays",
+     "calmement"
+    ],
+    "cue": "« Le jour où » + « tu auras » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.35",
+    "text": "Vous verrez, une fois le musée rénové, vous ___ y lire votre journal au calme.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "musée",
+     "journal",
+     "calme"
+    ],
+    "cue": "« Vous verrez » + « une fois » : prédiction après un événement → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.69",
+    "text": "Patience, après mon concours, je ___ t'aider à la cuisine et je serai plus cool !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "cuisine"
+    ],
+    "cue": "« après mon concours » : action à venir, suivie d'une autre (« je serai ») → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r3.04",
+    "text": "Dans dix ans, ce cuisinier ne ___ plus présenter son émission, il sera trop âgé.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ce cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "émission"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.19",
+    "text": "D'ici quinze ans, les infirmiers ___ tous avoir un bureau.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les infirmiers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "bureau"
+    ],
+    "cue": "« D'ici quinze ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.18",
+    "text": "Dans un an, tu ___ commander en ukrainien au serveur, tu verras !",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ukrainien",
+     "serveur"
+    ],
+    "cue": "« tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.30",
+    "text": "Dès que ma nièce aura acheté son billet, nous ___ aller au parc d'attractions ensemble.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nièce",
+     "billet",
+     "parc"
+    ],
+    "cue": "« Dès que » + « aura acheté » : action future → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.71",
+    "text": "Le jour où mon stage de hockey finira, je ___ enfin donner des conseils.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "hockey",
+     "conseil"
+    ],
+    "cue": "« Le jour où » + « finira » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.64",
+    "text": "Si ma sœur est encore malade en automne, elle ne ___ pas partir à l'étranger.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "malade",
+     "étranger",
+     "automne"
+    ],
+    "cue": "« Si » + présent + « en automne » : condition et futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.31",
+    "text": "Lorsque le sapin sera décoré, les enfants ___ enfin ouvrir leurs cadeaux dans le salon.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sapin",
+     "enfant"
+    ],
+    "cue": "« Lorsque » + « sera décoré » : futur après lorsque → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.72",
+    "text": "Tu verras, d'ici l'an prochain, tu ___ acheter la moitié de cet appartement.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "moitié",
+     "appartement"
+    ],
+    "cue": "« Tu verras » + « d'ici l'an prochain » : prédiction → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.02",
+    "text": "Quand vous aurez de l'argent, est-ce que vous ___ acheter un bureau en banlieue ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "argent",
+     "bureau",
+     "banlieue"
+    ],
+    "cue": "« Quand » + « aurez » : après quand, futur dans les deux clauses → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.19",
+    "text": "Dès que ma santé ira mieux, je ___ rendre visite à mon ami au Royaume-Uni.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "santé",
+     "ami",
+     "Royaume-Uni"
+    ],
+    "cue": "« Dès que » + « ira » : action future → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.43",
+    "text": "Dans cinq ans, mon cousin ukrainien et moi ___ travailler ensemble comme programmeurs.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "mon cousin ukrainien et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ukrainien",
+     "programmeur"
+    ],
+    "cue": "« Dans cinq ans » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.51",
+    "text": "D'ici dix ans, au Japon, les ordinateurs ___ traduire toutes les langues sans retard.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les ordinateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "Japon",
+     "ordinateur",
+     "retard"
+    ],
+    "cue": "« D'ici dix ans » : prévision lointaine → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.54",
+    "text": "Lorsque tu auras ouvert ton magasin près du lac, tu ___ être fier de toi.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "magasin",
+     "lac",
+     "fier"
+    ],
+    "cue": "« Lorsque » + « tu auras ouvert » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.31",
+    "text": "Plus tard, ta sœur et toi ___ reprendre le travail de votre mère.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "ta sœur et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "mère",
+     "travail"
+    ],
+    "cue": "« Plus tard » : action future → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.25",
+    "text": "En 2050, la maison sera à moi et je ne ___ plus me plaindre du loyer.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maison",
+     "loyer"
+    ],
+    "cue": "« En 2050 » + « sera » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.55",
+    "text": "Tu verras, avec cette facture, nous ne ___ plus rien mettre de côté pour l'avenir.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "facture",
+     "avenir"
+    ],
+    "cue": "« Tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r3.02",
+    "text": "Dès que la cueillette sera finie, mon grand-père ___ enfin se reposer à la campagne.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "grand-père",
+     "campagne"
+    ],
+    "cue": "« Dès que » + « sera » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.08",
+    "text": "Quand le bruit des camions s'arrêtera, les voisins ___ retrouver le silence.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "bruit",
+     "silence"
+    ],
+    "cue": "« Quand » + « s'arrêtera » : futur après quand → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.49",
+    "text": "Après une bonne nuit, tu seras moins fatigué et tu ___ aller à l'ambassade.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nuit",
+     "fatigué",
+     "ambassade"
+    ],
+    "cue": "« tu seras » : suite d'actions à venir → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.59",
+    "text": "Plus tard, pendant vos vacances, vous ___ emprunter ce titre à la bibliothèque.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "vacances",
+     "titre",
+     "bibliothèque"
+    ],
+    "cue": "« Plus tard » : action future → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.15",
+    "text": "D'ici quelques années, notre fils sera adolescent : est-ce que nous ___ encore lui parler ?",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fils",
+     "adolescent"
+    ],
+    "cue": "« D'ici quelques années » + « sera » : futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.12",
+    "text": "Promis, dès que le voisin sera parti, je ___ te dire son secret !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "secret"
+    ],
+    "cue": "« dès que » + « sera parti » : promesse pour l'avenir → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.27",
+    "text": "Tant que le feu ne sera pas éteint, mon mari ne ___ pas dormir tranquille.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon mari",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "feu",
+     "mari",
+     "tranquille"
+    ],
+    "cue": "« Tant que » + « sera » : durée dans le futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.60",
+    "text": "Tu verras, après ton déménagement, tu ___ inviter tes parents pour un dîner sans peur du bruit.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parents",
+     "dîner",
+     "peur"
+    ],
+    "cue": "« Tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.30",
+    "text": "Un jour, nous ___ offrir un repas à notre neveu.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "neveu"
+    ],
+    "cue": "« Un jour » : futur indéfini → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.26",
+    "text": "Quand je serai chef à mon tour, je ___ donner des conseils aux jeunes.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "conseil"
+    ],
+    "cue": "« Quand » + « je serai » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.13",
+    "text": "Dans cinq ans, vous ___ marcher tranquilles dans cette rue, sans voitures.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "tranquille",
+     "rue"
+    ],
+    "cue": "« Dans cinq ans » : événement futur → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.45",
+    "text": "D'ici deux ans, l'équipe de l'hôpital ___ trier toutes ses ordures sur place.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "l'équipe de l'hôpital",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "hôpital",
+     "ordures"
+    ],
+    "cue": "« D'ici deux ans » : prévision pour l'avenir → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r2.28",
+    "text": "Dans dix ans, je serai boulanger au Japon et je ___ ouvrir ma propre boulangerie.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "boulanger",
+     "Japon"
+    ],
+    "cue": "« Dans dix ans » + « serai » : futur lointain → futur simple"
+   },
+   {
+    "id": "pouvoir.ind.futur.r1.03",
+    "text": "Quand cette année ennuyeuse sera finie, je ___ enfin changer de département.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "année",
+     "ennuyeux",
+     "département"
+    ],
+    "cue": "« Quand » + « sera finie » : action future après une condition de temps → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "pouvoir.subj.present.r1.09",
+    "text": "Le professeur exige que vous ___ discuter de la mondialisation lundi prochain.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mondialisation",
+     "lundi"
+    ],
+    "cue": "« exige que » : exigence → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.51",
+    "text": "Il est important que l'étudiant ___ déposer son dossier au bureau avant les vacances.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "l'étudiant",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "bureau",
+     "vacances"
+    ],
+    "cue": "« Il est important que » : nécessité → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.63",
+    "text": "— Mets ton manteau, j'aimerais que nous ___ faire le tour de la ville ce soir !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "manteau",
+     "tour"
+    ],
+    "cue": "« j'aimerais que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.26",
+    "text": "Est-ce que ça te dérange que les chefs ___ intervenir à la conférence de demain ?",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les chefs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chef",
+     "conférence"
+    ],
+    "cue": "« ça te dérange que » : jugement → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.27",
+    "text": "Bien que tu ___ payer par carte au restaurant, prends quand même de l'argent.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "restaurant",
+     "argent"
+    ],
+    "cue": "« Bien que » : concession → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.06",
+    "text": "Je suis content que ta grand-mère et toi ___ assister au colloque demain.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "ta grand-mère et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "colloque"
+    ],
+    "cue": "« Je suis content que » + « demain » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.34",
+    "text": "Il est préférable que la décision ___ être prise vite, avant la réunion de demain.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "la décision",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "décision",
+     "réunion",
+     "vite"
+    ],
+    "cue": "« Il est préférable que » : jugement → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.72",
+    "text": "Est-ce qu'il est important que nous ___ visiter le musée du village demain ?",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "important",
+     "musée",
+     "village"
+    ],
+    "cue": "« il est important que » : nécessité → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.57",
+    "text": "Ma tante m'envoie un billet de train afin que je ___ venir à l'université jeudi.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "billet",
+     "université"
+    ],
+    "cue": "« afin que » : but → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.36",
+    "text": "Le département souhaite que les équipes ___ reprendre le travail demain malgré la protestation.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les équipes",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "département",
+     "équipe",
+     "protestation"
+    ],
+    "cue": "« souhaite que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.16",
+    "text": "Mon frère aimerait que vous ___ venir ce soir regarder ses photos de vacances avec nous.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "frère",
+     "soir",
+     "photo"
+    ],
+    "cue": "« aimerait que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.50",
+    "text": "Il faut que le client ___ choisir son thé.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le client",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "client",
+     "thé"
+    ],
+    "cue": "« Il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.56",
+    "text": "Nous demandons une piste cyclable dans la rue pour que nous ___ aller travailler à vélo.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rue",
+     "vélo"
+    ],
+    "cue": "« pour que » : but → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.68",
+    "text": "Il serait bon que je ___ présenter mon idée à la réunion lundi prochain.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "idée",
+     "réunion"
+    ],
+    "cue": "« Il serait bon que » : jugement → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.22",
+    "text": "Je veux que tu ___ présenter ta méthode au colloque en Corée l'an prochain.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "méthode",
+     "colloque",
+     "Corée"
+    ],
+    "cue": "« Je veux que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.60",
+    "text": "— Les gars, j'ai besoin que vous ___ ranger la cuisine tôt demain matin !",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cuisine",
+     "tôt"
+    ],
+    "cue": "« j'ai besoin que » : nécessité → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.02",
+    "text": "Il faut que les clients ___ visiter le musée du quartier avant de repartir.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les clients",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "client",
+     "musée",
+     "quartier"
+    ],
+    "cue": "« Il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.44",
+    "text": "Nous irons à l'anniversaire de notre voisin lundi, à condition que nous ___ partir tôt du travail.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "anniversaire",
+     "voisin",
+     "lundi"
+    ],
+    "cue": "« à condition que » : condition → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.07",
+    "text": "Il est possible que l'école ___ organiser une randonnée en Hongrie l'an prochain.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "l'école",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "école",
+     "randonnée",
+     "Hongrie"
+    ],
+    "cue": "« Il est possible que » + « l'an prochain » : possibilité → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.21",
+    "text": "Ma nièce a peur que je ne ___ pas l'accompagner à son rendez-vous demain.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "rendez-vous"
+    ],
+    "cue": "« a peur que » + « demain » : crainte → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.39",
+    "text": "J'aimerais que vous ___ faire du sport dans le jardin dès le printemps prochain.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sport",
+     "jardin",
+     "printemps"
+    ],
+    "cue": "« J'aimerais que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.54",
+    "text": "Ça me fait plaisir que tu ___ faire ton voyage au Japon l'été prochain.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "Japon"
+    ],
+    "cue": "« Ça me fait plaisir que » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.70.fix",
+    "text": "Est-ce que ça t'arrange que nous ___ réviser pour l'examen à ma table ce soir ?",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "examen",
+     "table"
+    ],
+    "cue": "« ça t'arrange que » : expression de jugement/convenance suivie de que → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.29",
+    "text": "Je garde le pain au congélateur jusqu'à ce que ma famille ___ venir le chercher.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ma famille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "congélateur",
+     "pain",
+     "famille"
+    ],
+    "cue": "« jusqu'à ce que » : limite dans le temps → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.58",
+    "text": "Mon fils sera content que je ___ l'emmener à la montagne demain.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "montagne",
+     "demain"
+    ],
+    "cue": "« sera content que » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.52",
+    "text": "Je voudrais que vous ___ venir à la fête de déménagement samedi.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "fête",
+     "déménagement"
+    ],
+    "cue": "« Je voudrais que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.42",
+    "text": "Il est dommage que les clients ne ___ pas prendre le petit-déjeuner sur la plage demain.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les clients",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "petit-déjeuner",
+     "plage"
+    ],
+    "cue": "« Il est dommage que » + « demain » : regret → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.13",
+    "text": "Est-ce qu'il est nécessaire que nous ___ finir le projet avant l'été ?",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "été"
+    ],
+    "cue": "« il est nécessaire que » : nécessité → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.35",
+    "text": "Ma mère a laissé un message : elle craint que tu ne ___ pas venir ce soir.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "message"
+    ],
+    "cue": "« craint que » + « ce soir » : crainte → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.41",
+    "text": "Je laisse le fromage au frigo jusqu'à ce que je ___ le servir.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fromage",
+     "frigo"
+    ],
+    "cue": "« jusqu'à ce que » : limite dans le temps → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.14",
+    "text": "Il se peut que ce touriste ne ___ pas acheter de billet pour le hockey ce soir.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ce touriste",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "billet",
+     "hockey"
+    ],
+    "cue": "« Il se peut que » : possibilité → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.59",
+    "text": "Je doute que mes neveux ___ venir ensemble en ville samedi prochain.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "ensemble",
+     "ville"
+    ],
+    "cue": "« Je doute que » : doute → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.23",
+    "text": "Il vaut mieux que mon grand-père et moi ___ visiter l'ambassade demain matin.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "mon grand-père et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "ambassade"
+    ],
+    "cue": "« Il vaut mieux que » : jugement → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.61",
+    "text": "Il faut que tu ___ arriver à l'aéroport à temps ce soir.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "temps"
+    ],
+    "cue": "« Il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.48",
+    "text": "Il est important que je ___ travailler au calme à la bibliothèque l'automne prochain.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "calme",
+     "bibliothèque",
+     "automne"
+    ],
+    "cue": "« Il est important que » + « l'automne prochain » : nécessité → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.55",
+    "text": "Est-ce que la sœur de Paul souhaite que vous ___ venir à son mariage l'été prochain ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sœur",
+     "mariage",
+     "été"
+    ],
+    "cue": "« souhaite que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.05",
+    "text": "— Ça m'étonnerait que les boulangers ___ corriger cette erreur avant demain !",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les boulangers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "boulanger",
+     "erreur"
+    ],
+    "cue": "« Ça m'étonnerait que » : doute sur le futur → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.65",
+    "text": "Je regrette que nous ne ___ pas trouver de solution avant demain matin.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "solution",
+     "matin"
+    ],
+    "cue": "« Je regrette que » : regret → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.47",
+    "text": "J'aimerais que tu ___ manger une soupe chaude avant ton cours aujourd'hui.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soupe",
+     "cours",
+     "aujourd'hui"
+    ],
+    "cue": "« J'aimerais que » + « aujourd'hui » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.17",
+    "text": "Mon neveu est inquiet : il veut que je ___ venir au village samedi.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "inquiet",
+     "village"
+    ],
+    "cue": "« il veut que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.69",
+    "text": "Ma mère adore regarder cette photo de la forêt, bien qu'elle ne ___ plus s'y promener.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "photo",
+     "forêt"
+    ],
+    "cue": "« bien qu' » : concession → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.46",
+    "text": "Je souhaite que mes proches ___ profiter longtemps de leur retraite.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes proches",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "proche",
+     "longtemps"
+    ],
+    "cue": "« Je souhaite que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.19",
+    "text": "Il faut que Léa et moi ___ finir le travail avant le concert de samedi.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "travail",
+     "concert",
+     "samedi"
+    ],
+    "cue": "« Il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.01",
+    "text": "Je suis ravi que vous ___ goûter la soupe du cuisinier ce soir.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "soupe",
+     "cuisinier"
+    ],
+    "cue": "« Je suis ravi que » : sentiment de joie → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.25",
+    "text": "Je suis fier que tu ___ enseigner à l'université dès le printemps prochain.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "université",
+     "printemps"
+    ],
+    "cue": "« Je suis fier que » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.71",
+    "text": "— Zut, j'ai peur que le programmeur ne ___ pas venir à la gare ce soir !",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le programmeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "gare"
+    ],
+    "cue": "« j'ai peur que » : crainte → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.31",
+    "text": "On organise des journées de prévention en banlieue pour que les habitants ___ se faire soigner.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les habitants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "prévention",
+     "banlieue"
+    ],
+    "cue": "« pour que » : but → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.40",
+    "text": "Ma fille voudrait que mon mari et moi ___ visiter l'archipel bientôt.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fille",
+     "mari",
+     "archipel"
+    ],
+    "cue": "« voudrait que » + « bientôt » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.30",
+    "text": "Il est possible que je ne ___ pas ouvrir la porte samedi prochain sans la clé.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "porte",
+     "clé",
+     "samedi"
+    ],
+    "cue": "« Il est possible que » + « samedi prochain » : possibilité → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.33",
+    "text": "Est-ce que le patron tient à ce que vous ___ prendre le train demain ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "patron",
+     "train"
+    ],
+    "cue": "« tient à ce que » : exigence → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.11",
+    "text": "Je doute que le temps ___ rester ensoleillé toute la semaine prochaine.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le temps",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "temps",
+     "ensoleillé"
+    ],
+    "cue": "« Je doute que » : doute → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.64",
+    "text": "Ma grand-mère est contente que mes cousins ___ venir à la campagne demain.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "cousin",
+     "campagne"
+    ],
+    "cue": "« est contente que » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.04",
+    "text": "Le directeur souhaite que tu ___ passer l'examen de gestion en septembre.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "examen",
+     "gestion"
+    ],
+    "cue": "« souhaite que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.66",
+    "text": "Mes collègues organisent une randonnée sur le sentier, à condition que je ___ me libérer.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "randonnée",
+     "sentier"
+    ],
+    "cue": "« à condition que » : condition → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.32",
+    "text": "Je suis déçue que Lars et moi ne ___ pas faire notre stage à l'hôpital maintenant.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Lars et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "stage",
+     "hôpital",
+     "maintenant"
+    ],
+    "cue": "« Je suis déçue que » + « maintenant » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.12",
+    "text": "Je cache la trottinette dans le garage pour que l'enfant ne ___ pas la prendre demain.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "l'enfant",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "trottinette",
+     "enfant",
+     "demain"
+    ],
+    "cue": "« pour que » : but → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.03",
+    "text": "— Moi, je veux que les citoyens ___ se baigner dans la mer dès demain matin !",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les citoyens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "citoyen",
+     "mer",
+     "matin"
+    ],
+    "cue": "« je veux que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.08",
+    "text": "Ma sœur veut que tu ___ dormir sur son canapé jusqu'à ce que tu trouves un appartement.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "canapé"
+    ],
+    "cue": "« veut que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.10",
+    "text": "Le prof va annuler le cours pour que vous ___ partir à la campagne avec la classe.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "cours",
+     "campagne",
+     "classe"
+    ],
+    "cue": "« pour que » : but → subjonctif présent"
+   },
+   {
+    "id": "pouvoir.subj.present.r1.45",
+    "text": "Mon grand-père souhaite que cette loi ___ aider les familles dès l'année prochaine.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "cette loi",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "loi",
+     "année"
+    ],
+    "cue": "« souhaite que » : souhait → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "pouvoir.subj.passe.r1.06",
+    "text": "Ça te surprend que nous ___ garer la voiture dans le jardin hier ?",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voiture",
+     "jardin"
+    ],
+    "cue": "« Ça te surprend que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.32",
+    "text": "Le gardien s'étonne que vous ___ prendre cette photo si tard hier soir.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "gardien",
+     "photo",
+     "tard"
+    ],
+    "cue": "« s'étonne que » + « hier soir » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.69",
+    "text": "Tes parents sont ravis que tu ___ venir la semaine dernière.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parents",
+     "semaine"
+    ],
+    "cue": "« sont ravis que » + « la semaine dernière » : joie, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.13",
+    "text": "C'est bien que les invités ___ prendre leur repas et boire de l'eau hier !",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les invités",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "eau",
+     "repas"
+    ],
+    "cue": "« c'est bien que » + « hier » : jugement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.46",
+    "text": "Ma mère est surprise que j'___ traverser le lac à la nage hier.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "lac"
+    ],
+    "cue": "« est surprise que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.40",
+    "text": "Bien que le programmeur ___ dormir hier, il paraît fatigué.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le programmeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "fatigué"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.45",
+    "text": "Je suis soulagé que vous ___ rentrer de la plage par le sentier hier soir.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "plage",
+     "sentier"
+    ],
+    "cue": "« Je suis soulagé que » + « hier soir » : soulagement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.67",
+    "text": "Ma famille est contente que nous ___ préparer une soupe pour tout le monde hier soir.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "soupe"
+    ],
+    "cue": "« est contente que » + « hier soir » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.63",
+    "text": "Quoique les électriciens ___ trouver le défaut hier, l'interrupteur reste cassé.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les électriciens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "défaut",
+     "interrupteur"
+    ],
+    "cue": "« Quoique » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.68",
+    "text": "Ma fille est étonnée que j'___ grimper dans le pommier hier à mon âge !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "pommier"
+    ],
+    "cue": "« est étonnée que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.39",
+    "text": "Le directeur est surpris que cet adolescent ___ résoudre l'exercice seul ce matin.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "cet adolescent",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "adolescent",
+     "matin"
+    ],
+    "cue": "« est surpris que » + « ce matin » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.34",
+    "text": "« C'est fou que vous ___ répondre à toutes les questions du patron hier ! »",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "question",
+     "patron"
+    ],
+    "cue": "« C'est fou que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.11",
+    "text": "Ma mère est contente que nous ___ prendre le bus de nuit hier.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "content",
+     "bus"
+    ],
+    "cue": "« est contente que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.14",
+    "text": "Je ne crois pas que les boulangers ___ ouvrir leur boutique en banlieue l'année dernière.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les boulangers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "boulanger",
+     "banlieue",
+     "année"
+    ],
+    "cue": "« Je ne crois pas que » + « l'année dernière » : doute, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.02",
+    "text": "Bien que j'___ rendre l'argent lundi dernier, il m'en veut encore.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "argent",
+     "lundi"
+    ],
+    "cue": "« Bien que » + « lundi dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.23",
+    "text": "Je suis soulagé que tu ___ payer la facture d'eau hier avant la date limite.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "facture",
+     "eau"
+    ],
+    "cue": "« Je suis soulagé que » + « hier » : soulagement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.03",
+    "text": "Je suis surpris que vous ___ porter cette valise jusqu'à la voiture hier.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "valise",
+     "voiture"
+    ],
+    "cue": "« Je suis surpris que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.03",
+    "text": "Notre chef est ravi que nous ___ installer le sapin de l'équipe samedi dernier.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sapin",
+     "équipe",
+     "samedi"
+    ],
+    "cue": "« est ravi que » + « samedi dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.14",
+    "text": "C'est génial qu'elle ___ venir au mariage hier, et son gâteau était top !",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mariage",
+     "gâteau"
+    ],
+    "cue": "« C'est génial qu' » + « hier » : joie, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.05",
+    "text": "Est-ce que ta famille est surprise que j'___ donner mon avis le mois dernier ?",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "avis"
+    ],
+    "cue": "« est surprise que » + « le mois dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.04",
+    "text": "Je suis content que tu ___ rester poli hier malgré le problème.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "poli",
+     "problème"
+    ],
+    "cue": "« Je suis content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.30",
+    "text": "Je suis étonné que vous ___ dormir malgré le bruit du restaurant hier soir.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bruit",
+     "restaurant"
+    ],
+    "cue": "« Je suis étonné que » + « hier soir » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.11",
+    "text": "Bien que nous ___ jouer de la musique hier, la protestation a été interdite.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musique",
+     "protestation"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.51",
+    "text": "Ça m'étonne que les étudiants ___ regarder le match hier soir à la télé.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "match",
+     "télé"
+    ],
+    "cue": "« Ça m'étonne que » + « hier soir » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.61",
+    "text": "Mon collègue est surpris que j'___ quitter le colloque hier avant la fin.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "colloque"
+    ],
+    "cue": "« est surpris que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.07",
+    "text": "Je suis fière que tu ___ expliquer la politique à ta nièce hier sans te fâcher.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "politique",
+     "nièce"
+    ],
+    "cue": "« Je suis fière que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.52",
+    "text": "Je suis soulagée que vous ___ rejoindre ma sœur malgré le retard hier.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sœur",
+     "retard"
+    ],
+    "cue": "« Je suis soulagée que » + « hier » : soulagement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.18",
+    "text": "Mon grand-père est content que nous ___ déplacer son canapé hier sans rien casser.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "content",
+     "canapé"
+    ],
+    "cue": "« est content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.22",
+    "text": "Je suis content que mes amis ___ lire mon message hier avant de partir.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "message"
+    ],
+    "cue": "« Je suis content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.15",
+    "text": "Est-ce que les gens sont étonnés que j'___ répondre à cette question hier ?",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gens",
+     "question"
+    ],
+    "cue": "« sont étonnés que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.16",
+    "text": "C'est bizarre que la voisine ___ baisser la musique hier soir : elle était en cuisine !",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "la voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "musique",
+     "cuisine"
+    ],
+    "cue": "« C'est bizarre que » + « hier soir » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.65",
+    "text": "Je suis soulagée que vous ___ passer à l'ambassade du Japon hier.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ambassade",
+     "Japon"
+    ],
+    "cue": "« Je suis soulagée que » + « hier » : soulagement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.28",
+    "text": "Le chef est surpris que nous ___ réparer l'ordinateur du bâtiment hier.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chef",
+     "ordinateur",
+     "bâtiment"
+    ],
+    "cue": "« est surpris que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.25",
+    "text": "Je ne crois pas que tu ___ marcher dans la forêt dimanche dernier avec ton neveu.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "forêt",
+     "neveu",
+     "dimanche"
+    ],
+    "cue": "« Je ne crois pas que » + « dimanche dernier » : doute, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.56",
+    "text": "« C'est dingue que j'___ dormir sur ce canapé toute la semaine dernière ! »",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "canapé",
+     "semaine"
+    ],
+    "cue": "« C'est dingue que » + « la semaine dernière » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.13",
+    "text": "Bien que mon frère ___ venir à mon anniversaire samedi dernier, il a boudé.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "anniversaire"
+    ],
+    "cue": "« Bien que » + « samedi dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.09",
+    "text": "Votre grand-mère est contente que vous ___ gagner le concours la semaine dernière ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "grand-mère",
+     "concours"
+    ],
+    "cue": "« est contente que » + « la semaine dernière » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.08",
+    "text": "Tu es content que les expatriés ___ organiser leur rencontre hier soir ?",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les expatriés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "rencontre",
+     "soir"
+    ],
+    "cue": "« es content que » + « hier soir » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.12",
+    "text": "Ma collègue est ravie que nous ___ faire cette promenade dimanche dernier.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "promenade",
+     "dimanche"
+    ],
+    "cue": "« est ravie que » + « dimanche dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.07",
+    "text": "Ma mère est étonnée que j'___ suivre le cours de musique hier soir.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cours",
+     "musique"
+    ],
+    "cue": "« est étonnée que » + « hier soir » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.26",
+    "text": "Content que le cuisinier ___ régler le problème hier.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "problème"
+    ],
+    "cue": "« Content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.72",
+    "text": "Le directeur est surpris que tu ___ visiter le bâtiment le week-end dernier.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "bâtiment",
+     "week-end"
+    ],
+    "cue": "« est surpris que » + « le week-end dernier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.49",
+    "text": "Heureux que les jeunes ___ récupérer leurs sacs hier.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les jeunes",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "sac"
+    ],
+    "cue": "« Heureux que » + « hier » : joie, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.71",
+    "text": "C'est une chance que nous ___ emmener notre neveu au magasin hier.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chance",
+     "neveu",
+     "magasin"
+    ],
+    "cue": "« C'est une chance que » + « hier » : réaction à un fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r2.06",
+    "text": "Ma sœur est ravie que j'___ réparer l'interrupteur de la serre la semaine dernière.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "interrupteur",
+     "serre"
+    ],
+    "cue": "« est ravie que » + « la semaine dernière » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.36",
+    "text": "Je suis ravie que ton mari et toi ___ attraper le train à la gare hier soir.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "ton mari et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "gare"
+    ],
+    "cue": "« Je suis ravie que » + « hier soir » : joie, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.44",
+    "text": "Il est surprenant que ma nièce ___ promener le chien sans laisse hier.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "laisse"
+    ],
+    "cue": "« Il est surprenant que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.19",
+    "text": "Je suis surpris que les expatriés ___ jouer au hockey au Royaume-Uni l'an dernier.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les expatriés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "hockey",
+     "Royaume-Uni"
+    ],
+    "cue": "« Je suis surpris que » + « l'an dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.27",
+    "text": "Quelle chance que tu ___ réserver une table lundi dernier malgré la foule !",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chance",
+     "table",
+     "lundi"
+    ],
+    "cue": "« Quelle chance que » + « lundi dernier » : joie, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.47",
+    "text": "Je suis fier que nous ___ emmener un enfant au concert hier.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fier",
+     "enfant",
+     "concert"
+    ],
+    "cue": "« Je suis fier que » + « hier » : fierté, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.53",
+    "text": "Étonnant que vous ___ dormir à l'aéroport la nuit dernière.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "aéroport",
+     "nuit"
+    ],
+    "cue": "« Étonnant que » + « la nuit dernière » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.17",
+    "text": "Génial que mon collègue ___ garder un billet pour le match hier soir !",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "billet",
+     "soir"
+    ],
+    "cue": "« Génial que » + « hier soir » : joie, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.48",
+    "text": "Content que les candidats ukrainiens ___ passer l'examen samedi dernier.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les candidats ukrainiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ukrainien",
+     "examen",
+     "samedi"
+    ],
+    "cue": "« Content que » + « samedi dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.05",
+    "text": "Je suis surpris que tu ___ dîner au restaurant hier, étant si malade.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "restaurant",
+     "malade"
+    ],
+    "cue": "« Je suis surpris que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.43.fix",
+    "text": "Ma fille est ravie que vous ___ venir à son repas d'anniversaire hier.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "fille",
+     "repas"
+    ],
+    "cue": "« est ravie que » + « hier » : joie, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.29",
+    "text": "Ça t'étonne que le sportif ___ traverser le pont tôt hier matin ?",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le sportif",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sportif",
+     "pont",
+     "tôt"
+    ],
+    "cue": "« Ça t'étonne que » + « hier matin » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.31",
+    "text": "Tu es content que les enfants ___ regarder l'émission ensemble hier soir ?",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "émission",
+     "ensemble"
+    ],
+    "cue": "« Tu es content que » + « hier soir » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.64",
+    "text": "Je trouve génial que tu ___ décrocher ce titre au concours hier soir.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "titre",
+     "concours",
+     "soir"
+    ],
+    "cue": "« Je trouve génial que » + « hier soir » : admiration, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.57",
+    "text": "Ton mari est ravi que tu ___ écrire cette réponse dans le journal hier.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "réponse",
+     "journal"
+    ],
+    "cue": "« est ravi que » + « hier » : joie, fait passé → subjonctif passé"
+   },
+   {
+    "id": "pouvoir.subj.passe.r1.42",
+    "text": "Ça t'étonne que le petit ___ monter dans l'arbre hier sans tomber ?",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le petit",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "petit",
+     "arbre"
+    ],
+    "cue": "« Ça t'étonne que » + « hier » : surprise, fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "pouvoir.cond.present.r1.31",
+    "text": "Les programmeurs ont annoncé qu'ils ___ partir en vacances dès le mois suivant.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "programmeur",
+     "vacances"
+    ],
+    "cue": "« ont annoncé qu' » + « le mois suivant » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.46",
+    "text": "Imaginons que le gardien nous prête la serre : nous ___ y faire pousser des légumes l'hiver.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "serre",
+     "hiver"
+    ],
+    "cue": "« Imaginons que » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.26",
+    "text": "Si j'avais un meilleur salaire, je ___ emmener ma famille en Corée, où habite mon frère.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "famille",
+     "Corée"
+    ],
+    "cue": "« Si j'avais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.18",
+    "text": "Si tu étais plus jeune, est-ce que tu ___ redevenir étudiant ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jeune",
+     "étudiant"
+    ],
+    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.44",
+    "text": "Imaginez que le boulanger ferme : vous ne ___ plus acheter de bon pain.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "boulanger",
+     "bon"
+    ],
+    "cue": "« Imaginez que » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.03",
+    "text": "Mes sœurs ___ gagner le match si elles avaient une meilleure idée.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "match",
+     "idée"
+    ],
+    "cue": "« si elles avaient » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.19",
+    "text": "Ouais, si nos parents n'étaient pas si inquiets, nous ___ sortir plus tôt !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "inquiet",
+     "tôt"
+    ],
+    "cue": "« si nos parents n'étaient pas » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.24",
+    "text": "Sans ce problème de bus, je ___ participer à la cueillette avec vous.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "problème",
+     "bus",
+     "cueillette"
+    ],
+    "cue": "« Sans ce problème de bus » : situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.52",
+    "text": "Ce serait une vraie chance : tu ___ enfin diriger ton propre projet.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chance",
+     "projet"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.02",
+    "text": "Si vous parliez ukrainien, vous ___ lire cette pancarte à la gare.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ukrainien",
+     "pancarte"
+    ],
+    "cue": "« Si vous parliez » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.29",
+    "text": "Avec moins de stress, Inès ___ passer son entretien calmement.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "calmement",
+     "entretien"
+    ],
+    "cue": "« Avec moins de stress » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.01",
+    "text": "Si nous avions des manteaux plus chauds, Léa et moi ___ camper ce week-end.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "manteau",
+     "week-end"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.48",
+    "text": "À ta place, je ___ envoyer un message au programmeur pour savoir s'il viendra au colloque.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "message",
+     "programmeur",
+     "colloque"
+    ],
+    "cue": "« À ta place » : conseil dans une situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.18",
+    "text": "Ta grand-mère m'a promis que tu ___ aller au lac l'hiver suivant, quand il gèlerait.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-mère",
+     "lac",
+     "hiver"
+    ],
+    "cue": "« m'a promis que » + « l'hiver suivant » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.43",
+    "text": "Imaginez que votre frère vienne ce week-end : vous ___ lui faire visiter le village.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "frère",
+     "village"
+    ],
+    "cue": "« Imaginez que » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.51",
+    "text": "Ce serait ennuyeux : les enfants ne ___ plus regarder la télé le soir.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ennuyeux",
+     "télé"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.11",
+    "text": "Si nous avions moins de loyer à payer, nous ___ aller au Japon voir ma mère.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "loyer",
+     "Japon",
+     "mère"
+    ],
+    "cue": "« Si nous avions » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.05",
+    "text": "Si Léa était en vacances, elle ___ venir dimanche.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "vacances",
+     "dimanche"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.28",
+    "text": "À ta place, je ne ___ pas dormir sur un canapé à côté de la baignoire !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "canapé",
+     "baignoire"
+    ],
+    "cue": "« À ta place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.35",
+    "text": "À ma place, est-ce que tu ___ vraiment faire ce choix ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vraiment",
+     "choix"
+    ],
+    "cue": "« À ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.21",
+    "text": "Sans le bruit de la plage, les présentateurs ___ enregistrer dehors.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les présentateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "bruit",
+     "plage"
+    ],
+    "cue": "« Sans le bruit de la plage » : situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.57",
+    "text": "Ce serait un bon modèle : vous ___ ouvrir un bureau dans chaque pays.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "modèle",
+     "bureau",
+     "pays"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.30",
+    "text": "Le boulanger ___ ouvrir plus tard si son équipe était plus grande.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le boulanger",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "boulanger",
+     "tard",
+     "équipe"
+    ],
+    "cue": "« si son équipe était » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.16",
+    "text": "À ta place, je ne ___ pas relire ce journal plein de souvenirs.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "journal",
+     "souvenir"
+    ],
+    "cue": "« À ta place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.10",
+    "text": "À ma place, tu ne ___ pas supporter ce voyage ennuyeux avec ton neveu.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "ennuyeux",
+     "neveu"
+    ],
+    "cue": "« À ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.01",
+    "text": "Si notre rendez-vous finissait plus tôt, nous ___ prendre un café avant l'avion.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rendez-vous",
+     "café",
+     "avion"
+    ],
+    "cue": "« Si » + imparfait (« finissait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.39",
+    "text": "Si vous mangiez du yaourt au petit-déjeuner, vous ___ être moins agités.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "yaourt",
+     "petit-déjeuner",
+     "agité"
+    ],
+    "cue": "« Si vous mangiez » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.59",
+    "text": "Ce serait chouette : mes amis ___ nous donner leurs billets.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "billet"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.12",
+    "text": "À ta place, je ne ___ pas quitter ma famille pour devenir expatrié.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "expatrié"
+    ],
+    "cue": "« À ta place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.09",
+    "text": "Sans sa peur du vide, mon frère ___ monter en haut de la tour.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "peur",
+     "frère",
+     "tour"
+    ],
+    "cue": "« Sans sa peur du vide » : situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.15",
+    "text": "Si notre café avait plus de clients, nous ___ embaucher notre fils.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "café",
+     "client",
+     "fils"
+    ],
+    "cue": "« Si notre café avait » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.24",
+    "text": "Si ton grand-père était fatigué, tu ___ le remplacer.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "fatigué"
+    ],
+    "cue": "« Si ton grand-père était » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.03",
+    "text": "Si vous aviez un billet ouvert, vous ___ rester longtemps au Japon.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "billet",
+     "longtemps",
+     "Japon"
+    ],
+    "cue": "« Si » + imparfait (« aviez ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.53",
+    "text": "Ce serait agréable : je ___ boire mon thé sur la plage en été.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "thé",
+     "plage"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.13",
+    "text": "Avec un meilleur salaire, les serveurs ___ faire un voyage chaque année.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les serveurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "salaire",
+     "serveur",
+     "voyage"
+    ],
+    "cue": "« Avec un meilleur salaire » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.35",
+    "text": "Au cas où nous ne ___ pas visiter la mosquée, nous irions voir le palais.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mosquée",
+     "palais"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.27",
+    "text": "Si tu étais plus méticuleux, tu ___ enseigner à l'université.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "méticuleux",
+     "université"
+    ],
+    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.20",
+    "text": "Si vous organisiez la protestation devant l'ambassade, vous ___ être arrêtés.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "protestation",
+     "ambassade"
+    ],
+    "cue": "« Si vous organisiez » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.02",
+    "text": "Si le village avait une plage, ma nièce ___ y nager tout l'été.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "village",
+     "plage",
+     "nièce"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.05",
+    "text": "Si j'avais plus d'argent, je ___ acheter cette lampe en acier qui éclaire toute la pièce.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "argent",
+     "lampe",
+     "acier"
+    ],
+    "cue": "« Si j'avais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.17",
+    "text": "Au cas où mes cousins ukrainiens ne ___ pas venir à l'aéroport, appelle-moi.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes cousins ukrainiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "ukrainien",
+     "aéroport"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.04",
+    "text": "Avec un peu plus de silence, nous ___ enfin trouver une solution.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "silence",
+     "solution"
+    ],
+    "cue": "« Avec un peu plus de silence » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.21",
+    "text": "Si tu étais infirmier dans mon pays, tu ___ soigner beaucoup de malades.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "infirmier",
+     "pays",
+     "malade"
+    ],
+    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.03",
+    "text": "Si la cueillette était annulée, est-ce que le domaine ___ payer ses employés ?",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le domaine",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "domaine"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.40",
+    "text": "Si j'avais un soir libre, je ___ voir ce film.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soir",
+     "film"
+    ],
+    "cue": "« Si j'avais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.13",
+    "text": "Si la mairie leur donnait un appartement, est-ce que les immigrés ___ y rester ?",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les immigrés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "appartement",
+     "immigré"
+    ],
+    "cue": "« Si la mairie leur donnait » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.31",
+    "text": "Au cas où vous ne ___ pas retirer d'argent, demandez au serveur.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "argent",
+     "serveur"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.30",
+    "text": "Imaginons que le travail finisse plus tôt, Antoine et moi ___ regarder le match.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Antoine et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "travail",
+     "match"
+    ],
+    "cue": "« Imaginons que » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.12",
+    "text": "Si mon cousin n'était pas si agité, il ___ regarder une émission jusqu'au bout.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "agité",
+     "émission"
+    ],
+    "cue": "« Si » + imparfait (« n'était ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.26",
+    "text": "À ta place, je ___ demander à ma sœur, elle connaît bien l'université.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "université"
+    ],
+    "cue": "« À ta place » : conseil dans une situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.37",
+    "text": "Franchement, si mes collègues lisaient leurs messages, ils ___ éviter ces erreurs au bureau !",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "message",
+     "bureau"
+    ],
+    "cue": "« si mes collègues lisaient » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.01",
+    "text": "Si tu faisais de la politique, tu ___ changer la collecte des ordures dans ta ville.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "politique",
+     "ordures"
+    ],
+    "cue": "« Si tu faisais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.34",
+    "text": "Le médecin a dit que vous ___ reprendre la randonnée le mois suivant.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "médecin",
+     "randonnée"
+    ],
+    "cue": "« a dit que » + « le mois suivant » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.08",
+    "text": "Si on manquait d'huile pour les beignets, la fête ne ___ pas avoir lieu.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "la fête",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "huile",
+     "fête"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   }
+  ]
+ }
+}

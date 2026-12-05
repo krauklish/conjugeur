@@ -202,6 +202,13 @@ imparfait: the frame must be clearly hypothetical or clearly reported from the p
 - **Futur simple of aller** (« j'irai », « ils iront »): the présent (« je vais ») or the futur proche
   passes with a near or dated future. What held: « quand / dès que » + futur, « un jour », « dans dix
   ans », « tu verras », promises, predictions.
+- **Conditionnel, any verb**: a form of 60 sentences may quote the same trigger in at most 8 cues, and
+  « si » + imparfait is the trigger most writers fall back on. Spread the sentences over: « si » +
+  imparfait (at most 6), « à ta / sa / ma place », « sans » + nom, « au cas où », « avec » + nom
+  (« avec un peu plus de temps, … »), « autrement », « dans un monde idéal », « à l'époque … s'il
+  avait su », reported speech after a past verb (« il a dit qu'il … le lendemain »), « selon lui »,
+  « on dirait que », a polite wish only where the présent would not do. A cue that quotes the whole
+  « si » clause counts as the same trigger.
 - **Conditionnel of pouvoir / vouloir**: « si » + imparfait, « à ta place », « sans + nom », « au cas
   où ». Bare polite requests (« je voudrais », « pourriez-vous ») take the présent too: avoid them.
 - **Menu lemmas**: before writing, check that each lemma you use really appears in the sentence

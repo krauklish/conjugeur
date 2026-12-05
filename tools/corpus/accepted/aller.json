@@ -1,0 +1,5255 @@
+{
+ "pattern": "~aller",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "aller.ind.present.r1.14",
+    "text": "Alors, comment est-ce que tes grands-pères ___ aujourd'hui ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "tes grands-pères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "aujourd'hui"
+    ],
+    "cue": "« aujourd'hui » : état de santé du moment → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.69",
+    "text": "Si tu ___ au supermarché, rapporte du lait pour la purée !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lait",
+     "purée"
+    ],
+    "cue": "« Si » + « rapporte » : condition avec impératif → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.30",
+    "text": "Depuis septembre, vous ___ chez le boulanger à vélo, même sous la pluie ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "boulanger",
+     "vélo"
+    ],
+    "cue": "« Depuis septembre » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.71",
+    "text": "Dis, est-ce que je ___ trop souvent à la montagne faire de l'escalade ?",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "montagne",
+     "escalade"
+    ],
+    "cue": "« trop souvent » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.60",
+    "text": "Depuis toujours, ma grand-mère et moi, nous ___ cueillir des pommes sous ce pommier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "pommier"
+    ],
+    "cue": "« Depuis toujours » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.39",
+    "text": "Mes grands-pères sont matinaux : chaque jour, ils ___ au marché avec un grand sac en toile.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "sac"
+    ],
+    "cue": "« sont matinaux » + « chaque jour » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.26",
+    "text": "Est-ce que tu ___ mieux depuis que ta fille te conduit chez le médecin ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "médecin"
+    ],
+    "cue": "« depuis que » + « conduit » : état qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.46",
+    "text": "Depuis qu'il est à la retraite, mon professeur ___ chaque samedi au marché acheter des prunes.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon professeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "marché",
+     "prune"
+    ],
+    "cue": "« Depuis qu'il est » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.15",
+    "text": "Depuis qu'elle a déménagé, je ___ la voir en train chaque semaine.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "train",
+     "semaine"
+    ],
+    "cue": "« Depuis qu'elle a déménagé » : habitude qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.53",
+    "text": "Depuis la rentrée, mon fils et moi ___ au marché le samedi.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon fils et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fils",
+     "samedi"
+    ],
+    "cue": "« Depuis la rentrée » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.72",
+    "text": "Depuis que vous organisez cette conférence, vous ___ au bureau avec un sac plein de dossiers.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "conférence",
+     "sac"
+    ],
+    "cue": "« Depuis que vous organisez » : habitude qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.49",
+    "text": "Chaque fois que tu ___ au magasin, tu me racontes les nouvelles du quartier.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "magasin",
+     "nouvelle"
+    ],
+    "cue": "« Chaque fois que » + « tu me racontes » : répétition actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.28",
+    "text": "Dis, est-ce que ce sentier inconnu ___ jusqu'au village ?",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ce sentier inconnu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sentier",
+     "inconnu"
+    ],
+    "cue": "« Est-ce que ce sentier » : fait vrai maintenant (direction d'un chemin) → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.47",
+    "text": "Depuis deux mois, je ___ à la mosquée chaque vendredi, et j'en suis content.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mois",
+     "mosquée",
+     "content"
+    ],
+    "cue": "« Depuis deux mois » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.08",
+    "text": "Nous, tous les mardis, nous ___ à un cours de langue dans le quartier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "langue",
+     "quartier"
+    ],
+    "cue": "« tous les mardis » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.06",
+    "text": "Actuellement, les touristes ___ au lac en passant par le vieux pont.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les touristes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "touriste",
+     "lac",
+     "pont"
+    ],
+    "cue": "« Actuellement » : situation du moment → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.33",
+    "text": "Tu ___ à la station avec ta famille chaque hiver, même si tu détestes la neige.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "station",
+     "famille",
+     "hiver"
+    ],
+    "cue": "« chaque hiver » + « tu détestes » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.70",
+    "text": "Quand il fait beau, ma fille ___ au travail en trottinette, sinon elle prend le bus.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma fille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "travail",
+     "trottinette"
+    ],
+    "cue": "« Quand il fait beau » + « elle prend » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.10",
+    "text": "D'habitude, je ___ à la plage avec un ami.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "plage",
+     "ami"
+    ],
+    "cue": "« D'habitude » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.44",
+    "text": "Depuis dix ans, vous ___ marcher sur le même sentier chaque printemps.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sentier",
+     "printemps"
+    ],
+    "cue": "« Depuis dix ans » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.66",
+    "text": "En ce moment, les clients ___ à l'ambassade tôt le matin pour faire la queue.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les clients",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "client",
+     "ambassade",
+     "tôt"
+    ],
+    "cue": "« En ce moment » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.20",
+    "text": "Quand tu es triste, tu ___ marcher sur le pont du quartier.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "triste",
+     "pont",
+     "quartier"
+    ],
+    "cue": "« Quand tu es triste » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.01",
+    "text": "Depuis sa retraite, ma grand-mère ___ au musée chaque dimanche avec son petit sac.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma grand-mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "sac"
+    ],
+    "cue": "« Depuis sa retraite » : situation qui continue maintenant → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.21",
+    "text": "Depuis que je vis seul, je ___ manger chez mes parents tous les dimanches.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "parents"
+    ],
+    "cue": "« Depuis que je vis » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.11",
+    "text": "Depuis la naissance de votre fille, vous ___ tous les week-ends à la campagne, non ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "campagne",
+     "fille"
+    ],
+    "cue": "« Depuis la naissance » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.42",
+    "text": "Pourquoi est-ce que nous ___ toujours à la bibliothèque avec ton ami ?",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bibliothèque",
+     "ami"
+    ],
+    "cue": "« toujours » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.18",
+    "text": "Si tu ___ au Royaume-Uni pour ton travail, prends un parapluie !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Royaume-Uni",
+     "travail"
+    ],
+    "cue": "« Si » + « prends » : condition avec impératif → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.05",
+    "text": "Depuis dix ans, mon voisin ___ chaque été en Hongrie.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "Hongrie",
+     "été"
+    ],
+    "cue": "« Depuis dix ans » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.23",
+    "text": "Il est déjà huit heures : je ___ encore rater mon bus !",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "encore",
+     "bus"
+    ],
+    "cue": "« Il est déjà huit heures » : aller + infinitif annonce un événement imminent (futur proche) → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.45",
+    "text": "Depuis des années, vous n'___ jamais en randonnée avec nous !",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "jamais",
+     "randonnée"
+    ],
+    "cue": "« Depuis des années » : situation qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.62",
+    "text": "En ce moment, le dimanche, les enfants et moi ___ ramasser des pierres près du lac.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "les enfants et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "pierre"
+    ],
+    "cue": "« En ce moment » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.09",
+    "text": "Maintenant, est-ce que tu ___ chez ta nièce chaque semaine pour lui montrer des photos ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "photo"
+    ],
+    "cue": "« chaque semaine » : habitude répétée actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.07",
+    "text": "Depuis son déménagement, ma collègue ___ chaque matin à la gare de la ville voisine.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma collègue",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "gare",
+     "ville"
+    ],
+    "cue": "« Depuis son déménagement » : habitude qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.64",
+    "text": "Pendant que mon fils regarde un film, je ___ au magasin faire les courses.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "film",
+     "magasin"
+    ],
+    "cue": "« Pendant que » + « regarde » : action simultanée au présent → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.43",
+    "text": "Depuis l'ouverture du potager, est-ce que les voisins ___ au jardin tous les dimanches ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "jardin",
+     "dimanche"
+    ],
+    "cue": "« Depuis l'ouverture » : habitude qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.51",
+    "text": "Depuis septembre, mon cousin et moi ___ chaque jeudi boire un thé chez nos grands-parents.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon cousin et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "thé"
+    ],
+    "cue": "« Depuis septembre » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.24",
+    "text": "Ces temps-ci, tu ___ souvent dans cette rue acheter un livre d'occasion.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "souvent",
+     "rue",
+     "livre"
+    ],
+    "cue": "« Ces temps-ci » : habitude de la période actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.68",
+    "text": "Tout ___ bien chez mes parents : ils sont heureux.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Tout",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "parents",
+     "heureux"
+    ],
+    "cue": "« ils sont heureux » : état actuel → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.17",
+    "text": "Depuis deux mois, je suis plus sportif : je ___ à la salle d'escalade le mardi.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sportif",
+     "escalade"
+    ],
+    "cue": "« Depuis deux mois » : habitude qui continue → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.63",
+    "text": "Depuis la nouvelle piste cyclable, les programmeurs ___ tous au bureau à vélo !",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les programmeurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "programmeur",
+     "vélo"
+    ],
+    "cue": "« Depuis la nouvelle piste » : habitude qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.56",
+    "text": "Nous sommes fatigués : maintenant, nous ___ nous reposer au calme.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fatigué",
+     "maintenant",
+     "calme"
+    ],
+    "cue": "« maintenant » + « Nous sommes fatigués » : futur proche → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.36",
+    "text": "En ce moment, ton frère et toi, vous ___ chaque vendredi au restaurant ukrainien ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "ukrainien",
+     "restaurant"
+    ],
+    "cue": "« En ce moment » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.57",
+    "text": "Dépêche-toi, tu ___ trop lentement : on va rater la conférence !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lentement",
+     "conférence"
+    ],
+    "cue": "« Dépêche-toi » + « on va rater » : situation du moment → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.27",
+    "text": "Je ___ être en retard : ma voiture ne démarre pas !",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "retard",
+     "voiture"
+    ],
+    "cue": "« ne démarre pas » : conséquence imminente, aller + infinitif (futur proche) → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.04",
+    "text": "Le soir, quand mon fils est agité, il ___ souvent dans sa chambre.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "agité",
+     "souvent",
+     "chambre"
+    ],
+    "cue": "« souvent » + « est agité » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.16",
+    "text": "Par habitude, Léa et moi ___ au travail à pied, même quand il pleut.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "habitude",
+     "travail"
+    ],
+    "cue": "« même quand il pleut » : habitude générale actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.40",
+    "text": "Depuis que vous habitez près du palais, vous ___ à tous les concerts !",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "palais",
+     "concert"
+    ],
+    "cue": "« Depuis que vous habitez » : habitude qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.03",
+    "text": "Depuis janvier, tu ___ au travail à vélo : c'est très sain !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vélo",
+     "sain"
+    ],
+    "cue": "« Depuis janvier » : habitude qui dure encore → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.52",
+    "text": "Chaque fois que j'ai rendez-vous avec un client, je ___ à pied au village.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "client",
+     "rendez-vous",
+     "village"
+    ],
+    "cue": "« Chaque fois que » + « j'ai » : répétition actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.02",
+    "text": "En ce moment, mon frère ___ seul à son stage, à vélo.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "stage",
+     "seul"
+    ],
+    "cue": "« En ce moment » : action qui se passe actuellement → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.13",
+    "text": "Chaque vendredi, mes collègues ___ au restaurant après la réunion, même quand le directeur est absent.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "restaurant",
+     "réunion",
+     "directeur"
+    ],
+    "cue": "« Chaque vendredi » + « est absent » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.58",
+    "text": "D'habitude, vous n'___ pas à la plage le week-end : l'eau est trop sale.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "week-end",
+     "sale"
+    ],
+    "cue": "« D'habitude » + « l'eau est » : habitude actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.19",
+    "text": "Depuis un an, tu ___ chaque jeudi au musée de la ville.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "ville"
+    ],
+    "cue": "« Depuis un an » : habitude qui dure → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.29",
+    "text": "Nous sommes très occupés en ce moment : nous n'___ à la campagne que le dimanche.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "occupé",
+     "campagne"
+    ],
+    "cue": "« en ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.32",
+    "text": "Mon père a été malade, mais depuis une semaine il ___ mieux et il a envie de sortir.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "envie"
+    ],
+    "cue": "« depuis une semaine » : état qui dure encore → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.55",
+    "text": "Regarde, les touristes ukrainiens, ils ___ se baigner même quand il fait froid !",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "touriste",
+     "ukrainien",
+     "froid"
+    ],
+    "cue": "« même quand il fait froid » : habitude constatée maintenant → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.48",
+    "text": "Si vous ___ dans le bois ce soir, vous aurez peur, croyez-moi !",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bois",
+     "peur"
+    ],
+    "cue": "« Si » + « vous aurez » : condition avec futur → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.25",
+    "text": "En ce moment, ma nièce et moi ___ ensemble à un cours de cuisine, c'est drôle.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "ma nièce et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nièce",
+     "cuisine",
+     "drôle"
+    ],
+    "cue": "« En ce moment » : action actuelle → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.50",
+    "text": "Ce train ___ jusqu'en Hongrie, mais mon billet s'arrête à Vienne.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ce train",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "train",
+     "Hongrie",
+     "billet"
+    ],
+    "cue": "« Ce train » + « s'arrête » : fait vrai en général, itinéraire → présent"
+   },
+   {
+    "id": "aller.ind.present.r1.12",
+    "text": "Chaque fois que vous ___ à la station de ski, vous oubliez vos chaussures !",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "station",
+     "chaussures"
+    ],
+    "cue": "« Chaque fois que » + « vous oubliez » : répétition actuelle → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "aller.ind.pc.r1.56",
+    "text": "Il y a deux ans, mes frères ___ au Japon et ont adoré le thé.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "Japon",
+     "thé"
+    ],
+    "cue": "« Il y a deux ans » : action située dans le passé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.49",
+    "text": "Hier, je ___ à mon rendez-vous dans le quartier, même si j'avais oublié le câble.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "rendez-vous",
+     "quartier",
+     "câble"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.63",
+    "text": "Vendredi dernier, nous ___ à la fête de Léo même si nous étions très fatigués.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fête",
+     "fatigué"
+    ],
+    "cue": "« Vendredi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.61",
+    "text": "T'as vu ? Ma mère ___ au bureau malgré sa grippe, la semaine dernière !",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "bureau"
+    ],
+    "cue": "« la semaine dernière » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.12",
+    "text": "Dimanche dernier, tu ___ au musée avec ton voisin, c'était sympa ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "voisin"
+    ],
+    "cue": "« Dimanche dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.59",
+    "text": "Mardi dernier, les gens du quartier ___ à la réunion pour parler du projet.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les gens du quartier",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gens",
+     "réunion",
+     "projet"
+    ],
+    "cue": "« Mardi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.05",
+    "text": "Le week-end dernier, vous ___ au restaurant ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "week-end",
+     "restaurant"
+    ],
+    "cue": "« Le week-end dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.46",
+    "text": "Dès que nous avons reçu ton message, nous ___ au lac.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "message",
+     "lac"
+    ],
+    "cue": "« Dès que nous avons reçu » : événement passé qui suit un autre événement passé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.33",
+    "text": "Hier après-midi, mon cousin ___ au parc avec un gâteau pour les enfants.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon cousin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "parc",
+     "gâteau"
+    ],
+    "cue": "« Hier après-midi » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.55",
+    "text": "Hier, je ___ chercher ma nièce à la station.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "station"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.21",
+    "text": "Dimanche dernier, les gens de notre pays ___ voter en masse.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les gens de notre pays",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gens",
+     "pays"
+    ],
+    "cue": "« Dimanche dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.36",
+    "text": "La semaine dernière, vous ___ à la fête, et les photos sont superbes.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fête",
+     "photo"
+    ],
+    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.08",
+    "text": "Le mois dernier, tu n'___ qu'une fois au lac, parce qu'il pleuvait souvent.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mois",
+     "lac"
+    ],
+    "cue": "« Le mois dernier » + « qu'une fois » : nombre de fois précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.02",
+    "text": "Hier soir, le gardien de l'immeuble ___ à la réunion, puis il est rentré.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le gardien de l'immeuble",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "réunion"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.32",
+    "text": "Hier, ma mère et moi ___ voir le professeur de mon frère.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "ma mère et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "professeur"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.07",
+    "text": "L'année dernière, je ___ trois fois chez ma famille en Bretagne.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "année",
+     "famille"
+    ],
+    "cue": "« L'année dernière » : événements comptés dans le passé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.25",
+    "text": "Hier matin, vous ___ à la gare acheter les billets pour dimanche ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "billet",
+     "dimanche"
+    ],
+    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.70",
+    "text": "L'été dernier, tu ___ en forêt à vélo et tu as perdu ton téléphone ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "forêt",
+     "vélo",
+     "téléphone"
+    ],
+    "cue": "« L'été dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.57",
+    "text": "Faute d'argent, Karim n'___ qu'une seule fois au restaurant l'hiver dernier.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Karim",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "argent",
+     "hiver"
+    ],
+    "cue": "« l'hiver dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.44",
+    "text": "Hier, nos voisins ___ chez des amis.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "nos voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "ami"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r2.20",
+    "text": "L'an dernier, sur le conseil d'un programmeur, je ___ à Berlin en avion.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "conseil",
+     "avion"
+    ],
+    "cue": "« L'an dernier » : événement daté et terminé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.13",
+    "text": "Hier soir, vous ___ chercher votre fille au club sportif ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fille",
+     "sportif"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.19",
+    "text": "Lundi dernier, nous ___ à notre rendez-vous en train.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "lundi",
+     "rendez-vous",
+     "train"
+    ],
+    "cue": "« Lundi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.23",
+    "text": "Hier matin, le boulanger ___ à l'école chercher sa fille avant d'ouvrir.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le boulanger",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "boulanger",
+     "école"
+    ],
+    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.34",
+    "text": "Jeudi dernier, les employés du bureau ___ à l'anniversaire du chef.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les employés du bureau",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "bureau",
+     "anniversaire",
+     "chef"
+    ],
+    "cue": "« Jeudi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.38",
+    "text": "Hier, je ___ payer mon loyer, puis je suis rentrée en trottinette.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "loyer",
+     "trottinette"
+    ],
+    "cue": "« Hier » : suite d'actions terminées dans le passé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.03",
+    "text": "Hier soir, tu ___ seul à la station ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "station"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r2.11",
+    "text": "Samedi dernier, Tom et toi ___ à l'hôpital, puis au cinéma voir un film.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Tom et toi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "hôpital",
+     "film"
+    ],
+    "cue": "« Samedi dernier » + « puis » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.39",
+    "text": "Il y a trois ans, nous ___ au Japon en avion, sans aucun problème.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "avion",
+     "problème"
+    ],
+    "cue": "« Il y a trois ans » : action située dans le passé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.42",
+    "text": "Ma sœur n'___ qu'une fois en Hongrie, en 2019.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "Hongrie"
+    ],
+    "cue": "« en 2019 » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.47",
+    "text": "Le mois dernier, trois chômeurs ___ en Corée pour chercher du travail.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "trois chômeurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mois",
+     "chômeur",
+     "Corée"
+    ],
+    "cue": "« Le mois dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.01",
+    "text": "Hier soir, tu ___ dans ta chambre sans dire bonsoir à personne.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "soir",
+     "chambre"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r2.03",
+    "text": "Hier matin, Karim et toi ___ chercher de la crème pour votre fils malade.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "crème",
+     "malade"
+    ],
+    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.04",
+    "text": "Pour le projet, je ne ___ qu'une fois chez eux, mardi dernier, en voiture.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "projet",
+     "voiture"
+    ],
+    "cue": "« mardi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.06",
+    "text": "Eh ben, hier, mon frère ___ à la plage et il a eu chaud !",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "plage",
+     "chaud"
+    ],
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.22",
+    "text": "Le mois dernier, nous ___ voir un vieux modèle de moto chez un collectionneur.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "vieux",
+     "modèle"
+    ],
+    "cue": "« Le mois dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.08",
+    "text": "Hier soir, tu ___ acheter du pain alors que tu étais fatigué ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "pain",
+     "fatigué"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r2.12",
+    "text": "Est-ce que vous ___ voir l'appartement lundi dernier, avant le mariage de Sophie ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "appartement",
+     "lundi",
+     "mariage"
+    ],
+    "cue": "« lundi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.06",
+    "text": "La semaine dernière, je ___ au département des achats pour présenter mon projet.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "département",
+     "projet"
+    ],
+    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.11",
+    "text": "Samedi dernier, Inès et Yanis ___ ensemble à la mosquée du quartier.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "Inès et Yanis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "samedi",
+     "ensemble",
+     "mosquée"
+    ],
+    "cue": "« Samedi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.20",
+    "text": "Hier, nous ___ à un concert.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "hier",
+     "concert"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.40",
+    "text": "Hier soir, vous ___ à l'anniversaire de Jo, ou vous avez regardé la télé ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "soir",
+     "anniversaire",
+     "télé"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.12",
+    "text": "Alors, tu ___ en randonnée avec ton frère hier, malgré le froid ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "frère",
+     "froid"
+    ],
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.05",
+    "text": "Hier soir, vous ___ au dîner de Martin avec une heure de retard !",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "dîner",
+     "retard"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "aller.ind.imparfait.r1.51",
+    "text": "Hier, tu n'___ pas bien du tout, ton message m'a vraiment inquiété.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hier",
+     "message"
+    ],
+    "cue": "« Hier » + « m'a vraiment inquiété » : état en cours dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.32",
+    "text": "Après le travail, j'___ boire du vin avec un collègue, c'était notre habitude.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vin",
+     "collègue",
+     "habitude"
+    ],
+    "cue": "« c'était notre habitude » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.48",
+    "text": "Quand notre enfant avait un rendez-vous chez le médecin, on ___ d'abord au marché.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "enfant",
+     "rendez-vous",
+     "marché"
+    ],
+    "cue": "« Quand notre enfant avait » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.56",
+    "text": "Vous ___ au Japon tous les ans à l'époque, c'était votre idée, non ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "Japon",
+     "idée"
+    ],
+    "cue": "« à l'époque » + « c'était » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.21",
+    "text": "Avant, nous ___ au restaurant avec ma mère.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "restaurant",
+     "mère"
+    ],
+    "cue": "« Avant » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.26",
+    "text": "Au lycée, tu ___ en randonnée chaque dimanche et tu emportais toujours des pâtes froides.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "pâtes"
+    ],
+    "cue": "« Au lycée » + « chaque dimanche » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.42",
+    "text": "Petit, j'___ lire à la bibliothèque, près du jardin.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "jardin"
+    ],
+    "cue": "« Petit » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.02",
+    "text": "Quand Karim était étudiant, il ___ à la mosquée chaque vendredi, par habitude.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mosquée",
+     "habitude"
+    ],
+    "cue": "« Quand Karim était étudiant » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.20",
+    "text": "Quand vous étiez enfants, vous ___ ensemble à la campagne dans la maison de vos grands-parents.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ensemble",
+     "campagne",
+     "maison"
+    ],
+    "cue": "« Quand vous étiez enfants » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.60",
+    "text": "Le samedi, les boulangers n'___ jamais au café : ils étaient déjà au four.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les boulangers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "samedi",
+     "boulanger",
+     "café"
+    ],
+    "cue": "« ils étaient déjà au four » : habitude, description dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.58",
+    "text": "Au lycée, tu ___ voir ton professeur le lundi, juste par envie de discuter, avoue !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "envie",
+     "lundi"
+    ],
+    "cue": "« Au lycée » + « le lundi » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.35",
+    "text": "En première, j'___ souvent en cours avec dix minutes de retard, et ça énervait mon prof.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cours",
+     "retard"
+    ],
+    "cue": "« En première » + « énervait » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.63",
+    "text": "Ben quoi, il ___ au parc à vélo avant, et aujourd'hui il veut plus !",
+    "verb": "aller",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "parc",
+     "vélo"
+    ],
+    "cue": "« avant » + « aujourd'hui » : contraste avec le présent → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.59",
+    "text": "Pendant vos premières années en France, vous ___ parfois à la bibliothèque lire un livre dans votre langue.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "parfois",
+     "livre"
+    ],
+    "cue": "« Pendant vos premières années » + « parfois » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.57",
+    "text": "Quand les programmeurs travaillaient dans cette start-up, ils n'___ jamais à la plage, même le dimanche.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "programmeur",
+     "plage"
+    ],
+    "cue": "« jamais » + « même le dimanche » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.11",
+    "text": "Si tu ___ en randonnée plus souvent, tu retrouverais vite le calme.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "calme"
+    ],
+    "cue": "« Si » + conditionnel (« retrouverais ») : hypothèse irréelle → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.37",
+    "text": "Autrefois, nous ___ au concert en trottinette.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "concert",
+     "trottinette"
+    ],
+    "cue": "« Autrefois » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.01",
+    "text": "Avant son mariage, Julie ___ tous les week-ends dans la maison de ses parents.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Julie",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mariage",
+     "maison"
+    ],
+    "cue": "« Avant son mariage » + « tous les week-ends » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.38",
+    "text": "À cette époque-là, vous ___ dans la forêt tous les week-ends pour vous changer les idées.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "forêt",
+     "week-end"
+    ],
+    "cue": "« À cette époque-là » + « tous les week-ends » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.29",
+    "text": "Dans ce village, les ouvriers d'autrefois ___ au travail par un sentier de montagne.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les ouvriers d'autrefois",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "travail",
+     "sentier"
+    ],
+    "cue": "« d'autrefois » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.24",
+    "text": "Quand tu ___ au Royaume-Uni, tu me racontais que les gens étaient très polis.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Royaume-Uni",
+     "gens",
+     "poli"
+    ],
+    "cue": "« tu me racontais » : action répétée dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.64",
+    "text": "Au collège, nous ___ chaque année chez le médecin de prévention.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "médecin",
+     "prévention"
+    ],
+    "cue": "« Au collège » + « chaque année » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.04",
+    "text": "Est-ce que ton grand-père ___ souvent à des réunions politiques quand il était jeune ?",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ton grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "politique"
+    ],
+    "cue": "« quand il était jeune » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.14",
+    "text": "Autrefois, en banlieue, vous ___ souvent chez votre voisin pour l'aider dans son jardin.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "banlieue",
+     "voisin",
+     "jardin"
+    ],
+    "cue": "« Autrefois » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.65",
+    "text": "Avant leur entrée à l'université, mes neveux ___ chaque semaine à l'hôpital voir leur grand-mère.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "université",
+     "hôpital"
+    ],
+    "cue": "« Avant leur entrée à l'université » + « chaque semaine » : habitude passée → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.61",
+    "text": "Quand tu étais adolescent, tu ___ dans ta chambre dès que tu avais un moment libre.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "chambre",
+     "libre"
+    ],
+    "cue": "« Quand tu étais adolescent » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.72",
+    "text": "Quand nous étions jeunes, nous ___ au centre en bus tous les samedis.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "bus",
+     "samedi"
+    ],
+    "cue": "« Quand nous étions jeunes » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.49",
+    "text": "Excuse-moi, j'___ descendre les ordures avec mon sac quand t'as sonné !",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ordures",
+     "sac"
+    ],
+    "cue": "« quand t'as sonné » : action sur le point de se produire, interrompue par un fait ponctuel → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.68",
+    "text": "Quand votre mère était encore en vie, vous ___ tous les dimanches dans sa cuisine.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "dimanche",
+     "cuisine"
+    ],
+    "cue": "« Quand votre mère était encore en vie » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.16",
+    "text": "À l'époque, Inès, très timide, ___ chaque matin à l'université sans parler à personne.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "timide",
+     "université"
+    ],
+    "cue": "« À l'époque » + « chaque matin » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.44",
+    "text": "Il y a un siècle, les enfants ___ à l'école en barque sur le lac.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "école",
+     "lac"
+    ],
+    "cue": "« Il y a un siècle » : habitude dans un passé lointain → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.13",
+    "text": "Quand ta nièce était petite, tu ___ à la cueillette tous les samedis.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "cueillette",
+     "samedi"
+    ],
+    "cue": "« Quand ta nièce était petite » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.50",
+    "text": "Quand j'avais vingt ans, pour chaque choix important, j'___ demander conseil à mon frère.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "choix",
+     "conseil",
+     "frère"
+    ],
+    "cue": "« Quand j'avais vingt ans » + « chaque » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.27",
+    "text": "Quand vous étiez infirmiers, vous ___ seuls chez les malades la nuit.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "seul"
+    ],
+    "cue": "« Quand vous étiez infirmiers » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.52",
+    "text": "Chaque été, quand nous étions petits, nous ___ faire une promenade avec nos parents.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "été",
+     "promenade",
+     "parents"
+    ],
+    "cue": "« quand nous étions petits » + « Chaque été » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.70",
+    "text": "Mes grands-mères n'___ jamais à la plage sans leur mari, à cette époque.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "Mes grands-mères",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "plage",
+     "mari"
+    ],
+    "cue": "« à cette époque » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.03",
+    "text": "Quand tu ___ à l'escalade le mardi, ton patron râlait parce que tu arrivais en retard.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "escalade",
+     "patron",
+     "retard"
+    ],
+    "cue": "« le mardi » + imparfait (« râlait ») : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.07",
+    "text": "Quand j'étais petit, j'___ tous les dimanches au parc avec mon grand frère.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "petit",
+     "parc"
+    ],
+    "cue": "« Quand j'étais petit » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.18",
+    "text": "Dans sa jeunesse, ce cuisinier ___ chaque matin au marché choisir les légumes du dîner.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ce cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "matin",
+     "dîner"
+    ],
+    "cue": "« Dans sa jeunesse » + « chaque matin » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.71",
+    "text": "Est-ce que nous ___ souvent nous promener sur ce sentier quand tu étais petit ?",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "souvent",
+     "sentier"
+    ],
+    "cue": "« quand tu étais petit » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.10",
+    "text": "Hier, mes deux voisines ___ à la station quand j'ai croisé leur fils.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes deux voisines",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "hier",
+     "station"
+    ],
+    "cue": "« quand j'ai croisé » : action en cours interrompue par un fait ponctuel → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.22",
+    "text": "Tu ___ prendre l'avion pour ta conférence quand ta fille a téléphoné de l'école.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "Tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avion",
+     "conférence",
+     "fille"
+    ],
+    "cue": "« quand ta fille a téléphoné » : action sur le point de se produire, interrompue par un fait ponctuel → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.36",
+    "text": "J'___ traverser la rue avec ma valise quand une voiture a freiné.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "J'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "rue",
+     "valise"
+    ],
+    "cue": "« quand une voiture a freiné » : action sur le point de se produire, interrompue par un fait ponctuel → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.66",
+    "text": "Du temps de vos études, ton cousin et toi, vous ___ danser presque chaque nuit.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "nuit"
+    ],
+    "cue": "« Du temps de vos études » + « chaque nuit » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.54",
+    "text": "Tiens, quand le patron offrait le petit-déjeuner, nous ___ tous au bureau à sept heures !",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patron",
+     "petit-déjeuner"
+    ],
+    "cue": "« quand le patron offrait » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.41.fix",
+    "text": "Il y a un an, mes voisins n'___ jamais faire de sport, mais maintenant ils courent.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "sport",
+     "maintenant"
+    ],
+    "cue": "« Il y a un an » + « maintenant » : contraste, habitude passée → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.06",
+    "text": "À l'époque, tu ___ chaque jour à l'aéroport accueillir les clients de l'agence.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "client"
+    ],
+    "cue": "« À l'époque » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.23",
+    "text": "Avant la naissance de mon fils, je n'___ jamais voir ma famille le dimanche.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "famille"
+    ],
+    "cue": "« Avant la naissance de mon fils » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.09",
+    "text": "Mais si, ta sœur ___ déjà mieux quand le médecin est arrivé !",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ta sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "déjà",
+     "médecin"
+    ],
+    "cue": "« quand le médecin est arrivé » : état en cours quand un fait survient → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.62",
+    "text": "Quand nous partagions ce bureau, nous ___ chaque lundi manger des pâtes avant la réunion.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pâtes",
+     "réunion"
+    ],
+    "cue": "« Quand nous partagions ce bureau » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.43",
+    "text": "Avant l'ouverture du consulat, les expatriés ___ chaque printemps à l'ambassade pour renouveler leurs papiers.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les expatriés",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "printemps",
+     "ambassade"
+    ],
+    "cue": "« Avant l'ouverture du consulat » + « chaque printemps » : habitude passée → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.30",
+    "text": "Tous les hivers, quand tu étais étudiant, tu ___ chez ta sœur par le pont.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "sœur",
+     "pont"
+    ],
+    "cue": "« quand tu étais étudiant » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.19",
+    "text": "Quand j'habitais dans cette ville, j'___ à tous les matchs avec un ami programmeur.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ville",
+     "match",
+     "programmeur"
+    ],
+    "cue": "« Quand j'habitais » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.55",
+    "text": "Le petit Léo ___ au hockey dans son quartier tous les mercredis, il adorait ça.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Le petit Léo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "quartier"
+    ],
+    "cue": "« il adorait ça » : habitude et goût dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.46",
+    "text": "Dans notre enfance, nous ___ chaque dimanche chez un ami, même par grand froid.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "dimanche",
+     "froid"
+    ],
+    "cue": "« Dans notre enfance » + « chaque dimanche » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.67",
+    "text": "Est-ce que vous ___ toujours à l'ambassade en voiture quand vous habitiez à Oslo ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ambassade",
+     "voiture",
+     "toujours"
+    ],
+    "cue": "« quand vous habitiez à Oslo » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.40",
+    "text": "Quand tu faisais ton stage, tu ___ tôt au bureau.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "tôt"
+    ],
+    "cue": "« Quand tu faisais ton stage » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.31",
+    "text": "Il y a dix ans, j'___ voir ma nièce chaque dimanche dans son appartement en banlieue.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "appartement",
+     "banlieue"
+    ],
+    "cue": "« Il y a dix ans » + « chaque dimanche » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.05",
+    "text": "Pendant que les enfants ___ lentement vers l'ambassade, leur mère cherchait les papiers dans son sac.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "lentement",
+     "ambassade"
+    ],
+    "cue": "« Pendant que » : deux actions simultanées dans le passé → imparfait"
+   },
+   {
+    "id": "aller.ind.imparfait.r1.45",
+    "text": "Du temps où vous étiez adolescents, vous ___ au lycée en bus, non ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "bus"
+    ],
+    "cue": "« Du temps où vous étiez adolescents » : habitude dans le passé → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "aller.ind.futur.r1.19",
+    "text": "Tu es si audacieux : un jour, tu ___ au bout du monde en avion !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "audacieux",
+     "avion"
+    ],
+    "cue": "« un jour » : moment indéterminé dans l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.34",
+    "text": "Dans trente ans, Elin n'___ plus au café à vélo, même par grand froid.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Elin",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "froid",
+     "café"
+    ],
+    "cue": "« Dans trente ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.05",
+    "text": "Lorsque vous serez à Paris, vous ___ voir la mosquée, puis vous aurez envie d'y rester.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mosquée",
+     "envie"
+    ],
+    "cue": "« Lorsque » + « serez » : action future liée à une autre action future → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.01",
+    "text": "Quand mon fils sera grand, j'___ avec lui à la cueillette des champignons.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "cueillette"
+    ],
+    "cue": "« Quand » + « sera » : action future liée à une autre action future → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.72",
+    "text": "Tôt ou tard, mes nièces ___ voir ce film, même s'il est triste.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes nièces",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "nièce",
+     "film"
+    ],
+    "cue": "« Tôt ou tard » : événement futur certain mais sans date → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.27",
+    "text": "Je suis sûr qu'après cette décision, tu ___ au colloque de Rome avec ton équipe.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "décision",
+     "colloque",
+     "équipe"
+    ],
+    "cue": "« Je suis sûr qu' » : prédiction pour l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.60",
+    "text": "Je parie que Camille ___ un jour jusqu'au palais de l'Élysée, audacieuse comme elle est.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Camille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "audacieux",
+     "palais"
+    ],
+    "cue": "« Je parie que » + « un jour » : prédiction sur l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.22",
+    "text": "Dès que l'été reviendra, vous ___ dîner dans le jardin tous les soirs.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "été",
+     "jardin"
+    ],
+    "cue": "« Dès que » + « reviendra » : action future liée à une autre action future → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.39",
+    "text": "Je te promets que j'___ à la fête de fin de stage.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fête",
+     "stage"
+    ],
+    "cue": "« Je te promets que » : promesse pour l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.09",
+    "text": "Un jour, mes fils ___ à l'université et suivront des cours.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes fils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "université",
+     "cours"
+    ],
+    "cue": "« Un jour » : avenir indéterminé → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.07",
+    "text": "Quand Anna et moi ___ au colloque de Berlin, nous prendrons l'avion ensemble.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "Anna et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "avion"
+    ],
+    "cue": "« Quand » + « prendrons » : événement à venir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.45",
+    "text": "T'inquiète, avec ton argent, tu ___ au Japon, ton pays préféré, c'est sûr !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "argent",
+     "Japon",
+     "préféré"
+    ],
+    "cue": "« c'est sûr » : certitude sur l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.03",
+    "text": "Votre mari sera inquiet quand vous ___ visiter l'appartement sans lui.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mari",
+     "inquiet",
+     "appartement"
+    ],
+    "cue": "« sera » + « quand » : événement à venir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.02",
+    "text": "Un jour, quand j'aurai du temps, j'___ à la rencontre des gens de ma ville natale.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "rencontre",
+     "gens",
+     "ville"
+    ],
+    "cue": "« quand j'aurai du temps » : événement futur à venir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.10",
+    "text": "Dans dix ans, est-ce que les gens ___ travailler au bureau, ou dans un café ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les gens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "bureau",
+     "café"
+    ],
+    "cue": "« Dans dix ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.40",
+    "text": "Dans trois ans, mon neveu ___ au lycée avec les vieilles chaussures de son père.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon neveu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "vieux",
+     "chaussures"
+    ],
+    "cue": "« Dans trois ans » : moment futur situé par rapport à aujourd'hui → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.12",
+    "text": "Si tu bois encore de l'eau sale, un jour tu ___ à l'hôpital, tu verras !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sale",
+     "hôpital"
+    ],
+    "cue": "« un jour » + « tu verras » : prédiction pour l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r3.05",
+    "text": "Quand le pont sera réparé, vous ___ à la gare en dix minutes.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pont",
+     "gare"
+    ],
+    "cue": "« Quand » + « sera » : fait futur lié à un autre fait futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.26",
+    "text": "D'ici cinq ans, j'___ en randonnée au Népal et je prendrai mon petit-déjeuner au sommet.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "petit-déjeuner"
+    ],
+    "cue": "« D'ici cinq ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.56",
+    "text": "Lorsque les enfants seront plus grands, ils ___ au parc en trottinette.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "parc",
+     "trottinette"
+    ],
+    "cue": "« Lorsque » + « seront » : action future liée à une autre action future → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.62",
+    "text": "D'ici vingt ans, ma mère ___ encore se promener en forêt, mais plus lentement.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "forêt",
+     "lentement"
+    ],
+    "cue": "« D'ici vingt ans » : échéance lointaine dans le futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r3.03",
+    "text": "Dès que tu ___ à l'école d'architecture, tu seras heureux, tu verras.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "école",
+     "architecture",
+     "heureux"
+    ],
+    "cue": "« Dès que » + « seras » : deux faits à venir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.36",
+    "text": "Tu verras, mon neveu et moi ___ au jardin en bus, quand il sera plus grand.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon neveu et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "jardin",
+     "bus"
+    ],
+    "cue": "« Tu verras » + « sera » : prédiction pour l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.14",
+    "text": "Un jour, j'___ en randonnée avec ma fille.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "fille"
+    ],
+    "cue": "« Un jour » : moment indéterminé dans l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.08",
+    "text": "Quand mes sœurs seront grandes, elles ___ peut-être vivre en banlieue.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "grand",
+     "banlieue"
+    ],
+    "cue": "« Quand » + « seront » : événement à venir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.71",
+    "text": "Le jour où le village organisera son concert, le cuisinier ___ chanter avec nous.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "village",
+     "concert",
+     "cuisinier"
+    ],
+    "cue": "« Le jour où » + « organisera » : événement futur précis → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r3.13",
+    "text": "Je te promets qu'un jour tu ___ en Corée avec ton voisin.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "voisin"
+    ],
+    "cue": "« Je te promets » + « un jour » : promesse sur l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.19",
+    "text": "À l'avenir, est-ce que vous ___ encore voir des films avec l'équipe du bureau ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "film",
+     "bureau"
+    ],
+    "cue": "« À l'avenir » : avenir indéterminé → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.07",
+    "text": "Dans vingt ans, j'___ encore chercher ma fille à l'aéroport, fier comme aujourd'hui.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "fier"
+    ],
+    "cue": "« Dans vingt ans » : moment éloigné dans le futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.49",
+    "text": "Un jour, les citoyens ___ au musée pour voir les derniers arbres de la ville.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les citoyens",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "citoyen",
+     "musée",
+     "arbre"
+    ],
+    "cue": "« Un jour » : moment indéterminé dans l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.14",
+    "text": "Dans huit ans, Nina ___ au lycée en trottinette, comme les autres adolescents.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Nina",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "trottinette"
+    ],
+    "cue": "« Dans huit ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.13",
+    "text": "Quand mon frère et moi ___ à l'hôpital, nous apporterons un souvenir de Rome à grand-mère.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "hôpital",
+     "souvenir"
+    ],
+    "cue": "« Quand » + « apporterons » : événement à venir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.64",
+    "text": "Tu verras, Karim et toi ___ vivre à la campagne, dans une région ensoleillée.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "campagne",
+     "ensoleillé"
+    ],
+    "cue": "« Tu verras » : prédiction sur l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.17",
+    "text": "Dans dix ans, j'___ faire du sport tous les matins.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sport",
+     "matin"
+    ],
+    "cue": "« Dans dix ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.02",
+    "text": "Dès que mes grands-parents ___ mieux, ils feront des randonnées, de l'avis du médecin.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes grands-parents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "randonnée",
+     "avis"
+    ],
+    "cue": "« Dès que » : événement à venir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.50",
+    "text": "Dans vingt ans, est-ce que ce directeur timide ___ vivre au Royaume-Uni ?",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ce directeur timide",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "timide",
+     "Royaume-Uni"
+    ],
+    "cue": "« Dans vingt ans » : moment éloigné dans le futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.04",
+    "text": "Quand tu ___ en Corée, est-ce que tes parents viendront avec toi ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "parents"
+    ],
+    "cue": "« Quand » + « viendront » : deux événements futurs liés → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.70",
+    "text": "Lorsque nous aurons gagné le concours, Léa et moi ___ ensemble au Japon.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "concours",
+     "ensemble"
+    ],
+    "cue": "« Lorsque » + « aurons gagné » : action future après un événement futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.06",
+    "text": "D'ici trois ans, vous ___ loin avec cette équipe de sport.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "équipe",
+     "sport"
+    ],
+    "cue": "« D'ici trois ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.51",
+    "text": "Le jour où le nouveau bâtiment ouvrira, les infirmiers de la ville ___ y travailler.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les infirmiers de la ville",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bâtiment",
+     "infirmier",
+     "ville"
+    ],
+    "cue": "« Le jour où » + « ouvrira » : événement futur précis → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.24",
+    "text": "Dès que Malik aura sa trottinette, il ___ au collège tout heureux.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "trottinette",
+     "heureux"
+    ],
+    "cue": "« Dès que » + « aura » : action future après une autre action future → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r3.09",
+    "text": "Quand les enfants seront grands, je n'___ plus à la cueillette pendant les vacances.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "vacances"
+    ],
+    "cue": "« Quand » + « seront » : fait futur qui suivra un autre fait futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.33",
+    "text": "Dans vingt ans, après chaque colloque, nous ___ voir un match, même s'il est ennuyeux.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "match",
+     "ennuyeux"
+    ],
+    "cue": "« Dans vingt ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.65",
+    "text": "Une fois que vous aurez demandé conseil, est-ce que vous ___ à la station de ski ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "conseil",
+     "station"
+    ],
+    "cue": "« Une fois que » + « aurez demandé » : action future après un événement futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.20",
+    "text": "Un jour, mes collègues ___ travailler à l'ambassade.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "ambassade"
+    ],
+    "cue": "« Un jour » : avenir indéterminé → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.01",
+    "text": "Tu verras, un jour tu ___ en trottinette jusqu'au parc, comme tout le monde.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "trottinette",
+     "parc"
+    ],
+    "cue": "« Tu verras » + « un jour » : prédiction pour l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r3.01",
+    "text": "Quand la ville sera bondée, ce touriste n'___ plus s'y promener.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ce touriste",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ville",
+     "touriste"
+    ],
+    "cue": "« Quand » + « sera » : fait à venir lié à un autre fait futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.63",
+    "text": "Lorsque j'aurai développé cette compétence, j'___ présenter mes résultats à un colloque.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "compétence",
+     "colloque"
+    ],
+    "cue": "« Lorsque » + « aurai développé » : action future après un événement futur → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.32",
+    "text": "Dans dix ans, vous n'___ plus en randonnée avec votre cousin, c'est sûr.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "randonnée",
+     "cousin"
+    ],
+    "cue": "« Dans dix ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.16",
+    "text": "Aussitôt que les voisins auront fini le travail, ils ___ voir le match au bar.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "travail",
+     "match"
+    ],
+    "cue": "« Aussitôt que » + « auront fini » : action future après une autre action future → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.55",
+    "text": "Tu verras, avec ton parcours, tu ___ loin comme médecin.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parcours",
+     "médecin"
+    ],
+    "cue": "« Tu verras » : prédiction sur l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r2.22",
+    "text": "Un jour, Sonia ne sera plus malade ni fatiguée, et elle ___ courir au parc.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "malade",
+     "fatigué",
+     "parc"
+    ],
+    "cue": "« Un jour » + « sera » : avenir indéterminé → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.46",
+    "text": "Même si tu n'es pas de mon avis, j'___ à la conférence, je te le promets.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "conférence"
+    ],
+    "cue": "« je te le promets » : promesse pour l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.35",
+    "text": "Promis, mon frère et moi n'___ jamais en prison pour une bêtise pareille !",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "jamais",
+     "prison"
+    ],
+    "cue": "« Promis » : engagement pour l'avenir → futur simple"
+   },
+   {
+    "id": "aller.ind.futur.r1.36",
+    "text": "Le jour où nous serons moins occupés, nous ___ au parc voir les pommiers en fleurs.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "occupé",
+     "parc",
+     "pommier"
+    ],
+    "cue": "« Le jour où » + « serons » : événement futur précis → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "aller.subj.present.r1.31",
+    "text": "Le directeur exige que nous ___ aider au déménagement de cette jeune collègue samedi prochain.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "directeur",
+     "déménagement",
+     "jeune"
+    ],
+    "cue": "« exige que » : ordre → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.08",
+    "text": "Mon voisin veut que j'___ à l'ambassade avec lui bientôt pour ses papiers.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "ambassade",
+     "bientôt"
+    ],
+    "cue": "« veut que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.67",
+    "text": "Ton patron tient à ce que tu ___ au Japon en mars prochain.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "Japon"
+    ],
+    "cue": "« tient à ce que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.71",
+    "text": "Je ne suis pas sûr que mon cousin ___ au dîner ce soir, il est malade.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon cousin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "dîner"
+    ],
+    "cue": "« Je ne suis pas sûr que » : doute → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.59",
+    "text": "Je propose que Sophie et vous ___ au village avec les débutants dimanche prochain.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Sophie et vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "débutant"
+    ],
+    "cue": "« Je propose que » : proposition → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.60",
+    "text": "Ma patronne demande que Julie et moi ___ au parc plutôt qu'au bureau pour déjeuner.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "Julie et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "bureau"
+    ],
+    "cue": "« demande que » : demande → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.24",
+    "text": "Il est possible que ses parents ___ à l'ambassade dimanche prochain pour corriger l'erreur.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ses parents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ambassade",
+     "dimanche",
+     "erreur"
+    ],
+    "cue": "« Il est possible que » : possibilité → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.03",
+    "text": "Je ne voudrais pas que tu ___ faire de l'escalade sans manteau par ce froid.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "escalade",
+     "manteau"
+    ],
+    "cue": "« ne voudrais pas que » : volonté, souhait négatif → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.49",
+    "text": "Je regrette que l'infirmier n'___ pas à la soirée de mes parents samedi prochain.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "l'infirmier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "infirmier",
+     "parents"
+    ],
+    "cue": "« Je regrette que » : regret → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.62",
+    "text": "Le voisin veut que vous ___ goûter son gâteau.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voisin",
+     "gâteau"
+    ],
+    "cue": "« veut que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.05",
+    "text": "Bien que j'___ mieux aujourd'hui, je reste dans ma chambre devant la télé.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chambre",
+     "télé"
+    ],
+    "cue": "« Bien que » : concession → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.21",
+    "text": "Il est temps que mes frères ___ à leur cours de piano.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "cours"
+    ],
+    "cue": "« Il est temps que » : moment attendu → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.63",
+    "text": "Pour que tu n'___ pas à la gare le ventre vide, passe chez le boulanger.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gare",
+     "boulanger"
+    ],
+    "cue": "« Pour que » : but → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.15",
+    "text": "Son père accepte que sa fille ___ au match samedi prochain avec ses cousins.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "sa fille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "match"
+    ],
+    "cue": "« accepte que » : permission, volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.30",
+    "text": "Ma nièce veut que nous ___ au parc.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nièce",
+     "parc"
+    ],
+    "cue": "« veut que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.14",
+    "text": "Je suis content que vous ___ voir votre fils à son examen demain.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "fils",
+     "examen"
+    ],
+    "cue": "« Je suis content que » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.37",
+    "text": "Mon frère le sportif est fier que j'___ à la salle trois fois par semaine.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sportif",
+     "fier"
+    ],
+    "cue": "« est fier que » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.53",
+    "text": "Je te prête mon vélo pour que tu ___ au lac sans retard.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lac",
+     "retard"
+    ],
+    "cue": "« pour que » : but → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.66",
+    "text": "Franchement, je ne pense pas que le médecin ___ travailler demain, il a de la fièvre.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le médecin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "médecin"
+    ],
+    "cue": "« je ne pense pas que » : doute après penser négatif → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.02",
+    "text": "Est-ce qu'il faut que nous ___ voir le gardien de la bibliothèque avant midi ?",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "bibliothèque"
+    ],
+    "cue": "« il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.55",
+    "text": "Ça me ferait plaisir que ton grand-père et toi ___ ensemble au hockey samedi prochain.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "ton grand-père et toi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "hockey",
+     "ensemble"
+    ],
+    "cue": "« Ça me ferait plaisir que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.54",
+    "text": "Ma femme est inquiète que j'___ en montagne demain avec si peu d'eau.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "inquiet",
+     "montagne",
+     "eau"
+    ],
+    "cue": "« est inquiète que » : inquiétude → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.29",
+    "text": "Il est important que les chômeurs ___ à la réunion de prévention demain.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les chômeurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chômeur",
+     "prévention"
+    ],
+    "cue": "« Il est important que » : jugement d'importance → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.68",
+    "text": "Je ne trouve aucun congélateur qui ___ dans mon appartement.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "qui",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "congélateur",
+     "appartement"
+    ],
+    "cue": "« aucun… qui » : négation d'existence + relative → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.58",
+    "text": "Ma mère n'aime pas que nous ___ souvent chez le gardien sans prévenir.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "souvent",
+     "gardien"
+    ],
+    "cue": "« n'aime pas que » : sentiment négatif → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.11",
+    "text": "Est-ce important que vous ___ à cette rencontre la semaine prochaine ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "important",
+     "rencontre",
+     "semaine"
+    ],
+    "cue": "« important que » : jugement sur une action à venir → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.27",
+    "text": "Mon neveu ne veut pas que j'___ à la cuisine maintenant, il prépare une surprise.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "cuisine",
+     "maintenant"
+    ],
+    "cue": "« ne veut pas que » : volonté négative → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.35",
+    "text": "Le professeur d'architecture veut que tu ___ à son cours lundi prochain, même s'il est ennuyeux.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "architecture",
+     "ennuyeux"
+    ],
+    "cue": "« veut que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.42.fix",
+    "text": "Je suis triste que mon voisin n'___ plus au café, lui qui avait l'habitude d'y aller.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "triste",
+     "habitude"
+    ],
+    "cue": "« Je suis triste que » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.65",
+    "text": "Allez, avant que nous ___ dîner, une petite promenade, c'est bon pour la santé !",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "promenade",
+     "santé"
+    ],
+    "cue": "« avant que » : action pas encore faite → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.50",
+    "text": "Je suggère que ton mari et toi ___ au musée en semaine, c'est plus tranquille.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "ton mari et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "tranquille"
+    ],
+    "cue": "« Je suggère que » : proposition → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.16",
+    "text": "Le gardien surveille ma trottinette jusqu'à ce que j'___ la reprendre après le sport.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "trottinette",
+     "sport"
+    ],
+    "cue": "« jusqu'à ce que » : limite dans le temps → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.04",
+    "text": "Il est important que les débutants ___ à la salle de gym samedi prochain.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les débutants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "débutant",
+     "samedi"
+    ],
+    "cue": "« Il est important que » : jugement après une expression d'importance → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.72",
+    "text": "Je veux bien que mon fils ___ à la bibliothèque cette semaine, s'il est calme.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "bibliothèque",
+     "semaine"
+    ],
+    "cue": "« Je veux bien que » : accord, volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.46",
+    "text": "Pour que nous ___ habiter en banlieue, il nous faut un meilleur salaire.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "banlieue",
+     "salaire"
+    ],
+    "cue": "« Pour que » : but → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.48",
+    "text": "Il faut que vous ___ doucement ce soir.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "doucement",
+     "soir"
+    ],
+    "cue": "« Il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.18",
+    "text": "Mon grand-père aimerait que j'___ à sa conférence sur le droit demain.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "conférence",
+     "droit"
+    ],
+    "cue": "« aimerait que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.10",
+    "text": "Ta collègue veut que tu ___ au bureau demain pour discuter de ton idée.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "bureau",
+     "idée"
+    ],
+    "cue": "« veut que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.52",
+    "text": "Je suis heureux que ma nièce ___ mieux depuis qu'elle a changé de chambre.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "chambre"
+    ],
+    "cue": "« Je suis heureux que » : joie → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.57",
+    "text": "Il est normal que les expatriés ___ au restaurant le week-end pour se retrouver.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les expatriés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "restaurant",
+     "week-end"
+    ],
+    "cue": "« Il est normal que » : jugement → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.45",
+    "text": "Je suis surpris que vous ___ au café juste après l'escalade demain matin.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "café",
+     "escalade"
+    ],
+    "cue": "« Je suis surpris que » : surprise → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.01",
+    "text": "Attends, il faut que j'___ chercher mes écouteurs pour avoir un peu de silence !",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "écouteurs",
+     "silence"
+    ],
+    "cue": "« il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.44",
+    "text": "Maman veut que tu ___ seul chercher le lait.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "lait"
+    ],
+    "cue": "« veut que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.51",
+    "text": "Il vaut mieux qu'on ___ vite au bâtiment avant que la nuit tombe.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "vite",
+     "bâtiment",
+     "nuit"
+    ],
+    "cue": "« Il vaut mieux qu' » : conseil → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.19",
+    "text": "Tu veux que les enfants ___ à la randonnée à vélo samedi ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "randonnée",
+     "vélo"
+    ],
+    "cue": "« Tu veux que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.64",
+    "text": "Ça m'étonne que vous ___ à cette conférence sur le cerveau demain.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "conférence",
+     "cerveau"
+    ],
+    "cue": "« Ça m'étonne que » : surprise → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.61",
+    "text": "Mes amis veulent que j'___ à la cueillette samedi prochain, même si je suis fatigué.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "samedi",
+     "fatigué"
+    ],
+    "cue": "« veulent que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.25",
+    "text": "Bien que ma sœur et moi ___ toujours au même restaurant, on ne s'en lasse pas.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "toujours",
+     "restaurant"
+    ],
+    "cue": "« Bien que » : concession → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.12",
+    "text": "Il vaut mieux que tu n'___ pas trop tôt à ton rendez-vous demain.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tôt",
+     "rendez-vous"
+    ],
+    "cue": "« Il vaut mieux que » : conseil → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.13",
+    "text": "Léa veut partir, mais je doute qu'elle ___ seule au Japon l'été prochain.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "Japon"
+    ],
+    "cue": "« je doute qu'elle » : doute → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.06",
+    "text": "Il faut que mes amis ___ au café avant que la conférence commence.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "café",
+     "conférence"
+    ],
+    "cue": "« Il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.26",
+    "text": "Je préfère que Karim et toi ___ en bus, le train est bondé.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "bus",
+     "train"
+    ],
+    "cue": "« Je préfère que » : préférence → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.33",
+    "text": "Il est dommage que nous n'___ pas à la station de ski l'hiver prochain.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "station",
+     "hiver"
+    ],
+    "cue": "« Il est dommage que » : regret → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.70",
+    "text": "Ta fille insiste pour que tu ___ avec elle à l'escalade samedi matin.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "escalade",
+     "matin"
+    ],
+    "cue": "« insiste pour que » : volonté → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.28",
+    "text": "Mes voisins aiment la musique : je suis content qu'ils ___ à ce festival l'été prochain.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "musique",
+     "été"
+    ],
+    "cue": "« je suis content qu' » : sentiment → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.23",
+    "text": "Je suis inquiet que vous ___ à votre entretien en voiture demain matin.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "inquiet",
+     "entretien",
+     "voiture"
+    ],
+    "cue": "« Je suis inquiet que » : inquiétude → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.09",
+    "text": "Ma famille souhaite que nous ___ déjeuner à la maison dimanche.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "maison"
+    ],
+    "cue": "« souhaite que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.39",
+    "text": "Il faut que tu ___ à l'aéroport maintenant.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "maintenant"
+    ],
+    "cue": "« Il faut que » : obligation → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.69",
+    "text": "Je prête la voiture à mes frères à condition qu'ils ___ au magasin en ville.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "magasin",
+     "ville"
+    ],
+    "cue": "« à condition qu' » : condition → subjonctif présent"
+   },
+   {
+    "id": "aller.subj.present.r1.43",
+    "text": "Est-ce que Léo est content que vous ___ au marché avec lui demain ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "content",
+     "marché"
+    ],
+    "cue": "« est content que » : sentiment → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "aller.subj.passe.r1.09",
+    "text": "Dommage que mon neveu ___ là-bas la semaine dernière.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon neveu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "semaine"
+    ],
+    "cue": "« Dommage que » + « la semaine dernière » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r2.08",
+    "text": "Je doute que les expatriés ___ au parc hier soir, avec cette pluie.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les expatriés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "parc"
+    ],
+    "cue": "« Je doute que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.71",
+    "text": "Ça m'embête que ma femme et moi ___ là-bas samedi : le serveur était odieux.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "ma femme et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "serveur",
+     "samedi"
+    ],
+    "cue": "« Ça m'embête que » + « samedi » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.39",
+    "text": "Mes parents regrettent que je ___ seul à la campagne hier, sans les prévenir.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "parents",
+     "seul",
+     "campagne"
+    ],
+    "cue": "« regrettent que » + « hier » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.30",
+    "text": "Monsieur le directeur, je suis ravi que vous ___ au Royaume-Uni la semaine dernière.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "Royaume-Uni"
+    ],
+    "cue": "« je suis ravi que » + « la semaine dernière » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.45",
+    "text": "Son père est fier qu'elle ___ jusqu'au bout de l'escalade hier, malgré sa peur.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "fier",
+     "escalade",
+     "peur"
+    ],
+    "cue": "« est fier qu'elle » + « hier » : fierté, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.59",
+    "text": "Ça m'ennuie que les enfants ___ au parc hier alors qu'ils étaient fatigués.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "fatigué"
+    ],
+    "cue": "« Ça m'ennuie que » + « hier » : contrariété, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.11",
+    "text": "Je regrette que mon mari et moi ___ au colloque hier soir.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "colloque",
+     "soir"
+    ],
+    "cue": "« Je regrette que » + « hier soir » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.37",
+    "text": "Paul, ton chef est inquiet que tu ___ jusqu'à la station hier sans prévenir personne.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "inquiet",
+     "station"
+    ],
+    "cue": "« est inquiet que » + « hier » : inquiétude, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r2.09",
+    "text": "Je suis ravi que Karim et toi ___ au Japon l'an dernier pour la conférence.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "Japon",
+     "conférence"
+    ],
+    "cue": "« Je suis ravi que » + « l'an dernier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r2.06",
+    "text": "Dommage que le professeur ne ___ qu'une fois en forêt l'an dernier.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le professeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "forêt"
+    ],
+    "cue": "« Dommage que » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r2.01",
+    "text": "Je suis content que ta mère et ta tante ___ au mariage samedi dernier.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ta mère et ta tante",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "mariage"
+    ],
+    "cue": "« Je suis content que » + « samedi dernier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.32",
+    "text": "Le patron est content que nous ___ là-bas hier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patron",
+     "content"
+    ],
+    "cue": "« est content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.33",
+    "text": "Pierre, je suis heureux que tu ___ voir ta nièce en avion hier.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "avion"
+    ],
+    "cue": "« je suis heureux que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r2.04",
+    "text": "Mon ami programmeur regrette que je ___ au concert sans lui samedi dernier.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "concert"
+    ],
+    "cue": "« regrette que » + « samedi dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.22",
+    "text": "Je suis triste que l'adolescent ukrainien ___ à la manifestation avec sa pancarte hier.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "l'adolescent ukrainien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "ukrainien",
+     "pancarte"
+    ],
+    "cue": "« Je suis triste que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.13",
+    "text": "Est-ce que ça vous étonne que les infirmières ___ à la réunion de gestion lundi dernier ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les infirmières",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "gestion",
+     "lundi"
+    ],
+    "cue": "« ça vous étonne que » + « lundi dernier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.49",
+    "text": "Tom et toi, ça me fait plaisir que vous ___ ensemble à la bibliothèque hier.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ensemble",
+     "bibliothèque"
+    ],
+    "cue": "« ça me fait plaisir que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.04",
+    "text": "Pierre, est-ce que c'est normal que tu ___ à la plage plutôt qu'au match dimanche dernier ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "plage",
+     "match"
+    ],
+    "cue": "« c'est normal que » + « dimanche dernier » : jugement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.25",
+    "text": "Quoique ma femme et moi ___ en Corée l'automne dernier, nous ne parlons pas coréen.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "ma femme et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "Corée",
+     "automne"
+    ],
+    "cue": "« Quoique » + « l'automne dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.26",
+    "text": "Est-ce que tu es vexé que ta mère ___ à la fête sans toi hier ?",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ta mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "fête"
+    ],
+    "cue": "« tu es vexé que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.23",
+    "text": "Je suis ravi que mes sœurs ___ au Japon l'an dernier : quelle chance !",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "Japon",
+     "sœur",
+     "chance"
+    ],
+    "cue": "« Je suis ravi que » + « l'an dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.16",
+    "text": "Messieurs les programmeurs, je suis surpris que vous ___ à la conférence hier.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "programmeur",
+     "conférence"
+    ],
+    "cue": "« je suis surpris que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.52",
+    "text": "Max, c'est fou que tu ___ en promenade sans téléphone hier soir !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "promenade",
+     "téléphone"
+    ],
+    "cue": "« c'est fou que » + « hier soir » : réaction, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.36",
+    "text": "C'est possible que je ___ dans cette usine d'acier il y a longtemps.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "acier",
+     "possible"
+    ],
+    "cue": "« C'est possible que » + « il y a longtemps » : possibilité, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.62",
+    "text": "Ça m'amuse que mon voisin ___ à l'ambassade en trottinette hier.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ambassade",
+     "trottinette"
+    ],
+    "cue": "« Ça m'amuse que » + « hier » : réaction, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.05",
+    "text": "Je ne crois pas que les chercheurs ___ au colloque sur la mondialisation lundi dernier.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les chercheurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "mondialisation",
+     "lundi"
+    ],
+    "cue": "« Je ne crois pas que » + « lundi dernier » : doute, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.18",
+    "text": "Je suis désolé que mon collègue et moi ___ à la gare sans toi hier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon collègue et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "gare"
+    ],
+    "cue": "« Je suis désolé que » + « hier » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.19",
+    "text": "Marie, je doute que tu ___ sortir les ordures hier : la porte était fermée.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "ordures",
+     "porte"
+    ],
+    "cue": "« je doute que » + « hier » : doute, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.48",
+    "text": "Mon voisin est surpris que je ___ en banlieue hier pour un rendez-vous.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "banlieue",
+     "rendez-vous"
+    ],
+    "cue": "« est surpris que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.64",
+    "text": "Je ne pense pas que ma voisine ___ à la bibliothèque hier : elle était chez nous.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "hier"
+    ],
+    "cue": "« Je ne pense pas que » + « hier » : doute, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.35",
+    "text": "Est-ce que ça te gêne que ma grand-mère et sa voisine ___ à la mosquée hier soir ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ma grand-mère et sa voisine",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "mosquée"
+    ],
+    "cue": "« ça te gêne que » + « hier soir » : réaction, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r2.10",
+    "text": "C'est dommage que nous ___ dans ce pays sans notre neveu l'an dernier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pays",
+     "neveu"
+    ],
+    "cue": "« C'est dommage que » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.14",
+    "text": "Génial, Sophie, je suis content que tu ___ au hockey avec ta fille hier soir !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "fille"
+    ],
+    "cue": "« je suis content que » + « hier soir » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.03",
+    "text": "Karim et toi, ça m'étonne que vous ___ faire un tour avec ma sœur hier soir.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "tour",
+     "sœur"
+    ],
+    "cue": "« ça m'étonne que » + « hier soir » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.41",
+    "text": "Il est dommage que je ___ au magasin hier : le câble coûtait trop cher.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "câble",
+     "cher"
+    ],
+    "cue": "« Il est dommage que » + « hier » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.06",
+    "text": "Il est étrange que mon collègue ___ seul dans ce quartier dimanche dernier.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "seul",
+     "quartier"
+    ],
+    "cue": "« Il est étrange que » + « dimanche dernier » : jugement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.65.fix",
+    "text": "Ma mère est ravie que ma grand-mère et moi ___ au restaurant d'un cuisinier réputé hier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "ma grand-mère et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "grand-mère",
+     "cuisinier"
+    ],
+    "cue": "« est ravie que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.56",
+    "text": "Léo, c'est bien que tu ___ en voyage l'été dernier, même si tu es timide.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "timide"
+    ],
+    "cue": "« c'est bien que » + « l'été dernier » : appréciation, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.24",
+    "text": "Karim et toi, c'est incroyable que vous ___ à la plage en train le mois dernier.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "plage",
+     "train",
+     "mois"
+    ],
+    "cue": "« c'est incroyable que » + « le mois dernier » : jugement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.21",
+    "text": "Bien que je ___ à l'ambassade hier avec ma femme, le bâtiment était fermé.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ambassade",
+     "bâtiment"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r2.12",
+    "text": "Je suis content que l'enfant malade ___ chez le médecin hier sur ton conseil.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "l'enfant",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "enfant",
+     "malade",
+     "conseil"
+    ],
+    "cue": "« Je suis content que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.54",
+    "text": "Il n'est pas certain que ces architectes ukrainiens ___ en Hongrie dimanche dernier.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ces architectes ukrainiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ukrainien",
+     "Hongrie",
+     "dimanche"
+    ],
+    "cue": "« Il n'est pas certain que » + « dimanche dernier » : doute, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.50",
+    "text": "Super, Théo, c'est génial que tu ___ au musée plutôt qu'à la réunion hier !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "réunion"
+    ],
+    "cue": "« c'est génial que » + « hier » : appréciation, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.47",
+    "text": "Mes sœurs, je suis heureux que vous ___ à la mer l'été dernier.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "mer",
+     "été"
+    ],
+    "cue": "« je suis heureux que » + « l'été dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.69",
+    "text": "Ma fille est contente que je ___ voir le présentateur lundi dernier.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "présentateur",
+     "lundi"
+    ],
+    "cue": "« est contente que » + « lundi dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.72",
+    "text": "Le chef est furieux que ce client ___ à l'escalade hier sans prévenir personne.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ce client",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "client",
+     "escalade"
+    ],
+    "cue": "« est furieux que » + « hier » : colère, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.29",
+    "text": "C'est curieux que les étudiants ___ voir ce professeur ennuyeux hier soir.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "professeur",
+     "ennuyeux"
+    ],
+    "cue": "« C'est curieux que » + « hier soir » : jugement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.15",
+    "text": "Tom, c'est bien que tu ___ à l'aéroport hier, tu as eu une bonne idée.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "idée"
+    ],
+    "cue": "« c'est bien que » + « hier » : appréciation, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.40",
+    "text": "Je regrette que Léo et toi ___ à la randonnée hier : le repas était prêt.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Léo et toi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "randonnée",
+     "repas"
+    ],
+    "cue": "« Je regrette que » + « hier » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.17",
+    "text": "Tu trouves normal que moi, ta mère, je ___ voir l'équipe de prévention hier ?",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "prévention"
+    ],
+    "cue": "« Tu trouves normal que » + « hier » : jugement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.57",
+    "text": "Bien que le directeur ___ au colloque hier, il a refusé tout conseil.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "conseil",
+     "hier"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.43",
+    "text": "Il est surprenant que les citoyens du quartier ___ se plaindre du bruit hier soir.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les citoyens du quartier",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "citoyen",
+     "quartier",
+     "bruit"
+    ],
+    "cue": "« Il est surprenant que » + « hier soir » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.58",
+    "text": "Clara, je suis heureux que tu ___ en forêt dimanche dernier par ce temps ensoleillé.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "heureux",
+     "forêt",
+     "ensoleillé"
+    ],
+    "cue": "« je suis heureux que » + « dimanche dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.70",
+    "text": "Marc et toi, j'en reviens pas que vous ___ à la serre hier sans un mot !",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "serre",
+     "mot"
+    ],
+    "cue": "« j'en reviens pas que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r2.05",
+    "text": "Maman est furieuse que je ___ en promenade par ce froid hier soir.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "promenade",
+     "froid"
+    ],
+    "cue": "« est furieuse que » + « hier soir » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.07",
+    "text": "C'est dommage que Théo et moi ___ à l'escalade sans l'équipe samedi dernier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "Théo et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "équipe"
+    ],
+    "cue": "« C'est dommage que » + « samedi dernier » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.01",
+    "text": "Léa, je suis contente que tu ___ au Royaume-Uni avant-hier pour ton projet.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "Royaume-Uni",
+     "projet"
+    ],
+    "cue": "« je suis contente que » + « avant-hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.38",
+    "text": "Papi et mamie, je suis ravi que vous ___ au parc ensoleillé hier.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "ensoleillé"
+    ],
+    "cue": "« je suis ravi que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "aller.subj.passe.r1.44",
+    "text": "Ma mère est contente que je ___ au restaurant avec les enfants le week-end dernier.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "restaurant",
+     "enfant",
+     "week-end"
+    ],
+    "cue": "« est contente que » + « le week-end dernier » : émotion, fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "aller.cond.present.r1.64",
+    "text": "Emporte un livre, au cas où tu ___ chez ton voisin et devrais attendre.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "livre",
+     "voisin"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.51",
+    "text": "Si le parcours était plus facile, Inès ___ plus souvent courir dans ce quartier.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "parcours",
+     "souvent",
+     "quartier"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.04",
+    "text": "S'il faisait beau ce soir, nous ___ à vélo.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vélo",
+     "soir"
+    ],
+    "cue": "« S'il » + imparfait (« faisait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.67",
+    "text": "À ta place, j'___ parler au professeur de ton avenir.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "avenir"
+    ],
+    "cue": "« À ta place » : situation imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.20",
+    "text": "Dis, tes amis ___ voir ce match s'ils étaient libres samedi ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "tes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "match",
+     "libre"
+    ],
+    "cue": "« s'ils » + imparfait (« étaient ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.55",
+    "text": "À ma place, tu ___ à l'anniversaire de Paul le jour de ton déménagement ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "anniversaire",
+     "déménagement"
+    ],
+    "cue": "« À ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.07",
+    "text": "Si sa voiture démarrait ce matin, mon grand-père ___ voir ses amis en banlieue.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voiture",
+     "grand-père",
+     "banlieue"
+    ],
+    "cue": "« Si » + imparfait (« démarrait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.28",
+    "text": "Garde cette lettre, au cas où nous ___ voir ma sœur en Corée.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lettre",
+     "sœur",
+     "Corée"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.13",
+    "text": "À ta place, j'___ proposer cette solution au programmeur.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "solution",
+     "programmeur"
+    ],
+    "cue": "« À ta place » : situation imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.24",
+    "text": "Le maire a annoncé que les adolescents ___ au concert gratuitement dès l'année suivante.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "concert"
+    ],
+    "cue": "« a annoncé que » + « l'année suivante » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.05",
+    "text": "Franchement, à ma place, vous ___ au mariage avec ces chaussures ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mariage",
+     "chaussures"
+    ],
+    "cue": "« à ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.36",
+    "text": "Si mon cousin avait un congé, il ___ au Royaume-Uni en avion.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "Royaume-Uni",
+     "avion"
+    ],
+    "cue": "« Si » + imparfait (« avait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.03",
+    "text": "Garde un cadeau, au cas où nous ___ à la fête de Lucie.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cadeau",
+     "fête"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.18",
+    "text": "Au travail, j'ai annoncé que j'___ au Japon le mois suivant.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "travail",
+     "Japon"
+    ],
+    "cue": "« j'ai annoncé » + « le mois suivant » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.08",
+    "text": "Sans mon conseil, tu ___ encore plus mal, malade comme tu es.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conseil",
+     "malade"
+    ],
+    "cue": "« Sans » + nom : condition contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.11",
+    "text": "Est-ce que les infirmiers ___ travailler en Hongrie si on les payait mieux ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les infirmiers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "Hongrie"
+    ],
+    "cue": "« si » + imparfait (« payait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.31",
+    "text": "Réservez une table, au cas où vous ___ au restaurant avec votre mari.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "restaurant",
+     "mari"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.39",
+    "text": "Moi, à ta place, j'___ voir le gardien du domaine tout de suite !",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "domaine"
+    ],
+    "cue": "« à ta place » : situation imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.33",
+    "text": "Sans ce prêt, Fatou n'___ jamais dans un hôpital privé.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Fatou",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "prêt",
+     "hôpital",
+     "jamais"
+    ],
+    "cue": "« Sans » + nom : condition contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.15",
+    "text": "Si tu pouvais choisir, tu ___ habiter dans un village près de la plage ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "village",
+     "plage"
+    ],
+    "cue": "« Si » + imparfait (« pouvais ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.10",
+    "text": "Garde des pâtes, au cas où mes neveux ___ chez toi en rentrant.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "pâtes",
+     "neveu"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.69",
+    "text": "J'___ bien courir maintenant, mais j'ai trop mal aux pieds avec ces chaussures !",
+    "verb": "aller",
+    "person": 0,
+    "subject": "J'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maintenant",
+     "chaussures"
+    ],
+    "cue": "« bien » + « mais » : envie qu'un obstacle empêche, donc irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.47",
+    "text": "Sans ce froid, Théo et toi ___ faire le tour du lac à pied aujourd'hui.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Théo et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "froid",
+     "tour"
+    ],
+    "cue": "« Sans » + nom : condition contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.09",
+    "text": "Si le gardien était d'accord, mon équipe et moi ___ visiter l'usine d'acier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon équipe et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "équipe",
+     "acier"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.02",
+    "text": "Si je quittais mon bureau, j'___ au Royaume-Uni.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bureau",
+     "Royaume-Uni"
+    ],
+    "cue": "« Si » + imparfait (« quittais ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.16",
+    "text": "Si le temps était mauvais ce week-end, vous n'___ pas en randonnée avec nous ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "temps",
+     "randonnée"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
+   }
+  ]
+ }
+}
