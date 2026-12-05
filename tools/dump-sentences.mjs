@@ -55,7 +55,7 @@ if (corpusMode) {
       if (countOnly) { console.log(`${model} | ${f.id} | ${shown.length}`); continue; }
       for (const { s, i } of shown) {
         const e = corpus.build(pack.pattern, f.id, i);
-        console.log(`${model} | ${f.id} | #${i + 1} | ${s.v} | ${persons[s.p]} | ${e.before}[${e.answers.join(' / ')}]${e.after} | ${s.c}`);
+        console.log(`${model} | ${f.id} | #${i + 1} | ${s.v}${s.x ? ` (${s.x})` : ''} | ${persons[s.p]} | ${e.before}[${e.answers.join(' / ')}]${e.after} | ${s.c}`);
       }
     }
   }

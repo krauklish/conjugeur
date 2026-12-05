@@ -22,6 +22,19 @@ export const MAX_SAME_TRIGGER = 8; // sentences whose cue quotes the same trigge
 export const NEAR_DUPLICATE = 0.6; // Jaccard similarity of the content words
 
 const FORM_IDS = new Set(FORMS.map((f) => f.id));
+const COMPOUND_IDS = new Set(FORMS.filter((f) => f.kind === 'compound').map((f) => f.id));
+
+// Verbs whose auxiliary depends on the meaning (« a passé un examen » / « est passé par Paris »).
+// For them a sentence stores which auxiliary it needs, in the compound forms, and the meaning
+// must force it. Every other verb has one auxiliary, fixed by the verb itself (verbs.js).
+export const AUX_VERBS = new Set(['passer']);
+const AUXILIARIES = ['avoir', 'être'];
+
+// The persons a verb has (the conjugator returns null for the missing ones: « falloir » has « il » only).
+export const personsOfVerbs = (conj, verbs) => [0, 1, 2, 3, 4, 5].filter((p) => verbs.some((v) => conj.conjugate(v, 'ind.present', { person: p })));
+
+// The answers the app accepts for a candidate or shipped sentence, computed, never taken from the writer.
+export const answersOf = (conj, c) => conj.conjugate(c.verb, c.form, { person: c.person, gender: c.gender ?? null, number: c.number ?? null }, c.aux ? { aux: c.aux } : {});
 const VOCAB_SET = new Set(VOCAB.map((e) => e.lemma));
 
 // File-name form of a pattern's model verb: « être » → etre, « s'arrêter » → s-arreter.
@@ -39,6 +52,8 @@ export const fillBlank = (text, answer) => text.replace(BLANK, answer);
 // subject pronoun and the verb.
 const ELIDABLE = new Set(['je', 'me', 'te', 'se', 'le', 'la', 'ne', 'de', 'que', 'ce', 'jusque', 'lorsque', 'puisque', 'quoique']);
 const CLITICS = new Set(['ne', "n'", 'me', "m'", 'te', "t'", 'se', "s'", 'le', 'la', "l'", 'les', 'lui', 'leur', 'y', 'en']);
+// What may not stand directly before the blank of a reflexive verb (« nous » and « vous » may: they are the subject).
+const PRE_VERB_CLITICS = new Set(['me', "m'", 'te', "t'", 'se', "s'", 'le', 'la', "l'", 'les', 'lui', 'leur', 'y', 'en']);
 const PRONOUN_PERSON = { je: [0], "j'": [0], tu: [1], il: [2], elle: [2], on: [2], nous: [3], vous: [4], ils: [5], elles: [5] };
 const PRONOUN_GENDER = { il: 'm', ils: 'm', elle: 'f', elles: 'f' };
 
@@ -126,7 +141,12 @@ export function checkSentence(c, { conj, patterns }) {
   if (after && !/^[ .,;:!?…]/.test(after)) bad('blank: must be followed by a space or punctuation (no inversion, no hyphen)');
 
   // The answers the app will accept, computed, never taken from the writer.
-  const answers = conj.conjugate(c.verb, c.form, { person: c.person, gender: c.gender, number: c.number });
+  // Auxiliary: only the verbs that need the meaning to decide, only in the compound forms.
+  if (c.aux != null && !AUXILIARIES.includes(c.aux)) return [...problems, `aux: ${c.aux} is neither avoir nor être`];
+  if (c.aux != null && !COMPOUND_IDS.has(c.form)) bad('aux: only a compound form has an auxiliary');
+  else if (c.aux != null && !AUX_VERBS.has(c.verb)) bad(`aux: ${c.verb} has only the auxiliary the verb list gives`);
+  else if (c.aux == null && AUX_VERBS.has(c.verb) && COMPOUND_IDS.has(c.form)) bad(`aux: ${c.verb} needs the auxiliary its meaning requires in a compound form`);
+  const answers = answersOf(conj, c);
   if (!answers?.length) return [...problems, `no form of ${c.verb} ${c.form} for person ${c.person}`];
   if (c.answer != null && !answers.map(normalizeAnswer).includes(normalizeAnswer(c.answer))) {
     bad(`answer: the writer wrote "${c.answer}", the conjugator gives "${answers.join('" / "')}"`);
@@ -139,6 +159,13 @@ export function checkSentence(c, { conj, patterns }) {
     const vowel = startsWithVowelSound(a);
     if (before.endsWith("'") && !vowel) bad(`elision: "${prev}" before "${a}"`);
     if (!before.endsWith("'") && vowel && ELIDABLE.has(prev)) bad(`elision: "${prev}" must elide before "${a}"`);
+  }
+
+  // Reflexive verbs: the pronoun is part of the blank (« me lève », « s'est arrêtée »; for nous
+  // and vous too, after the subject word). Nothing else may stand between the subject (or « ne »)
+  // and the blank, or the learner would see the pronoun twice, or an object pronoun in the middle.
+  if (conj.getVerb(c.verb).pronominal && PRE_VERB_CLITICS.has(prev)) {
+    bad(`reflexive: "${prev}" stands before the blank, but the pronoun belongs inside it`);
   }
 
   // Subject metadata against what the sentence shows.
@@ -210,7 +237,7 @@ export const scaled = (limit, n) => Math.max(2, Math.ceil((limit * n) / ITEM_SIZ
  * `verbsOf(pattern)`: the verbs a pattern's sentences must be spread over.
  * Returns problems as strings.
  */
-export function checkSet(sentences, { verbsOf, balance = true }) {
+export function checkSet(sentences, { verbsOf, personsOf = () => [0, 1, 2, 3, 4, 5], balance = true }) {
   const problems = [];
   const combos = new Map();
   for (const s of sentences) {
@@ -237,11 +264,23 @@ export function checkSet(sentences, { verbsOf, balance = true }) {
       if (k > scaled(MAX_SAME_TRIGGER, n)) problems.push(`${key}: ${k} cues quote « ${tr} »`);
     }
     if (!balance) continue;
-    // Persons: each within 40 % of an even share. Verbs: an even share, give or take one.
+    // Persons: each of the persons the pattern's verbs have within 40 % of an even share
+    // (a verb like falloir has « il » only: all its sentences are « il »). Verbs: an even
+    // share, give or take one.
     const persons = count((s) => s.person);
-    for (let p = 0; p < 6; p++) {
+    const have = personsOf(list[0].pattern);
+    for (const p of persons.keys()) if (!have.includes(p)) problems.push(`${key}: person ${PERSON_CODES[p]} does not exist for this pattern`);
+    for (const p of have) {
       const k = persons.get(p) ?? 0;
-      if (k < Math.floor((n / 6) * 0.6) || k > Math.ceil((n / 6) * 1.4)) problems.push(`${key}: person ${PERSON_CODES[p]} has ${k} of ${n} sentences`);
+      if (k < Math.floor((n / have.length) * 0.6) || k > Math.ceil((n / have.length) * 1.4)) problems.push(`${key}: person ${PERSON_CODES[p]} has ${k} of ${n} sentences`);
+    }
+    // Auxiliary of a verb that takes either: both must be well represented.
+    if (list.some((s) => AUX_VERBS.has(s.verb) && COMPOUND_IDS.has(s.form))) {
+      const auxes = count((s) => s.aux);
+      for (const a of AUXILIARIES) {
+        const k = auxes.get(a) ?? 0;
+        if (k < Math.floor(n * 0.3)) problems.push(`${key}: auxiliary ${a} has ${k} of ${n} sentences`);
+      }
     }
     const verbs = verbsOf(list[0].pattern);
     const perVerb = count((s) => s.verb);

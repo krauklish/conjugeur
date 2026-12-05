@@ -93,5 +93,20 @@ the offered menu, present in the sentence; 6–18 words; cue format and its trig
 sentence; duplicates and near-duplicates inside a pattern; no lemma combination twice in the
 whole corpus; persons and verbs balanced per item; variety of openings and triggers.
 
+Special cases:
+
+- **Auxiliary** (`passer` only: `AUX_VERBS` in `lib.mjs`). The slot of a compound form carries `aux`
+  (`avoir` / `être`, alternating); the sentence's meaning must force it (« a passé trois heures » /
+  « est passé par Lyon »). It is stored as `aux` in the state and `accepted/`, shipped as `x`, and
+  passed to the conjugator everywhere an answer is computed. The blind solver is not told: it
+  must find the auxiliary from the meaning, and its answer is compared with the stored one.
+- **Missing persons** (`falloir`: « il » only). Slots, the person balance and the validator use the
+  persons the pattern's verbs have, no more.
+- **Reflexive verbs.** The pronoun is inside the blank and the answer (« me lève », « s'est
+  arrêtée », « nous levons »); nothing else but « ne » may stand between the subject and the blank,
+  and a clitic directly before it is refused.
+- **Être as auxiliary.** The participle agrees: the writer shows the subject's gender and number
+  where it is natural (a name, « elle », « les enfants »), else both agreeing forms are accepted.
+
 Judgement (subagents): that the form is forced (blind solve), and grammar, naturalness, level and
 the truth of the cue (review). Both can err; the owner's proofreading is the last check.

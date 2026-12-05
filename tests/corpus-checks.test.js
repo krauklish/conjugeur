@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { checkSentence, checkSet, splitMarked, slugOf, triggerOf } from '../tools/corpus/lib.mjs';
 import { hasLemma, VOCAB } from '../tools/corpus/vocab.mjs';
-import { patterns, conj, renderModule } from '../tools/corpus/pipeline.mjs';
+import { patterns, conj, renderModule, personsOf } from '../tools/corpus/pipeline.mjs';
 
 const ctx = { conj, patterns };
 const good = {
@@ -109,4 +109,72 @@ test('helpers: marked sentence, slug, shipped module', () => {
   assert.equal(slugOf('être'), 'etre');
   const mod = renderModule({ pattern: '~parler', forms: { 'ind.pc': [{ id: 'x', text: good.text, verb: 'discuter', person: 3, subject: 'nous', gender: null, number: 'p', lemmas: good.lemmas, cue: good.cue }] } });
   assert.match(mod, /'ind.pc': \[\n {6}\{"t":"Hier soir, nous ___ du projet avec la directrice.","v":"discuter","p":3,"n":"p","c":"« Hier soir »/);
+});
+
+// ── what the first pattern after the pilot needed ──────────────────────────
+test('passer: the auxiliary is stored, required in compound forms only, and computes the answers', () => {
+  const passer = {
+    pattern: '~passer', form: 'ind.pc', verb: 'passer', person: 5, subject: 'mes parents', gender: 'f', number: 'p',
+    text: 'Hier soir, mes parents ___ par Lyon pendant leur voyage de retour.', lemmas: ['soir', 'voyage'],
+    cue: '« par Lyon » : passer par un endroit, auxiliaire être → passé composé',
+  };
+  const check = (over) => checkSentence({ ...passer, ...over }, ctx);
+  has(check({}), /aux: passer needs the auxiliary/);
+  assert.deepEqual(check({ aux: 'être', answer: 'sont passées' }), []);
+  has(check({ aux: 'être', answer: 'ont passé' }), /the conjugator gives "sont passées"/);
+  assert.deepEqual(check({ aux: 'avoir', answer: 'ont passé', lemmas: ['soir', 'médecin'], text: 'Hier soir, mes parents ___ trois heures chez le médecin.', cue: '« Hier soir » : action terminée → passé composé' }), []);
+  has(check({ aux: 'être', form: 'ind.present', answer: 'passent', text: 'Chaque soir, mes parents ___ par Lyon avant de rentrer.', cue: '« Chaque soir » : habitude → présent' }), /only a compound form has an auxiliary/);
+  has(checkSentence({ ...good, aux: 'être', answer: 'sont parlé' }, ctx), /has only the auxiliary the verb list gives/);
+  has(check({ aux: 'zzz' }), /aux: zzz is neither/);
+});
+
+test('passer: both auxiliaries must be well represented in an item', () => {
+  const list = [];
+  for (let i = 0; i < 10; i++) {
+    list.push({ ...good, id: `s${i}`, pattern: '~passer', verb: 'passer', aux: i < 9 ? 'avoir' : 'être', person: i % 6, text: `Phrase numéro ${i} : nous ___ ${'x'.repeat(i + 1)} avec la directrice.`, lemmas: ['projet', `l${i}`], cue: `« t${i} » : x → passé composé` });
+  }
+  has(checkSet(list, { verbsOf: () => ['passer'], personsOf: () => [0, 1, 2, 3, 4, 5] }), /auxiliary être has 1 of 10/);
+});
+
+test('falloir: balance counts only the persons the verb has', () => {
+  assert.deepEqual(personsOf('~falloir'), [2]);
+  assert.deepEqual(personsOf('~parler'), [0, 1, 2, 3, 4, 5]);
+  const falloir = (i, over = {}) => ({
+    ...good, id: `f${i}`, pattern: '~falloir', form: 'ind.present', verb: 'falloir', person: 2, subject: 'il', gender: 'm', number: 's', answer: 'faut',
+    text: `Phrase numéro ${i} : il ___ ${'x'.repeat(i + 1)} avec la directrice.`, lemmas: ['projet', `l${i}`], cue: `« t${i} » : x → présent`, ...over,
+  });
+  const list = Array.from({ length: 10 }, (_, i) => falloir(i));
+  assert.deepEqual(checkSet(list, { verbsOf: patterns.verbsOf, personsOf }), []);
+  // A person the pattern does not have is an error; the six-person rule still holds elsewhere.
+  has(checkSet([...list, falloir(11, { person: 3 })], { verbsOf: patterns.verbsOf, personsOf }), /person 1p does not exist/);
+  has(checkSet(list.map((s) => ({ ...s, pattern: '~parler', verb: 'parler' })), { verbsOf: patterns.verbsOf, personsOf }), /person 1s has 0 of 10/);
+  // And the sentence-level check: a verb with no form for the person.
+  has(checkSentence(falloir(1, { person: 3, subject: 'nous', number: 'p', gender: null }), ctx), /no form of falloir/);
+  assert.deepEqual(checkSentence({ ...falloir(1), answer: 'faut', text: 'Si tu veux réussir, il ___ travailler chaque soir sans exception.', form: 'ind.present', lemmas: ['réussir', 'soir'], cue: '« il » + « chaque soir » : nécessité générale → présent' }, ctx).filter((p) => !/lemmas/.test(p)), []);
+});
+
+test('reflexive verbs: the pronoun is inside the blank and the answer', () => {
+  const lever = {
+    pattern: '~se lever', form: 'ind.present', verb: 'se lever', person: 0, subject: 'je', gender: null, number: 's',
+    text: 'Le dimanche, je ___ tard parce que je dors beaucoup.', answer: 'me lève', lemmas: ['dimanche', 'tard'],
+    cue: '« Le dimanche » : habitude → présent',
+  };
+  const check = (over) => checkSentence({ ...lever, ...over }, ctx).filter((p) => !/^lemmas/.test(p));
+  assert.deepEqual(check({}), []);
+  has(check({ answer: 'lève' }), /the conjugator gives "me lève"/);
+  // The pronoun left outside the blank, or something between the subject and the blank.
+  has(check({ text: 'Le dimanche, je me ___ tard parce que je dors beaucoup.' }), /reflexive: "me" stands before the blank/);
+  has(check({ text: "Le dimanche, je m'___ tard parce que je dors beaucoup." }), /reflexive|elision/);
+  has(check({ text: 'Le dimanche, je le ___ tard parce que je dors beaucoup.' }), /reflexive: "le"/);
+  // « ne » before the pronoun is fine; nous / vous are the subject, then the pronoun follows inside the blank.
+  assert.deepEqual(check({ text: 'Le dimanche, je ne ___ jamais avant dix heures, même en vacances.' }), []);
+  assert.deepEqual(check({ person: 3, subject: 'nous', number: 'p', answer: 'nous levons', text: 'Le dimanche, nous ___ tard parce que nous dormons beaucoup.' }), []);
+  // The participle agrees with the subject: the sentence must show it, or both are accepted.
+  const pc = { form: 'ind.pc', person: 2, subject: 'elle', gender: 'f', number: 's', answer: "s'est levée", text: 'Hier, elle ___ très tôt parce que son train partait à six heures.', cue: '« Hier » : action terminée → passé composé' };
+  assert.deepEqual(check(pc), []);
+  assert.deepEqual(conj.conjugate('se lever', 'ind.pc', { person: 2, gender: 'f', number: 's' }), ["s'est levée"]);
+  assert.deepEqual(conj.conjugate('se lever', 'ind.pc', { person: 0 }), ['me suis levé', 'me suis levée']);
+  // Verbs with an apostrophe in the pronoun elide as the conjugator says: « je m'arrête », « tu t'arrêtes ».
+  assert.deepEqual(check({ verb: 'se lever', person: 1, subject: 'tu', answer: 'te lèves', text: 'Le dimanche, tu ___ tard parce que tu dors beaucoup.' }), []);
+  assert.deepEqual(checkSentence({ ...lever, pattern: "~s'arrêter", verb: "s'arrêter", answer: "m'arrête", text: 'Le soir, je ___ de travailler à dix-huit heures précises.', lemmas: ['soir', 'travail'], cue: '« Le soir » : habitude → présent' }, ctx).filter((p) => !/^lemmas/.test(p)), []);
 });

@@ -33,6 +33,7 @@ import { VOCAB } from './vocab.mjs';
 import {
   PERSON_CODES, ITEM_SIZE, MAX_SAME_OPENING, MAX_SAME_TRIGGER, NEAR_DUPLICATE, scaled,
   slugOf, splitMarked, fillBlank, checkSentence, contentWords, similarity, openingOf, triggerOf, lemmaKey,
+  AUX_VERBS, answersOf, personsOfVerbs,
 } from './lib.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -46,6 +47,10 @@ const PROOF = join(HERE, 'proofreading');
 export const patterns = createPatterns({ verbs: VERBS, models: PATTERN_MODELS, alone: PATTERN_ALONE, simpleFormIds: SIMPLE_FORM_IDS });
 export const conj = createConjugator(VERBS);
 const FORM_IDS = FORMS.map((f) => f.id);
+const COMPOUND_IDS = new Set(FORMS.filter((f) => f.kind === 'compound').map((f) => f.id));
+
+// The persons a pattern's verbs have: all six, except for an impersonal verb (falloir: « il » only).
+export const personsOf = (pattern) => personsOfVerbs(conj, patterns.verbsOf(pattern));
 
 // ── small helpers ──────────────────────────────────────────────────────────
 const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
@@ -178,8 +183,12 @@ function plan(args) {
       }
       return shuffled(out, random);
     };
-    const personList = deficitOrder([0, 1, 2, 3, 4, 5], (p) => kept.filter((c) => c.person === p).length);
+    const personList = deficitOrder(personsOf(pattern), (p) => kept.filter((c) => c.person === p).length);
     const verbList = deficitOrder(verbs, (v) => kept.filter((c) => c.verb === v).length);
+    // A verb whose auxiliary depends on the meaning (passer): the slot fixes the auxiliary, so
+    // that both are written, evenly, and the writer must make the meaning force it.
+    const auxList = COMPOUND_IDS.has(form) && verbs.some((v) => AUX_VERBS.has(v))
+      ? deficitOrder(['avoir', 'être'], (a) => kept.filter((c) => c.aux === a).length) : [];
     const slots = [];
     for (let i = 0; i < n; i++) {
       const hint = HINTS[Math.floor(random() * HINTS.length)];
@@ -187,6 +196,7 @@ function plan(args) {
         slot: `${slugOf(model)}.${form}.r${round}.${String(i + 1).padStart(2, '0')}`,
         verb: verbList[i],
         person: PERSON_CODES[personList[i]],
+        ...(auxList.length && AUX_VERBS.has(verbList[i]) ? { aux: auxList[i] } : {}),
         menu: makeMenus(offers, random, model === 'être' ? 2 : 1),
         ...(hint ? { hint } : {}),
       });
@@ -220,7 +230,7 @@ function ingest(args) {
       if (known.has(s.slot)) continue;
       const o = bySlot.get(s.slot);
       if (!o) { missing++; continue; }
-      const c = toCandidate(o, { id: s.slot, pattern, form, round, verb: s.verb, person: PERSON_CODES.indexOf(s.person), menu: s.menu });
+      const c = toCandidate(o, { id: s.slot, pattern, form, round, verb: s.verb, person: PERSON_CODES.indexOf(s.person), menu: s.menu, aux: s.aux });
       const problems = c.problems ?? checkSentence(c, { conj, patterns });
       delete c.problems;
       if (!problems.length) {
@@ -254,6 +264,8 @@ function toCandidate(o, fixed) {
     lemmas: o.lemmas ?? [],
     cue: o.cue ?? null,
   };
+  // The auxiliary a slot asked for is fixed by the slot; the writer's own is only for a fix.
+  if (c.aux == null) delete c.aux;
   if (!split) c.problems = ['text: the verb form must be marked once with [square brackets]'];
   return c;
 }
@@ -295,7 +307,7 @@ function solveMerge(args) {
       const v = verdicts.get(c.id);
       if (!v) { none++; continue; }
       const also = (v.also ?? []).filter((f) => f !== v.best);
-      const answers = conj.conjugate(c.verb, c.form, { person: c.person, gender: c.gender, number: c.number }).map(normalizeAnswer);
+      const answers = answersOf(conj, c).map(normalizeAnswer);
       const reasons = [];
       if (v.best !== c.form) reasons.push(`solver chose ${v.best}`);
       if (also.length) reasons.push(`solver also accepts ${also.join(', ')}`);
@@ -316,7 +328,7 @@ function reviewPrep(args) {
     .sort((a, b) => (a.pattern + a.form).localeCompare(b.pattern + b.form) || a.id.localeCompare(b.id));
   const batches = [];
   all.forEach((c, i) => {
-    const answers = conj.conjugate(c.verb, c.form, { person: c.person, gender: c.gender, number: c.number });
+    const answers = answersOf(conj, c);
     (batches[Math.floor(i / size)] ??= []).push({
       id: c.id, form: formTitle(c.form), verb: c.verb, sentence: fillBlank(c.text, `[${answers[0]}]`), cue: c.cue, lemmas: c.lemmas,
     });
@@ -353,7 +365,7 @@ function reviewMerge(args) {
       c.status = 'rej-review'; c.reasons = v.problems?.length ? v.problems : ['unspecified']; rej++;
       if (v.verdict === 'fix' && v.text && !ids.has(`${c.id}.fix`)) {
         const child = toCandidate({ text: v.text, subject: v.subject ?? c.subject, gender: c.gender, number: c.number, lemmas: c.lemmas, cue: v.cue ?? c.cue },
-          { id: `${c.id}.fix`, pattern: c.pattern, form: c.form, round: c.round, verb: c.verb, person: c.person, menu: c.menu, fixOf: c.id });
+          { id: `${c.id}.fix`, pattern: c.pattern, form: c.form, round: c.round, verb: c.verb, person: c.person, menu: c.menu, aux: c.aux, fixOf: c.id });
         const problems = child.problems ?? checkSentence(child, { conj, patterns });
         delete child.problems;
         child.status = problems.length ? 'rej-mech' : 'mech-ok';
@@ -416,7 +428,7 @@ function arrange(list, random) {
   return out;
 }
 
-const shipFields = (c) => ({ id: c.id, text: c.text, verb: c.verb, person: c.person, subject: c.subject, gender: c.gender, number: c.number, lemmas: c.lemmas, cue: c.cue });
+const shipFields = (c) => ({ id: c.id, text: c.text, verb: c.verb, person: c.person, ...(c.aux ? { aux: c.aux } : {}), subject: c.subject, gender: c.gender, number: c.number, lemmas: c.lemmas, cue: c.cue });
 
 // Sentences already accepted keep their place (the learner's cursor counts
 // positions); new ones are appended, arranged among themselves.
@@ -444,12 +456,13 @@ function accept(args) {
 
 // ── build: what ships, and the proofreading file ───────────────────────────
 // A shipped sentence: t (text with ___), v (verb), p (person 0..5), c (cue),
-// g / n only when the sentence fixes gender or number.
+// g / n only when the sentence fixes gender or number, x (the auxiliary) only for a verb that
+// takes either (passer).
 export function renderModule(acc) {
   const forms = {};
   for (const form of FORM_IDS) {
     if (!acc.forms[form]?.length) continue;
-    forms[form] = acc.forms[form].map((s) => ({ t: s.text, v: s.verb, p: s.person, ...(s.gender ? { g: s.gender } : {}), ...(s.number ? { n: s.number } : {}), c: s.cue }));
+    forms[form] = acc.forms[form].map((s) => ({ t: s.text, v: s.verb, p: s.person, ...(s.aux ? { x: s.aux } : {}), ...(s.gender ? { g: s.gender } : {}), ...(s.number ? { n: s.number } : {}), c: s.cue }));
   }
   const body = Object.entries(forms).map(([f, list]) => `    '${f}': [\n${list.map((s) => `      ${JSON.stringify(s)},`).join('\n')}\n    ],`).join('\n');
   return `// GENERATED by tools/corpus/pipeline.mjs build from tools/corpus/accepted/. Do not edit:\n`
@@ -471,8 +484,8 @@ export function renderProof(acc) {
     if (!list.length) continue;
     out.push(`## ${formTitle(form)} (${list.length})`, '');
     list.forEach((s, i) => {
-      const answers = conj.conjugate(s.verb, form, { person: s.person, gender: s.gender, number: s.number });
-      out.push(`${i + 1}. ${fillBlank(s.text, `**${answers.join(' / ')}**`)}  `, `   *${s.verb} · ${PERSON_CODES[s.person]} · ${s.cue}*  `, `   \`${s.id}\` · ${s.lemmas.join(', ')}`);
+      const answers = answersOf(conj, { ...s, form });
+      out.push(`${i + 1}. ${fillBlank(s.text, `**${answers.join(' / ')}**`)}  `, `   *${s.verb}${s.aux ? ` (${s.aux})` : ''} · ${PERSON_CODES[s.person]} · ${s.cue}*  `, `   \`${s.id}\` · ${s.lemmas.join(', ')}`);
     });
     out.push('');
   }

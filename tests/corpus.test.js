@@ -83,6 +83,24 @@ test('unknown gender or number accepts every agreeing participle', () => {
   assert.deepEqual(corpus.build('~partir', 'ind.pc', 2).answers.sort(), ['êtes parti', 'êtes partie', 'êtes parties', 'êtes partis']);
 });
 
+test('x: the auxiliary of a sentence is passed to the conjugator and shown in the exercise', () => {
+  const passer = createCorpus({ verbs: VERBS, packs: [{ pattern: '~passer', forms: { 'ind.pc': [
+    { t: 'Hier, mes parents ___ par Lyon.', v: 'passer', p: 5, x: 'être', g: 'f', n: 'p', c: '« par Lyon » : passer par un lieu → passé composé' },
+    { t: 'Hier, mes parents ___ trois heures au parc.', v: 'passer', p: 5, x: 'avoir', c: '« trois heures » : passer du temps → passé composé' },
+  ] } }] });
+  const a = passer.build('~passer', 'ind.pc', 0);
+  assert.deepEqual(a.answers, ['sont passées']);
+  assert.equal(a.aux, 'être');
+  const b = passer.build('~passer', 'ind.pc', 1);
+  assert.deepEqual(b.answers, ['ont passé']);
+  assert.equal(b.aux, 'avoir');
+  // The checker names a wrong auxiliary, as for a generated sentence.
+  const checker = createChecker({ verbs: VERBS });
+  assert.equal(checker.check(a, 'sont passées').verdict, 'correct');
+  assert.deepEqual(checker.check(a, 'ont passé').note, { kind: 'auxiliary', expected: 'être' });
+  assert.equal(corpus.build('~parler', 'ind.pc', 0).aux, null);
+});
+
 test('the checker accepts a corpus exercise as it does a generated one', () => {
   const checker = createChecker({ verbs: VERBS });
   const ex = corpus.build('~parler', 'ind.pc', 0);
