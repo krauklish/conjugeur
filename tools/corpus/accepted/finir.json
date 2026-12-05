@@ -3,18 +3,18 @@
  "forms": {
   "ind.present": [
    {
-    "id": "finir.ind.present.r1.02",
-    "text": "Depuis six mois, l'entreprise ___ le pont près du lac.",
+    "id": "finir.ind.present.r2.01",
+    "text": "Ces temps-ci, Julien ___ toujours son travail.",
     "verb": "finir",
     "person": 2,
-    "subject": "l'entreprise",
-    "gender": "f",
+    "subject": "Julien",
+    "gender": "m",
     "number": "s",
     "lemmas": [
-     "pont",
-     "lac"
+     "toujours",
+     "travail"
     ],
-    "cue": "« Depuis six mois » : action qui dure encore → présent"
+    "cue": "« Ces temps-ci » : situation actuelle, habitude → présent"
    },
    {
     "id": "finir.ind.present.r1.05",

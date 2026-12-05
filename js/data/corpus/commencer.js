@@ -50,7 +50,6 @@ export default {
       {"t":"Je doute que tu ___ le plan de la banlieue hier sans ton programmeur.","v":"tracer","p":1,"n":"s","c":"« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"},
     ],
     'cond.present': [
-      {"t":"Sans l'aide de mon grand-père, je ne ___ jamais les pistes de la station.","v":"tracer","p":0,"n":"s","c":"« Sans l'aide de mon grand-père » : hypothèse → conditionnel présent"},
       {"t":"Avec un chef plus souple, les cuisiniers ___ le travail à six heures du matin.","v":"commencer","p":5,"g":"m","n":"p","c":"« Avec un chef plus souple » : hypothèse sur un changement → conditionnel présent"},
       {"t":"Si nous avions une idée claire, nous ___ la visite par la banlieue.","v":"commencer","p":3,"n":"p","c":"« Si » + imparfait : hypothèse → conditionnel présent"},
       {"t":"Si le bâtiment était fermé, vous ___ un itinéraire à vélo.","v":"tracer","p":4,"c":"« Si » + imparfait : hypothèse → conditionnel présent"},

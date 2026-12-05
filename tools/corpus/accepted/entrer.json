@@ -496,18 +496,19 @@
     "cue": "« Il est possible que » + « l'an dernier » : fait passé incertain → subjonctif passé"
    },
    {
-    "id": "entrer.subj.passe.r2.03",
-    "text": "C'est dommage que vous ___ pendant le match, après le dîner, hier soir !",
+    "id": "entrer.subj.passe.r1.12",
+    "text": "J'ai peur que vous et votre cousin ___ dans le pays le mois dernier.",
     "verb": "entrer",
     "person": 4,
-    "subject": "vous",
+    "subject": "vous et votre cousin",
     "gender": null,
-    "number": null,
+    "number": "p",
     "lemmas": [
-     "match",
-     "dîner"
+     "pays",
+     "mois",
+     "cousin"
     ],
-    "cue": "« C'est dommage que » + « hier soir » : regret d'un fait passé → subjonctif passé"
+    "cue": "« le mois dernier » : passé daté, action achevée → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -554,16 +555,17 @@
     "cue": "« Avec un peu plus de temps » : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "entrer.cond.present.r3.02",
-    "text": "Si vous mangiez moins de pain et plus sain, vous ___ à nouveau dans vos pantalons.",
+    "id": "entrer.cond.present.r4.03",
+    "text": "Si la mer était encore plus tranquille, vous ___ dans l'eau.",
     "verb": "entrer",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "pain",
-     "sain"
+     "mer",
+     "tranquille",
+     "encore"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    },

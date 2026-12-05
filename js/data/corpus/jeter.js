@@ -14,7 +14,7 @@ export default {
     ],
     'ind.pc': [
       {"t":"La semaine dernière, tu ___ d'un coup les vieilles branches du jardin.","v":"jeter","p":1,"n":"s","c":"« La semaine dernière » : action unique et datée, terminée → passé composé"},
-      {"t":"Hier, soudain, vous ___ votre petit-déjeuner devant le professeur.","v":"jeter","p":4,"c":"« soudain » + action unique et datée : changement brusque → passé composé"},
+      {"t":"Une seule fois, après le repas festif, toi et Karim, vous ___ les prunes pourries.","v":"jeter","p":4,"n":"p","c":"« Une seule fois » : événement unique et borné → passé composé"},
       {"t":"Tout à coup, le technicien ___ le câble, parce qu'il avait un gros défaut.","v":"jeter","p":2,"g":"m","n":"s","c":"« Tout à coup » : changement brusque, action unique terminée → passé composé"},
       {"t":"Ce matin, Léa et moi ___ la vieille lampe près de la porte.","v":"jeter","p":3,"n":"p","c":"« Ce matin » : action unique terminée ce matin → passé composé"},
       {"t":"Il y a une semaine, j'___ mes vieux documents de l'examen.","v":"jeter","p":0,"n":"s","c":"« Il y a une semaine » : événement daté dans le passé, terminé → passé composé"},
@@ -52,7 +52,6 @@ export default {
       {"t":"C'est dommage que les garçons ___ la fougère du bureau hier.","v":"jeter","p":5,"g":"m","n":"p","c":"« C'est dommage que » + « hier » : regret d'un fait passé → subjonctif passé"},
     ],
     'cond.present': [
-      {"t":"Avec un frigo plus grand, Karim et toi ___ moins de soupe.","v":"jeter","p":4,"n":"p","c":"« Avec un frigo plus grand » : condition imaginée → conditionnel présent"},
       {"t":"Avec un peu plus d'argent, nous ___ nos vieux écouteurs qui ne marchent plus.","v":"jeter","p":3,"n":"p","c":"« Avec un peu plus d'argent » : condition irréelle → conditionnel présent"},
       {"t":"Si le programmeur avait une meilleure méthode, il ___ moins de code inutile.","v":"jeter","p":2,"g":"m","n":"s","c":"« Si » + imparfait : hypothèse → conditionnel présent"},
       {"t":"Dans un monde idéal, je ___ le vieux sapin et je laisserais grimper le lierre.","v":"jeter","p":0,"n":"s","c":"« Dans un monde idéal » : situation imaginée → conditionnel présent"},

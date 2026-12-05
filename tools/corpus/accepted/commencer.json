@@ -482,20 +482,6 @@
   ],
   "cond.present": [
    {
-    "id": "commencer.cond.present.r1.11",
-    "text": "Sans l'aide de mon grand-père, je ne ___ jamais les pistes de la station.",
-    "verb": "tracer",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "grand-père",
-     "station"
-    ],
-    "cue": "« Sans l'aide de mon grand-père » : hypothèse → conditionnel présent"
-   },
-   {
     "id": "commencer.cond.present.r3.05",
     "text": "Avec un chef plus souple, les cuisiniers ___ le travail à six heures du matin.",
     "verb": "commencer",

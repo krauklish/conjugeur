@@ -54,7 +54,6 @@ export default {
     ],
     'cond.present': [
       {"t":"Si le concert était annulé, tu ___ d'aller au match de hockey.","v":"essayer","p":1,"n":"s","c":"« Si » + imparfait : hypothèse → conditionnel présent"},
-      {"t":"Sans cette fête, Léa ___ d'annoncer la nouvelle à ses parents.","v":"essayer","p":2,"g":"f","n":"s","c":"« Sans cette fête » : hypothèse → conditionnel présent"},
       {"t":"À ta place, j'___ d'apprendre la langue de ce pays.","v":"essayer","p":0,"n":"s","c":"« À ta place » : conseil hypothétique → conditionnel présent"},
       {"t":"Si les trains étaient supprimés, nous ___ le vélo, c'est la meilleure solution.","v":"essayer","p":3,"n":"p","c":"« Si » + imparfait : hypothèse irréelle → conditionnel présent"},
     ],

@@ -10,7 +10,6 @@ export default {
       {"t":"En ce moment, ma nièce ___ sa bouteille d'eau avec ses copines.","v":"partager","p":2,"g":"f","n":"s","c":"« En ce moment » : action en cours → présent"},
       {"t":"Actuellement, les collègues ___ la table de la salle après la réunion.","v":"ranger","p":5,"n":"p","c":"« Actuellement » : action en cours au moment présent → présent"},
       {"t":"Tu es toujours en retard et tu ne ___ jamais tes erreurs devant l'équipe.","v":"corriger","p":1,"n":"s","c":"« ne… jamais » : fait habituel, vrai en général → présent"},
-      {"t":"Chaque fois que je suis libre, je ___ l'huile, puis je regarde un film.","v":"ranger","p":0,"n":"s","c":"« Chaque fois que » : habitude répétée → présent"},
     ],
     'ind.pc': [
       {"t":"Hier, tu ___ le message de grand-père sur le groupe.","v":"partager","p":1,"n":"s","c":"« Hier » : action terminée à un moment précis → passé composé"},

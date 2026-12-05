@@ -525,20 +525,6 @@
     "cue": "« Si tu avais » : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "partir.cond.present.r1.02",
-    "text": "« Sans le prix du billet, mes cousins ___ en voyage avec nous ! »",
-    "verb": "partir",
-    "person": 5,
-    "subject": "mes cousins",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "prix",
-     "voyage"
-    ],
-    "cue": "« Sans le prix du billet » : condition irréelle → conditionnel présent"
-   },
-   {
     "id": "partir.cond.present.r1.01.fix",
     "text": "Si vous aviez le temps, est-ce que vous ___ longtemps dans un pays lointain ?",
     "verb": "partir",

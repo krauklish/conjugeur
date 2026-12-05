@@ -119,9 +119,9 @@
 4. Il est possible que ma voisine, expatriée, **soit entrée** à l'université l'an dernier pour devenir médecin.  
    *entrer · 3s · « Il est possible que » + « l'an dernier » : fait passé incertain → subjonctif passé*  
    `entrer.subj.passe.r4.05` · expatrié, université, médecin
-5. C'est dommage que vous **soyez entré / soyez entrée / soyez entrés / soyez entrées** pendant le match, après le dîner, hier soir !  
-   *entrer · 2p · « C'est dommage que » + « hier soir » : regret d'un fait passé → subjonctif passé*  
-   `entrer.subj.passe.r2.03` · match, dîner
+5. J'ai peur que vous et votre cousin **soyez entrés / soyez entrées** dans le pays le mois dernier.  
+   *entrer · 2p · « le mois dernier » : passé daté, action achevée → subjonctif passé*  
+   `entrer.subj.passe.r1.12` · pays, mois, cousin
 
 ## Conditionnel · Présent (5)
 
@@ -134,9 +134,9 @@
 3. Avec un peu plus de temps, Léa et moi **entrerions** dans notre club d'escalade préféré.  
    *entrer · 1p · « Avec un peu plus de temps » : hypothèse irréelle → conditionnel présent*  
    `entrer.cond.present.r2.05` · escalade, préféré
-4. Si vous mangiez moins de pain et plus sain, vous **entreriez** à nouveau dans vos pantalons.  
+4. Si la mer était encore plus tranquille, vous **entreriez** dans l'eau.  
    *entrer · 2p · « Si » + imparfait : hypothèse → conditionnel présent*  
-   `entrer.cond.present.r3.02` · pain, sain
+   `entrer.cond.present.r4.03` · mer, tranquille, encore
 5. Si la réserve était sale, est-ce que j'**entrerais** quand même ?  
    *entrer · 1s · « Si » + imparfait : hypothèse → conditionnel présent*  
    `entrer.cond.present.r1.10` · réserve, sale

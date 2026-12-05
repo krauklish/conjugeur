@@ -53,7 +53,6 @@ export default {
     'cond.present': [
       {"t":"À ta place, je ___ chez mon neveu avec un cadeau.","v":"partir","p":0,"n":"s","c":"« À ta place » : conseil hypothétique → conditionnel présent"},
       {"t":"Si tu avais le prix du billet, est-ce que tu ___ au village en hiver ?","v":"partir","p":1,"n":"s","c":"« Si tu avais » : hypothèse irréelle → conditionnel présent"},
-      {"t":"« Sans le prix du billet, mes cousins ___ en voyage avec nous ! »","v":"partir","p":5,"n":"p","c":"« Sans le prix du billet » : condition irréelle → conditionnel présent"},
       {"t":"Si vous aviez le temps, est-ce que vous ___ longtemps dans un pays lointain ?","v":"partir","p":4,"c":"« Si vous aviez » : hypothèse irréelle → conditionnel présent"},
       {"t":"« Si cette cloison nous gênait, nous ___ vraiment vivre ailleurs ! »","v":"partir","p":3,"n":"p","c":"« Si cette cloison nous gênait » : hypothèse irréelle → conditionnel présent"},
       {"t":"Si le chef le demandait, Hugo ___ avec l'équipe, tous ensemble.","v":"partir","p":2,"g":"m","n":"s","c":"« Si » + imparfait (« demandait ») : hypothèse → conditionnel présent"},

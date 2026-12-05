@@ -103,18 +103,18 @@
     "cue": "« La semaine dernière » : action unique et datée, terminée → passé composé"
    },
    {
-    "id": "jeter.ind.pc.r1.05",
-    "text": "Hier, soudain, vous ___ votre petit-déjeuner devant le professeur.",
+    "id": "jeter.ind.pc.r3.02",
+    "text": "Une seule fois, après le repas festif, toi et Karim, vous ___ les prunes pourries.",
     "verb": "jeter",
     "person": 4,
     "subject": "vous",
     "gender": null,
-    "number": null,
+    "number": "p",
     "lemmas": [
-     "petit-déjeuner",
-     "professeur"
+     "festif",
+     "prune"
     ],
-    "cue": "« soudain » + action unique et datée : changement brusque → passé composé"
+    "cue": "« Une seule fois » : événement unique et borné → passé composé"
    },
    {
     "id": "jeter.ind.pc.r1.09",
@@ -505,20 +505,6 @@
    }
   ],
   "cond.present": [
-   {
-    "id": "jeter.cond.present.r1.10",
-    "text": "Avec un frigo plus grand, Karim et toi ___ moins de soupe.",
-    "verb": "jeter",
-    "person": 4,
-    "subject": "Karim et toi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "frigo",
-     "soupe"
-    ],
-    "cue": "« Avec un frigo plus grand » : condition imaginée → conditionnel présent"
-   },
    {
     "id": "jeter.cond.present.r1.07",
     "text": "Avec un peu plus d'argent, nous ___ nos vieux écouteurs qui ne marchent plus.",

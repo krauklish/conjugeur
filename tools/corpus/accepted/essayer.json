@@ -539,20 +539,6 @@
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    },
    {
-    "id": "essayer.cond.present.r1.10",
-    "text": "Sans cette fête, Léa ___ d'annoncer la nouvelle à ses parents.",
-    "verb": "essayer",
-    "person": 2,
-    "subject": "Léa",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "fête",
-     "nouvelle"
-    ],
-    "cue": "« Sans cette fête » : hypothèse → conditionnel présent"
-   },
-   {
     "id": "essayer.cond.present.r1.09",
     "text": "À ta place, j'___ d'apprendre la langue de ce pays.",
     "verb": "essayer",

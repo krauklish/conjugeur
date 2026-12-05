@@ -17,7 +17,6 @@ export default {
       {"t":"Une fois, quand le client a copié votre idée, vous ___ votre travail.","v":"protéger","p":4,"c":"« Une fois » + « quand le client a copié » : événement unique et borné → passé composé"},
       {"t":"Pendant leur stage, une épidémie a éclaté, puis les infirmières ___ les patients.","v":"protéger","p":5,"g":"f","n":"p","c":"« puis » : suite d'événements uniques, action ponctuelle → passé composé"},
       {"t":"Sur le sentier de la randonnée, un chien a surgi, puis tu ___ ta fille.","v":"protéger","p":1,"n":"s","c":"« a surgi » + « puis » : événements uniques et successifs → passé composé"},
-      {"t":"Soudain, le chat a sauté : par chance, j'___ le modèle de mon neveu.","v":"protéger","p":0,"n":"s","c":"« Soudain » : action brusque et ponctuelle → passé composé"},
     ],
     'ind.imparfait': [
       {"t":"Autrefois, vous ___ votre porte avec un câble de fer.","v":"protéger","p":4,"c":"« Autrefois » : habitude passée → imparfait"},
@@ -45,7 +44,6 @@ export default {
     'subj.passe': [
       {"t":"Est-ce que tu es fier que nous ___ l'architecture de la ville l'an dernier ?","v":"protéger","p":3,"n":"p","c":"« fier que » + « l'an dernier » : émotion sur un fait passé → subjonctif passé"},
       {"t":"Bien que tu ___ ta nièce dimanche dernier, elle a déjà tout oublié.","v":"protéger","p":1,"n":"s","c":"« Bien que » + « dimanche dernier » : concession sur un fait passé → subjonctif passé"},
-      {"t":"Il est possible que vous ___ le canapé le week-end dernier.","v":"protéger","p":4,"c":"« Il est possible que » + « le week-end dernier » : doute sur un fait passé → subjonctif passé"},
       {"t":"Je doute que les randonneurs ___ la montagne hier, pourtant le conseil était clair.","v":"protéger","p":5,"n":"p","c":"« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"},
       {"t":"Je suis ravie que ma sœur ___ le puits du village samedi dernier.","v":"protéger","p":2,"g":"f","n":"s","c":"« Je suis ravie que » + « samedi dernier » : émotion sur un fait passé → subjonctif passé"},
     ],

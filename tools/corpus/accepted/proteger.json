@@ -143,21 +143,6 @@
      "randonnée"
     ],
     "cue": "« a surgi » + « puis » : événements uniques et successifs → passé composé"
-   },
-   {
-    "id": "proteger.ind.pc.r4.04",
-    "text": "Soudain, le chat a sauté : par chance, j'___ le modèle de mon neveu.",
-    "verb": "protéger",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "chance",
-     "modèle",
-     "neveu"
-    ],
-    "cue": "« Soudain » : action brusque et ponctuelle → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -433,20 +418,6 @@
      "dimanche"
     ],
     "cue": "« Bien que » + « dimanche dernier » : concession sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "proteger.subj.passe.r1.09",
-    "text": "Il est possible que vous ___ le canapé le week-end dernier.",
-    "verb": "protéger",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "canapé",
-     "week-end"
-    ],
-    "cue": "« Il est possible que » + « le week-end dernier » : doute sur un fait passé → subjonctif passé"
    },
    {
     "id": "proteger.subj.passe.r2.02",

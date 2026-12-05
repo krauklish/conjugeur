@@ -5,7 +5,7 @@ export default {
   pattern: "~finir",
   forms: {
     'ind.present': [
-      {"t":"Depuis six mois, l'entreprise ___ le pont près du lac.","v":"finir","p":2,"g":"f","n":"s","c":"« Depuis six mois » : action qui dure encore → présent"},
+      {"t":"Ces temps-ci, Julien ___ toujours son travail.","v":"finir","p":2,"g":"m","n":"s","c":"« Ces temps-ci » : situation actuelle, habitude → présent"},
       {"t":"Chaque fois que je ___ un voyage, je retourne à la campagne.","v":"finir","p":0,"n":"s","c":"« Chaque fois que » : habitude présente → présent"},
       {"t":"En général, les jeunes ___ par trouver une solution.","v":"finir","p":5,"n":"p","c":"« En général » : vérité générale → présent"},
       {"t":"« Tous les soirs, vous ___ votre café dans le calme, non ? »","v":"finir","p":4,"c":"« Tous les soirs » : habitude présente → présent"},

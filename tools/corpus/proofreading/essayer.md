@@ -126,17 +126,14 @@
    *essayer · 1s · « Bien que » + « hier soir » : concession sur un fait passé → subjonctif passé*  
    `essayer.subj.passe.r4.01` · médecin, soir, avis
 
-## Conditionnel · Présent (4)
+## Conditionnel · Présent (3)
 
 1. Si le concert était annulé, tu **essaierais** d'aller au match de hockey.  
    *essayer · 2s · « Si » + imparfait : hypothèse → conditionnel présent*  
    `essayer.cond.present.r1.07` · concert, hockey
-2. Sans cette fête, Léa **essaierait** d'annoncer la nouvelle à ses parents.  
-   *essayer · 3s · « Sans cette fête » : hypothèse → conditionnel présent*  
-   `essayer.cond.present.r1.10` · fête, nouvelle
-3. À ta place, j'**essaierais** d'apprendre la langue de ce pays.  
+2. À ta place, j'**essaierais** d'apprendre la langue de ce pays.  
    *essayer · 1s · « À ta place » : conseil hypothétique → conditionnel présent*  
    `essayer.cond.present.r1.09` · pays, langue
-4. Si les trains étaient supprimés, nous **essaierions** le vélo, c'est la meilleure solution.  
+3. Si les trains étaient supprimés, nous **essaierions** le vélo, c'est la meilleure solution.  
    *essayer · 1p · « Si » + imparfait : hypothèse irréelle → conditionnel présent*  
    `essayer.cond.present.r2.01` · vélo, solution

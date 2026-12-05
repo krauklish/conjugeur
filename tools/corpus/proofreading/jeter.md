@@ -26,9 +26,9 @@
 1. La semaine dernière, tu **as jeté** d'un coup les vieilles branches du jardin.  
    *jeter · 2s · « La semaine dernière » : action unique et datée, terminée → passé composé*  
    `jeter.ind.pc.r1.01` · semaine, branche
-2. Hier, soudain, vous **avez jeté** votre petit-déjeuner devant le professeur.  
-   *jeter · 2p · « soudain » + action unique et datée : changement brusque → passé composé*  
-   `jeter.ind.pc.r1.05` · petit-déjeuner, professeur
+2. Une seule fois, après le repas festif, toi et Karim, vous **avez jeté** les prunes pourries.  
+   *jeter · 2p · « Une seule fois » : événement unique et borné → passé composé*  
+   `jeter.ind.pc.r3.02` · festif, prune
 3. Tout à coup, le technicien **a jeté** le câble, parce qu'il avait un gros défaut.  
    *jeter · 3s · « Tout à coup » : changement brusque, action unique terminée → passé composé*  
    `jeter.ind.pc.r1.09` · câble, défaut
@@ -123,20 +123,17 @@
    *jeter · 3p · « C'est dommage que » + « hier » : regret d'un fait passé → subjonctif passé*  
    `jeter.subj.passe.r3.04` · fougère, bureau
 
-## Conditionnel · Présent (5)
+## Conditionnel · Présent (4)
 
-1. Avec un frigo plus grand, Karim et toi **jetteriez** moins de soupe.  
-   *jeter · 2p · « Avec un frigo plus grand » : condition imaginée → conditionnel présent*  
-   `jeter.cond.present.r1.10` · frigo, soupe
-2. Avec un peu plus d'argent, nous **jetterions** nos vieux écouteurs qui ne marchent plus.  
+1. Avec un peu plus d'argent, nous **jetterions** nos vieux écouteurs qui ne marchent plus.  
    *jeter · 1p · « Avec un peu plus d'argent » : condition irréelle → conditionnel présent*  
    `jeter.cond.present.r1.07` · vieux, écouteurs
-3. Si le programmeur avait une meilleure méthode, il **jetterait** moins de code inutile.  
+2. Si le programmeur avait une meilleure méthode, il **jetterait** moins de code inutile.  
    *jeter · 3s · « Si » + imparfait : hypothèse → conditionnel présent*  
    `jeter.cond.present.r2.01` · programmeur, méthode
-4. Dans un monde idéal, je **jetterais** le vieux sapin et je laisserais grimper le lierre.  
+3. Dans un monde idéal, je **jetterais** le vieux sapin et je laisserais grimper le lierre.  
    *jeter · 1s · « Dans un monde idéal » : situation imaginée → conditionnel présent*  
    `jeter.cond.present.r2.05` · sapin, lierre
-5. Si la récolte était mauvaise, est-ce que mes frères **jetteraient** les prunes abîmées ?  
+4. Si la récolte était mauvaise, est-ce que mes frères **jetteraient** les prunes abîmées ?  
    *jeter · 3p · « Si » + imparfait : hypothèse → conditionnel présent*  
    `jeter.cond.present.r3.04` · prune, frère

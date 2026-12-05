@@ -1,6 +1,6 @@
 # corriger (corriger, partager, ranger)
 
-## Présent (6)
+## Présent (5)
 
 1. En ce moment, nous **corrigeons** la moitié des copies de notre école.  
    *corriger · 1p · « En ce moment » : action en cours → présent*  
@@ -17,9 +17,6 @@
 5. Tu es toujours en retard et tu ne **corriges** jamais tes erreurs devant l'équipe.  
    *corriger · 2s · « ne… jamais » : fait habituel, vrai en général → présent*  
    `corriger.ind.present.r4.03` · retard, jamais, équipe
-6. Chaque fois que je suis libre, je **range** l'huile, puis je regarde un film.  
-   *ranger · 1s · « Chaque fois que » : habitude répétée → présent*  
-   `corriger.ind.present.r4.06` · libre, huile, film
 
 ## Passé composé (5)
 

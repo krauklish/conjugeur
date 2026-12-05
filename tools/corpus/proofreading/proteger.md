@@ -21,7 +21,7 @@
    *protéger · 2p · « Depuis un an » : action qui dure encore → présent*  
    `proteger.ind.present.r2.07` · jeune, boulanger
 
-## Passé composé (5)
+## Passé composé (4)
 
 1. Soudain, un camion a surgi, et le grand-père **a protégé** l'enfant.  
    *protéger · 3s · « Soudain » : événement brusque et daté → passé composé*  
@@ -35,9 +35,6 @@
 4. Sur le sentier de la randonnée, un chien a surgi, puis tu **as protégé** ta fille.  
    *protéger · 2s · « a surgi » + « puis » : événements uniques et successifs → passé composé*  
    `proteger.ind.pc.r3.02` · sentier, randonnée
-5. Soudain, le chat a sauté : par chance, j'**ai protégé** le modèle de mon neveu.  
-   *protéger · 1s · « Soudain » : action brusque et ponctuelle → passé composé*  
-   `proteger.ind.pc.r4.04` · chance, modèle, neveu
 
 ## Imparfait (6)
 
@@ -99,7 +96,7 @@
    *protéger · 2s · « Demain » + « il faut que » : obligation pour demain → subjonctif présent*  
    `proteger.subj.present.r2.01` · secret, réunion
 
-## Subjonctif · Passé (5)
+## Subjonctif · Passé (4)
 
 1. Est-ce que tu es fier que nous **ayons protégé** l'architecture de la ville l'an dernier ?  
    *protéger · 1p · « fier que » + « l'an dernier » : émotion sur un fait passé → subjonctif passé*  
@@ -107,13 +104,10 @@
 2. Bien que tu **aies protégé** ta nièce dimanche dernier, elle a déjà tout oublié.  
    *protéger · 2s · « Bien que » + « dimanche dernier » : concession sur un fait passé → subjonctif passé*  
    `proteger.subj.passe.r1.08` · nièce, dimanche
-3. Il est possible que vous **ayez protégé** le canapé le week-end dernier.  
-   *protéger · 2p · « Il est possible que » + « le week-end dernier » : doute sur un fait passé → subjonctif passé*  
-   `proteger.subj.passe.r1.09` · canapé, week-end
-4. Je doute que les randonneurs **aient protégé** la montagne hier, pourtant le conseil était clair.  
+3. Je doute que les randonneurs **aient protégé** la montagne hier, pourtant le conseil était clair.  
    *protéger · 3p · « Je doute que » + « hier » : doute sur un fait passé → subjonctif passé*  
    `proteger.subj.passe.r2.02` · montagne, conseil
-5. Je suis ravie que ma sœur **ait protégé** le puits du village samedi dernier.  
+4. Je suis ravie que ma sœur **ait protégé** le puits du village samedi dernier.  
    *protéger · 3s · « Je suis ravie que » + « samedi dernier » : émotion sur un fait passé → subjonctif passé*  
    `proteger.subj.passe.r3.02` · puits, samedi
 

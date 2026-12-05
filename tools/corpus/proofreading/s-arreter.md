@@ -21,7 +21,7 @@
    *s'arrêter · 1p · « Chaque fois que » : habitude régulière → présent*  
    `s-arreter.ind.present.r2.06` · escalade, calme
 
-## Passé composé (4)
+## Passé composé (3)
 
 1. Quand tu as vu la protestation sur le pont, tu **t'es arrêté / t'es arrêtée** net.  
    *s'arrêter · 2s · « Quand tu as vu » : action soudaine, événement ponctuel → passé composé*  
@@ -29,10 +29,7 @@
 2. Hier, les voisins **se sont débarrassés / se sont débarrassées** de vieux meubles qui encombraient la rue.  
    *se débarrasser · 3p · « Hier » : événement daté et terminé → passé composé*  
    `s-arreter.ind.pc.r2.05` · hier, rue
-3. Mon neveu ? Figure-toi qu'il **s'est distancié** de la politique après sa visite chez le médecin.  
-   *se distancier · 3s · « après sa visite chez le médecin » : changement ponctuel, fait accompli → passé composé*  
-   `s-arreter.ind.pc.r4.06` · neveu, politique, médecin
-4. Une seule fois, je **me suis occupé / me suis occupée** de mon neveu pendant que l'équipe regardait la télé.  
+3. Une seule fois, je **me suis occupé / me suis occupée** de mon neveu pendant que l'équipe regardait la télé.  
    *s'occuper · 1s · « Une seule fois » : événement unique, non répété → passé composé*  
    `s-arreter.ind.pc.r4.04` · neveu, équipe, télé
 

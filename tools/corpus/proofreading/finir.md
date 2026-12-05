@@ -2,9 +2,9 @@
 
 ## Présent (6)
 
-1. Depuis six mois, l'entreprise **finit** le pont près du lac.  
-   *finir · 3s · « Depuis six mois » : action qui dure encore → présent*  
-   `finir.ind.present.r1.02` · pont, lac
+1. Ces temps-ci, Julien **finit** toujours son travail.  
+   *finir · 3s · « Ces temps-ci » : situation actuelle, habitude → présent*  
+   `finir.ind.present.r2.01` · toujours, travail
 2. Chaque fois que je **finis** un voyage, je retourne à la campagne.  
    *finir · 1s · « Chaque fois que » : habitude présente → présent*  
    `finir.ind.present.r1.05` · voyage, campagne

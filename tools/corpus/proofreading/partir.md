@@ -120,7 +120,7 @@
    *partir · 2s · « Il est possible que » + « hier » : possibilité sur un fait passé → subjonctif passé*  
    `partir.subj.passe.r1.07` · concert, cousin
 
-## Conditionnel · Présent (6)
+## Conditionnel · Présent (5)
 
 1. À ta place, je **partirais** chez mon neveu avec un cadeau.  
    *partir · 1s · « À ta place » : conseil hypothétique → conditionnel présent*  
@@ -128,15 +128,12 @@
 2. Si tu avais le prix du billet, est-ce que tu **partirais** au village en hiver ?  
    *partir · 2s · « Si tu avais » : hypothèse irréelle → conditionnel présent*  
    `partir.cond.present.r1.05` · prix, village, hiver
-3. « Sans le prix du billet, mes cousins **partiraient** en voyage avec nous ! »  
-   *partir · 3p · « Sans le prix du billet » : condition irréelle → conditionnel présent*  
-   `partir.cond.present.r1.02` · prix, voyage
-4. Si vous aviez le temps, est-ce que vous **partiriez** longtemps dans un pays lointain ?  
+3. Si vous aviez le temps, est-ce que vous **partiriez** longtemps dans un pays lointain ?  
    *partir · 2p · « Si vous aviez » : hypothèse irréelle → conditionnel présent*  
    `partir.cond.present.r1.01.fix` · longtemps, pays
-5. « Si cette cloison nous gênait, nous **partirions** vraiment vivre ailleurs ! »  
+4. « Si cette cloison nous gênait, nous **partirions** vraiment vivre ailleurs ! »  
    *partir · 1p · « Si cette cloison nous gênait » : hypothèse irréelle → conditionnel présent*  
    `partir.cond.present.r2.03` · cloison, vraiment
-6. Si le chef le demandait, Hugo **partirait** avec l'équipe, tous ensemble.  
+5. Si le chef le demandait, Hugo **partirait** avec l'équipe, tous ensemble.  
    *partir · 3s · « Si » + imparfait (« demandait ») : hypothèse → conditionnel présent*  
    `partir.cond.present.r3.01.fix` · chef, ensemble

@@ -15,7 +15,6 @@ export default {
     'ind.pc': [
       {"t":"Quand tu as vu la protestation sur le pont, tu ___ net.","v":"s'arrêter","p":1,"n":"s","c":"« Quand tu as vu » : action soudaine, événement ponctuel → passé composé"},
       {"t":"Hier, les voisins ___ de vieux meubles qui encombraient la rue.","v":"se débarrasser","p":5,"n":"p","c":"« Hier » : événement daté et terminé → passé composé"},
-      {"t":"Mon neveu ? Figure-toi qu'il ___ de la politique après sa visite chez le médecin.","v":"se distancier","p":2,"g":"m","n":"s","c":"« après sa visite chez le médecin » : changement ponctuel, fait accompli → passé composé"},
       {"t":"Une seule fois, je ___ de mon neveu pendant que l'équipe regardait la télé.","v":"s'occuper","p":0,"n":"s","c":"« Une seule fois » : événement unique, non répété → passé composé"},
     ],
     'ind.imparfait': [

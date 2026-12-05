@@ -117,17 +117,14 @@
    *tracer · 2s · « Je doute que » + « hier » : doute sur un fait passé → subjonctif passé*  
    `commencer.subj.passe.r2.02` · banlieue, programmeur
 
-## Conditionnel · Présent (4)
+## Conditionnel · Présent (3)
 
-1. Sans l'aide de mon grand-père, je ne **tracerais** jamais les pistes de la station.  
-   *tracer · 1s · « Sans l'aide de mon grand-père » : hypothèse → conditionnel présent*  
-   `commencer.cond.present.r1.11` · grand-père, station
-2. Avec un chef plus souple, les cuisiniers **commenceraient** le travail à six heures du matin.  
+1. Avec un chef plus souple, les cuisiniers **commenceraient** le travail à six heures du matin.  
    *commencer · 3p · « Avec un chef plus souple » : hypothèse sur un changement → conditionnel présent*  
    `commencer.cond.present.r3.05` · chef, matin
-3. Si nous avions une idée claire, nous **commencerions** la visite par la banlieue.  
+2. Si nous avions une idée claire, nous **commencerions** la visite par la banlieue.  
    *commencer · 1p · « Si » + imparfait : hypothèse → conditionnel présent*  
    `commencer.cond.present.r2.01` · idée, banlieue
-4. Si le bâtiment était fermé, vous **traceriez** un itinéraire à vélo.  
+3. Si le bâtiment était fermé, vous **traceriez** un itinéraire à vélo.  
    *tracer · 2p · « Si » + imparfait : hypothèse → conditionnel présent*  
    `commencer.cond.present.r2.02` · bâtiment, vélo
