@@ -29,6 +29,49 @@
      "sac"
     ],
     "cue": "« Est-ce que tu » : question sur un fait actuel → présent"
+   },
+   {
+    "id": "savoir.ind.present.r3.08",
+    "text": "Maintenant, je ___ que le rendez-vous chez le dentiste dure longtemps.",
+    "verb": "savoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "rendez-vous",
+     "longtemps"
+    ],
+    "cue": "« Maintenant » : fait connu au moment présent → présent"
+   },
+   {
+    "id": "savoir.ind.present.r3.11",
+    "text": "Actuellement, nous ___ que la conférence sur la prévention a lieu au musée.",
+    "verb": "savoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conférence",
+     "prévention",
+     "musée"
+    ],
+    "cue": "« Actuellement » : fait actuel, valable maintenant → présent"
+   },
+   {
+    "id": "savoir.ind.present.r3.04",
+    "text": "Aujourd'hui, Marc ___ pourquoi le loyer est si élevé au Royaume-Uni.",
+    "verb": "savoir",
+    "person": 2,
+    "subject": "Marc",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "loyer",
+     "Royaume-Uni"
+    ],
+    "cue": "« Aujourd'hui » : fait vrai aujourd'hui → présent"
    }
   ],
   "ind.pc": [
@@ -294,6 +337,20 @@
      "maintenant"
     ],
     "cue": "« Il faut que » + « maintenant » : obligation actuelle → subjonctif présent"
+   },
+   {
+    "id": "savoir.subj.present.r3.05",
+    "text": "Je doute que vous ___ maintenant la moitié des secrets de votre mère.",
+    "verb": "savoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "moitié",
+     "mère"
+    ],
+    "cue": "« Je doute que » + « maintenant » : doute sur un fait présent → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -412,6 +469,20 @@
      "gâteau"
     ],
     "cue": "« À ta place » : situation imaginaire, je me mets à ta place → conditionnel présent"
+   },
+   {
+    "id": "savoir.cond.present.r3.03",
+    "text": "— Imaginez que le concert soit annulé : vous ___ quoi faire ce week-end ?",
+    "verb": "savoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "concert",
+     "week-end"
+    ],
+    "cue": "« Imaginez que » : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

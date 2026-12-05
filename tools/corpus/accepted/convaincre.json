@@ -59,6 +59,34 @@
      "santé"
     ],
     "cue": "« Tous les jours » : habitude répétée → présent"
+   },
+   {
+    "id": "convaincre.ind.present.r3.01",
+    "text": "En ce moment, Julien ___ ses parents de confier la gestion du loyer à une agence.",
+    "verb": "convaincre",
+    "person": 2,
+    "subject": "Julien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gestion",
+     "loyer"
+    ],
+    "cue": "« En ce moment » : situation en cours → présent"
+   },
+   {
+    "id": "convaincre.ind.present.r3.05",
+    "text": "Depuis deux ans, nous ___ notre père de prendre le bus pour ses rendez-vous.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bus",
+     "rendez-vous"
+    ],
+    "cue": "« Depuis deux ans » : action qui dure encore → présent"
    }
   ],
   "ind.pc": [
@@ -181,6 +209,48 @@
      "ville"
     ],
     "cue": "« Autrefois » : habitude passée négative → imparfait"
+   },
+   {
+    "id": "convaincre.ind.imparfait.r3.02",
+    "text": "Autrefois, tu ___ souvent ta sœur de prendre le bus pour aller à la cueillette.",
+    "verb": "convaincre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bus",
+     "cueillette"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "convaincre.ind.imparfait.r3.12",
+    "text": "Dans notre ancien appartement, nous ___ souvent nos amis de regarder une émission.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "appartement",
+     "émission"
+    ],
+    "cue": "« souvent » : habitude répétée dans le passé → imparfait"
+   },
+   {
+    "id": "convaincre.ind.imparfait.r3.05",
+    "text": "Chaque dimanche de mon enfance, je ___ mon oncle de prendre des photos à la cueillette.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "photo"
+    ],
+    "cue": "« Chaque dimanche de mon enfance » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [

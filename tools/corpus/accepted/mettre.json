@@ -195,6 +195,20 @@
      "habitude"
     ],
     "cue": "« Quand vous étiez adolescents » : habitude passée → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r3.06",
+    "text": "Quand il était étudiant, dans son appartement, il ___ toujours de l'eau à chauffer.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "eau",
+     "appartement"
+    ],
+    "cue": "« Quand il était étudiant » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -226,6 +240,34 @@
      "feu"
     ],
     "cue": "« Dès que » + futur : événement à venir, non daté → futur simple"
+   },
+   {
+    "id": "mettre.ind.futur.r3.01",
+    "text": "Un jour, quand tu organiseras une conférence, tu ___ au point une méthode.",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "méthode"
+    ],
+    "cue": "« Un jour » : avenir lointain → futur simple"
+   },
+   {
+    "id": "mettre.ind.futur.r3.03",
+    "text": "Ce sera difficile, mais quand je dirigerai l'entreprise, je ___ en place une meilleure gestion.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "difficile",
+     "gestion"
+    ],
+    "cue": "« quand je dirigerai » : projet lointain → futur simple"
    }
   ],
   "subj.present": [
@@ -418,6 +460,48 @@
      "crème"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r3.03",
+    "text": "Si notre patron nous augmentait, nous ___ la moitié de la prime de côté.",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patron",
+     "moitié"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r3.04",
+    "text": "Dans un monde idéal, tu ___ de l'argent en réserve pour tes week-ends à la campagne.",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "réserve",
+     "week-end"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r3.07",
+    "text": "Au cas où il pleuvrait, vous ne ___ pas la table dehors avec vos proches.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "table",
+     "proche"
+    ],
+    "cue": "« Au cas où » : éventualité → conditionnel présent"
    }
   ]
  }

@@ -493,6 +493,34 @@
      "ordinateur"
     ],
     "cue": "« Si » + imparfait (« lâchait ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "voir.cond.present.r3.08",
+    "text": "Ma sœur pensait que la famille ___ mal cette gestion à la fin de l'année.",
+    "verb": "voir",
+    "person": 2,
+    "subject": "la famille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "gestion"
+    ],
+    "cue": "« pensait que » : projet futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "voir.cond.present.r3.04",
+    "text": "Si le loyer était moins cher, nous ___ plus de concerts.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "loyer",
+     "concert"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

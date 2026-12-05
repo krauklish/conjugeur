@@ -134,6 +134,20 @@
      "voiture"
     ],
     "cue": "« Soudain » : événement brusque et unique → passé composé"
+   },
+   {
+    "id": "venir.ind.pc.r3.02",
+    "text": "Hier, je ___ chez ma mère, fière de mon nouveau poste.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "fier"
+    ],
+    "cue": "« Hier » : événement passé unique et daté → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -208,6 +222,20 @@
      "gens"
     ],
     "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "venir.ind.imparfait.r3.01",
+    "text": "Quand vous étiez enfants, vous ___ souvent chez votre mère le dimanche.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "souvent"
+    ],
+    "cue": "« Quand vous étiez enfants » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [

@@ -57,6 +57,20 @@
      "voiture"
     ],
     "cue": "« Chaque fois que » : fait répété, général → présent"
+   },
+   {
+    "id": "croire.ind.present.r3.02",
+    "text": "Depuis trois mois, nous ne ___ plus à leur gestion, vraiment mauvaise.",
+    "verb": "croire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gestion",
+     "mauvais"
+    ],
+    "cue": "« Depuis trois mois » : durée qui dure encore → présent"
    }
   ],
   "ind.pc": [
@@ -88,6 +102,34 @@
      "voiture"
     ],
     "cue": "« Trois fois » : nombre précis d'événements bornés → passé composé"
+   },
+   {
+    "id": "croire.ind.pc.r3.04",
+    "text": "Trois fois, tu ___ voir ta photo dans l'émission.",
+    "verb": "croire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "photo",
+     "émission"
+    ],
+    "cue": "« Trois fois » : nombre précis d'événements bornés → passé composé"
+   },
+   {
+    "id": "croire.ind.pc.r3.02",
+    "text": "D'abord, la conférence nous a semblé longue, puis nous ___ que le voyage était annulé.",
+    "verb": "croire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conférence",
+     "voyage"
+    ],
+    "cue": "« D'abord » + « puis » : suite d'actions bornées → passé composé"
    }
   ],
   "ind.imparfait": [

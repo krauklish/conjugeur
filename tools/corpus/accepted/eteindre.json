@@ -44,6 +44,34 @@
      "boule"
     ],
     "cue": "« En ce moment » : action en cours aujourd'hui → présent"
+   },
+   {
+    "id": "eteindre.ind.present.r3.02",
+    "text": "Tu es méticuleux : avant chaque concert, tu ___ ton téléphone.",
+    "verb": "éteindre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "méticuleux",
+     "concert"
+    ],
+    "cue": "« avant chaque concert » : habitude répétée → présent"
+   },
+   {
+    "id": "eteindre.ind.present.r3.03",
+    "text": "Après chaque émission, Hélène ___ la télé : c'est sa méthode pour dormir.",
+    "verb": "éteindre",
+    "person": 2,
+    "subject": "Hélène",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "émission",
+     "méthode"
+    ],
+    "cue": "« Après chaque émission » : habitude répétée → présent"
    }
   ],
   "ind.pc": [
@@ -253,6 +281,20 @@
      "téléphone"
     ],
     "cue": "« Quand vous arriverez au Japon » : moment futur → futur simple"
+   },
+   {
+    "id": "eteindre.ind.futur.r3.02",
+    "text": "Dans dix ans, tu ___ les lumières de ton propre restaurant, et tu seras fier.",
+    "verb": "éteindre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fier",
+     "restaurant"
+    ],
+    "cue": "« Dans dix ans » : projet lointain → futur simple"
    }
   ],
   "subj.present": [
@@ -312,6 +354,20 @@
      "feu"
     ],
     "cue": "« Il ne faut pas que » : interdiction actuelle → subjonctif présent"
+   },
+   {
+    "id": "eteindre.subj.present.r3.04",
+    "text": "Pour que la facture de nos parents baisse, il faut que nous ___ la lumière maintenant.",
+    "verb": "éteindre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "facture",
+     "parents"
+    ],
+    "cue": "« il faut que » : obligation → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -402,6 +458,20 @@
      "repas"
     ],
     "cue": "« si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "eteindre.cond.present.r3.01",
+    "text": "Si ma sœur partait en voyage, elle ___ toutes les lumières de son appartement.",
+    "verb": "éteindre",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "appartement"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

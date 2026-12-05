@@ -256,6 +256,20 @@
      "printemps"
     ],
     "cue": "« Quand j'étais jeune » : habitude passée → imparfait"
+   },
+   {
+    "id": "prendre.ind.imparfait.r3.04",
+    "text": "Quand nous étions petits, nous ___ le temps d'aller au musée avant le concert.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "concert"
+    ],
+    "cue": "« Quand nous étions petits » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -407,6 +421,20 @@
      "magasin"
     ],
     "cue": "« Il faut que » + « ce soir » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "prendre.subj.present.r3.02",
+    "text": "Il est important que mes collègues ___ part à la conférence avec le patron demain.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conférence",
+     "patron"
+    ],
+    "cue": "« Il est important que » + « demain » : nécessité future → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -479,6 +507,20 @@
      "prix"
     ],
     "cue": "« Est-ce qu'il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prendre.subj.passe.r3.01",
+    "text": "Ça m'étonnerait que mes collègues ___ rendez-vous avec le patron hier.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rendez-vous",
+     "patron"
+    ],
+    "cue": "« Ça m'étonnerait que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

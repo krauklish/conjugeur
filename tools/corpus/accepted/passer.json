@@ -299,6 +299,20 @@
      "histoire"
     ],
     "cue": "« Quand mes neveux seront grands » : moment futur lointain → futur simple"
+   },
+   {
+    "id": "passer.ind.futur.r3.05",
+    "text": "Dans dix ans, Marc ___ ses vacances dans un endroit calme et naturel.",
+    "verb": "passer",
+    "person": 2,
+    "subject": "Marc",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "calme",
+     "naturel"
+    ],
+    "cue": "« Dans dix ans » : projet lointain → futur simple"
    }
   ],
   "subj.present": [
@@ -446,6 +460,21 @@
      "fête"
     ],
     "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "passer.cond.present.r3.07",
+    "text": "Dans un monde idéal, mes parents ___ longtemps à la campagne, dans le calme.",
+    "verb": "passer",
+    "person": 5,
+    "subject": "mes parents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "longtemps",
+     "calme"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
    }
   ],
   "subj.passe": [
@@ -480,6 +509,51 @@
      "conseil"
     ],
     "cue": "« Il est possible que » + « dimanche dernier » : hypothèse sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "passer.subj.passe.r3.08",
+    "text": "Bien que vous ___ une soirée difficile au restaurant hier, vous avez gardé le sourire.",
+    "verb": "passer",
+    "person": 4,
+    "aux": "avoir",
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "difficile",
+     "restaurant"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "passer.subj.passe.r3.07",
+    "text": "Je doute que nos gentils voisins ___ dans le jardin hier.",
+    "verb": "passer",
+    "person": 5,
+    "aux": "être",
+    "subject": "nos gentils voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gentil",
+     "jardin"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "passer.subj.passe.r3.10",
+    "text": "Je suis triste que nous ___ Noël loin de la famille l'an dernier.",
+    "verb": "passer",
+    "person": 3,
+    "aux": "avoir",
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "triste",
+     "famille"
+    ],
+    "cue": "« Je suis triste que » + « l'an dernier » : regret d'un fait passé → subjonctif passé"
    }
   ]
  }

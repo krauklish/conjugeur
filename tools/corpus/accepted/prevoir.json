@@ -327,6 +327,20 @@
      "histoire"
     ],
     "cue": "« Quand le professeur sera prêt » : moment futur → futur simple"
+   },
+   {
+    "id": "prevoir.ind.futur.r3.05",
+    "text": "Quand vos enfants seront grands, est-ce que vous ___ une méthode pour classer les photos ?",
+    "verb": "prévoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "méthode",
+     "photo"
+    ],
+    "cue": "« Quand vos enfants seront grands » : moment lointain, pas encore arrivé → futur simple"
    }
   ],
   "subj.present": [
@@ -401,6 +415,20 @@
      "prix"
     ],
     "cue": "« Maintenant » + « il faut que » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "prevoir.subj.present.r3.05",
+    "text": "Demain, mes frères veulent que leurs enfants ___ une visite du musée après le dîner.",
+    "verb": "prévoir",
+    "person": 5,
+    "subject": "leurs enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "dîner"
+    ],
+    "cue": "« veulent que » : souhait pour demain, action à venir → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -461,6 +489,35 @@
      "gens"
     ],
     "cue": "« je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prevoir.subj.passe.r3.07",
+    "text": "Est-ce qu'il est possible que leurs enfants ___ un voyage au Royaume-Uni le week-end dernier ?",
+    "verb": "prévoir",
+    "person": 5,
+    "subject": "leurs enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voyage",
+     "Royaume-Uni",
+     "week-end"
+    ],
+    "cue": "« il est possible que » + « le week-end dernier » : hypothèse sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prevoir.subj.passe.r3.03",
+    "text": "Je suis content que, hier, tu ___ une conférence sur la gestion.",
+    "verb": "prévoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "gestion"
+    ],
+    "cue": "« Je suis content que » + « hier » : émotion sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -508,6 +565,20 @@
      "écouteurs"
     ],
     "cue": "« Si » + imparfait (« partait ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "prevoir.cond.present.r3.05",
+    "text": "Dans un monde idéal, les employés ___ une cueillette de fraises pour leur famille.",
+    "verb": "prévoir",
+    "person": 5,
+    "subject": "les employés",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cueillette",
+     "famille"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

@@ -30,6 +30,20 @@
      "hôpital"
     ],
     "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "reconstruire.ind.present.r3.06",
+    "text": "Tu es fier quand tu ___ juste, et le patron l'admet.",
+    "verb": "prédire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fier",
+     "patron"
+    ],
+    "cue": "« quand tu » : vérité habituelle, répétée → présent"
    }
   ],
   "ind.imparfait": [
@@ -90,6 +104,21 @@
      "aujourd'hui"
     ],
     "cue": "« Avant » : habitude passée → imparfait"
+   },
+   {
+    "id": "reconstruire.ind.imparfait.r3.02",
+    "text": "— À l'époque, nous ___ souvent ce vieux mur en pierre, c'était ennuyeux.",
+    "verb": "reconstruire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "souvent",
+     "pierre",
+     "ennuyeux"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -134,6 +163,20 @@
      "promenade"
     ],
     "cue": "« Quand » + futur (« fera ») : action future liée à une condition → futur simple"
+   },
+   {
+    "id": "reconstruire.ind.futur.r3.02",
+    "text": "Dans dix ans, un vrai expert ___ que l'avenir du musée sera difficile.",
+    "verb": "prédire",
+    "person": 2,
+    "subject": "un vrai expert",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "difficile"
+    ],
+    "cue": "« Dans dix ans » : prédiction lointaine → futur simple"
    }
   ],
   "subj.present": [
@@ -178,6 +221,20 @@
      "ukrainien"
     ],
     "cue": "« Est-ce qu'il faut que » + « maintenant » : obligation présente → subjonctif présent"
+   },
+   {
+    "id": "reconstruire.subj.present.r3.04",
+    "text": "Il faut que vous ___ maintenant la fin de l'émission, sans faire d'erreur.",
+    "verb": "prédire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "émission",
+     "erreur"
+    ],
+    "cue": "« Il faut que » + « maintenant » : nécessité présente → subjonctif présent"
    }
   ],
   "cond.present": [
@@ -194,6 +251,20 @@
      "acier"
     ],
     "cue": "« Si » + imparfait (« détruisait ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "reconstruire.cond.present.r3.06",
+    "text": "Le cuisinier est triste ; à ta place, je ___ la cuisine.",
+    "verb": "reconstruire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "triste"
+    ],
+    "cue": "« à ta place » : conseil hypothétique → conditionnel présent"
    }
   ],
   "ind.pc": [
@@ -226,6 +297,79 @@
      "bon"
     ],
     "cue": "« Hier » : événement unique et terminé → passé composé"
+   },
+   {
+    "id": "reconstruire.ind.pc.r3.10",
+    "text": "Hier soir, tu ___ une mauvaise surprise : la facture du dîner était énorme.",
+    "verb": "prédire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mauvais",
+     "facture",
+     "dîner"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "reconstruire.ind.pc.r3.01",
+    "text": "Après l'incendie, le cuisinier méticuleux ___ sa cuisine en trois mois.",
+    "verb": "reconstruire",
+    "person": 2,
+    "subject": "le cuisinier méticuleux",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "méticuleux"
+    ],
+    "cue": "« en trois mois » : durée bornée, travail achevé → passé composé"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "reconstruire.subj.passe.r3.06",
+    "text": "Je suis ravi que tu ___ la maison de ta mère après l'inondation, samedi dernier.",
+    "verb": "reconstruire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "samedi"
+    ],
+    "cue": "« Je suis ravi que » + « samedi dernier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "reconstruire.subj.passe.r3.03",
+    "text": "Je suis fier que vous ___ le gagnant de l'émission hier.",
+    "verb": "prédire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fier",
+     "émission"
+    ],
+    "cue": "« Je suis fier que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "reconstruire.subj.passe.r3.09",
+    "text": "Je doute que les ouvriers ___ le musée hier, car ils étaient malades.",
+    "verb": "reconstruire",
+    "person": 5,
+    "subject": "les ouvriers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "malade"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ]
  }

@@ -118,6 +118,34 @@
      "musique"
     ],
     "cue": "« Tout à coup » : événement soudain et unique → passé composé"
+   },
+   {
+    "id": "devoir.ind.pc.r3.03",
+    "text": "Ce matin, vous ___ attendre le bus longtemps.",
+    "verb": "devoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bus",
+     "longtemps"
+    ],
+    "cue": "« Ce matin » : événement passé unique → passé composé"
+   },
+   {
+    "id": "devoir.ind.pc.r3.02",
+    "text": "Une seule fois, à la cueillette, tu ___ rester tard pour finir les pommes.",
+    "verb": "devoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "tard"
+    ],
+    "cue": "« Une seule fois » : événement unique et borné → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -192,6 +220,20 @@
      "vite"
     ],
     "cue": "« Chaque matin » : habitude passée → imparfait"
+   },
+   {
+    "id": "devoir.ind.imparfait.r3.05",
+    "text": "Quand vous étiez étudiants, chaque week-end, vous ___ nettoyer l'appartement avant le concert.",
+    "verb": "devoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "appartement",
+     "concert"
+    ],
+    "cue": "« Quand vous étiez étudiants » : époque passée, habitude → imparfait"
    }
   ],
   "ind.futur": [
@@ -223,6 +265,20 @@
      "concours"
     ],
     "cue": "« Un jour » : moment futur indéfini → futur simple"
+   },
+   {
+    "id": "devoir.ind.futur.r3.07",
+    "text": "Un jour, quand tu habiteras seul, tu ___ préparer tes dîners, et ce sera difficile.",
+    "verb": "devoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dîner",
+     "difficile"
+    ],
+    "cue": "« quand » + futur : situation future après une condition → futur simple"
    }
   ],
   "subj.present": [
@@ -254,6 +310,35 @@
      "thé"
     ],
     "cue": "« Bien que » + « ce soir » : concession sur un fait futur → subjonctif présent"
+   },
+   {
+    "id": "devoir.subj.present.r3.12",
+    "text": "Il est dommage que mes voisins ___ quitter leur appartement demain, à cause d'une erreur.",
+    "verb": "devoir",
+    "person": 5,
+    "subject": "mes voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "appartement",
+     "demain",
+     "erreur"
+    ],
+    "cue": "« Il est dommage que » : regret sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "devoir.subj.present.r3.09",
+    "text": "Je doute que tu ___ prendre le train pour ton entretien demain.",
+    "verb": "devoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "train",
+     "entretien"
+    ],
+    "cue": "« Je doute que » : doute sur un fait à venir (demain) → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -360,6 +445,20 @@
      "fils"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "devoir.cond.present.r3.05",
+    "text": "Dans un monde idéal, tu ___ être moins occupé et passer du temps avec ta famille.",
+    "verb": "devoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "occupé",
+     "famille"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

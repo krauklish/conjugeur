@@ -59,6 +59,20 @@
      "pareil"
     ],
     "cue": "« Quand il fait beau » : fait habituel, vrai maintenant → présent"
+   },
+   {
+    "id": "cueillir.ind.present.r3.03",
+    "text": "Quand je vais en forêt, je ___ des fougères selon la méthode de mon grand-père.",
+    "verb": "cueillir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fougère",
+     "méthode"
+    ],
+    "cue": "« Quand je vais en forêt » : habitude actuelle → présent"
    }
   ],
   "ind.pc": [
@@ -351,6 +365,20 @@
      "professeur"
     ],
     "cue": "« Demain » + « il faut que » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "cueillir.subj.present.r3.05",
+    "text": "Il est possible que nous ___ des fleurs demain, seuls, pour une photo.",
+    "verb": "cueillir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "seul",
+     "photo"
+    ],
+    "cue": "« Il est possible que » : doute sur une action future → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -409,6 +437,20 @@
      "montagne"
     ],
     "cue": "« Hier » + « je ne crois pas que » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "cueillir.subj.passe.r3.01",
+    "text": "Je doute que tu ___ des fraises à la cueillette hier, tu étais trop occupé.",
+    "verb": "cueillir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "occupé"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur une action passée → subjonctif passé"
    }
   ],
   "cond.present": [
