@@ -27,6 +27,15 @@ Check each sentence for:
   equally correct in the brackets, say so: that is a reason to reject.
 - inside one batch: two sentences that are the same idea reworded (reject the weaker one).
 
+- **slips seen in earlier batches** (check each sentence for them): a frame that contradicts its
+  subject (« À ta place, elle… »); a passé composé of a state with « hier » that nobody would say;
+  a pronoun with no antecedent; an inverted or imperative form in the blank; a futur sentence where
+  the présent also fits (« demain », « ce week-end », a promise); colloquial contractions (« t'as »,
+  « y a ») in an otherwise standard corpus; a verb used in a construction it does not have; a
+  lemma dropped in only to fill the menu.
+- judge **every sentence yourself by reading it**; do not write a program that guesses. The sentences
+  of one batch are sorted by pattern and form: compare neighbours for the same idea.
+
 Verdicts:
 
 - `ok`: correct, natural, B1, cue right. Minor taste is not a defect. You may supply a corrected
