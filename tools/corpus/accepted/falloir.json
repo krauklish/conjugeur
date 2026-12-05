@@ -256,6 +256,20 @@
      "ordinateur"
     ],
     "cue": "« Quand mon fils adolescent aura » : quand + futur, avenir → futur simple"
+   },
+   {
+    "id": "falloir.ind.futur.r4.03",
+    "text": "Dans dix ans, quand le frigo tombera en panne, il ___ demander l'avis d'un technicien.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frigo",
+     "avis"
+    ],
+    "cue": "« Dans dix ans » + « quand » + « tombera » : échéance lointaine → futur simple"
    }
   ],
   "subj.present": [

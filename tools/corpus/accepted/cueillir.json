@@ -379,6 +379,20 @@
      "photo"
     ],
     "cue": "« Il est possible que » : doute sur une action future → subjonctif présent"
+   },
+   {
+    "id": "cueillir.subj.present.r4.01",
+    "text": "À ton avis, est-ce qu'il faut que ton frère ___ des champignons cet automne ?",
+    "verb": "cueillir",
+    "person": 2,
+    "subject": "ton frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "automne"
+    ],
+    "cue": "« il faut que » : obligation à venir → subjonctif présent"
    }
   ],
   "subj.passe": [

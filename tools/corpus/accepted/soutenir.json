@@ -223,6 +223,20 @@
      "hiver"
     ],
     "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "soutenir.ind.imparfait.r4.05",
+    "text": "Franchement, avant, le parti ___ toujours la construction du pont.",
+    "verb": "soutenir",
+    "person": 2,
+    "subject": "le parti",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "parti",
+     "pont"
+    ],
+    "cue": "« avant » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -457,6 +471,20 @@
      "banlieue"
     ],
     "cue": "« doutes que » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "soutenir.subj.passe.r4.03",
+    "text": "Bien que j'___ le projet du lac hier, la mairie n'a pas donné d'argent.",
+    "verb": "soutenir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lac",
+     "argent"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

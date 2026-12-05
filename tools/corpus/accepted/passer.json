@@ -150,6 +150,22 @@
      "grand"
     ],
     "cue": "« Ce jour-là » : fait ponctuel et unique → passé composé"
+   },
+   {
+    "id": "passer.ind.pc.r4.05",
+    "text": "Samedi dernier, nous ___ par la forêt avant de visiter le palais.",
+    "verb": "passer",
+    "person": 3,
+    "aux": "être",
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "samedi",
+     "forêt",
+     "palais"
+    ],
+    "cue": "« Samedi dernier » : trajet unique terminé → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -224,6 +240,20 @@
      "drôle"
     ],
     "cue": "« Quand vous habitiez en Corée » : habitude passée → imparfait"
+   },
+   {
+    "id": "passer.ind.imparfait.r4.06",
+    "text": "Pendant que nous ___ nos vacances à la campagne, une branche est tombée.",
+    "verb": "passer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vacances",
+     "branche"
+    ],
+    "cue": "« Pendant que » : action de fond pendant un fait passé → imparfait"
    }
   ],
   "ind.futur": [

@@ -71,6 +71,20 @@
      "mauvais"
     ],
     "cue": "« Depuis trois mois » : durée qui dure encore → présent"
+   },
+   {
+    "id": "croire.ind.present.r4.06",
+    "text": "En ce moment, je ___ que la classe économique de cet avion est pleine.",
+    "verb": "croire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "classe",
+     "avion"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
    }
   ],
   "ind.pc": [

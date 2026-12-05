@@ -386,6 +386,20 @@
      "repas"
     ],
     "cue": "« Il est important que » + « maintenant » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "voir.subj.present.r4.03",
+    "text": "Il faut absolument que vous ___ la montagne cet été.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "montagne",
+     "été"
+    ],
+    "cue": "« Il faut absolument que » : obligation pour un futur proche → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -461,6 +475,20 @@
      "marché"
     ],
     "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "voir.subj.passe.r4.06",
+    "text": "Bien que j'___ le pont l'automne dernier, je ne m'en souviens plus.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pont",
+     "automne"
+    ],
+    "cue": "« Bien que » + « l'automne dernier » : concession sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

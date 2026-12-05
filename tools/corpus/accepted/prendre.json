@@ -345,6 +345,20 @@
      "lentement"
     ],
     "cue": "« Dès que je serai libre » : action future après un événement → futur simple"
+   },
+   {
+    "id": "prendre.ind.futur.r4.05",
+    "text": "Dans quelques années, quand mes voisines seront libres, elles ___ l'avion pour Lisbonne.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "avion",
+     "libre"
+    ],
+    "cue": "« Dans quelques années » : projet lointain → futur simple"
    }
   ],
   "subj.present": [
@@ -580,6 +594,20 @@
      "matin"
     ],
     "cue": "« à ma place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r4.05",
+    "text": "Si mes amies avaient plus de temps, elles ___ une décision mieux réfléchie pour leur avenir.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "décision",
+     "avenir"
+    ],
+    "cue": "« Si » + imparfait (« avaient ») : hypothèse → conditionnel présent"
    }
   ]
  }

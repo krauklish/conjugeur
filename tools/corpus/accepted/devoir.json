@@ -279,6 +279,20 @@
      "difficile"
     ],
     "cue": "« quand » + futur : situation future après une condition → futur simple"
+   },
+   {
+    "id": "devoir.ind.futur.r4.10",
+    "text": "Dès que la vieille branche sera tombée, nous ne ___ plus la surveiller.",
+    "verb": "devoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "branche",
+     "vieux"
+    ],
+    "cue": "« Dès que » + futur (« sera tombée ») : moment futur → futur simple"
    }
   ],
   "subj.present": [
@@ -339,6 +353,20 @@
      "entretien"
     ],
     "cue": "« Je doute que » : doute sur un fait à venir (demain) → subjonctif présent"
+   },
+   {
+    "id": "devoir.subj.present.r4.06",
+    "text": "Il est possible que vous ___ arrêter l'escalade ce soir si vous êtes malade.",
+    "verb": "devoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "malade"
+    ],
+    "cue": "« il est possible que » + « ce soir » : hypothèse présente → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -459,6 +487,20 @@
      "famille"
     ],
     "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "devoir.cond.present.r4.05",
+    "text": "Si la météo était mauvaise, nous ___ annuler nos vacances au lac.",
+    "verb": "devoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vacances",
+     "lac"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse → conditionnel présent"
    }
   ]
  }

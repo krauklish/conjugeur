@@ -72,6 +72,21 @@
      "Royaume-Uni"
     ],
     "cue": "« Aujourd'hui » : fait vrai aujourd'hui → présent"
+   },
+   {
+    "id": "savoir.ind.present.r4.02",
+    "text": "Depuis des années, vous ___ que votre nièce adore les repas festifs et le bon vin.",
+    "verb": "savoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "nièce",
+     "festif",
+     "vin"
+    ],
+    "cue": "« Depuis des années » : durée qui dure encore → présent"
    }
   ],
   "ind.pc": [
@@ -204,6 +219,20 @@
      "soupe"
     ],
     "cue": "« À l'époque » : situation passée, description → imparfait"
+   },
+   {
+    "id": "savoir.ind.imparfait.r4.03",
+    "text": "À l'époque, vous ne ___ pas quoi faire de votre avenir, et parfois vous paniquiez.",
+    "verb": "savoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "avenir",
+     "parfois"
+    ],
+    "cue": "« À l'époque » : situation passée décrite → imparfait"
    }
   ],
   "ind.futur": [
@@ -278,6 +307,20 @@
      "drôle"
     ],
     "cue": "« Quand » + futur : moment futur → futur simple"
+   },
+   {
+    "id": "savoir.ind.futur.r4.05",
+    "text": "Un jour, Léa ___ faire la cuisine, à mon avis.",
+    "verb": "savoir",
+    "person": 2,
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "cuisine",
+     "avis"
+    ],
+    "cue": "« Un jour » : moment futur indéterminé → futur simple"
    }
   ],
   "subj.present": [

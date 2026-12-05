@@ -72,6 +72,20 @@
      "méthode"
     ],
     "cue": "« Après chaque émission » : habitude répétée → présent"
+   },
+   {
+    "id": "eteindre.ind.present.r4.02",
+    "text": "Quand ma nièce s'endort devant la télé, j'___ parfois la lumière du salon.",
+    "verb": "éteindre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "parfois"
+    ],
+    "cue": "« parfois » : action habituelle → présent"
    }
   ],
   "ind.pc": [
@@ -427,6 +441,20 @@
      "matin"
     ],
     "cue": "« Il est possible que » + « hier matin » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r4.06",
+    "text": "C'est dommage que tu ___ la télé devant ton fils, le mois dernier.",
+    "verb": "éteindre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "mois"
+    ],
+    "cue": "« C'est dommage que » + « le mois dernier » : regret d'un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

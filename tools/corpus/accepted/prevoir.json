@@ -163,6 +163,20 @@
      "adolescent"
     ],
     "cue": "« Hier » : action passée bornée → passé composé"
+   },
+   {
+    "id": "prevoir.ind.pc.r4.02",
+    "text": "D'abord, nous ___ des chaussures solides pour la randonnée, puis nous sommes partis contents.",
+    "verb": "prévoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chaussures",
+     "content"
+    ],
+    "cue": "« D'abord » + « puis » : suite d'actions terminées → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -577,6 +591,20 @@
     "lemmas": [
      "cueillette",
      "famille"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "prevoir.cond.present.r4.08",
+    "text": "Dans un monde idéal, où le billet serait moins cher, je ___ des vacances au soleil.",
+    "verb": "prévoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cher",
+     "vacances"
     ],
     "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
    }

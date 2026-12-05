@@ -311,6 +311,20 @@
      "histoire"
     ],
     "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "convaincre.ind.futur.r4.09",
+    "text": "Dès que mon fils gagnera de l'argent, je le ___ de faire de l'escalade.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "argent",
+     "escalade"
+    ],
+    "cue": "« Dès que » + futur : événement futur attendu → futur simple"
    }
   ],
   "subj.present": [
@@ -475,6 +489,20 @@
      "conseil"
     ],
     "cue": "« Dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "convaincre.subj.passe.r4.05",
+    "text": "Il est possible que vous ___ votre mari de sortir hier malgré le froid.",
+    "verb": "convaincre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "froid"
+    ],
+    "cue": "« Il est possible que » + « hier » : possibilité sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -551,6 +579,20 @@
      "fatigué"
     ],
     "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "convaincre.cond.present.r4.06",
+    "text": "Au cas où grand-père serait malade, nous le ___ de consulter un médecin.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "malade"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
    }
   ]
  }
