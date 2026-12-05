@@ -10,7 +10,8 @@
 //   solve-merge  solvers' answers -> state
 //   review-prep  batches for the language reviewers
 //   review-merge reviewers' verdicts -> state
-//   accept       accepted sentences, in their final order -> accepted/<pattern>.json
+//   accept       the ITEM_SIZE sentences of each item, in their final order -> accepted/<pattern>.json
+//   crop         cuts accepted items down to ITEM_SIZE (once, for the first 8 patterns)
 //   build        accepted/ -> js/data/corpus/*.js and the proofreading file
 //   status       counts per item;  stats: counts per stage and reason
 //
@@ -31,7 +32,7 @@ import { normalizeAnswer } from '../../js/core/french.js';
 import { formTitle } from '../../js/ui/strings.js';
 import { VOCAB } from './vocab.mjs';
 import {
-  PERSON_CODES, ITEM_SIZE, MAX_SAME_OPENING, MAX_SAME_TRIGGER, NEAR_DUPLICATE, scaled,
+  PERSON_CODES, ITEM_SIZE, MAX_SAME_OPENING, MAX_SAME_TRIGGER, NEAR_DUPLICATE,
   slugOf, splitMarked, fillBlank, checkSentence, contentWords, similarity, openingOf, triggerOf, lemmaKey,
   AUX_VERBS, answersOf, personsOfVerbs,
 } from './lib.mjs';
@@ -156,7 +157,7 @@ function plan(args) {
   const pattern = requirePattern(args.pattern);
   const round = Number(args.round ?? 1);
   const target = Number(args.target ?? ITEM_SIZE);
-  const extra = Number(args.extra ?? 1.2); // write more than needed: some will be rejected
+  const extra = Number(args.extra ?? 1.5); // write more than needed: a third to a half of the candidates are rejected
   const forms = args.forms ? String(args.forms).split(',') : FORM_IDS;
   const verbs = patterns.verbsOf(pattern);
   const model = patterns.model(pattern);
@@ -383,42 +384,72 @@ function reviewMerge(args) {
 }
 
 // ── accept: choose and order ───────────────────────────────────────────────
-// Picks up to `target` sentences of an item among the `ok` ones, keeping
-// persons and verbs even and openings and triggers varied; the rest stay in
-// the state as spares.
-function choose(cands, target, verbs) {
-  const chosen = [];
+// An item ships ITEM_SIZE (6) sentences. They are picked among the `ok` ones so that the item is
+// even and varied. Hard limits: only persons the pattern's verbs have, no person or verb more
+// than its even share rounded up (6 sentences: one of each person; a pattern of 20 verbs: no verb
+// twice), no more than MAX_SAME_OPENING with the same three first words or MAX_SAME_TRIGGER
+// with the same trigger. Among what is allowed the lowest score wins:
+//   - a verb already used in the other forms of the pattern (an item is too short to show every
+//     verb, so the seven forms together must),
+//   - a verb or trigger already in this item,
+//   - lemmas already used in the rest of the corpus (so that vocabulary is spread, not repeated),
+//   - a sentence the blind solver hesitated about (it left a note even though it passed),
+//   - for a verb with two auxiliaries, the auxiliary already in this item.
+// Ties keep the order of `pool`. `kept` are sentences already in the item. Returns the sentences
+// added, in the order of `pool`; fewer than needed if the limits leave no candidate.
+export function choose(kept, pool, target, ctx) {
+  let best = [];
+  for (let attempt = 0; attempt < CHOOSE_ATTEMPTS && kept.length + best.length < target; attempt++) {
+    const got = chooseOnce(kept, pool, target, ctx, attempt === 0 ? () => 0 : rng(`choose/${attempt}`));
+    if (got.length > best.length) best = got;
+  }
+  return best.sort((a, b) => pool.indexOf(a) - pool.indexOf(b));
+}
+// A greedy pick can paint itself into a corner (two sentences taking the two allowed « si » cues
+// that another person needed). The first attempt is plain greedy; if it ends short, later ones
+// shake the scores a little (deterministically) and the best result is kept.
+const CHOOSE_ATTEMPTS = 60;
+const JITTER = 4;
+
+function chooseOnce(kept, pool, target, { verbs, persons, verbUse = new Map(), lemmaUse = new Map() }, random) {
+  const chosen = [...kept];
+  const picked = [];
   const count = (f, v) => chosen.filter((c) => f(c) === v).length;
-  const pool = [...cands];
-  const cap = { opening: scaled(MAX_SAME_OPENING, target), trigger: scaled(MAX_SAME_TRIGGER, target) };
-  while (chosen.length < target && pool.length) {
+  const maxEach = (n) => Math.ceil(target / n);
+  const jitter = pool.map(() => random() * JITTER);
+  while (chosen.length < target) {
     let best = -1; let bestScore = Infinity;
     pool.forEach((c, i) => {
-      if (count((x) => openingOf(x.text), openingOf(c.text)) >= cap.opening) return;
-      if (count((x) => triggerOf(x.cue), triggerOf(c.cue)) >= cap.trigger) return;
-      // Fewest of this person and verb so far wins; ties keep the state's order.
-      const score = count((x) => x.person, c.person) * verbs.length + count((x) => x.verb, c.verb) * 6
-        + count((x) => triggerOf(x.cue), triggerOf(c.cue)) * 2;
+      if (picked.includes(i) || !persons.includes(c.person)) return;
+      if (count((x) => x.person, c.person) >= maxEach(persons.length)) return;
+      if (count((x) => x.verb, c.verb) >= maxEach(verbs.length)) return;
+      if (count((x) => openingOf(x.text), openingOf(c.text)) >= MAX_SAME_OPENING) return;
+      if (count((x) => triggerOf(x.cue), triggerOf(c.cue)) >= MAX_SAME_TRIGGER) return;
+      const score = (verbUse.get(c.verb) ?? 0) * 5 + count((x) => x.verb, c.verb) * 3
+        + count((x) => triggerOf(x.cue), triggerOf(c.cue)) * 2
+        + c.lemmas.reduce((sum, l) => sum + (lemmaUse.get(l) ?? 0), 0) * 0.3
+        + (c.solve?.note ? 3 : 0) + (c.aux ? count((x) => x.aux, c.aux) * 4 : 0) + jitter[i];
       if (score < bestScore) { bestScore = score; best = i; }
     });
     if (best < 0) break;
-    chosen.push(pool.splice(best, 1)[0]);
+    picked.push(best);
+    chosen.push(pool[best]);
   }
-  return chosen;
+  return picked.map((i) => pool[i]);
 }
 
-// choose() with the variety caps scaled to what is really chosen. The validator scales its limits
-// to the size of the item as it ships (scaled(limit, n)); an item that falls short of the target
-// would otherwise pass the caps of a full item and fail the validator's, which are tighter.
-// So the target shrinks to the number actually chosen until the two agree.
-export function chooseWithin(cands, target, verbs) {
-  let n = target;
-  for (;;) {
-    const chosen = choose(cands, n, verbs);
-    if (chosen.length >= n) return chosen;
-    n = chosen.length;
-  }
+// How often each lemma is used in the accepted files (of the patterns given), and each verb in a
+// pattern's other forms.
+function lemmaUseOf(patternIds) {
+  const use = new Map();
+  for (const p of patternIds) for (const list of Object.values(loadAccepted(p).forms)) for (const s of list) for (const l of s.lemmas) use.set(l, (use.get(l) ?? 0) + 1);
+  return use;
 }
+const verbUseOf = (acc, exceptForm) => {
+  const use = new Map();
+  for (const [f, list] of Object.entries(acc.forms)) if (f !== exceptForm) for (const s of list) use.set(s.verb, (use.get(s.verb) ?? 0) + 1);
+  return use;
+};
 
 // Final order of an item: each next sentence is the one least like the last
 // few (verb, person, lemmas, opening), so that they interleave.
@@ -451,23 +482,54 @@ const shipFields = (c) => ({ id: c.id, text: c.text, verb: c.verb, person: c.per
 // positions); new ones are appended, arranged among themselves.
 function accept(args) {
   const target = Number(args.target ?? ITEM_SIZE);
+  const lemmaUse = lemmaUseOf(acceptedPatterns());
   for (const pattern of args.pattern ? [requirePattern(args.pattern)] : statePatterns()) {
     const state = loadState(pattern);
     const acc = loadAccepted(pattern);
+    const verbs = patterns.verbsOf(pattern);
     const lines = [];
     for (const form of FORM_IDS) {
       const have = acc.forms[form] ?? [];
       const haveIds = new Set(have.map((s) => s.id));
-      const ok = state.filter((c) => c.form === form && c.status === 'ok');
-      const room = target - have.length;
-      const fresh = room > 0 ? chooseWithin([...have, ...ok.filter((c) => !haveIds.has(c.id))], target, patterns.verbsOf(pattern)).filter((c) => !haveIds.has(c.id)) : [];
-      // choose() was seeded with what is already there, so it balances around it.
+      const ok = state.filter((c) => c.form === form && c.status === 'ok' && !haveIds.has(c.id));
+      const fresh = choose(have, ok, target, { verbs, persons: personsOf(pattern), verbUse: verbUseOf(acc, form), lemmaUse });
       const added = arrange(fresh, rng(`${pattern}/${form}/${have.length}`)).map(shipFields);
+      for (const s of added) for (const l of s.lemmas) lemmaUse.set(l, (lemmaUse.get(l) ?? 0) + 1);
       if (have.length + added.length) acc.forms[form] = [...have, ...added];
-      lines.push(`${form}: ${have.length + added.length} accepted (${added.length} new, ${ok.length - haveIds.size - added.length} spare)`);
+      lines.push(`${form}: ${have.length + added.length} accepted (${added.length} new, ${ok.length - added.length} spare)`);
     }
     writeJson(acceptedPath(pattern), acc);
     console.log(`${patterns.model(pattern)}\n  ${lines.join('\n  ')}`);
+  }
+}
+
+// Cuts every accepted item down to `target` sentences (the item size), choosing as accept does and
+// keeping the survivors in their existing order. The others stay in the state as spares. Used once
+// to bring the first 8 patterns, written at 60 per item, down to 6.
+function crop(args) {
+  const target = Number(args.target ?? ITEM_SIZE);
+  const lemmaUse = new Map();
+  for (const pattern of args.pattern ? [requirePattern(args.pattern)] : acceptedPatterns()) {
+    const acc = loadAccepted(pattern);
+    const byId = new Map(loadState(pattern).map((c) => [c.id, c])); // the state's copy carries the solver's notes
+    const verbs = patterns.verbsOf(pattern);
+    const verbUse = new Map();
+    const lines = [];
+    for (const form of FORM_IDS) {
+      const have = acc.forms[form] ?? [];
+      if (have.length > target) {
+        const pool = have.map((s) => byId.get(s.id) ?? s);
+        const keep = new Set(choose([], pool, target, { verbs, persons: personsOf(pattern), verbUse, lemmaUse }).map((c) => c.id));
+        acc.forms[form] = have.filter((s) => keep.has(s.id));
+      }
+      for (const s of acc.forms[form] ?? []) {
+        verbUse.set(s.verb, (verbUse.get(s.verb) ?? 0) + 1);
+        for (const l of s.lemmas) lemmaUse.set(l, (lemmaUse.get(l) ?? 0) + 1);
+      }
+      lines.push(`${form}: ${have.length} -> ${(acc.forms[form] ?? []).length}`);
+    }
+    writeJson(acceptedPath(pattern), acc);
+    console.log(`${patterns.model(pattern)} (${verbs.length} verb${verbs.length > 1 ? 's' : ''}, ${verbs.filter((v) => verbUse.has(v)).length} met)  ${lines.join('  ')}`);
   }
 }
 
@@ -582,7 +644,7 @@ function printStats() {
 
 const COMMANDS = {
   plan, ingest, 'solve-prep': solvePrep, 'solve-merge': solveMerge, 'review-prep': reviewPrep, 'review-merge': reviewMerge,
-  accept, build, status, stats: printStats,
+  accept, crop, build, status, stats: printStats,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

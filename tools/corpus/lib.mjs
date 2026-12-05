@@ -14,11 +14,13 @@ export const PERSON_CODES = ['1s', '2s', '3s', '1p', '2p', '3p'];
 export const MIN_WORDS = 6;
 export const MAX_WORDS = 18; // the brief asks for 6–16; two words of tolerance
 export const MAX_CUE = 130;
-// Variety limits inside one pattern × form, for a full item of ITEM_SIZE
-// sentences (scaled down for a shorter one, never below 2).
-export const ITEM_SIZE = 60;
-export const MAX_SAME_OPENING = 5; // sentences starting with the same three words
-export const MAX_SAME_TRIGGER = 8; // sentences whose cue quotes the same trigger
+// An item (pattern × form) ships 6 sentences: more than a learner sees before they come round
+// again (about 6 showings in the first two months), and the owner accepts the odd repeat later.
+// The variety limits follow from that size: with 6 sentences, no more than 2 may start with the
+// same three words or quote the same trigger, and persons and verbs are shared out evenly.
+export const ITEM_SIZE = 6;
+export const MAX_SAME_OPENING = 2; // sentences starting with the same three words
+export const MAX_SAME_TRIGGER = 2; // sentences whose cue quotes the same trigger
 export const NEAR_DUPLICATE = 0.6; // Jaccard similarity of the content words
 
 const FORM_IDS = new Set(FORMS.map((f) => f.id));
@@ -227,8 +229,6 @@ export function similarity(a, b) {
 export const openingOf = (text) => wordsOf(text.replace(BLANK, ' ')).slice(0, 3).join(' ');
 export const lemmaKey = (lemmas) => [...lemmas].sort().join(' + ');
 
-// Scales a per-item limit to an item of n sentences.
-export const scaled = (limit, n) => Math.max(2, Math.ceil((limit * n) / ITEM_SIZE));
 
 /**
  * Checks across sentences. `sentences`: [{ id, pattern, form, verb, person,
@@ -253,26 +253,32 @@ export function checkSet(sentences, { verbsOf, personsOf = () => [0, 1, 2, 3, 4,
       if (norm[i] === norm[j]) problems.push(`${list[i].id}: duplicate of ${list[j].id}`);
       else if (similarity(cw[i], cw[j]) >= NEAR_DUPLICATE) problems.push(`${list[i].id}: near-duplicate of ${list[j].id}`);
     }
+    // An item is shorter than the verbs of a big pattern (6 sentences, 20 verbs): what is asked is
+    // that across its seven forms every verb of the pattern turns up.
+    if (balance) {
+      const seen = new Set(list.map((s) => s.verb));
+      for (const v of verbsOf(list[0].pattern)) if (!seen.has(v)) problems.push(`${list[0].pattern}: verb ${v} has no sentence in any form`);
+    }
   }
   for (const [key, list] of Map.groupBy(sentences, (s) => `${s.pattern}|${s.form}`)) {
     const n = list.length;
     const count = (f) => { const m = new Map(); for (const s of list) m.set(f(s), (m.get(f(s)) ?? 0) + 1); return m; };
     for (const [o, k] of count((s) => openingOf(s.text))) {
-      if (k > scaled(MAX_SAME_OPENING, n)) problems.push(`${key}: ${k} sentences start with "${o}"`);
+      if (k > MAX_SAME_OPENING) problems.push(`${key}: ${k} sentences start with "${o}"`);
     }
     for (const [tr, k] of count((s) => triggerOf(s.cue))) {
-      if (k > scaled(MAX_SAME_TRIGGER, n)) problems.push(`${key}: ${k} cues quote « ${tr} »`);
+      if (k > MAX_SAME_TRIGGER) problems.push(`${key}: ${k} cues quote « ${tr} »`);
     }
     if (!balance) continue;
-    // Persons: each of the persons the pattern's verbs have within 40 % of an even share
-    // (a verb like falloir has « il » only: all its sentences are « il »). Verbs: an even
-    // share, give or take one.
+    // Persons: each of the persons the pattern's verbs have gets its even share, rounded down or up
+    // (6 sentences: one each; a verb like falloir has « il » only, so all its sentences are « il »).
+    // Verbs: the same, so a pattern of 20 verbs shows each verb at most once per item.
     const persons = count((s) => s.person);
     const have = personsOf(list[0].pattern);
     for (const p of persons.keys()) if (!have.includes(p)) problems.push(`${key}: person ${PERSON_CODES[p]} does not exist for this pattern`);
     for (const p of have) {
       const k = persons.get(p) ?? 0;
-      if (k < Math.floor((n / have.length) * 0.6) || k > Math.ceil((n / have.length) * 1.4)) problems.push(`${key}: person ${PERSON_CODES[p]} has ${k} of ${n} sentences`);
+      if (k < Math.floor(n / have.length) || k > Math.ceil(n / have.length)) problems.push(`${key}: person ${PERSON_CODES[p]} has ${k} of ${n} sentences`);
     }
     // Auxiliary of a verb that takes either: both must be well represented.
     if (list.some((s) => AUX_VERBS.has(s.verb) && COMPOUND_IDS.has(s.form))) {
@@ -286,7 +292,7 @@ export function checkSet(sentences, { verbsOf, personsOf = () => [0, 1, 2, 3, 4,
     const perVerb = count((s) => s.verb);
     for (const v of verbs) {
       const k = perVerb.get(v) ?? 0;
-      if (k < Math.max(1, Math.floor(n / verbs.length) - 1) || k > Math.ceil(n / verbs.length) + 1) problems.push(`${key}: verb ${v} has ${k} of ${n} sentences`);
+      if (k < Math.floor(n / verbs.length) || k > Math.ceil(n / verbs.length)) problems.push(`${key}: verb ${v} has ${k} of ${n} sentences`);
     }
   }
   return problems;
