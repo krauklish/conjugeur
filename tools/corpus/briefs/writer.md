@@ -192,6 +192,21 @@ imparfait: the frame must be clearly hypothetical or clearly reported from the p
   markers that pull in opposite directions (« demain » and « ma fille l'attendait »).
 - **Imparfait where a summing-up passé composé is possible** (« à l'époque, vous ___ tous vos
   voyages ? », « l'an dernier … parce que tu ___ moins d'eau »).
+- **Modal verbs (pouvoir, vouloir, devoir, savoir) in the passé composé**: « hier » or « samedi
+  dernier » alone also takes the imparfait (« il voulait regarder le match »). What held: the
+  *result* in the same sentence (« elle a enfin pu entrer, puis elle s'est assise »; « ils ont voulu
+  payer, et le vendeur a accepté »), a count (« trois fois »), a sudden change or a decision at a
+  moment (« soudain, il a voulu partir »; « ce jour-là, il n'a pas voulu nous répondre : on a
+  insisté »), a sequence of events (« d'abord… puis… »). A refusal « mais le patron a refusé »
+  after the verb did not: the imparfait fits that too.
+- **Futur simple of aller** (« j'irai », « ils iront »): the présent (« je vais ») or the futur proche
+  passes with a near or dated future. What held: « quand / dès que » + futur, « un jour », « dans dix
+  ans », « tu verras », promises, predictions.
+- **Conditionnel of pouvoir / vouloir**: « si » + imparfait, « à ta place », « sans + nom », « au cas
+  où ». Bare polite requests (« je voudrais », « pourriez-vous ») take the présent too: avoid them.
+- **Menu lemmas**: before writing, check that each lemma you use really appears in the sentence
+  (inflected forms count) and that you listed it in `lemmas`; a lemma that is listed but absent, or
+  a combination already used in the corpus, gets the sentence rejected.
 - **Forced vocabulary**: a menu word dropped at the end of the sentence (« …, avec ton fils »),
   or a pair that makes no real situation (new switches that lower consumption). Choose other
   lemmas from the menu, or leave the slot out.
