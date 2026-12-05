@@ -130,8 +130,9 @@ negation. After adding a verb or frame, run `npm run validate` and read `npm run
 
 For the conjugation patterns that have one, the practice view shows **pre-written sentences**
 instead of generated ones: 6 per pattern × form (since 2026-12-05; written at 60, then cut), written in advance and shipped with the app, so
-they work offline and the app never calls a model. Pilot (2026-12-04): the patterns `parler`
-(regular -er with avoir, 20 verbs) and `être`. Every other pattern still uses the generator above.
+they work offline and the app never calls a model. Which patterns have a corpus is what `js/data/corpus/`
+holds (the pilot of 2026-12-04, `parler` and `être`, then `avoir`, `aller`, `faire`, `dire`, `pouvoir`,
+`vouloir`; the rest are being added); every other pattern still uses the generator above.
 
 **Format.** `js/data/corpus/<pattern>.js` exports `{ pattern, forms: { <formId>: [sentence…] } }`,
 a sentence being `{ t, v, p, x?, g?, n?, c }`: the text with one blank `___`, the verb, the subject's

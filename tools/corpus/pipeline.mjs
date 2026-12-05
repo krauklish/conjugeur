@@ -425,7 +425,8 @@ function chooseOnce(kept, pool, target, { verbs, persons, verbUse = new Map(), l
       if (count((x) => x.verb, c.verb) >= maxEach(verbs.length)) return;
       if (count((x) => openingOf(x.text), openingOf(c.text)) >= MAX_SAME_OPENING) return;
       if (count((x) => triggerOf(x.cue), triggerOf(c.cue)) >= MAX_SAME_TRIGGER) return;
-      const score = (verbUse.get(c.verb) ?? 0) * 5 + count((x) => x.verb, c.verb) * 3
+      // The person count comes first: the cap alone lets a pattern with 5 persons fill 2, 2, 2, 0, 0.
+      const score = count((x) => x.person, c.person) * 10 + (verbUse.get(c.verb) ?? 0) * 5 + count((x) => x.verb, c.verb) * 3
         + count((x) => triggerOf(x.cue), triggerOf(c.cue)) * 2
         + c.lemmas.reduce((sum, l) => sum + (lemmaUse.get(l) ?? 0), 0) * 0.3
         + (c.solve?.note ? 3 : 0) + (c.aux ? count((x) => x.aux, c.aux) * 4 : 0) + jitter[i];

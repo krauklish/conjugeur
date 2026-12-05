@@ -224,3 +224,12 @@ test('every verb of a pattern must turn up somewhere in its seven forms', () => 
   has(none, /verb discuter has no sentence in any form/);
   assert.deepEqual(checkSet(list, { verbsOf: () => ['discuter', 'parler'], personsOf: () => [0, 1, 2, 3, 4, 5] }).filter((p) => /no sentence in any form/.test(p)), []);
 });
+
+test('choose spreads an item over the persons a pattern has even when the cap would allow a lopsided one', () => {
+  // 5 persons, 6 sentences: the cap is 2 each, so 2, 2, 2, 0, 0 would respect it; evenness needs 2, 1, 1, 1, 1.
+  const pool = Array.from({ length: 20 }, (_, i) => ({ id: `c${i}`, verb: 'parler', person: [0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 3, 4, 4][i % 13] ?? 0, text: `Phrase ${i} ${'x'.repeat(i + 1)} ___ ${'y'.repeat(i + 1)}.`, lemmas: [`l${i}`], cue: `« t${i} » : x → présent` }));
+  const picked = choose([], pool, 6, { verbs: ['parler'], persons: [0, 1, 2, 3, 4] });
+  const per = [0, 1, 2, 3, 4].map((p) => picked.filter((c) => c.person === p).length);
+  assert.equal(picked.length, 6);
+  assert.ok(per.every((k) => k >= 1 && k <= 2), `persons ${per}`);
+});
