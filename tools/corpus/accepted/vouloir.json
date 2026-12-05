@@ -1,0 +1,5456 @@
+{
+ "pattern": "~vouloir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "vouloir.ind.present.r1.41",
+    "text": "Chaque fois que le programmeur ___ tester une idée, il demande l'avis de sa famille.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le programmeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "idée",
+     "famille"
+    ],
+    "cue": "« Chaque fois que » : fait répété, habitude → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r3.02",
+    "text": "Tous les hivers, tu ___ partir en voyage, mais tu n'as jamais assez d'argent.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "voyage"
+    ],
+    "cue": "« Tous les hivers » : habitude qui dure encore → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.15",
+    "text": "Depuis un mois, vous ___ quitter cet appartement à cause des mauvaises odeurs.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "appartement",
+     "mauvais"
+    ],
+    "cue": "« Depuis un mois » : situation qui continue → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.08",
+    "text": "Depuis que je suis à l'université, je ___ parfois une trottinette pour aller plus vite.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "université",
+     "trottinette",
+     "parfois"
+    ],
+    "cue": "« Depuis que » : état qui continue aujourd'hui → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.56",
+    "text": "Mes amis sont fatigués, alors ils ___ juste un peu de calme.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "fatigué",
+     "calme"
+    ],
+    "cue": "« sont fatigués » : état actuel qui explique le désir → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.22",
+    "text": "Depuis sa retraite, ma voisine ___ construire une serre près de sa maison.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ma voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "serre",
+     "maison"
+    ],
+    "cue": "« Depuis sa retraite » : situation qui continue → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.10",
+    "text": "Depuis une semaine, tu ne ___ plus utiliser ton nouvel ordinateur.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nouveau",
+     "ordinateur"
+    ],
+    "cue": "« Depuis une semaine » : situation qui dure encore → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r4.03",
+    "text": "Chaque printemps, nous ___ ressortir les vélos, mais il pleut toujours.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "printemps",
+     "vélo"
+    ],
+    "cue": "« Chaque printemps » : habitude répétée → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.30",
+    "text": "Pas maintenant, je suis occupé, je ___ mettre mes écouteurs !",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "occupé",
+     "écouteurs"
+    ],
+    "cue": "« Pas maintenant » : situation du moment → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.22",
+    "text": "Actuellement, les habitants de la rue ___ défendre un projet pour le patrimoine.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les habitants de la rue",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "rue",
+     "projet",
+     "patrimoine"
+    ],
+    "cue": "« Actuellement » : situation du moment → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.19",
+    "text": "Quand il est fatigué, l'infirmier ___ rentrer vite chez lui.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "l'infirmier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fatigué",
+     "infirmier",
+     "vite"
+    ],
+    "cue": "« Quand il est fatigué » : habitude, vérité générale → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r4.05",
+    "text": "Si tu ___ du thé, demande à mon fils : il en fait un excellent.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "thé",
+     "fils"
+    ],
+    "cue": "« Si » + présent : condition réalisable, ordre en principale → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.12",
+    "text": "En ce moment, nous ___ manger des tartes aux prunes avec de la crème fraîche.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "prune",
+     "crème"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.64",
+    "text": "Ces temps-ci, au bureau, vous ___ de l'eau plutôt que des boissons sucrées.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bureau",
+     "eau",
+     "sucré"
+    ],
+    "cue": "« Ces temps-ci » : période actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.33",
+    "text": "Ces deux sportifs ___ toujours la chambre au calme, c'est difficile !",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ces deux sportifs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "sportif",
+     "chambre",
+     "difficile"
+    ],
+    "cue": "« toujours » + « c'est » : habitude constatée maintenant → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.24",
+    "text": "Franchement, il ___ toujours regarder la même émission, ça m'énerve !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "émission"
+    ],
+    "cue": "« ça m'énerve » : habitude agaçante, maintenant → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.48",
+    "text": "D'habitude, en été, tu ne ___ pas prendre le bus pour aller au travail.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "été",
+     "bus",
+     "travail"
+    ],
+    "cue": "« D'habitude » : habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.62",
+    "text": "Actuellement, mon ami ukrainien et moi ___ étudier au Japon, dans une université.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "mon ami ukrainien et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ukrainien",
+     "Japon",
+     "université"
+    ],
+    "cue": "« Actuellement » : projet du moment → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r3.07",
+    "text": "Je ___ souvent aider le gardien de l'école, mais il refuse toujours.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "souvent",
+     "gardien",
+     "école"
+    ],
+    "cue": "« souvent » + « refuse » : habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.55",
+    "text": "Regarde, les enfants ___ prendre le petit-déjeuner à la plage, ils sont contents !",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "petit-déjeuner",
+     "plage",
+     "content"
+    ],
+    "cue": "« Regarde » + « ils sont contents » : scène sous nos yeux → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.17",
+    "text": "En général, vous ___ lire à la bibliothèque jusqu'à la nuit.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bibliothèque",
+     "nuit"
+    ],
+    "cue": "« En général » : habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.02",
+    "text": "Aujourd'hui, tu ___ la chambre libre ou pas ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chambre",
+     "libre"
+    ],
+    "cue": "« Aujourd'hui » : souhait du moment présent → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.09",
+    "text": "Tous les soirs, ma sœur et moi ___ aller au parc, même quand il pleut.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soir",
+     "sœur",
+     "parc"
+    ],
+    "cue": "« Tous les soirs » : habitude répétée → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.16",
+    "text": "Depuis des années, je ___ prendre l'avion avec mon mari, mais il a peur.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "année",
+     "avion",
+     "mari"
+    ],
+    "cue": "« Depuis des années » : situation qui continue → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.51",
+    "text": "Aujourd'hui encore, mes grands-mères ___ une baignoire avec de l'eau bien chaude.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes grands-mères",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "baignoire",
+     "chaud"
+    ],
+    "cue": "« Aujourd'hui encore » : habitude qui dure → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.03",
+    "text": "Mon collègue, il ___ toujours lire le journal pendant la réunion, c'est pénible !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "journal"
+    ],
+    "cue": "« toujours » : habitude qui dure encore → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.40",
+    "text": "Si tu ___ dîner avec le médecin, il faut réserver ce soir.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dîner",
+     "médecin"
+    ],
+    "cue": "« Si » + « il faut » : condition réelle, si + présent → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.23",
+    "text": "Depuis le déménagement, nous ___ abattre cette cloison, car l'équipe manque de place au bureau.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cloison",
+     "équipe",
+     "bureau"
+    ],
+    "cue": "« Depuis le déménagement » : situation qui continue → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.07",
+    "text": "Depuis des mois, Léa et toi ___ apprendre une langue étrangère avec votre voisin.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "Léa et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "langue",
+     "étranger",
+     "voisin"
+    ],
+    "cue": "« Depuis des mois » : désir qui dure encore → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.72",
+    "text": "Actuellement, les infirmiers du quartier ___ un meilleur salaire.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les infirmiers du quartier",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "quartier",
+     "salaire"
+    ],
+    "cue": "« Actuellement » : revendication du moment → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.21",
+    "text": "Chaque année, mon père ___ faire une randonnée, mais ma mère est inquiète.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "année",
+     "randonnée",
+     "inquiet"
+    ],
+    "cue": "« Chaque année » + « est inquiète » : habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.60",
+    "text": "D'habitude, les dimanches ensoleillés, tu ne ___ pas rester à la maison.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dimanche",
+     "ensoleillé"
+    ],
+    "cue": "« D'habitude » : habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.01",
+    "text": "En ce moment, nous ___ faire un album de souvenirs de leur mariage.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "souvenir",
+     "mariage"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r3.03",
+    "text": "Depuis des semaines, vous ___ voir cette émission sur l'architecture avec votre grand-père.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "émission",
+     "architecture",
+     "grand-père"
+    ],
+    "cue": "« Depuis des semaines » : situation qui dure encore → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.66",
+    "text": "Actuellement, les membres du parti ___ une loi sur le travail.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les membres du parti",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "parti",
+     "loi",
+     "travail"
+    ],
+    "cue": "« Actuellement » : situation du moment → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.04",
+    "text": "Depuis son déménagement, le cuisinier ___ une autre ambiance au restaurant.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "déménagement",
+     "cuisinier",
+     "ambiance"
+    ],
+    "cue": "« Depuis » : situation qui dure encore maintenant → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.42",
+    "text": "Depuis que tu apprends le norvégien, tu ___ parler avec ton professeur après chaque cours.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "norvégien",
+     "professeur"
+    ],
+    "cue": "« Depuis que » + « apprends » : situation qui dure → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.58",
+    "text": "Les jours où je suis triste, je ne ___ pas aller à une fête, je reste seul.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "triste",
+     "fête",
+     "seul"
+    ],
+    "cue": "« Les jours où je suis » : habitude, fait répété → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.31",
+    "text": "Quand il fait beau, vous ___ aller à la mer avec votre neveu.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "beau",
+     "mer",
+     "neveu"
+    ],
+    "cue": "« Quand il fait beau » : habitude, fait répété → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.37",
+    "text": "D'habitude, est-ce que les présentateurs ___ des pâtes avant de passer à l'antenne ?",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les présentateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "pâtes"
+    ],
+    "cue": "« D'habitude » : question sur une habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.54",
+    "text": "Tous les mois, Paul ___ aller à un concert, ça le rend heureux.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mois",
+     "concert",
+     "heureux"
+    ],
+    "cue": "« Tous les mois » + « ça le rend » : habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.70",
+    "text": "Parfois, tu ___ tout laisser tomber, tellement ton déménagement est agité.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parfois",
+     "déménagement",
+     "agité"
+    ],
+    "cue": "« Parfois » + « est » : fait répété, situation actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r4.02",
+    "text": "Mon frère me demande : est-ce que je ___ son vieil ordinateur, en ce moment ?",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "ordinateur"
+    ],
+    "cue": "« en ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.18",
+    "text": "Vous ___ toujours aller à la plage même quand il pleut, c'est audacieux !",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "plage",
+     "audacieux",
+     "toujours"
+    ],
+    "cue": "« toujours » + « c'est » : habitude constatée maintenant → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.32",
+    "text": "Quand il fait froid, mes voisins ___ prendre le sentier le plus court.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "froid",
+     "sentier"
+    ],
+    "cue": "« Quand il fait froid » : habitude, fait répété → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r3.06",
+    "text": "D'habitude, Léa et moi, nous ___ manger calmement, mais ce soir il y a trop d'ambiance.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "calmement",
+     "ambiance"
+    ],
+    "cue": "« D'habitude » : habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.07",
+    "text": "Tu ne ___ jamais te lever tôt, même quand ta sœur est malade.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tôt",
+     "sœur",
+     "malade"
+    ],
+    "cue": "« jamais » + « quand ta sœur est » : habitude générale → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.15",
+    "text": "Si Inès ___ faire un stage au Royaume-Uni, il faut s'inscrire cette semaine.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "Royaume-Uni",
+     "semaine"
+    ],
+    "cue": "« Si » + « il faut » : condition réelle, si + présent → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.09",
+    "text": "En ce moment, vous ne ___ pas changer de méthode avant la réunion importante.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "méthode",
+     "réunion",
+     "important"
+    ],
+    "cue": "« En ce moment » : refus actuel → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.20",
+    "text": "Les touristes qui ___ un nouveau parcours doivent s'inscrire.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "qui",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "touriste",
+     "nouveau",
+     "parcours"
+    ],
+    "cue": "« doivent » : règle générale actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.29",
+    "text": "Depuis cette rencontre, je ___ garder le secret de ma démarche.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "rencontre",
+     "secret",
+     "démarche"
+    ],
+    "cue": "« Depuis » : situation qui dure encore → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.27",
+    "text": "Ces jours-ci, tu ___ souvent manger dans la cuisine devant la télé.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "souvent",
+     "cuisine",
+     "télé"
+    ],
+    "cue": "« Ces jours-ci » : période actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.61",
+    "text": "Aujourd'hui, nous ne ___ pas répondre à la lettre de notre voisin.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lettre",
+     "voisin"
+    ],
+    "cue": "« Aujourd'hui » : refus du moment → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.10",
+    "text": "Si vous ___ aller à l'ambassade pour votre mariage, prenez rendez-vous avant.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ambassade",
+     "mariage"
+    ],
+    "cue": "« Si » + impératif : condition réalisable → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r2.25",
+    "text": "Tous les jours, mon mari ___ arriver tôt à l'université, même s'il neige.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon mari",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "tôt",
+     "université"
+    ],
+    "cue": "« Tous les jours » : habitude répétée → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.21",
+    "text": "Le dimanche, je ___ du pain sucré, c'est une habitude.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pain",
+     "sucré",
+     "habitude"
+    ],
+    "cue": "« Le dimanche » + « c'est » : habitude actuelle → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.35",
+    "text": "Chaque fois que la facture arrive, mon grand-père et moi ne ___ pas l'ouvrir.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "mon grand-père et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "facture",
+     "grand-père"
+    ],
+    "cue": "« Chaque fois que » + « arrive » : fait répété → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.03",
+    "text": "En ce moment, je ne ___ voir ni la télé ni mon téléphone.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "télé",
+     "téléphone"
+    ],
+    "cue": "« En ce moment » : état actuel → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.11",
+    "text": "Chaque fois que vous visitez une ville du Royaume-Uni, vous ___ franchement y rester.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ville",
+     "Royaume-Uni",
+     "franchement"
+    ],
+    "cue": "« Chaque fois que » : fait répété, vrai aujourd'hui → présent"
+   },
+   {
+    "id": "vouloir.ind.present.r1.23",
+    "text": "En ce moment, mon frère et moi ___ changer de frigo, car l'entretien coûte cher.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "frigo",
+     "entretien"
+    ],
+    "cue": "« En ce moment » : projet actuel → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "vouloir.ind.pc.r2.11",
+    "text": "Hier, devant le juge, Samir ___ garder le silence, puis il n'a plus dit un mot.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Samir",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "silence",
+     "mot"
+    ],
+    "cue": "« Hier » + « puis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r3.43",
+    "text": "Trois fois, j'___ acheter nos billets ensemble, et trois fois ça a planté !",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "billet",
+     "ensemble"
+    ],
+    "cue": "« Trois fois » : action comptée dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.49",
+    "text": "La semaine dernière, tu ___ fermer la porte de la bibliothèque, et tu es resté dehors !",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "porte",
+     "bibliothèque"
+    ],
+    "cue": "« La semaine dernière » + « tu es resté » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r3.03",
+    "text": "L'an dernier, vous ___ faire de l'escalade deux fois, malgré votre santé fragile.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "escalade",
+     "santé"
+    ],
+    "cue": "« deux fois » : action comptée dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.43",
+    "text": "L'été dernier, nous ___ nettoyer le parc avec toute l'équipe, et ça a marché.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "été",
+     "parc",
+     "équipe"
+    ],
+    "cue": "« L'été dernier » + « ça a marché » : événement terminé dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.51",
+    "text": "Hier, le professeur ___ voir l'adolescent, puis il a appelé ses parents.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le professeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "adolescent"
+    ],
+    "cue": "« Hier » + « puis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.17",
+    "text": "Pourquoi est-ce que j'___ tout à coup sortir dans le jardin par ce froid ?",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jardin",
+     "froid"
+    ],
+    "cue": "« tout à coup » : décision soudaine dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.46",
+    "text": "Un jour, au Japon, mes amis ___ goûter le thé du pays, et ils ont adoré.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Japon",
+     "ami",
+     "thé"
+    ],
+    "cue": "« Un jour » + « ils ont adoré » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r4.02",
+    "text": "Trois fois, nous ___ décorer le sapin dans la cuisine, et trois fois il est tombé.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sapin",
+     "cuisine"
+    ],
+    "cue": "« Trois fois » : événement répété et compté, terminé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.64",
+    "text": "Soudain, mon neveu ___ raconter son histoire.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon neveu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "histoire"
+    ],
+    "cue": "« Soudain » : changement brusque à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r4.24",
+    "text": "Un matin, tu ___ sortir les ordures en chaussures légères, et tu as glissé dans la neige.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ordures",
+     "chaussures"
+    ],
+    "cue": "« Un matin » + « et tu as glissé » : événement et résultat → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.42",
+    "text": "Finalement, les gardiens ___ annuler la randonnée à cause du retard.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les gardiens",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "randonnée",
+     "retard"
+    ],
+    "cue": "« Finalement » : décision prise une fois dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r4.39",
+    "text": "Vous ___ réparer la fenêtre de ma grand-mère, et voilà, le bois est fendu !",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "Vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "fenêtre",
+     "grand-mère",
+     "bois"
+    ],
+    "cue": "« et voilà » : action ponctuelle avec résultat actuel → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r4.37",
+    "text": "Quand j'ai vu le prix du nouveau téléphone, j'___ l'acheter aussitôt.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "prix",
+     "téléphone"
+    ],
+    "cue": "« Quand j'ai vu » + « aussitôt » : réaction immédiate à un événement → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r4.40",
+    "text": "Trois fois, mon ami ___ prendre rendez-vous chez le dentiste, et trois fois il a oublié.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon ami",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "rendez-vous"
+    ],
+    "cue": "« Trois fois » : événement répété et compté, terminé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.21",
+    "text": "Soudain, mon mari et moi ___ quitter le palais : le feu approchait !",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "palais",
+     "feu"
+    ],
+    "cue": "« Soudain » : changement brusque, événement ponctuel → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r3.15",
+    "text": "La semaine dernière, tu ___ offrir un cadeau au gardien, trois fois de suite.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "cadeau",
+     "gardien"
+    ],
+    "cue": "« trois fois de suite » : action comptée dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.10",
+    "text": "Après le mariage, est-ce que vous ___ prendre un café avec ma mère, puis vous êtes partis ?",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mariage",
+     "café",
+     "mère"
+    ],
+    "cue": "« puis vous êtes partis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.08",
+    "text": "Deux fois, j'___ inviter ce collègue à un repas.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "repas"
+    ],
+    "cue": "« Deux fois » : nombre de fois précis dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.11",
+    "text": "Tout à coup, le programmeur ___ abandonner son examen.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le programmeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "examen"
+    ],
+    "cue": "« Tout à coup » : événement soudain dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.32",
+    "text": "Soudain, les citoyens ___ défendre la forêt.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les citoyens",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "citoyen",
+     "forêt"
+    ],
+    "cue": "« Soudain » : changement brusque à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.44",
+    "text": "Hier, tu ___ gagner ce concours, et tu as eu de la chance.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "chance"
+    ],
+    "cue": "« Hier » + « tu as eu » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.22",
+    "text": "Un soir, ma sœur et moi ___ éteindre la télé, puis nous avons parlé jusqu'à minuit.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "télé"
+    ],
+    "cue": "« puis nous avons parlé » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.05",
+    "text": "Deux fois ce matin, j'___ appeler ma mère, mais elle n'a pas répondu.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "mère"
+    ],
+    "cue": "« Deux fois ce matin » : nombre de fois précis dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.01",
+    "text": "Soudain, vous ___ quitter la bibliothèque devant tous ces gens.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bibliothèque",
+     "gens"
+    ],
+    "cue": "« Soudain » : changement brusque à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.28",
+    "text": "Lundi, les voisins ___ voir le gardien, puis ils sont partis.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lundi",
+     "voisin",
+     "gardien"
+    ],
+    "cue": "« puis ils sont partis » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.67",
+    "text": "Finalement, est-ce que tu ___ parler au directeur de ton droit à une pause, hier ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "droit"
+    ],
+    "cue": "« Finalement » + « hier » : action ponctuelle dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.20",
+    "text": "Après mon séjour à l'hôpital, j'___ suivre ce conseil, et j'ai arrêté de fumer.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "conseil"
+    ],
+    "cue": "« et j'ai arrêté » : événement terminé et son résultat → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.16",
+    "text": "Soudain, vous ___ couper la musique, et vous avez appuyé sur l'interrupteur.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "musique",
+     "interrupteur"
+    ],
+    "cue": "« Soudain » : changement brusque, événement ponctuel → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.23",
+    "text": "Hier soir, les professeurs ___ voter la décision, puis ils ont signé.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les professeurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "décision"
+    ],
+    "cue": "« Hier soir » + « puis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r4.25",
+    "text": "Alors tu ___ inviter tous ces gens à la réunion, et personne n'est venu ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gens",
+     "réunion"
+    ],
+    "cue": "« et personne n'est venu » : événement passé avec résultat → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r1.21",
+    "text": "Tout à coup, j'___ m'inscrire au concours d'escalade.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "escalade"
+    ],
+    "cue": "« Tout à coup » : décision soudaine dans le passé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.04",
+    "text": "Lundi dernier, tu ___ poser une question à l'ambassade, puis tu es reparti sans réponse.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lundi",
+     "question",
+     "ambassade"
+    ],
+    "cue": "« Lundi dernier » + « puis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r4.28",
+    "text": "Deux fois, mes collègues ___ quitter cette réunion ennuyeuse, et deux fois le directeur les a retenus.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "ennuyeux",
+     "directeur"
+    ],
+    "cue": "« Deux fois » : événement répété et compté, terminé → passé composé"
+   },
+   {
+    "id": "vouloir.ind.pc.r2.41",
+    "text": "Samedi dernier, j'___ réparer l'interrupteur, puis j'ai demandé de l'aide à mon fils.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "samedi",
+     "interrupteur",
+     "fils"
+    ],
+    "cue": "« Samedi dernier » + « puis » : suite d'événements terminés → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "vouloir.ind.imparfait.r1.08",
+    "text": "Quand nous étions petits, mes sœurs ___ toujours du fromage dans le frigo.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "fromage",
+     "frigo"
+    ],
+    "cue": "« Quand nous étions petits » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.59",
+    "text": "Quand je t'ai retrouvé à la gare, tu ___ absolument finir ton livre avant de partir.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gare",
+     "livre"
+    ],
+    "cue": "« Quand je t'ai retrouvé » : situation en cours au moment d'un événement passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.15",
+    "text": "À l'époque, Paul et moi ___ toujours assister au colloque sur la gestion des déchets.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "Paul et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "gestion"
+    ],
+    "cue": "« À l'époque » + « toujours » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.44",
+    "text": "Quand j'étais petit, je ___ toujours dormir sur le canapé avec la lampe allumée.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "canapé",
+     "lampe"
+    ],
+    "cue": "« Quand j'étais petit » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.54",
+    "text": "Quand elle étudiait l'architecture, Sofia ___ visiter tous les palais d'Europe.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Sofia",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "architecture",
+     "palais"
+    ],
+    "cue": "« Quand elle étudiait » : désir durable dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.32",
+    "text": "Tu sais, quand je travaillais au magasin, les adolescents ___ toujours du lait !",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "magasin",
+     "adolescent",
+     "lait"
+    ],
+    "cue": "« quand je travaillais » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.28",
+    "text": "Quand tu travaillais à la bibliothèque, tu ___ toujours déjeuner au restaurant.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "restaurant"
+    ],
+    "cue": "« Quand tu travaillais » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.58",
+    "text": "Tu te rappelles ? À l'époque, chaque lundi, nous ___ tous quitter le village !",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lundi",
+     "village"
+    ],
+    "cue": "« À l'époque » + « chaque lundi » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.21",
+    "text": "Quand il faisait froid en automne, vous ___ toujours rester sur le canapé.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "froid",
+     "automne",
+     "canapé"
+    ],
+    "cue": "« faisait » + « toujours » : habitude dans un cadre passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.01",
+    "text": "À huit ans, je ___ toujours lire le journal de ma grand-mère !",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "journal",
+     "grand-mère"
+    ],
+    "cue": "« À huit ans » + « toujours » : désir habituel dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.51",
+    "text": "Quand j'étais à l'université, mes amis ___ tous une voiture.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "université",
+     "voiture"
+    ],
+    "cue": "« Quand j'étais » : situation durable dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.20",
+    "text": "Quand tu étais chômeur, tu ___ faire du sport tous les matins.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "sport"
+    ],
+    "cue": "« Quand tu étais chômeur » + « tous les matins » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.29",
+    "text": "Avant sa retraite, Rita ___ toujours rester tard au travail.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Rita",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "tard",
+     "travail"
+    ],
+    "cue": "« Avant sa retraite » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.23",
+    "text": "Quand notre fils était petit, nous ne ___ jamais de télé dans sa chambre.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fils",
+     "télé",
+     "jamais"
+    ],
+    "cue": "« Quand notre fils était petit » + « jamais » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.60",
+    "text": "Petit, je ___ toujours cueillir les prunes du sentier.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "prune",
+     "sentier"
+    ],
+    "cue": "« Petit » + « toujours » : habitude d'enfance dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.71",
+    "text": "Quand vous travailliez au journal, vous ___ tous un bureau près de la fenêtre.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "journal",
+     "bureau"
+    ],
+    "cue": "« Quand vous travailliez » : situation durable dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.24",
+    "text": "Quand tu étais expatrié en Corée, tu ___ toujours goûter les repas de tes voisins.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "Corée",
+     "repas"
+    ],
+    "cue": "« Quand tu étais expatrié » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.67",
+    "text": "Quand le contrôleur est passé, mon neveu ___ justement acheter un billet, mais c'était trop tard.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon neveu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "billet"
+    ],
+    "cue": "« Quand le contrôleur est passé » : action en cours interrompue par un événement → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.66",
+    "text": "Quand mon mari était malade, les médecins ___ qu'il se repose.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les médecins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "malade",
+     "médecin"
+    ],
+    "cue": "« Quand mon mari était malade » : situation en cours dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.65",
+    "text": "Quand j'étais étudiante, je ___ faire un voyage à l'étranger chaque été.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "étranger",
+     "été"
+    ],
+    "cue": "« Quand j'étais étudiante » + « chaque été » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.69",
+    "text": "Dis, il y a dix ans, ton fils et toi ___ devenir programmeurs, non ?",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "ton fils et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fils",
+     "programmeur"
+    ],
+    "cue": "« il y a dix ans » : souhait durable d'une période passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.11",
+    "text": "Quand tu étais étudiant, tu ___ toujours un yaourt après chaque repas.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "yaourt",
+     "repas"
+    ],
+    "cue": "« Quand tu étais étudiant » + « chaque repas » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.17",
+    "text": "Quand nous étions enfants, nous ___ toujours jouer chez le vieux voisin le samedi.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vieux",
+     "samedi"
+    ],
+    "cue": "« Quand nous étions enfants » + « le samedi » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r4.04",
+    "text": "Quand mes parents étaient jeunes, ils ___ toujours voyager en Corée, mais l'argent manquait.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "toujours",
+     "Corée"
+    ],
+    "cue": "« Quand mes parents étaient jeunes » : désir durable dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.25",
+    "text": "Avant, je ___ toujours jouer au hockey ; aujourd'hui, je préfère regarder les matchs.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "aujourd'hui"
+    ],
+    "cue": "« Avant » + « aujourd'hui » : contraste avec le présent, habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.61",
+    "text": "Quand vous étiez enfants, vous ___ toujours jouer au parc, même en hiver !",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "parc",
+     "hiver"
+    ],
+    "cue": "« Quand vous étiez enfants » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.72",
+    "text": "Quand tu vivais en famille dans cette rue, tu ___ toujours aller jouer chez le voisin.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "rue",
+     "voisin"
+    ],
+    "cue": "« Quand tu vivais » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.12",
+    "text": "Quand elle habitait en Hongrie, Zsófia ___ souvent aller voir un match.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Zsófia",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "Hongrie",
+     "match",
+     "souvent"
+    ],
+    "cue": "« Quand elle habitait » + « souvent » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.62",
+    "text": "Dans ma jeunesse, mes grands-parents ___ toujours dîner tôt, dans le silence.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes grands-parents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "dîner",
+     "tôt",
+     "silence"
+    ],
+    "cue": "« Dans ma jeunesse » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.56",
+    "text": "Quand j'habitais à la campagne, je ___ un ordinateur, mais mes parents trouvaient ça trop cher.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "campagne",
+     "ordinateur"
+    ],
+    "cue": "« Quand j'habitais » + « trouvaient » : description d'une période passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.46",
+    "text": "Au collège, ta sœur et toi ne ___ jamais enlever vos écouteurs, malgré la règle.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "ta sœur et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "écouteurs",
+     "règle"
+    ],
+    "cue": "« Au collège » + « jamais » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.70",
+    "text": "Quand tu étais gardien de nuit, tu ___ toujours changer de travail.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "travail"
+    ],
+    "cue": "« Quand tu étais gardien » + « toujours » : désir répété dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.49",
+    "text": "Quand nous étions petits, mon cousin et moi ___ souvent pêcher près du pont.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "mon cousin et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "souvent",
+     "pont"
+    ],
+    "cue": "« Quand nous étions petits » + « souvent » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.06",
+    "text": "Chaque automne, quand nous allions chez eux, ma tante ___ que toute la famille soit là.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ma tante",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "automne",
+     "famille"
+    ],
+    "cue": "« Chaque automne » + « allions » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.48",
+    "text": "Chaque printemps de mon enfance, je ___ aider ma mère dans la serre.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "serre"
+    ],
+    "cue": "« Chaque printemps de mon enfance » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.36",
+    "text": "Quand vous étiez étudiants, vous ___ toujours dépenser votre argent en musique.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "argent",
+     "musique"
+    ],
+    "cue": "« Quand vous étiez étudiants » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.43",
+    "text": "Hé, quand tu étais petit, tu ___ toujours boire de l'eau dans la cuisine, non ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "eau",
+     "cuisine"
+    ],
+    "cue": "« quand tu étais petit » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.33",
+    "text": "Quand nous étions en Hongrie, mes cousins ___ toujours du thé et du gâteau.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "Hongrie",
+     "gâteau",
+     "thé"
+    ],
+    "cue": "« Quand nous étions » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.57",
+    "text": "Quand nous habitions en banlieue, mon voisin et moi ___ toujours partir ensemble le dimanche.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "mon voisin et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "banlieue",
+     "voisin",
+     "ensemble"
+    ],
+    "cue": "« Quand nous habitions » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.04",
+    "text": "Quand il était adolescent, mon frère ne ___ jamais prendre l'avion.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "avion"
+    ],
+    "cue": "« Quand il était adolescent » + « jamais » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.14",
+    "text": "Autrefois, vous ___ être infirmier ou sportif.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "infirmier",
+     "sportif"
+    ],
+    "cue": "« Autrefois » : souhait d'une période passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.42",
+    "text": "Quand j'étais à l'école primaire, je ___ toujours jouer dans le bois voisin.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "école",
+     "bois"
+    ],
+    "cue": "« Quand j'étais » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.31",
+    "text": "Dans mon quartier, quand j'étais gamin, les jeunes ___ tous faire de l'escalade !",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les jeunes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "escalade"
+    ],
+    "cue": "« quand j'étais gamin » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.27",
+    "text": "Avant l'accident, nous ___ vraiment faire cette randonnée.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vraiment",
+     "randonnée"
+    ],
+    "cue": "« Avant l'accident » : désir en cours avant un événement passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.55",
+    "text": "Pendant les vacances de mon enfance, ma grand-mère ___ toujours manger dans le jardin.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ma grand-mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "vacances",
+     "grand-mère",
+     "jardin"
+    ],
+    "cue": "« de mon enfance » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.02",
+    "text": "Autrefois, le dimanche, vous ___ suivre ce sentier.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "dimanche",
+     "sentier"
+    ],
+    "cue": "« Autrefois » + « le dimanche » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.22",
+    "text": "Quand j'étais petit, je ___ être programmeur parce que ça me semblait facile.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "facile"
+    ],
+    "cue": "« Quand j'étais petit » + « semblait » : désir et description passés → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.39",
+    "text": "Quand on était au lycée, tu ___ toujours aller au concert plutôt que regarder la télé.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concert",
+     "télé"
+    ],
+    "cue": "« Quand on était au lycée » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.10",
+    "text": "À l'époque, nos voisins ___ creuser un puits ; c'était leur grand projet.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "nos voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "puits",
+     "projet"
+    ],
+    "cue": "« À l'époque » + « c'était » : description du passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.68",
+    "text": "Dans mon ancien travail, mon chef ___ toujours que je réponde au téléphone.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon chef",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "téléphone"
+    ],
+    "cue": "« ancien travail » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.64",
+    "text": "Autrefois, est-ce que vous ___ toujours aller à la plage le samedi ?",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "plage",
+     "samedi"
+    ],
+    "cue": "« Autrefois » + « toujours » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.26",
+    "text": "Quand nous étions petits, mon frère et moi ___ allumer le feu tout seuls.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "feu",
+     "seul"
+    ],
+    "cue": "« Quand nous étions petits » : désir habituel dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.30",
+    "text": "Hier, quand je t'ai vu au magasin, tu ___ acheter ces chaussures malgré leur prix.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hier",
+     "chaussures",
+     "prix"
+    ],
+    "cue": "« quand je t'ai vu » : désir en cours au moment d'un événement passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.34",
+    "text": "Quand il dirigeait l'usine, mon grand-père ___ toujours que chaque réunion finisse vite.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "réunion",
+     "vite"
+    ],
+    "cue": "« Quand il dirigeait » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.05",
+    "text": "Autrefois, les enfants ___ tous une photo avec ce clown très drôle.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "photo",
+     "drôle"
+    ],
+    "cue": "« Autrefois » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.18",
+    "text": "Quand vous étiez petits, vous ___ toujours le manteau de votre frère.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "manteau",
+     "frère"
+    ],
+    "cue": "« Quand vous étiez petits » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.19",
+    "text": "Quand nous vivions au Japon, ma mère et moi ___ toujours passer l'été au calme.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "ma mère et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "Japon",
+     "mère",
+     "calme"
+    ],
+    "cue": "« Quand nous vivions » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.63",
+    "text": "Adolescente, tu ___ toujours l'avis de tes parents.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "parents"
+    ],
+    "cue": "« Adolescente » + « toujours » : habitude d'une période passée → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r4.05",
+    "text": "Enfant, est-ce que ta sœur ___ toujours son sac près du lit la nuit ?",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ta sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sac",
+     "nuit"
+    ],
+    "cue": "« Enfant » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "vouloir.ind.imparfait.r1.38",
+    "text": "Quand vous étiez cuisiniers au Royaume-Uni, vous ___ tous un meilleur salaire.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cuisinier",
+     "Royaume-Uni",
+     "salaire"
+    ],
+    "cue": "« Quand vous étiez cuisiniers » : désir durable dans le passé → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "vouloir.ind.futur.r1.35",
+    "text": "Tu verras, ce client ___ voir le projet dès qu'on sera en ville.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ce client",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "client",
+     "projet",
+     "ville"
+    ],
+    "cue": "« Tu verras » + « dès qu'on sera » : prédiction → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.58",
+    "text": "Quand tu auras ton propre bureau, tu ___ sûrement prendre ton petit-déjeuner sur place.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bureau",
+     "petit-déjeuner"
+    ],
+    "cue": "« Quand tu auras » : condition à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.32",
+    "text": "Un jour, nous ne ___ plus de sapin artificiel pour le repas de Noël.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sapin",
+     "repas"
+    ],
+    "cue": "« Un jour » : futur indéterminé → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.34",
+    "text": "Un jour ou l'autre, vous ___ poser plein de questions à vos parents.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "question",
+     "parents"
+    ],
+    "cue": "« Un jour ou l'autre » : avenir indéterminé → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.39",
+    "text": "Quand les programmeurs prendront leur retraite, ils ___ vivre près d'une forêt pour leur santé.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "programmeur",
+     "forêt",
+     "santé"
+    ],
+    "cue": "« Quand » + « prendront » : action future → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.53",
+    "text": "Quand j'aurai un pommier, je ___ faire des tartes avec de la crème.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pommier",
+     "crème"
+    ],
+    "cue": "« Quand j'aurai » : condition à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r4.18",
+    "text": "Quand tu auras goûté ce gâteau, tu ne ___ plus jamais de dessert trop sucré.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jamais",
+     "sucré"
+    ],
+    "cue": "« Quand tu auras goûté » : action à venir, la principale se met aussi au futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.11",
+    "text": "Tu verras, ton enfant ___ une trottinette dès qu'il aura sept ans !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ton enfant",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "enfant",
+     "trottinette"
+    ],
+    "cue": "« Tu verras » + « dès qu'il aura » : prédiction → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.28",
+    "text": "Dans vingt ans, vous ___ garder le souvenir de cette rencontre.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "souvenir",
+     "rencontre"
+    ],
+    "cue": "« Dans vingt ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.24",
+    "text": "Dès qu'il fera chaud, ils ___ jouer avec l'eau du jardin.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "eau",
+     "jardin"
+    ],
+    "cue": "« Dès qu'il fera » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r4.21",
+    "text": "Quand nos enfants auront grandi, nous ___ retrouver la photo de la rue où nous habitions.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "photo",
+     "rue"
+    ],
+    "cue": "« Quand nos enfants auront grandi » : action à venir, la principale se met aussi au futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.12",
+    "text": "Une fois que tu auras vu ce film, tu ___ en parler à ton collègue.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "film",
+     "collègue"
+    ],
+    "cue": "« Une fois que » + « auras vu » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.21",
+    "text": "Dès que le concours sera fini, Sofia ___ un repas chaud.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Sofia",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "repas",
+     "chaud"
+    ],
+    "cue": "« Dès que » + « sera fini » : événement à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.42",
+    "text": "Quand vous serez retraités, vous ___ passer vos vacances au village.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "vacances",
+     "village"
+    ],
+    "cue": "« Quand » + « serez » : action future → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.07",
+    "text": "Dans dix ans, les clients ___ tous une trottinette électrique.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les clients",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "client",
+     "trottinette"
+    ],
+    "cue": "« Dans dix ans » : prédiction lointaine → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r4.22",
+    "text": "Dès que j'aurai goûté ta cuisine, je ___ un dîner chez toi chaque semaine !",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cuisine",
+     "dîner"
+    ],
+    "cue": "« Dès que j'aurai goûté » : action à venir, la principale se met aussi au futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r4.12",
+    "text": "Un jour, tu ___ revoir la plage de cet archipel, j'en suis sûr.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "plage",
+     "archipel"
+    ],
+    "cue": "« Un jour » + « j'en suis sûr » : prédiction → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r4.16",
+    "text": "Dès que la réunion sera finie, nous ___ tous rentrer à vélo.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "vélo"
+    ],
+    "cue": "« Dès que » + futur : événement à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.28",
+    "text": "Quand vous serez à Paris, vous ___ faire le tour du palais.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "tour",
+     "palais"
+    ],
+    "cue": "« Quand vous serez » : événement à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.65",
+    "text": "Un jour ou l'autre, mes amis ___ jouer de la musique sur ce pont.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "musique",
+     "pont"
+    ],
+    "cue": "« Un jour ou l'autre » : avenir indéterminé → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.23",
+    "text": "Le jour où j'aurai mon propre restaurant, je ne ___ plus jamais sortir les ordures.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "restaurant",
+     "ordures"
+    ],
+    "cue": "« Le jour où » + « j'aurai » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.02",
+    "text": "Dans dix ans, tu ___ encore développer de nouvelles compétences.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "encore",
+     "compétence"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.12",
+    "text": "Quand nos parents seront trop âgés, nous ___ tous prendre la décision ensemble.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "décision"
+    ],
+    "cue": "« Quand » + « seront » : événement à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.23",
+    "text": "Un jour, ce programmeur ___ une maison près de la mer.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ce programmeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "maison",
+     "mer"
+    ],
+    "cue": "« Un jour » : futur indéterminé → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.05",
+    "text": "Quand vous aurez une famille, est-ce que vous ___ encore faire du sport ?",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "famille",
+     "sport"
+    ],
+    "cue": "« Quand vous aurez » : événement à venir, suite au futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.34",
+    "text": "Quand je serai à la retraite, je ___ un pommier, après toutes ces années en ville.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pommier",
+     "année"
+    ],
+    "cue": "« Quand je serai » : événement à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.06",
+    "text": "Quand tu seras vieux, tu ___ connaître l'histoire de ton pays.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "vieux",
+     "histoire",
+     "pays"
+    ],
+    "cue": "« Quand tu seras » : événement à venir, suite au futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r4.11",
+    "text": "Dès que mes cousins goûteront le pain de ce boulanger, ils ___ y revenir chaque dimanche.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "boulanger"
+    ],
+    "cue": "« Dès que » + futur : événement à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.13",
+    "text": "Quand l'examen sera fini, nous ___ tous passer une semaine à la mer.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "examen",
+     "mer"
+    ],
+    "cue": "« Quand » + « sera » : action future → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r3.03",
+    "text": "Karim et toi, vous ___ changer de méthode le jour où le patron verra l'erreur.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "méthode",
+     "patron",
+     "erreur"
+    ],
+    "cue": "« le jour où » + « verra » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.25",
+    "text": "Dans dix ans, ce professeur ___ enfin une vie tranquille.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ce professeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "tranquille"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.25",
+    "text": "Tu ne ___ plus que de la soupe quand tu auras fini ta réunion.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "réunion",
+     "soupe"
+    ],
+    "cue": "« quand tu auras fini » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.15",
+    "text": "Quand j'aurai payé cette facture, je ___ un café, tu verras !",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "facture",
+     "café"
+    ],
+    "cue": "« Quand j'aurai payé » : événement à venir, suite au futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.63",
+    "text": "Quand mes cousins auront des enfants, ils ___ raconter leur histoire.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "histoire"
+    ],
+    "cue": "« Quand » + « auront » : action future → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.40",
+    "text": "Tôt ou tard, vous ne ___ plus faire de vélo sans écouteurs.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "vélo",
+     "écouteurs"
+    ],
+    "cue": "« Tôt ou tard » : avenir indéterminé → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r4.10",
+    "text": "Tu verras, un jour ce touriste norvégien ___ rester ici pour toujours !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ce touriste norvégien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "norvégien"
+    ],
+    "cue": "« Tu verras, un jour » : prédiction → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r4.06",
+    "text": "Tu verras, quand ta fille sera grande, tu ne ___ plus rester seul à la maison.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "seul"
+    ],
+    "cue": "« Tu verras, quand » : prédiction → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.66",
+    "text": "Lorsque le médecin le permettra, nous ___ faire un grand voyage.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "médecin",
+     "voyage"
+    ],
+    "cue": "« Lorsque » + « permettra » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.14",
+    "text": "Dès que mes sœurs auront fini leur tour du monde, elles ___ donner une conférence.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "tour",
+     "conférence"
+    ],
+    "cue": "« Dès que » + « auront fini » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.27",
+    "text": "Quand vous aurez votre premier salaire de serveur, vous ___ tout dépenser.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "salaire",
+     "serveur"
+    ],
+    "cue": "« Quand vous aurez » : événement à venir, suite au futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.17",
+    "text": "Quand le déménagement sera fini, je ___ un canapé neuf et une baignoire.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "déménagement",
+     "canapé",
+     "baignoire"
+    ],
+    "cue": "« Quand » + « sera » : action future → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.22",
+    "text": "Tu verras, tu ___ lire un livre dans le silence, au bord d'un lac.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "livre",
+     "silence",
+     "lac"
+    ],
+    "cue": "« Tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.54",
+    "text": "Le jour où notre petit sera grand, nous ___ partir en vacances dans un autre pays.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "petit",
+     "vacances",
+     "pays"
+    ],
+    "cue": "« Le jour où » + « sera » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.52",
+    "text": "Hugo ne ___ plus de prunes quand il aura mangé ton gâteau.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Hugo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gâteau",
+     "prune"
+    ],
+    "cue": "« quand il aura mangé » : événement futur → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.30",
+    "text": "D'ici dix ans, les boulangers ___ tous un ordinateur pour leurs commandes.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les boulangers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "boulanger",
+     "ordinateur"
+    ],
+    "cue": "« D'ici dix ans » : échéance future → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.09",
+    "text": "Dans dix ans, je ___ quitter mon appartement et construire une serre.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "appartement",
+     "serre"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.08",
+    "text": "Quand tu seras vieux, tu ___ quitter la banlieue.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "vieux",
+     "banlieue"
+    ],
+    "cue": "« Quand » + « seras » : action future → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.08",
+    "text": "Dès que la conférence sera finie, le directeur ___ boire un verre de vin.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "vin"
+    ],
+    "cue": "« Dès que » + « sera finie » : événement à venir → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r1.05",
+    "text": "Tôt ou tard, ma sœur ___ visiter un palais en Corée.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "palais",
+     "Corée"
+    ],
+    "cue": "« Tôt ou tard » : avenir indéterminé → futur simple"
+   },
+   {
+    "id": "vouloir.ind.futur.r2.30",
+    "text": "Dans dix ans, cet adolescent ___ sûrement travailler à l'hôpital.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "cet adolescent",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "hôpital"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "vouloir.subj.present.r1.23",
+    "text": "Je ne pense pas que tu ___ travailler à l'université avec tout ce bruit.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "université",
+     "bruit"
+    ],
+    "cue": "« Je ne pense pas que » : doute (négation) → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.63",
+    "text": "— C'est génial que vous ___ visiter ma ville ce week-end, mais laissez vos sacs à l'hôtel !",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ville",
+     "sac"
+    ],
+    "cue": "« C'est génial que » + « ce week-end » : émotion → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.52",
+    "text": "— Ça m'étonnerait que je ___ quitter mon appartement pour la campagne !",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "appartement",
+     "campagne"
+    ],
+    "cue": "« Ça m'étonnerait que » : doute → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.53",
+    "text": "Ça te semble normal que ton mari ___ des pâtes tous les soirs au dîner ?",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ton mari",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "pâtes",
+     "dîner"
+    ],
+    "cue": "« Ça te semble normal que » + « tous les soirs » : jugement → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.43",
+    "text": "Je suis triste que les médecins expatriés ___ bientôt quitter l'hôpital.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les médecins expatriés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "bientôt",
+     "hôpital"
+    ],
+    "cue": "« Je suis triste que » + « bientôt » : émotion → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.10",
+    "text": "Bien que nous ___ une chambre avec vue sur la forêt, il n'y en a plus.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chambre",
+     "forêt"
+    ],
+    "cue": "« Bien que » : concession sur une situation présente → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.34",
+    "text": "Je suis ravi que vous ___ faire une promenade avec votre grand-père demain.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "promenade",
+     "grand-père"
+    ],
+    "cue": "« Je suis ravi que » + « demain » : émotion → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.60",
+    "text": "Il n'est pas sûr que je ___ donner mon avis sur ce modèle dimanche prochain.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "modèle"
+    ],
+    "cue": "« Il n'est pas sûr que » : incertitude → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.05",
+    "text": "C'est dommage que notre équipe ne ___ pas prendre le train demain pour visiter l'archipel.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "notre équipe",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "train",
+     "archipel"
+    ],
+    "cue": "« C'est dommage que » + « demain » : regret, action à venir → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.21",
+    "text": "Mes parents sont contents que les voisins ___ fêter mon anniversaire demain.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "content",
+     "anniversaire"
+    ],
+    "cue": "« sont contents que » + « demain » : émotion → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.09",
+    "text": "Ça t'étonne que nous ___ bientôt embaucher un nouveau programmeur ?",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bientôt",
+     "nouveau",
+     "programmeur"
+    ],
+    "cue": "« Ça t'étonne que » + « bientôt » : surprise → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.62",
+    "text": "Ça vous surprend que votre mari et vous ___ prendre le bus aujourd'hui ?",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "votre mari et vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "bus",
+     "aujourd'hui"
+    ],
+    "cue": "« Ça vous surprend que » + « aujourd'hui » : surprise → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.72",
+    "text": "Mes amis trouvent bizarre que, même aujourd'hui, je ne ___ jamais faire de sport.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jamais",
+     "sport"
+    ],
+    "cue": "« trouvent bizarre que » + « aujourd'hui » : jugement → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.38.fix",
+    "text": "— Je ne crois pas qu'il ___ de la soupe maintenant, il est fatigué !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "soupe",
+     "maintenant",
+     "fatigué"
+    ],
+    "cue": "« Je ne crois pas qu' » + « maintenant » : doute (négation) → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.02",
+    "text": "Je doute que mes grands-pères ___ sortir au restaurant ce soir.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes grands-pères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "restaurant"
+    ],
+    "cue": "« Je doute que » + « ce soir » : doute sur le présent → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.22",
+    "text": "C'est dommage que tu ne ___ pas faire la randonnée jusqu'à la plage dimanche.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "plage"
+    ],
+    "cue": "« C'est dommage que » : regret, action à venir → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.03",
+    "text": "Il est important que vous ___ animer ce stage de prévention pour les adolescents.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "stage",
+     "prévention",
+     "adolescent"
+    ],
+    "cue": "« Il est important que » : jugement, action à venir → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.41",
+    "text": "Ma grand-mère regrette que je ne ___ pas aller au Japon l'été prochain.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-mère",
+     "Japon"
+    ],
+    "cue": "« regrette que » + « l'été prochain » : regret → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.47",
+    "text": "Le voisin devra couper la branche du chêne, qu'il le ___ ou non.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "branche",
+     "chêne"
+    ],
+    "cue": "« qu'il le » + « ou non » : concession → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.69",
+    "text": "— Pas sûr que les cuisiniers ___ une réunion ce soir, ils sont crevés !",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les cuisiniers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cuisinier",
+     "réunion"
+    ],
+    "cue": "« Pas sûr que » + « ce soir » : incertitude → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.45",
+    "text": "Il est possible que ma sœur et moi ___ suivre un cours d'ukrainien l'an prochain.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "cours",
+     "ukrainien"
+    ],
+    "cue": "« Il est possible que » + « l'an prochain » : possibilité → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.61",
+    "text": "Votre voisin est inquiet que vous ne ___ toujours pas prendre rendez-vous pour votre santé.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voisin",
+     "rendez-vous",
+     "santé"
+    ],
+    "cue": "« est inquiet que » + « toujours pas » : inquiétude → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.44",
+    "text": "Je doute que tu ___ encore ce cadeau ennuyeux.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cadeau",
+     "ennuyeux"
+    ],
+    "cue": "« Je doute que » + « encore » : doute → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.57",
+    "text": "Pourvu que le vieux voisin ___ bien baisser la musique cette nuit !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le vieux voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "vieux",
+     "nuit"
+    ],
+    "cue": "« Pourvu que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.18",
+    "text": "J'ai peur que les habitants du village ne ___ plus de ce nouveau parcours de bus.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les habitants du village",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "peur",
+     "village",
+     "parcours"
+    ],
+    "cue": "« J'ai peur que » : crainte → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.06",
+    "text": "Tu trouves normal que nous ___ changer de serveur chaque mois ?",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "serveur",
+     "mois"
+    ],
+    "cue": "« Tu trouves normal que » : jugement → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.19",
+    "text": "Il est temps que vous ___ enfin trouver une solution avec votre voisin.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "solution",
+     "voisin"
+    ],
+    "cue": "« Il est temps que » : nécessité → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.24",
+    "text": "Il se peut que tu ___ acheter ce cadeau seul samedi, mais viens avec nous.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cadeau",
+     "seul"
+    ],
+    "cue": "« Il se peut que » : possibilité → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.01",
+    "text": "Franchement, je doute que mon frère ___ passer ce week-end à la maison.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "week-end"
+    ],
+    "cue": "« je doute que » : doute sur une action à venir → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.33",
+    "text": "Bien que je ___ arriver vite à la gare, mon bus a du retard.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vite",
+     "gare"
+    ],
+    "cue": "« Bien que » : concession sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.65",
+    "text": "Ça te gêne que ma mère et moi ___ venir en avion à ton mariage ?",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "ma mère et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "avion",
+     "mariage"
+    ],
+    "cue": "« Ça te gêne que » : gêne, action à venir → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.40",
+    "text": "Je comprends que vous ___ éviter le restaurant de l'aéroport ce soir : c'est trop cher.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "restaurant",
+     "aéroport",
+     "cher"
+    ],
+    "cue": "« Je comprends que » + « ce soir » : réaction subjective → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.56",
+    "text": "Je suis déçu que tu ne ___ pas venir à vélo jusqu'au pont avec nous ce week-end.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vélo",
+     "pont"
+    ],
+    "cue": "« Je suis déçu que » + « ce week-end » : déception → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.29",
+    "text": "C'est étrange que le boulanger ___ fermer demain, en pleine fête ?",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le boulanger",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "boulanger",
+     "fête"
+    ],
+    "cue": "« C'est étrange que » + « demain » : jugement → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.37",
+    "text": "Je doute que Nadia et son mari ___ organiser une rencontre dans le parc demain.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "Nadia et son mari",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "rencontre",
+     "parc"
+    ],
+    "cue": "« Je doute que » + « demain » : doute → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.59",
+    "text": "Mon ami Paul s'étonne que je ___ me lever tôt pour la cueillette dimanche prochain.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "tôt",
+     "cueillette"
+    ],
+    "cue": "« s'étonne que » + « dimanche prochain » : surprise → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.17",
+    "text": "Il est peu probable que nous ___ garder ce travail avec ce salaire l'année prochaine.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "travail",
+     "salaire"
+    ],
+    "cue": "« Il est peu probable que » + « l'année prochaine » : doute → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.71",
+    "text": "Franchement, c'est normal que tu ne ___ pas réviser pour l'examen en ce moment ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "franchement",
+     "examen"
+    ],
+    "cue": "« c'est normal que » + « en ce moment » : jugement → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.31",
+    "text": "Bien que mon frère ___ participer au colloque, il est trop occupé cette semaine.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "colloque",
+     "occupé"
+    ],
+    "cue": "« Bien que » : concession sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.70",
+    "text": "Je doute que les expatriés ___ faire un stage dans ce magasin demain.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les expatriés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "stage",
+     "magasin"
+    ],
+    "cue": "« Je doute que » + « demain » : doute → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.50",
+    "text": "Il est possible que je ne ___ plus aller au concert ce soir, avec tous ces gens.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concert",
+     "gens"
+    ],
+    "cue": "« Il est possible que » + « ce soir » : possibilité → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.67",
+    "text": "Nos enfants sont surpris que nous ___ partir tranquilles, sans valise, dès demain.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "tranquille",
+     "valise"
+    ],
+    "cue": "« sont surpris que » + « dès demain » : surprise → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.30",
+    "text": "Je regrette que tu ne ___ pas écrire cette lettre à tes parents ce soir.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lettre",
+     "parents"
+    ],
+    "cue": "« Je regrette que » + « ce soir » : regret → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.27",
+    "text": "À condition que ma voisine ___ bien surveiller la maison, je pars en voiture demain.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ma voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "maison",
+     "voiture"
+    ],
+    "cue": "« À condition que » : condition → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.49",
+    "text": "Aujourd'hui, je ne suis pas surpris que les touristes ___ visiter lentement la ville ensoleillée.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les touristes",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "touriste",
+     "lentement",
+     "ensoleillé"
+    ],
+    "cue": "« je ne suis pas surpris que » + « Aujourd'hui » : réaction → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.11",
+    "text": "Ma mère doute que je ___ partir lundi.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "lundi"
+    ],
+    "cue": "« doute que » : doute, action à venir → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.42",
+    "text": "Je suis surpris que vous ne ___ pas parler du projet au client demain.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "projet",
+     "client"
+    ],
+    "cue": "« Je suis surpris que » + « demain » : surprise → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.55",
+    "text": "Je comprends que tu ___ parfois discuter calmement de politique.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parfois",
+     "calmement",
+     "politique"
+    ],
+    "cue": "« Je comprends que » : réaction subjective → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.39",
+    "text": "Il est étonnant que le patron ___ encore attendre longtemps une solution pour le département.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le patron",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "longtemps",
+     "solution"
+    ],
+    "cue": "« Il est étonnant que » + « encore » : surprise → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.12",
+    "text": "Il est normal que les cuisiniers du quartier ___ une augmentation en ce moment.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les cuisiniers du quartier",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cuisinier",
+     "quartier"
+    ],
+    "cue": "« Il est normal que » + « en ce moment » : jugement → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.16",
+    "text": "C'est drôle, mais bien que mon neveu et moi ___ le silence, la télé reste allumée.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "mon neveu et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "silence"
+    ],
+    "cue": "« bien que » : concession sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.32",
+    "text": "Je ne crois pas que vous ___ vraiment aller au marché dimanche.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "vraiment",
+     "marché"
+    ],
+    "cue": "« Je ne crois pas que » : doute (négation) → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.15",
+    "text": "Je suis content que tu ___ venir à la conférence en Corée l'année prochaine.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "Corée",
+     "année"
+    ],
+    "cue": "« Je suis content que » + « l'année prochaine » : émotion → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.14",
+    "text": "Pourvu que le gardien du musée ___ bien nous laisser entrer tard ce soir !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le gardien du musée",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "musée",
+     "tard"
+    ],
+    "cue": "« Pourvu que » : souhait → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.13",
+    "text": "Ça te surprend que les parents d'élèves ___ changer la règle de l'école maintenant ?",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les parents d'élèves",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "règle",
+     "école",
+     "maintenant"
+    ],
+    "cue": "« Ça te surprend que » + « maintenant » : surprise → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.46",
+    "text": "Le chef du département est ravi que nous ___ commencer le norvégien demain.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "département",
+     "norvégien",
+     "demain"
+    ],
+    "cue": "« est ravi que » + « demain » : émotion → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.07",
+    "text": "Bien que vous ___ garder cette lampe par habitude, elle ne marche plus.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "lampe",
+     "habitude"
+    ],
+    "cue": "« Bien que » : concession sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.68",
+    "text": "Le directeur n'est pas certain que tu ___ passer à la télé demain.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "télé"
+    ],
+    "cue": "« n'est pas certain que » + « demain » : incertitude → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.04",
+    "text": "Je suis content que vous ___ faire le tour de la mosquée demain.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "tour",
+     "mosquée"
+    ],
+    "cue": "« Je suis content que » + « demain » : émotion, action à venir → subjonctif présent"
+   },
+   {
+    "id": "vouloir.subj.present.r1.08",
+    "text": "Je m'étonne que tu ne ___ pas un peu de calme aujourd'hui.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "calme",
+     "aujourd'hui"
+    ],
+    "cue": "« Je m'étonne que » + « aujourd'hui » : surprise → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "vouloir.subj.passe.r1.64",
+    "text": "Il est possible que ces sportifs ___ acheter leurs billets hier, avant la fermeture.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ces sportifs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "sportif",
+     "billet"
+    ],
+    "cue": "« Il est possible que » + « hier » : possibilité sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.51",
+    "text": "Est-ce que le serveur est content que tu ___ aider ce touriste hier ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "serveur",
+     "touriste"
+    ],
+    "cue": "« content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.34",
+    "text": "Ses parents sont fiers que Marie ___ écrire un livre sur l'architecture l'an dernier.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Marie",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "livre",
+     "architecture"
+    ],
+    "cue": "« sont fiers que » + « l'an dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.48",
+    "text": "Mon collègue s'étonne que j'___ rester dans le bureau vide hier soir.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bureau",
+     "vide"
+    ],
+    "cue": "« s'étonne que » + « hier soir » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.44",
+    "text": "Il est étrange que vous ___ rejoindre la protestation dans la rue hier soir.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "protestation",
+     "rue"
+    ],
+    "cue": "« Il est étrange que » + « hier soir » : étonnement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.37",
+    "text": "Je suis étonné que ces débutants ___ jouer au hockey sans casque hier.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ces débutants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "débutant",
+     "hockey"
+    ],
+    "cue": "« Je suis étonné que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.01",
+    "text": "Je suis surpris que tu ___ quitter ta famille pour le Royaume-Uni l'an dernier.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "Royaume-Uni"
+    ],
+    "cue": "« Je suis surpris que » + « l'an dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.59",
+    "text": "Mince, je suis triste que Lucie ___ prendre l'avion hier !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Lucie",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "triste",
+     "avion"
+    ],
+    "cue": "« je suis triste que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.58",
+    "text": "Ma sœur est surprise que j'___ planter un arbre devant la maison l'automne dernier.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "arbre",
+     "maison"
+    ],
+    "cue": "« est surprise que » + « l'automne dernier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.08",
+    "text": "Quoique vous ___ rester poli avec le professeur hier, il s'est fâché.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "poli",
+     "professeur"
+    ],
+    "cue": "« Quoique » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.63",
+    "text": "Je doute que les expatriés ___ faire une randonnée sans manteau samedi dernier.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les expatriés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "randonnée",
+     "manteau"
+    ],
+    "cue": "« Je doute que » + « samedi dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.55",
+    "text": "Tu es content que nous ___ faire ce voyage en forêt l'an dernier ?",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voyage",
+     "forêt"
+    ],
+    "cue": "« content que » + « l'an dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.09",
+    "text": "Dommage qu'il ___ baisser les prix du magasin hier.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "prix",
+     "magasin"
+    ],
+    "cue": "« Dommage qu' » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.16",
+    "text": "Bien que j'___ devenir programmeur quand j'étais jeune, j'ai fait médecine.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "jeune"
+    ],
+    "cue": "« Bien que » + « quand j'étais jeune » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.17",
+    "text": "Oh, je suis déçue que vous ___ changer d'avis ce matin !",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "avis",
+     "matin"
+    ],
+    "cue": "« je suis déçue que » + « ce matin » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.15",
+    "text": "Est-ce que tu es surpris que mes neveux ___ prendre ton ordinateur hier ?",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "ordinateur"
+    ],
+    "cue": "« surpris que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.56",
+    "text": "Je suis désolé que tu ___ reporter ton déménagement à cause de l'examen la semaine dernière.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "déménagement",
+     "examen"
+    ],
+    "cue": "« Je suis désolé que » + « la semaine dernière » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.10",
+    "text": "Ma grand-mère est touchée que nous ___ la voir l'été dernier.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "été"
+    ],
+    "cue": "« est touchée que » + « l'été dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.41",
+    "text": "Ma voisine s'étonne que j'___ brûler mes ordures dans le jardin si tôt hier matin.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ordures",
+     "jardin",
+     "tôt"
+    ],
+    "cue": "« s'étonne que » + « hier matin » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.07",
+    "text": "Il est surprenant que vous ___ faire de l'escalade en hiver l'an dernier.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "escalade",
+     "hiver"
+    ],
+    "cue": "« Il est surprenant que » + « l'an dernier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.53",
+    "text": "Ça m'embête que les cuisiniers ___ retirer les pâtes du menu hier soir !",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les cuisiniers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cuisinier",
+     "pâtes"
+    ],
+    "cue": "« Ça m'embête que » + « hier soir » : contrariété, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.26",
+    "text": "Je suis content que tu ___ répondre à mon message hier.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "content",
+     "message"
+    ],
+    "cue": "« Je suis content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.65",
+    "text": "Je suis étonnée que mon collègue, si méticuleux, ___ partir en avance hier matin.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "méticuleux"
+    ],
+    "cue": "« Je suis étonnée que » + « hier matin » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.57",
+    "text": "Le gardien s'étonne que j'___ louer cette chambre près de la mer l'été dernier.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "chambre",
+     "mer"
+    ],
+    "cue": "« s'étonne que » + « l'été dernier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.45",
+    "text": "Un voisin du quartier n'apprécie pas que nous ___ laver la voiture si tard hier soir.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "quartier",
+     "voiture",
+     "tard"
+    ],
+    "cue": "« n'apprécie pas que » + « hier soir » : désapprobation, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.46",
+    "text": "Je suis déçu que les candidats ___ reporter leur entretien à l'université la semaine dernière.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les candidats",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "entretien",
+     "université"
+    ],
+    "cue": "« Je suis déçu que » + « la semaine dernière » : déception, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.70",
+    "text": "Ton prof est impressionné que tu ___ présenter ce projet audacieux au concours l'an dernier.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "projet",
+     "audacieux",
+     "concours"
+    ],
+    "cue": "« est impressionné que » + « l'an dernier » : admiration, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.38",
+    "text": "Votre patron doute que vous ___ changer de département le printemps dernier.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "patron",
+     "département",
+     "printemps"
+    ],
+    "cue": "« doute que » + « le printemps dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.39",
+    "text": "Il est dommage que Sophie ___ quitter la ville dès lundi dernier.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Sophie",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "ville",
+     "lundi"
+    ],
+    "cue": "« Il est dommage que » + « lundi dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.43",
+    "text": "Je suis content que Léa et moi ___ visiter la grande mosquée hier.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand",
+     "mosquée"
+    ],
+    "cue": "« Je suis content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.27",
+    "text": "Mon voisin est surpris que j'___ planter des fougères dans une baignoire l'automne dernier.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fougère",
+     "baignoire",
+     "automne"
+    ],
+    "cue": "« est surpris que » + « l'automne dernier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.69",
+    "text": "Est-ce que ta nièce est surprise que tu ___ lui offrir son livre préféré hier ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "livre",
+     "préféré"
+    ],
+    "cue": "« est surprise que » + « hier » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.36",
+    "text": "Je regrette que vous ___ laisser la purée sur le feu hier soir.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "purée",
+     "feu"
+    ],
+    "cue": "« Je regrette que » + « hier soir » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.29",
+    "text": "Je doute que Marc ___ regarder le match à la télé dimanche dernier.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Marc",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "match",
+     "télé",
+     "dimanche"
+    ],
+    "cue": "« Je doute que » + « dimanche dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.40",
+    "text": "Ma mère est inquiète que nous ___ rentrer seuls par le sentier hier.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "seul",
+     "sentier"
+    ],
+    "cue": "« est inquiète que » + « hier » : inquiétude, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.25",
+    "text": "Est-ce que tu es content que j'___ suivre le conseil de mon ami hier ?",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conseil",
+     "ami",
+     "hier"
+    ],
+    "cue": "« content que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.12",
+    "text": "Le voisin est furieux que tu ___ jeter tes ordures par la fenêtre hier.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "ordures",
+     "fenêtre"
+    ],
+    "cue": "« est furieux que » + « hier » : colère, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.30",
+    "text": "Je suis fier que vous ___ régler ce problème au téléphone hier.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "fier",
+     "problème",
+     "téléphone"
+    ],
+    "cue": "« Je suis fier que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.02",
+    "text": "Bien que Nadia ___ ce voyage au lac l'été dernier, elle est restée en ville.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Nadia",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "lac"
+    ],
+    "cue": "« Bien que » + « l'été dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.23",
+    "text": "Notre client est fâché que nous ___ construire ce bâtiment près de sa maison l'an dernier.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "client",
+     "bâtiment",
+     "maison"
+    ],
+    "cue": "« est fâché que » + « l'an dernier » : colère, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.03",
+    "text": "C'est dommage que j'___ acheter ce fromage ukrainien hier : il est horrible.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fromage",
+     "ukrainien"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.21",
+    "text": "Mon mari est ravi que tu ___ lui offrir des écouteurs l'année dernière.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "écouteurs",
+     "année"
+    ],
+    "cue": "« est ravi que » + « l'année dernière » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.54",
+    "text": "Le directeur est surpris que vous ___ changer de méthode de gestion la semaine dernière.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "directeur",
+     "méthode",
+     "gestion"
+    ],
+    "cue": "« est surpris que » + « la semaine dernière » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.68",
+    "text": "Elle est triste que ses amis ___ quitter la ville avant l'examen mardi dernier.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ses amis",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "ville",
+     "examen"
+    ],
+    "cue": "« est triste que » + « mardi dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.71",
+    "text": "Ça m'agace que nous ___ dîner au restaurant de l'aéroport hier soir !",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "restaurant",
+     "aéroport"
+    ],
+    "cue": "« Ça m'agace que » + « hier soir » : agacement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.24",
+    "text": "Dommage que Paul ___ changer le câble de l'interrupteur hier.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "câble",
+     "interrupteur"
+    ],
+    "cue": "« Dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.05",
+    "text": "Mon fils ne croit pas que j'___ lui cacher la réponse hier soir.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "réponse",
+     "soir"
+    ],
+    "cue": "« ne croit pas que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.13",
+    "text": "Mes collègues sont ravis que vous ___ mettre de l'ambiance hier soir.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "collègue",
+     "ambiance"
+    ],
+    "cue": "« sont ravis que » + « hier soir » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.20",
+    "text": "Je ne crois pas que les présentateurs ___ publier cette photo avant l'émission d'hier.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les présentateurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "photo"
+    ],
+    "cue": "« Je ne crois pas que » + « d'hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.50",
+    "text": "Franchement, c'est bizarre que nous ___ quitter le mariage en pleine nuit samedi dernier !",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mariage",
+     "nuit"
+    ],
+    "cue": "« c'est bizarre que » + « samedi dernier » : étonnement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.66",
+    "text": "Ton neveu est déçu que tu ___ rentrer avant la fin de son match hier.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "match"
+    ],
+    "cue": "« est déçu que » + « hier » : déception, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.04",
+    "text": "Ma fille est contente que j'___ l'accompagner à son concert le printemps dernier.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "printemps"
+    ],
+    "cue": "« est contente que » + « le printemps dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.35",
+    "text": "Nous sommes ravis que Camille ___ partir ensemble en vacances l'été dernier.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Camille",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ensemble",
+     "vacances"
+    ],
+    "cue": "« sommes ravis que » + « l'été dernier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.28",
+    "text": "Le médecin est content que ses patients ___ changer leur petit-déjeuner la semaine dernière.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ses patients",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "petit-déjeuner",
+     "semaine"
+    ],
+    "cue": "« est content que » + « la semaine dernière » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.62",
+    "text": "Je suis heureux que ma sœur et moi ___ faire cette promenade hier.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "promenade"
+    ],
+    "cue": "« Je suis heureux que » + « hier » : émotion, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.32",
+    "text": "Bien que la directrice ___ annuler le colloque samedi dernier, elle l'a finalement maintenu.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "la directrice",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "samedi"
+    ],
+    "cue": "« Bien que » + « samedi dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.49",
+    "text": "Je regrette que les enfants ___ rentrer vite du parc le week-end dernier.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "week-end",
+     "vite"
+    ],
+    "cue": "« Je regrette que » + « le week-end dernier » : regret, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.47",
+    "text": "Franchement, c'est une chance que nous ___ passer l'hiver dernier à la campagne !",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hiver",
+     "campagne"
+    ],
+    "cue": "« c'est une chance que » + « l'hiver dernier » : jugement, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.06",
+    "text": "Ça m'étonne qu'ils ___ jeter leurs mégots dans la rue hier soir !",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mégot",
+     "rue"
+    ],
+    "cue": "« Ça m'étonne qu' » + « hier soir » : surprise, fait passé → subjonctif passé"
+   },
+   {
+    "id": "vouloir.subj.passe.r1.72",
+    "text": "Mes parents sont étonnés que nous ___ vivre dans un village de campagne l'an dernier.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "campagne"
+    ],
+    "cue": "« sont étonnés que » + « l'an dernier » : surprise, fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "vouloir.cond.present.r1.04",
+    "text": "Si le film coûtait trop d'argent, est-ce que tes enfants ___ quand même le voir ?",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "tes enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "film",
+     "argent"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.21",
+    "text": "À la place de ta grand-mère, tu ___ sûrement garder le jardin et le puits.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-mère",
+     "jardin",
+     "puits"
+    ],
+    "cue": "« À la place de » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r2.24",
+    "text": "S'il y avait moins de bruit, nous ___ rester longtemps à cette table !",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bruit",
+     "longtemps",
+     "table"
+    ],
+    "cue": "« S'il y avait » : hypothèse irréelle (imparfait) → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.46",
+    "text": "Dans l'idéal, je ___ former moi-même ce débutant agité, mais le patron refuse.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "débutant",
+     "agité",
+     "patron"
+    ],
+    "cue": "« Dans l'idéal » + « mais » : souhait irréalisable → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.10",
+    "text": "Le rendez-vous est à la bibliothèque dès sept heures ; à ma place, vous ___ sûrement qu'on le décale.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "rendez-vous",
+     "bibliothèque"
+    ],
+    "cue": "« à ma place » : hypothèse, on imagine la situation → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.13",
+    "text": "Si on lui offrait un abonnement de sport, est-ce que ce client ___ revenir lundi ?",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ce client",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sport",
+     "client",
+     "lundi"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.28",
+    "text": "Garde la clé, au cas où tes fils ___ faire de l'escalade !",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "tes fils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fils",
+     "escalade"
+    ],
+    "cue": "« au cas où » : éventualité → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r2.22",
+    "text": "S'il faisait chaud dimanche, est-ce que nous ___ faire une randonnée ?",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chaud",
+     "randonnée"
+    ],
+    "cue": "« S'il » + imparfait (« faisait ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.57",
+    "text": "Ce jeune cuisinier vit dans une chambre minuscule ; à sa place, je ___ déménager.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jeune",
+     "cuisinier",
+     "chambre"
+    ],
+    "cue": "« à sa place » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.72",
+    "text": "Dans votre situation, vous ne ___ pas payer cette facture avant le mariage.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "facture",
+     "mariage"
+    ],
+    "cue": "« Dans votre situation » : hypothèse, on imagine la situation → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.16",
+    "text": "Si ton chef partait, est-ce que tu ___ toujours travailler ici ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "toujours"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.31",
+    "text": "Sans ce loyer élevé, Chloé ___ rester longtemps au Japon.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "Chloé",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "loyer",
+     "longtemps",
+     "Japon"
+    ],
+    "cue": "« Sans ce loyer élevé » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.15",
+    "text": "Nous gardons une pancarte, au cas où nous ___ participer à la protestation dimanche.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pancarte",
+     "protestation",
+     "dimanche"
+    ],
+    "cue": "« au cas où » : éventualité → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.65",
+    "text": "À ta place, je ne ___ pas vivre seul à la campagne en hiver, hein !",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "campagne",
+     "hiver"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.64",
+    "text": "Mes voisins m'ont dit qu'ils ne ___ sûrement pas de ta trottinette l'automne suivant.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "trottinette",
+     "automne"
+    ],
+    "cue": "« l'automne suivant » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r2.03",
+    "text": "Si tu avais de l'argent, tu ___ un mariage tranquille ?",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "argent",
+     "mariage",
+     "tranquille"
+    ],
+    "cue": "« Si » + imparfait (« avais ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.18",
+    "text": "Dans l'idéal, le patron ___ une méthode plus simple, mais le budget manque.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le patron",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "méthode"
+    ],
+    "cue": "« Dans l'idéal » + « mais » : souhait irréalisable → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.29",
+    "text": "Ma famille nous a assuré que nous ___ sûrement retenter le concours l'an suivant.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "concours"
+    ],
+    "cue": "« l'an suivant » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.13",
+    "text": "Avec plus de temps, je ___ emmener ma nièce voir la mer pendant qu'elle est petite.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "temps",
+     "nièce",
+     "mer"
+    ],
+    "cue": "« Avec » + nom : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.07",
+    "text": "Les voisins ont fixé une réunion, au cas où ils ___ parler du bruit.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "bruit"
+    ],
+    "cue": "« au cas où » : éventualité → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.08",
+    "text": "Sans ce salaire, tu ne ___ pas faire ce stage de gestion.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "stage",
+     "gestion"
+    ],
+    "cue": "« Sans ce salaire » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.53",
+    "text": "Le boulanger est fatigué ; à sa place, personne ne ___ travailler la nuit.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "personne",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "boulanger",
+     "nuit"
+    ],
+    "cue": "« à sa place » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.24",
+    "text": "Sans l'école du quartier, nous ne ___ jamais vivre en banlieue, hein !",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "école",
+     "banlieue",
+     "jamais"
+    ],
+    "cue": "« Sans l'école du quartier » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.42",
+    "text": "À ta place, je ne ___ pas de café, tu es déjà fatigué.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "café",
+     "fatigué"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r2.07",
+    "text": "Si le loyer augmentait encore, mes voisins ___ déménager près de la gare.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "mes voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "loyer",
+     "gare"
+    ],
+    "cue": "« Si » + imparfait (« augmentait ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.33",
+    "text": "Le dernier train part à minuit ; dans ta situation, tu ne ___ pas rentrer tard du concert.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "train",
+     "concert",
+     "tard"
+    ],
+    "cue": "« dans ta situation » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.48",
+    "text": "Sans ses soucis de santé, ma grand-mère ___ encore travailler au bureau.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ma grand-mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "santé",
+     "grand-mère",
+     "bureau"
+    ],
+    "cue": "« Sans ses soucis de santé » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.14",
+    "text": "À ma place, vous ___ sûrement voir cette émission sur la mondialisation, elle est passionnante.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "émission",
+     "mondialisation"
+    ],
+    "cue": "« À ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.56",
+    "text": "Dans d'autres circonstances, je ___ vivre dans cette maison de montagne avec mon frère.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maison",
+     "montagne",
+     "frère"
+    ],
+    "cue": "« Dans d'autres circonstances » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.06",
+    "text": "Sans cette démarche, les citoyens ne ___ plus donner leur avis.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les citoyens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "démarche",
+     "citoyen",
+     "avis"
+    ],
+    "cue": "« Sans cette démarche » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.02",
+    "text": "Au cas où le gardien serait absent, tu ___ peut-être avoir une clé de la réserve.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "clé",
+     "réserve"
+    ],
+    "cue": "« Au cas où le gardien serait absent » : éventualité exprimée au conditionnel → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.60",
+    "text": "Je note son numéro, au cas où le serveur ___ changer de département.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "le serveur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "serveur",
+     "département"
+    ],
+    "cue": "« au cas où » : éventualité → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r2.01",
+    "text": "Si vous partiez en voyage, est-ce que vous ___ emporter une lampe frontale ?",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voyage",
+     "lampe"
+    ],
+    "cue": "« Si » + imparfait (« partiez ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.09",
+    "text": "Franchement, à ta place, je ___ changer de quartier pour être plus heureux.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "quartier",
+     "heureux"
+    ],
+    "cue": "« à ta place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r2.09",
+    "text": "S'il pleuvait, Léa et moi ___ rester sur le canapé plutôt que de faire une promenade.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "canapé",
+     "promenade"
+    ],
+    "cue": "« S'il » + imparfait (« pleuvait ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.17",
+    "text": "Sans ton neveu, tu ___ sûrement partir vivre en Corée.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "Corée"
+    ],
+    "cue": "« Sans » + nom : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.11",
+    "text": "Au cas où la nouvelle serait vraie, ma famille ne ___ plus rester au Royaume-Uni.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "ma famille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nouvelle",
+     "famille",
+     "Royaume-Uni"
+    ],
+    "cue": "« Au cas où la nouvelle serait vraie » : éventualité exprimée au conditionnel → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.50",
+    "text": "Sans frigo, vous ne ___ pas camper près de la mer.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "frigo",
+     "mer"
+    ],
+    "cue": "« Sans frigo » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.32",
+    "text": "À la place du maire, est-ce que je ___ voter la même loi sur le patrimoine ?",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "loi",
+     "patrimoine"
+    ],
+    "cue": "« À la place du maire » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.01",
+    "text": "Si l'ordinateur était libre ce soir, est-ce que nous ___ regarder un film ?",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ordinateur",
+     "libre"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.07",
+    "text": "Avec un prix plus bas, les jeunes timides ___ tous s'inscrire à ce stage.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les jeunes timides",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "prix",
+     "timide",
+     "stage"
+    ],
+    "cue": "« Avec » + nom : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.36",
+    "text": "Il a perdu son travail ; à sa place, on ne ___ pas refaire cette erreur l'année prochaine !",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "erreur",
+     "année"
+    ],
+    "cue": "« à sa place » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.68",
+    "text": "Dans d'autres circonstances, vous ___ sûrement faire ce voyage au domaine.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voyage",
+     "domaine"
+    ],
+    "cue": "« Dans d'autres circonstances » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.27",
+    "text": "À la place de mon cousin, est-ce que je ___ vendre le pommier ?",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "pommier"
+    ],
+    "cue": "« À la place de mon cousin » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.03",
+    "text": "Les voisins n'ont aucun projet ; à leur place, nous ___ visiter le musée ensemble.",
+    "verb": "vouloir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "musée",
+     "ensemble"
+    ],
+    "cue": "« à leur place » : on imagine la situation d'autres personnes → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r2.02",
+    "text": "Si le prix de la farine doublait, les boulangers ___ sûrement protester.",
+    "verb": "vouloir",
+    "person": 5,
+    "subject": "les boulangers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "prix",
+     "boulanger"
+    ],
+    "cue": "« Si » + imparfait (« doublait ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.62",
+    "text": "Dans ta situation, tu ne ___ pas partir en stage en Corée sans un mot de coréen.",
+    "verb": "vouloir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "Corée",
+     "mot"
+    ],
+    "cue": "« Dans ta situation » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r4.19",
+    "text": "Franchement, sans le concours, vous ___ encore courir tous les matins en ville ?",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "concours",
+     "ville"
+    ],
+    "cue": "« sans » + nom : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.05",
+    "text": "À ta place, je ne ___ pas manquer cette émission avec ta grand-mère.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "émission",
+     "grand-mère"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.44",
+    "text": "Ce projet de prévention coûte cher ; à la place du maire, on ne ___ pas le voter.",
+    "verb": "vouloir",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "projet",
+     "prévention"
+    ],
+    "cue": "« à la place du maire » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.22",
+    "text": "À notre place, est-ce que vous ___ réserver l'avion samedi malgré ce prix ?",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "avion",
+     "samedi",
+     "prix"
+    ],
+    "cue": "« À notre place » : on imagine la situation d'autrui → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.35",
+    "text": "Dans votre situation, vous ne ___ pas dormir sur la plage avec ces gens.",
+    "verb": "vouloir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "gens",
+     "plage"
+    ],
+    "cue": "« Dans votre situation » : hypothèse, on imagine la situation → conditionnel présent"
+   },
+   {
+    "id": "vouloir.cond.present.r1.70",
+    "text": "À ta place, je ne ___ pas de ce déménagement au Royaume-Uni.",
+    "verb": "vouloir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "déménagement",
+     "Royaume-Uni"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   }
+  ]
+ }
+}

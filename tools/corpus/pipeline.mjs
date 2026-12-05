@@ -167,7 +167,11 @@ function plan(args) {
   for (const p of statePatterns()) for (const c of loadState(p)) for (const l of c.menu ?? []) offers.set(l, (offers.get(l) ?? 0) + 1);
   const written = [];
   for (const form of forms) {
-    const kept = state.filter((c) => c.form === form && alive(c));
+    // What the item has: once an item has been through `accept`, what ships plus what is still in
+    // the pipeline. Spare `ok` sentences the variety caps left out do not count: they are what the
+    // writers were not asked for (e.g. forty « si » + imparfait cues, only eight of which may ship).
+    const shipped = new Set((loadAccepted(pattern).forms[form] ?? []).map((s) => s.id));
+    const kept = state.filter((c) => c.form === form && alive(c) && (shipped.size === 0 || shipped.has(c.id) || c.status !== 'ok'));
     const need = Math.max(0, target - kept.length);
     if (need === 0) continue;
     const n = Math.ceil(need * extra) + (round > 1 ? 2 : 0);
@@ -403,6 +407,19 @@ function choose(cands, target, verbs) {
   return chosen;
 }
 
+// choose() with the variety caps scaled to what is really chosen. The validator scales its limits
+// to the size of the item as it ships (scaled(limit, n)); an item that falls short of the target
+// would otherwise pass the caps of a full item and fail the validator's, which are tighter.
+// So the target shrinks to the number actually chosen until the two agree.
+export function chooseWithin(cands, target, verbs) {
+  let n = target;
+  for (;;) {
+    const chosen = choose(cands, n, verbs);
+    if (chosen.length >= n) return chosen;
+    n = chosen.length;
+  }
+}
+
 // Final order of an item: each next sentence is the one least like the last
 // few (verb, person, lemmas, opening), so that they interleave.
 function arrange(list, random) {
@@ -443,7 +460,7 @@ function accept(args) {
       const haveIds = new Set(have.map((s) => s.id));
       const ok = state.filter((c) => c.form === form && c.status === 'ok');
       const room = target - have.length;
-      const fresh = room > 0 ? choose([...have, ...ok.filter((c) => !haveIds.has(c.id))], target, patterns.verbsOf(pattern)).filter((c) => !haveIds.has(c.id)) : [];
+      const fresh = room > 0 ? chooseWithin([...have, ...ok.filter((c) => !haveIds.has(c.id))], target, patterns.verbsOf(pattern)).filter((c) => !haveIds.has(c.id)) : [];
       // choose() was seeded with what is already there, so it balances around it.
       const added = arrange(fresh, rng(`${pattern}/${form}/${have.length}`)).map(shipFields);
       if (have.length + added.length) acc.forms[form] = [...have, ...added];

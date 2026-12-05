@@ -1,0 +1,6024 @@
+{
+ "pattern": "~faire",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "faire.ind.present.r1.03",
+    "text": "Ton ami et toi ___ du hockey tous les samedis ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "Ton ami et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hockey",
+     "ami"
+    ],
+    "cue": "« tous les samedis » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r2.03",
+    "text": "Depuis dix ans, ma collègue et moi ___ la gestion du journal du quartier.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "ma collègue et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "gestion",
+     "journal"
+    ],
+    "cue": "« Depuis dix ans » : situation qui dure encore → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.04",
+    "text": "Depuis ton déménagement, tu ne ___ plus aucune démarche pour ton dossier.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "déménagement",
+     "démarche"
+    ],
+    "cue": "« Depuis » : situation qui dure encore maintenant → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.54",
+    "text": "Le dimanche, le programmeur de l'équipe ___ la cuisine pour tout le monde.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le programmeur de l'équipe",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "dimanche"
+    ],
+    "cue": "« Le dimanche » : habitude hebdomadaire → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.16",
+    "text": "En ce moment, mes filles ne ___ pas de ski, car la station est fermée.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes filles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "fille",
+     "station"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.42",
+    "text": "Si vous ___ un voyage en Hongrie, le directeur vous aidera.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "Hongrie",
+     "directeur"
+    ],
+    "cue": "« Si » + « aidera » : condition réelle, futur dans la principale → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.36",
+    "text": "D'habitude, nous ___ attention au prix quand nous choisissons un cadeau.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "prix",
+     "cadeau"
+    ],
+    "cue": "« D'habitude » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.26",
+    "text": "Alors, tu ___ du vélo tous les samedis avec ton enfant ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vélo",
+     "samedi",
+     "enfant"
+    ],
+    "cue": "« tous les samedis » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.43",
+    "text": "Actuellement, cette loi ___ peur à beaucoup d'étrangers.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "cette loi",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "loi",
+     "étranger"
+    ],
+    "cue": "« Actuellement » : situation du moment → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.20",
+    "text": "Est-ce que tes amis ___ encore du sport tous les jours après l'école ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "tes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "école",
+     "encore"
+    ],
+    "cue": "« tous les jours » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.21",
+    "text": "Tous les mois, je ___ vraiment attention à ma facture d'électricité.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vraiment",
+     "facture"
+    ],
+    "cue": "« Tous les mois » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.10",
+    "text": "Ben oui, ces temps-ci, nous ___ des économies pour une nouvelle télé !",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "télé",
+     "nouveau"
+    ],
+    "cue": "« ces temps-ci » : période actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.19",
+    "text": "Si tu ___ vite, ta fille arrivera à l'heure en classe.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vite",
+     "fille",
+     "classe"
+    ],
+    "cue": "« Si » + « arrivera » : condition réelle, futur dans la principale → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.01",
+    "text": "Chaque semaine, Hugo ___ les courses et il oublie toujours le lait quand il est pressé.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Hugo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "lait"
+    ],
+    "cue": "« Chaque semaine » : habitude répétée → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.14",
+    "text": "Quand vous êtes seuls, vous ___ toujours du sport avec vos écouteurs ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "seul",
+     "écouteurs"
+    ],
+    "cue": "« toujours » + « êtes » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.70",
+    "text": "Moi, je ___ de mon mieux avec les touristes et les gens, tous les jours !",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "gens"
+    ],
+    "cue": "« tous les jours » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.51",
+    "text": "En général, les cuisiniers ___ bouillir les os pendant des heures pour un bon bouillon.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les cuisiniers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cuisinier",
+     "os"
+    ],
+    "cue": "« En général » : vérité générale → présent"
+   },
+   {
+    "id": "faire.ind.present.r2.08",
+    "text": "Depuis que Paul est chômeur, nous ___ la cuisine et nous regardons un film le soir.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chômeur",
+     "film"
+    ],
+    "cue": "« Depuis que » : situation qui dure encore → présent"
+   },
+   {
+    "id": "faire.ind.present.r2.07",
+    "text": "Tous les samedis, une bénévole de l'hôpital ___ la lecture aux malades.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "une bénévole de l'hôpital",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "malade"
+    ],
+    "cue": "« Tous les samedis » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.12",
+    "text": "Vous ___ toujours la moitié du travail pendant que le directeur est occupé !",
+    "verb": "faire",
+    "person": 4,
+    "subject": "Vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "moitié",
+     "directeur",
+     "occupé"
+    ],
+    "cue": "« toujours » + « est occupé » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.63",
+    "text": "Ces jours-ci, je ___ un projet de décoration pour la chambre de ma fille.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "projet",
+     "chambre"
+    ],
+    "cue": "« Ces jours-ci » : période actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.60",
+    "text": "Dans ce pays, les professeurs ___ cours même quand il neige.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les professeurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pays",
+     "professeur",
+     "cours"
+    ],
+    "cue": "« même quand il neige » : fait général → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.61",
+    "text": "Tu ___ ça par habitude : tu laisses toujours le frigo ouvert !",
+    "verb": "faire",
+    "person": 1,
+    "subject": "Tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "habitude",
+     "frigo"
+    ],
+    "cue": "« par habitude » + « laisses toujours » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.22",
+    "text": "Est-ce que Théo ___ sa valise en ce moment, ou il prend des photos ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Théo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "valise",
+     "photo"
+    ],
+    "cue": "« en ce moment » : action en cours → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.41",
+    "text": "Quand vous êtes libres, ton frère et toi ___ souvent un match de tennis dans le parc.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "ton frère et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "libre",
+     "frère",
+     "match"
+    ],
+    "cue": "« souvent » + « êtes libres » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.52",
+    "text": "Le mardi, je ___ la classe, et je suis heureux.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "classe",
+     "heureux"
+    ],
+    "cue": "« Le mardi » : habitude hebdomadaire → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.02",
+    "text": "Mes cousins ___ un stage en Corée depuis septembre.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "Mes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "stage",
+     "Corée"
+    ],
+    "cue": "« depuis septembre » : situation qui continue maintenant → présent"
+   },
+   {
+    "id": "faire.ind.present.r2.02",
+    "text": "Est-ce que nous ___ une promenade tous les dimanches, maintenant que tu es malade ?",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "promenade",
+     "malade"
+    ],
+    "cue": "« tous les dimanches » + « maintenant que » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.64",
+    "text": "Le restaurant de mon fils ___ des prix étudiants le lundi.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Le restaurant de mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "restaurant",
+     "fils",
+     "prix"
+    ],
+    "cue": "« le lundi » : habitude hebdomadaire → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.31",
+    "text": "Ta sœur et toi ___ toujours attention à votre santé, même si vous êtes jeunes.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "Ta sœur et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "santé",
+     "jeune"
+    ],
+    "cue": "« toujours » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.53",
+    "text": "Le matin, je ___ le tour du jardin avant de boire mon café.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tour",
+     "jardin"
+    ],
+    "cue": "« Le matin » : habitude quotidienne → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.66",
+    "text": "Les expatriés ___ souvent une randonnée le dimanche pour s'échapper de la ville.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "Les expatriés",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "randonnée",
+     "ville"
+    ],
+    "cue": "« souvent » + « le dimanche » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.37",
+    "text": "Est-ce que tu ___ du hockey avec ton petit frère tous les week-ends ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "petit"
+    ],
+    "cue": "« tous les week-ends » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.48",
+    "text": "Maintenant, le touriste ___ la queue pour changer son argent.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le touriste",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "argent",
+     "maintenant"
+    ],
+    "cue": "« Maintenant » : action en cours → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.57",
+    "text": "Chaque samedi matin, vous ___ du pain sucré parce que vos enfants l'adorent.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pain",
+     "sucré"
+    ],
+    "cue": "« Chaque samedi matin » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.56",
+    "text": "Je ne ___ jamais la sieste dans le train, même quand je suis fatigué.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "Je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "jamais",
+     "train",
+     "fatigué"
+    ],
+    "cue": "« jamais » + « suis fatigué » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.28",
+    "text": "Est-ce que tes parents ___ la cueillette des fraises chaque printemps ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "tes parents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cueillette",
+     "printemps"
+    ],
+    "cue": "« chaque printemps » : habitude annuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.59",
+    "text": "Depuis ta visite chez le médecin, tu ___ du sport, ça me donne envie !",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "médecin",
+     "envie"
+    ],
+    "cue": "« Depuis » + « ça me donne » : situation qui continue → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.15",
+    "text": "Samir ___ du vélo tous les matins parce que le concours est important pour lui.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Samir",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "vélo",
+     "concours",
+     "important"
+    ],
+    "cue": "« tous les matins » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.17",
+    "text": "Quand vous rentrez tard, vous ___ attention aux voisins dans la rue ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voisin",
+     "rue"
+    ],
+    "cue": "« Quand vous rentrez » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.58.fix",
+    "text": "Pendant que je ___ la soupe, pose ton manteau sale dans l'entrée !",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soupe",
+     "manteau",
+     "sale"
+    ],
+    "cue": "« pendant que » + impératif : action simultanée au moment présent → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.29",
+    "text": "Tous les jours, mes parents ___ du sport ensemble, c'est une tradition de famille.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes parents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ensemble",
+     "famille"
+    ],
+    "cue": "« Tous les jours » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.34",
+    "text": "Quand ta nièce dort, tu ne ___ jamais de bruit.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "bruit"
+    ],
+    "cue": "« jamais » + « dort » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.24",
+    "text": "Est-ce que l'étudiant ___ toujours attention quand il est fatigué ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "l'étudiant",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "fatigué"
+    ],
+    "cue": "« toujours » + « est fatigué » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.45",
+    "text": "Chaque année, vous ___ une conférence au Japon et vous y restez longtemps.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "conférence",
+     "Japon",
+     "longtemps"
+    ],
+    "cue": "« Chaque année » : habitude annuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.25",
+    "text": "Désolé, là je ___ le dîner, on parle de la fête après !",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dîner",
+     "fête"
+    ],
+    "cue": "« là » : action en cours maintenant → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.47",
+    "text": "Pour l'instant, mon cousin et moi ___ un stage chez le boulanger du quartier.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon cousin et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "stage",
+     "boulanger",
+     "quartier"
+    ],
+    "cue": "« Pour l'instant » : situation actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.07",
+    "text": "Qu'est-ce que tu ___ en ce moment pour l'anniversaire de ton voisin ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "anniversaire",
+     "voisin"
+    ],
+    "cue": "« en ce moment » : action qui se passe maintenant → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.27",
+    "text": "D'habitude, les pâtissiers du marché ___ des gâteaux sans sucre.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les pâtissiers du marché",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gâteau",
+     "marché"
+    ],
+    "cue": "« D'habitude » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.23",
+    "text": "Vous ___ souvent vos devoirs à la bibliothèque ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "Vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "souvent",
+     "bibliothèque"
+    ],
+    "cue": "« souvent » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.71",
+    "text": "Chaque fois que je ___ une erreur, je pose une question à mes collègues.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "erreur",
+     "question"
+    ],
+    "cue": "« Chaque fois que » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.62",
+    "text": "Quand nous sommes à la campagne, nous ___ de la trottinette sur les chemins.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "campagne",
+     "trottinette"
+    ],
+    "cue": "« Quand nous sommes » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.38",
+    "text": "Est-ce que ta fille ___ des progrès en ce moment pour son examen de langue ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ta fille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "examen",
+     "langue"
+    ],
+    "cue": "« en ce moment » : période actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.50",
+    "text": "Le soir, tu ___ la vaisselle pendant que ton mari regarde la télé.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "télé"
+    ],
+    "cue": "« Le soir » + « regarde » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.46",
+    "text": "Les infirmiers de nuit ___ parfois une erreur quand le travail n'est pas facile.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "Les infirmiers de nuit",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "erreur",
+     "facile"
+    ],
+    "cue": "« parfois » : fait général et répété → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.06",
+    "text": "D'habitude, je ne ___ pas d'escalade après une longue journée à la gare.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "escalade",
+     "gare"
+    ],
+    "cue": "« D'habitude » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.18",
+    "text": "Désormais, nous ne ___ plus nos courses dans ce magasin, c'est trop cher.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "magasin",
+     "cher"
+    ],
+    "cue": "« Désormais » : situation actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.65",
+    "text": "Quand tu es libre, tu ___ des pâtes pour tes voisins ukrainiens ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "libre",
+     "pâtes",
+     "ukrainien"
+    ],
+    "cue": "« Quand tu es libre » : habitude actuelle → présent"
+   },
+   {
+    "id": "faire.ind.present.r1.11",
+    "text": "Je ___ souvent un gâteau pas trop sucré pour ma nièce.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "Je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "souvent",
+     "sucré",
+     "nièce"
+    ],
+    "cue": "« souvent » : habitude → présent"
+   },
+   {
+    "id": "faire.ind.present.r2.01",
+    "text": "Même quand tu es malade, tu ___ les mots croisés du journal tous les jours.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "malade",
+     "journal"
+    ],
+    "cue": "« tous les jours » : habitude actuelle → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "faire.ind.pc.r1.19",
+    "text": "Alors, tu ___ le ménage dans l'appartement, puis tu as payé le loyer ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "appartement",
+     "loyer"
+    ],
+    "cue": "« puis tu as payé » : succession d'actions passées → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.18",
+    "text": "Ce matin, j'___ une promenade en banlieue, puis j'ai traversé le pont à vélo.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "pont"
+    ],
+    "cue": "« Ce matin » : succession d'actions passées → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.21",
+    "text": "Il y a trois jours, ma sœur ___ la cueillette des pommes avec ses enfants.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "cueillette"
+    ],
+    "cue": "« Il y a trois jours » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.68",
+    "text": "Est-ce que nous ___ une erreur pour le rendez-vous d'hier ?",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "erreur",
+     "rendez-vous"
+    ],
+    "cue": "« d'hier » : fait situé dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.65",
+    "text": "Le mois dernier, vous ___ du bateau sur le lac avec votre nièce ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "lac",
+     "nièce"
+    ],
+    "cue": "« Le mois dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.43",
+    "text": "Pendant la nuit, tu ___ un malaise, et le médecin est venu ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nuit",
+     "médecin"
+    ],
+    "cue": "« le médecin est venu » : succession d'événements passés → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.49",
+    "text": "Samedi dernier, j'___ le marché en banlieue parce que je voulais des pâtes fraîches.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "marché",
+     "banlieue",
+     "pâtes"
+    ],
+    "cue": "« Samedi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.11",
+    "text": "Hier après-midi, le cuisinier ___ un tour dans le bois, puis il est rentré.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "tour",
+     "bois"
+    ],
+    "cue": "« Hier après-midi » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r2.05",
+    "text": "Hier, ma collègue et moi ___ la même erreur devant toute l'équipe.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "ma collègue et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "équipe"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.06",
+    "text": "Lundi dernier, vous ___ une erreur à la conférence, et le programmeur l'a corrigée.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "lundi",
+     "conférence",
+     "programmeur"
+    ],
+    "cue": "« Lundi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.05",
+    "text": "L'an dernier, tu ___ un beau voyage en Corée avec ta classe ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "beau",
+     "Corée",
+     "classe"
+    ],
+    "cue": "« L'an dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.35",
+    "text": "En 2021, le médecin m'a dit de bouger, alors j'___ du sport pendant trois mois.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "médecin",
+     "sport"
+    ],
+    "cue": "« En 2021 » : période passée datée, durée limitée → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.48",
+    "text": "Cette nuit-là, le vent n'___ qu'un dégât : un arbre est tombé dans le parc.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le vent",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "arbre",
+     "parc"
+    ],
+    "cue": "« Cette nuit-là » : événement passé précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.45",
+    "text": "L'autre jour, mon collègue et moi ___ toute une histoire pour rien, quelle honte !",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon collègue et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "histoire"
+    ],
+    "cue": "« L'autre jour » : événement passé ponctuel → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.67",
+    "text": "Avant-hier, vous ___ du pain avec votre sœur ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pain",
+     "sœur"
+    ],
+    "cue": "« Avant-hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.52",
+    "text": "L'an dernier, tu ___ d'énormes progrès en ukrainien pendant tes vacances à Kiev.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vacances",
+     "ukrainien"
+    ],
+    "cue": "« L'an dernier » : période passée terminée, bilan → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.47",
+    "text": "Au printemps dernier, j'___ un séjour à l'hôpital, et j'étais triste.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "printemps",
+     "hôpital",
+     "triste"
+    ],
+    "cue": "« Au printemps dernier » : séjour passé terminé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.37",
+    "text": "Camille n'___ que la cuisine, puis elle a regardé la conférence en ligne.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Camille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "cuisine",
+     "conférence"
+    ],
+    "cue": "« puis elle a regardé » : succession d'actions passées → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r2.01",
+    "text": "Hier, mes collègues de l'université ___ une erreur de gestion qui a coûté cher.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes collègues de l'université",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "université",
+     "gestion"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.13.fix",
+    "text": "Alors, ce matin, vous ___ les courses en voiture avec votre mère ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voiture",
+     "mère"
+    ],
+    "cue": "« ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.08",
+    "text": "Il y a deux semaines, tu ___ une randonnée avec ta grand-mère ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "grand-mère"
+    ],
+    "cue": "« Il y a deux semaines » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r2.08",
+    "text": "Lundi dernier, mon frère et moi ___ du sport pendant deux heures.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sport",
+     "lundi"
+    ],
+    "cue": "« Lundi dernier » + « pendant deux heures » : durée bornée passée → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.72",
+    "text": "Tu sais, le mois dernier, Léo ___ un stage, et ses parents étaient super fiers.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Léo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "parents"
+    ],
+    "cue": "« le mois dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.22",
+    "text": "Léa et Tom ___ un détour par le sentier, puis ils ont raté l'avion.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "Léa et Tom",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sentier",
+     "avion"
+    ],
+    "cue": "« puis ils ont raté » : succession d'actions passées → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.36",
+    "text": "Alors, ce matin, vous ___ le tour du bâtiment avec l'électricien ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "tour",
+     "bâtiment"
+    ],
+    "cue": "« ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.44",
+    "text": "Il y a trois ans, j'___ un voyage en station de ski avec ma mère.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "station",
+     "mère"
+    ],
+    "cue": "« Il y a trois ans » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.71",
+    "text": "En septembre 2022, ma collègue et moi ___ une réunion sur le journal de l'école.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "ma collègue et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "réunion",
+     "journal"
+    ],
+    "cue": "« En septembre 2022 » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.27",
+    "text": "En mars 2023, Inès ___ un week-end de révisions avant son concours.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "week-end",
+     "concours"
+    ],
+    "cue": "« En mars 2023 » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r2.11",
+    "text": "Pendant leurs vacances, mes cousins n'___ qu'une randonnée, puis ils sont restés au café.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "randonnée",
+     "café"
+    ],
+    "cue": "« Pendant leurs vacances » + « puis » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r2.04",
+    "text": "Dimanche dernier, vous ___ une promenade, ou vous êtes restés au bureau ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "promenade",
+     "bureau"
+    ],
+    "cue": "« Dimanche dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r2.09",
+    "text": "L'an dernier, tu ___ ton premier film à l'université, et ta mère a pleuré.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "film",
+     "université",
+     "mère"
+    ],
+    "cue": "« L'an dernier » : événement passé terminé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.15",
+    "text": "En août 2022, ma famille et moi ___ un stage de voile.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "ma famille et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "stage"
+    ],
+    "cue": "« En août 2022 » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.24",
+    "text": "Ce jour-là, le serveur ___ du vélo pendant trois heures malgré le mauvais temps.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le serveur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "serveur",
+     "vélo",
+     "temps"
+    ],
+    "cue": "« pendant trois heures » : durée limitée dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.12",
+    "text": "La semaine dernière, je n'___ que couper le lierre devant la fenêtre.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lierre",
+     "fenêtre"
+    ],
+    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.58",
+    "text": "Tout à l'heure, au marché, vous m'___ un bon prix sur le vin, merci !",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "prix",
+     "vin"
+    ],
+    "cue": "« Tout à l'heure » : événement passé récent → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.23",
+    "text": "Il y a deux jours, tu ___ le marché avant de payer la facture ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "marché",
+     "facture"
+    ],
+    "cue": "« Il y a deux jours » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.70",
+    "text": "L'an dernier, nous lui ___ une fête surprise, et il en garde un beau souvenir.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fête",
+     "souvenir"
+    ],
+    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r2.02",
+    "text": "Hier soir, un adolescent ___ une chute en trottinette pendant que je rentrais.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "un adolescent",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "soir",
+     "adolescent",
+     "trottinette"
+    ],
+    "cue": "« Hier soir » : événement ponctuel terminé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.33",
+    "text": "Est-ce que j'___ trop de soupe hier, puisqu'il en reste la moitié ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soupe",
+     "moitié"
+    ],
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.64",
+    "text": "Une fois, vous ___ de l'escalade avec des touristes ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "escalade",
+     "touriste"
+    ],
+    "cue": "« Une fois » : événement unique dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.04.fix",
+    "text": "Il y a deux ans, tu ___ une fondue au fromage pour tous les voisins.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fromage",
+     "voisin"
+    ],
+    "cue": "« Il y a deux ans » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.51",
+    "text": "Ce jour-là, mon grand frère et moi ___ du hockey pendant deux heures.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon grand frère et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand",
+     "hockey"
+    ],
+    "cue": "« pendant deux heures » : durée limitée dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.59",
+    "text": "Ce matin, mon fils ___ sa chambre, puis il a rangé le frigo.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chambre",
+     "frigo"
+    ],
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.26",
+    "text": "Hier soir, j'___ du bruit en déplaçant le canapé, et ma voisine a sonné.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bruit",
+     "canapé"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.57",
+    "text": "Le week-end dernier, mes neveux ___ une promenade dans le bois pour choisir un sapin.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "bois",
+     "sapin"
+    ],
+    "cue": "« Le week-end dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.28",
+    "text": "Un soir d'été, tu ___ une promenade en forêt parce que tu voulais du calme.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "été",
+     "forêt",
+     "calme"
+    ],
+    "cue": "« Un soir d'été » : événement ponctuel passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r2.12",
+    "text": "Hier, mon mari et moi ___ le tour du parc, puis nous sommes rentrés.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "parc"
+    ],
+    "cue": "« Hier » + « puis » : suite d'actions terminées → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.38",
+    "text": "En une semaine, Éric ___ toutes ses démarches seul, et ce n'était pas facile.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Éric",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "démarche",
+     "seul",
+     "facile"
+    ],
+    "cue": "« En une semaine » : action achevée en un temps donné dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.66",
+    "text": "L'hiver dernier, j'___ un petit film avec des adolescents du quartier.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "film",
+     "adolescent"
+    ],
+    "cue": "« L'hiver dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.01",
+    "text": "Samedi dernier, mes cousins ___ de l'escalade, puis ils ont mangé des pâtes.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "pâtes"
+    ],
+    "cue": "« Samedi dernier » : action terminée à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.63",
+    "text": "Tout à coup, tu m'___ peur : tu es arrivé au travail sans un mot.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "travail",
+     "mot"
+    ],
+    "cue": "« Tout à coup » : événement soudain dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.55",
+    "text": "Après le déjeuner, mon mari et moi ___ les magasins, et nous sommes rentrés fatigués.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "magasin",
+     "fatigué"
+    ],
+    "cue": "« nous sommes rentrés » : succession d'actions passées → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.41",
+    "text": "Pour mes quarante ans, vous m'___ un beau cadeau, c'était gentil !",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "beau",
+     "cadeau"
+    ],
+    "cue": "« Pour mes quarante ans » : événement passé précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.61",
+    "text": "L'an dernier, j'___ la connaissance de mon voisin, un adolescent qui répare les ordinateurs.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "adolescent",
+     "ordinateur"
+    ],
+    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.69",
+    "text": "Quand le chef est entré dans le restaurant, tous les clients ___ silence.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "tous les clients",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "restaurant",
+     "silence"
+    ],
+    "cue": "« Quand le chef est entré » : réaction à un événement passé ponctuel → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.34",
+    "text": "Une seule fois, nous ___ de la musique tard, malgré la règle de l'immeuble !",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musique",
+     "règle"
+    ],
+    "cue": "« Une seule fois » : événement unique dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.29",
+    "text": "Le soir du départ, j'___ ma valise, puis j'ai dîné avec mon chef.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "valise",
+     "chef"
+    ],
+    "cue": "« puis j'ai dîné » : succession d'actions passées → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.14",
+    "text": "En 2020, les présentateurs ___ un reportage en Hongrie, puis ils ont écrit un livre.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les présentateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "Hongrie",
+     "livre"
+    ],
+    "cue": "« En 2020 » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.03",
+    "text": "Ce matin, j'___ une visite guidée du musée, puis j'ai pris le bus pour rentrer.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "bus"
+    ],
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "faire.ind.pc.r1.50",
+    "text": "Dimanche dernier, mes amis ___ un match de foot, mais ils ont oublié leurs chaussures.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "match",
+     "chaussures"
+    ],
+    "cue": "« Dimanche dernier » : action terminée à un moment précis → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "faire.ind.imparfait.r1.08",
+    "text": "Quand j'étais enfant, mon cousin ___ le même parcours à vélo chaque matin.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "mon cousin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "parcours"
+    ],
+    "cue": "« Quand j'étais enfant » + « chaque matin » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.13",
+    "text": "Moi, quand j'étais gamin, je ___ du vélo tous les matins jusqu'à la plage !",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "plage"
+    ],
+    "cue": "« quand j'étais gamin » + « tous les matins » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.59",
+    "text": "Au collège, mes professeurs nous ___ toujours un petit cadeau avant les vacances.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes professeurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "cadeau"
+    ],
+    "cue": "« Au collège » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.64",
+    "text": "Hier, pendant que vous ___ une promenade, j'ai préparé le repas !",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "hier",
+     "promenade",
+     "repas"
+    ],
+    "cue": "« pendant que » + passé composé (« j'ai préparé ») : action de fond → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.67",
+    "text": "Quand nous étions petits, le soir de Noël, nous ___ le sapin ensemble.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sapin",
+     "soir"
+    ],
+    "cue": "« Quand nous étions petits » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.21",
+    "text": "Quand ta mère était triste, tu ___ toujours la cuisine à sa place.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "triste",
+     "cuisine"
+    ],
+    "cue": "« Quand ta mère était triste » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.41",
+    "text": "Quand nous habitions en banlieue, mon fils ___ du foot dans une équipe.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "fils",
+     "équipe"
+    ],
+    "cue": "« Quand nous habitions » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.65",
+    "text": "Au lycée, les jeunes de ma classe ___ souvent la fête chez Paul.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les jeunes de ma classe",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "classe",
+     "fête"
+    ],
+    "cue": "« Au lycée » + « souvent » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.47",
+    "text": "Quand j'étais petit, je ___ le café pour ma grand-mère chaque matin.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "café",
+     "grand-mère"
+    ],
+    "cue": "« Quand j'étais petit » + « chaque matin » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.35",
+    "text": "Petits, vous ___ rire vos parents avec vos histoires.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "histoire"
+    ],
+    "cue": "« Petits » : habitude de l'enfance → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.37",
+    "text": "Au collège, est-ce que tu ___ de la trottinette avec tes écouteurs ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "trottinette",
+     "écouteurs"
+    ],
+    "cue": "« Au collège » : habitude d'une période passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.10",
+    "text": "Quand nous habitions au Japon, nous ne ___ jamais de cueillette.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Japon",
+     "cueillette"
+    ],
+    "cue": "« Quand nous habitions » + « jamais » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.14",
+    "text": "Quand ils étaient étudiants, mes voisins ne ___ jamais de sport le week-end.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "sport",
+     "week-end"
+    ],
+    "cue": "« Quand ils étaient étudiants » + « jamais » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.56",
+    "text": "Quand nous voyagions en famille, ma fille ___ toujours la sieste dès que l'avion décollait.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma fille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "avion",
+     "toujours"
+    ],
+    "cue": "« Quand nous voyagions » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.40",
+    "text": "Avant, au bureau, vous ___ une réunion tous les lundis.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bureau",
+     "réunion"
+    ],
+    "cue": "« Avant » + « tous les lundis » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.07",
+    "text": "Quand j'habitais près de la réserve, je ___ une randonnée chaque dimanche.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "réserve"
+    ],
+    "cue": "« Quand j'habitais » + « chaque dimanche » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.50",
+    "text": "Ma collègue et moi ___ parfois une pause pour regarder un film, à l'époque.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "Ma collègue et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "parfois",
+     "film"
+    ],
+    "cue": "« à l'époque » + « parfois » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.24",
+    "text": "Pendant que les enfants regardaient le match sur le canapé, leurs parents ___ le dîner.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "leurs parents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "match",
+     "canapé",
+     "dîner"
+    ],
+    "cue": "« Pendant que » + « regardaient » : action en arrière-plan dans le passé → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.54",
+    "text": "Quand tu habitais en ville, tu ___ du vélo chaque week-end.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ville",
+     "vélo",
+     "week-end"
+    ],
+    "cue": "« Quand tu habitais » + « chaque week-end » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.43",
+    "text": "Quand vous étiez étudiants, vous ___ cuire le riz doucement sur le feu.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "feu",
+     "doucement"
+    ],
+    "cue": "« Quand vous étiez étudiants » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.51",
+    "text": "Maman, quand j'étais bébé, est-ce que je ___ mes nuits sans boire de lait ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nuit",
+     "lait"
+    ],
+    "cue": "« quand j'étais bébé » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.30",
+    "text": "Quand nous étions petits, nous ___ la route lentement pendant les vacances.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vacances",
+     "lentement"
+    ],
+    "cue": "« Quand nous étions petits » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.33",
+    "text": "À l'époque, les licenciements ___ peur à tous les programmeurs.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les licenciements",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "peur",
+     "programmeur"
+    ],
+    "cue": "« À l'époque » : état général dans le passé → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.68",
+    "text": "Quand tu vivais au Royaume-Uni, tu ___ du thé tous les matins.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Royaume-Uni",
+     "thé"
+    ],
+    "cue": "« Quand tu vivais » + « tous les matins » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.06",
+    "text": "Quand votre neveu était petit, vous ___ toujours du bateau en mer.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "neveu",
+     "toujours",
+     "mer"
+    ],
+    "cue": "« Quand votre neveu était petit » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.17",
+    "text": "Quand nous habitions ensemble, est-ce que je ___ souvent la purée ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "souvent",
+     "purée"
+    ],
+    "cue": "« Quand nous habitions » + « souvent » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.61",
+    "text": "Quand nous vivions en Corée, nous ___ le trajet en train chaque mois pour aller au concert.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Corée",
+     "train",
+     "concert"
+    ],
+    "cue": "« Quand nous vivions » + « chaque mois » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.60",
+    "text": "Quand ils étaient petits, mes voisins ukrainiens ___ déjà la cuisine pour toute la famille.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes voisins ukrainiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ukrainien",
+     "déjà"
+    ],
+    "cue": "« Quand ils étaient petits » : habitude de l'enfance → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.32",
+    "text": "Quand Tom était adolescent, est-ce qu'il ___ des révisions méticuleuses avant les examens ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "méticuleux",
+     "examen"
+    ],
+    "cue": "« Quand Tom était adolescent » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.12",
+    "text": "Quand vous étiez jeunes, vous ___ de l'escalade dans la forêt.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "escalade",
+     "forêt"
+    ],
+    "cue": "« Quand vous étiez jeunes » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.69",
+    "text": "Quand j'étais timide, je ___ du droit sans jamais oser parler en cours.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "timide",
+     "droit"
+    ],
+    "cue": "« Quand j'étais timide » : situation durable dans le passé → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.45",
+    "text": "Quand tu habitais près de la gare, tu ___ la queue pour du pain chaque matin.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gare",
+     "pain"
+    ],
+    "cue": "« Quand tu habitais » + « chaque matin » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.42",
+    "text": "Chaque samedi, à l'époque, les clients ___ la queue devant la serre.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les clients",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "client",
+     "serre"
+    ],
+    "cue": "« à l'époque » + « Chaque samedi » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.36",
+    "text": "Quand il travaillait au marché, le cuisinier ___ le petit-déjeuner de tous les vendeurs.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "marché",
+     "petit-déjeuner"
+    ],
+    "cue": "« Quand il travaillait » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.44",
+    "text": "Enfants, nous ___ du vélo jusqu'au musée du village.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "village"
+    ],
+    "cue": "« Enfants » : habitude de l'enfance → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.26",
+    "text": "Autrefois, je ___ le jardin avec ma nièce.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jardin",
+     "nièce"
+    ],
+    "cue": "« Autrefois » : habitude d'un temps révolu → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.15",
+    "text": "Quand tu travaillais comme serveur, tu ___ parfois la gestion des stocks.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "serveur",
+     "parfois",
+     "gestion"
+    ],
+    "cue": "« Quand tu travaillais » + « parfois » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.58",
+    "text": "Quand j'étais à l'école, les élèves ___ chaque année une sortie à la plage.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les élèves",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "école",
+     "année",
+     "plage"
+    ],
+    "cue": "« Quand j'étais à l'école » + « chaque année » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.03",
+    "text": "Quand nous étions petits, mon frère ___ toujours un gâteau aux prunes pour mon anniversaire.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "prune",
+     "anniversaire"
+    ],
+    "cue": "« Quand nous étions petits » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.53",
+    "text": "Quand vous étiez étudiants, vous ___ vos exposés sur un vieil ordinateur.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "ordinateur"
+    ],
+    "cue": "« Quand vous étiez étudiants » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.18",
+    "text": "Maman, quand j'étais petit, est-ce que je ___ des pâtes seul le dimanche ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pâtes",
+     "dimanche",
+     "seul"
+    ],
+    "cue": "« quand j'étais petit » + « le dimanche » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.39",
+    "text": "Quand tu apprenais le norvégien, tu ___ des mots croisés chaque soir.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "norvégien",
+     "mot"
+    ],
+    "cue": "« Quand tu apprenais » + « chaque soir » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.11",
+    "text": "Autrefois, mes tantes ___ la soupe et le gâteau.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes tantes",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "soupe",
+     "gâteau"
+    ],
+    "cue": "« Autrefois » : habitude d'un temps révolu → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.55",
+    "text": "Ma mère ___ elle-même mes manteaux, à l'époque.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Ma mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "manteau"
+    ],
+    "cue": "« à l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.48",
+    "text": "Quand nous étions expatriés, mon mari et moi ___ du bénévolat à la bibliothèque.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "expatrié",
+     "mari",
+     "bibliothèque"
+    ],
+    "cue": "« Quand nous étions expatriés » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.63",
+    "text": "Quand vous étiez infirmiers, vous ___ des tournées difficiles le matin avec vos amis.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "difficile",
+     "matin"
+    ],
+    "cue": "« Quand vous étiez infirmiers » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.22",
+    "text": "Quand tu étais chômeur, tu ne ___ jamais le ménage dans l'appartement.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "appartement",
+     "jamais"
+    ],
+    "cue": "« Quand tu étais chômeur » + « jamais » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.27",
+    "text": "Autrefois, les profs du département ne ___ jamais de conférence le samedi.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les profs du département",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "département",
+     "conférence",
+     "samedi"
+    ],
+    "cue": "« Autrefois » + « jamais » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.29",
+    "text": "À l'époque, est-ce que le gardien ___ le ménage de la maison ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le gardien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "maison"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.34",
+    "text": "Quand j'étais en stage, je ___ du travail de nuit.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "travail"
+    ],
+    "cue": "« Quand j'étais en stage » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.20",
+    "text": "Pendant que vous ___ bouillir l'eau, le serveur a apporté la crème.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "eau",
+     "serveur",
+     "crème"
+    ],
+    "cue": "« Pendant que » + passé composé (« a apporté ») : action de fond → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.31",
+    "text": "Quand ton frère était bébé, tu ___ sa purée tôt chaque matin.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "purée",
+     "tôt"
+    ],
+    "cue": "« Quand ton frère était bébé » + « chaque matin » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.19",
+    "text": "Autrefois, mon grand-père ___ du fromage chaque lundi.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "mon grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fromage",
+     "lundi"
+    ],
+    "cue": "« Autrefois » + « chaque lundi » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.16",
+    "text": "Dans ma famille, à l'époque, les enfants ne ___ jamais leurs devoirs tard.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "tard"
+    ],
+    "cue": "« à l'époque » + « jamais » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.71",
+    "text": "Quand on partait à la mer, vous ___ vos valises la veille, non ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mer",
+     "valise"
+    ],
+    "cue": "« Quand on partait » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.09",
+    "text": "À l'époque où tu étais expatrié, tu ___ ton petit-déjeuner sur un balcon.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "petit-déjeuner"
+    ],
+    "cue": "« À l'époque où tu étais » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.57",
+    "text": "Dans mes souvenirs, la télé ___ toujours un bruit infernal chez nous.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "la télé",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "télé",
+     "bruit",
+     "souvenir"
+    ],
+    "cue": "« Dans mes souvenirs » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.04",
+    "text": "Autrefois, vous ___ de la politique chaque semaine ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "politique",
+     "semaine"
+    ],
+    "cue": "« Autrefois » + « chaque semaine » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.70",
+    "text": "Est-ce que ton équipe ___ des heures sup pour le même salaire, à l'époque ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ton équipe",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "salaire"
+    ],
+    "cue": "« à l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "faire.ind.imparfait.r1.72",
+    "text": "À l'époque, même malade, tu ___ le tour du parc à vélo.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "malade",
+     "parc",
+     "vélo"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "faire.ind.futur.r2.05",
+    "text": "Quand il sera à la retraite, mon mari ___ une grande randonnée chaque année.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "mon mari",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "randonnée",
+     "année"
+    ],
+    "cue": "« Quand » + « sera » : action à venir après un fait futur → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.35.fix",
+    "text": "Le jour où la loi sera votée, les serveurs ___ un grand pot pour fêter ça.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les serveurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "loi",
+     "serveur"
+    ],
+    "cue": "« Le jour où » + « sera votée » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.50",
+    "text": "Un jour, mon cousin et moi ___ de la télé, tu verras !",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon cousin et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "télé"
+    ],
+    "cue": "« Un jour » + « tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.70",
+    "text": "Mon fils sera adolescent dans dix ans : alors je ___ ce sentier avec lui chaque dimanche.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "sentier",
+     "dimanche"
+    ],
+    "cue": "« dans dix ans » + « sera » : futur lointain → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.57",
+    "text": "Avec le temps, vous aurez un congélateur et vous ne ___ plus les repas chaque jour.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "congélateur",
+     "repas"
+    ],
+    "cue": "« Avec le temps » : évolution à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.42",
+    "text": "Dès que le client aura payé, ma collègue lui ___ un reçu.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma collègue",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "client",
+     "collègue"
+    ],
+    "cue": "« Dès que » + « aura payé » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.54",
+    "text": "Au fur et à mesure que les prix baisseront, les touristes ___ le voyage en Corée.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les touristes",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "prix",
+     "touriste",
+     "Corée"
+    ],
+    "cue": "« Au fur et à mesure que » + « baisseront » : évolution à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.56",
+    "text": "Un jour, tu ___ un tour de trottinette sans tomber, tu verras.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tour",
+     "trottinette"
+    ],
+    "cue": "« Un jour » + « tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.43",
+    "text": "Quand on me demandera mon avis à la réunion, je ___ comme toi.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "réunion"
+    ],
+    "cue": "« Quand » + « demandera » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.37",
+    "text": "Le jour où ma mère fêtera ses soixante ans, ma sœur et moi ___ un énorme gâteau.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "gâteau"
+    ],
+    "cue": "« Le jour où » + « fêtera » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.71",
+    "text": "Aussitôt que le film sera fini, mon voisin ___ du thé pour tout le monde.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "film",
+     "voisin",
+     "thé"
+    ],
+    "cue": "« Aussitôt que » + « sera fini » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.72",
+    "text": "Un de ces jours, vous ___ du vin dans ce village, j'en suis sûr.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "vin",
+     "village"
+    ],
+    "cue": "« Un de ces jours » + « j'en suis sûr » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.34",
+    "text": "Dès que les travaux seront finis, les médecins ne ___ plus attendre les patients devant la porte.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les médecins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "médecin",
+     "porte"
+    ],
+    "cue": "« Dès que » + « seront finis » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.18",
+    "text": "Lorsque tu seras dans le train, tu ___ calmement le point sur ta vie.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "train",
+     "calmement"
+    ],
+    "cue": "« Lorsque » + « seras » : situation à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.27",
+    "text": "Le jour où je serai expatrié dans un autre pays, je ___ du sport tous les matins.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "pays",
+     "sport"
+    ],
+    "cue": "« Le jour où » + « serai » : situation à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.65",
+    "text": "Tôt ou tard, ma nièce vivra à la campagne : elle ne ___ plus la queue.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "campagne"
+    ],
+    "cue": "« Tôt ou tard » + « vivra » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.46",
+    "text": "Un de ces jours, nous ___ un bureau dans la chambre du fond, tu verras !",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bureau",
+     "chambre"
+    ],
+    "cue": "« Un de ces jours » + « tu verras » : projet futur → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.10",
+    "text": "Dès que vous arriverez en ville, vous ___ une promenade avec le gardien du parc.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ville",
+     "promenade",
+     "gardien"
+    ],
+    "cue": "« Dès que » + « arriverez » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.20",
+    "text": "Tu verras, avec cette méthode de gestion, mes collègues ne ___ jamais d'erreur.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "méthode",
+     "gestion",
+     "jamais"
+    ],
+    "cue": "« Tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.07",
+    "text": "Le jour où tu ouvriras ton restaurant, tu ___ de la soupe ukrainienne le dimanche ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "restaurant",
+     "soupe",
+     "ukrainien"
+    ],
+    "cue": "« Le jour où » + « ouvriras » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.08",
+    "text": "Une fois qu'elle sera libre, ma mère ___ enfin un voyage au Japon.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "libre",
+     "Japon"
+    ],
+    "cue": "« Une fois qu'elle sera libre » : condition à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.13",
+    "text": "Un de ces jours, je ___ construire une maison en banlieue.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maison",
+     "banlieue"
+    ],
+    "cue": "« Un de ces jours » : projet futur indéterminé → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.41",
+    "text": "Une fois que vous aurez emménagé dans cet appartement, vous ne ___ plus le trajet jusqu'à l'hôpital.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "appartement",
+     "hôpital"
+    ],
+    "cue": "« Une fois que » + « aurez emménagé » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.26",
+    "text": "Avec le temps, nous serons moins débutants et nous ___ moins d'erreurs.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "débutant",
+     "erreur"
+    ],
+    "cue": "« Avec le temps » + « serons » : évolution à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.21",
+    "text": "Quand le déménagement sera terminé, les programmeurs ne ___ plus le trajet en trottinette.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les programmeurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "déménagement",
+     "programmeur",
+     "trottinette"
+    ],
+    "cue": "« Quand » + « sera terminé » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.63",
+    "text": "Tôt ou tard, le chef du département ___ part de son avis sur ton projet.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le chef du département",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "département",
+     "avis",
+     "projet"
+    ],
+    "cue": "« Tôt ou tard » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.45",
+    "text": "Lorsque tu iras au Japon, tu ___ de l'escalade près du mont Fuji.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Japon",
+     "escalade"
+    ],
+    "cue": "« Lorsque » + « iras » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.44",
+    "text": "Dans dix ans, est-ce que vous ___ encore cette démarche ennuyeuse ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "démarche",
+     "ennuyeux"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.30",
+    "text": "Un de ces jours, ma nièce et moi ___ de la musique avec nos parents.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "ma nièce et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nièce",
+     "musique",
+     "parents"
+    ],
+    "cue": "« Un de ces jours » : projet futur indéterminé → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.51",
+    "text": "Tu verras, une fois que les patrons auront vu cette émission, ils ___ la grimace !",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "patron",
+     "émission"
+    ],
+    "cue": "« Tu verras » + « auront vu » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.68",
+    "text": "Aussitôt que mon mari aura enfilé ses chaussures, je ___ une promenade avec lui.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "chaussures"
+    ],
+    "cue": "« Aussitôt que » + « aura enfilé » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.38",
+    "text": "Une fois que tu auras vu ce film norvégien, tu ___ des cauchemars.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "film",
+     "norvégien"
+    ],
+    "cue": "« Une fois que » + « auras vu » : conséquence à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.28",
+    "text": "Lorsque vos enfants seront grands, vous ___ enfin un voyage en Hongrie.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "enfant",
+     "Hongrie"
+    ],
+    "cue": "« Lorsque » + « seront grands » : situation à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.66",
+    "text": "Un de ces jours, ma grand-mère viendra et nous ___ de la purée maison pour elle.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "purée"
+    ],
+    "cue": "« Un de ces jours » + « viendra » : projet futur → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.60",
+    "text": "Tu verras, le jour de la randonnée, il ne ___ pas beau.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "beau"
+    ],
+    "cue": "« Tu verras » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.14",
+    "text": "Dès que l'école sera finie, mes nièces ___ une surprise à leur mère.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes nièces",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "nièce",
+     "école",
+     "mère"
+    ],
+    "cue": "« Dès que » + « sera finie » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.53",
+    "text": "Tu verras, dans vingt ans tu ne ___ plus de sport de cette façon.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sport",
+     "façon"
+    ],
+    "cue": "« dans vingt ans » + « Tu verras » : prédiction lointaine → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.17",
+    "text": "Vous verrez que, dans dix ans, vous ___ les courses dans ce magasin avec votre neveu.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "magasin",
+     "neveu"
+    ],
+    "cue": "« Vous verrez que » + « dans dix ans » : prédiction lointaine → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.61",
+    "text": "Aussitôt que nos cours seront terminés, nous ne ___ plus ce trajet à travers la forêt.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cours",
+     "forêt"
+    ],
+    "cue": "« Aussitôt que » + « seront terminés » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.47",
+    "text": "Dans quelques années, quand je serai à la retraite, je ___ un long voyage chaque été.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "été"
+    ],
+    "cue": "« Dans quelques années » + « serai » : futur lointain → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r2.02",
+    "text": "Quand elles auront fini, mes sœurs ___ une promenade au parc.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "promenade",
+     "parc"
+    ],
+    "cue": "« Quand » + « auront fini » : action à venir, après un fait futur → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.15",
+    "text": "Tu verras, tu seras vite occupé et tu ne ___ plus la fête chaque week-end.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "occupé",
+     "fête"
+    ],
+    "cue": "« Tu verras » + « seras » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.48",
+    "text": "Le jour où vous aurez gagné ce concours, vous ne ___ plus jamais le ménage dans cette maison.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "concours",
+     "maison"
+    ],
+    "cue": "« Le jour où » + « aurez gagné » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.33",
+    "text": "Lorsque notre professeur nous aura montré une façon saine de réviser, nous ___ des progrès.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "façon",
+     "sain"
+    ],
+    "cue": "« Lorsque » + « aura montré » : conséquence à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.59",
+    "text": "Dans vingt ans, est-ce que ton fils ___ de la politique comme son grand-père ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ton fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "politique",
+     "grand-père"
+    ],
+    "cue": "« Dans vingt ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r2.03",
+    "text": "Dans dix ans, les programmeurs de mon bureau ___ moins d'erreurs grâce à l'IA.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les programmeurs de mon bureau",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "programmeur",
+     "bureau"
+    ],
+    "cue": "« Dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.25",
+    "text": "Quand mon fils sera plus grand, je ___ le tri des ordures avec lui chaque lundi.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ordures",
+     "lundi"
+    ],
+    "cue": "« Quand » + « sera plus grand » : situation à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.58",
+    "text": "Le moment venu, avec ton premier salaire, tu ___ le bon choix.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "choix"
+    ],
+    "cue": "« Le moment venu » : action prévue plus tard → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.31",
+    "text": "Dès que nous aurons payé le loyer, nous ___ une semaine de vacances au Royaume-Uni.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "loyer",
+     "semaine",
+     "Royaume-Uni"
+    ],
+    "cue": "« Dès que » + « aurons payé » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.22",
+    "text": "Dans quelques années, est-ce que ta fille ___ vraiment ses études en Corée ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ta fille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "vraiment"
+    ],
+    "cue": "« Dans quelques années » : futur lointain → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.24",
+    "text": "Tôt ou tard, mes neveux ___ la fierté de leur grand-mère.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "grand-mère"
+    ],
+    "cue": "« Tôt ou tard » : prédiction → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.32",
+    "text": "Quand mon frère aura son permis, je ne ___ plus tous les trajets en voiture.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "voiture"
+    ],
+    "cue": "« Quand » + « aura » : situation à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.01",
+    "text": "Tu verras, dans dix ans tu ___ des concours de cuisine et tu seras heureux.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "heureux"
+    ],
+    "cue": "« dans dix ans » : futur lointain → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.49",
+    "text": "Le moment venu, ma collègue et moi ___ un cadeau au patron.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "ma collègue et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "cadeau"
+    ],
+    "cue": "« Le moment venu » : action prévue plus tard → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.19",
+    "text": "Une fois que les sportifs arriveront à l'aéroport, ils ___ la queue pendant des heures.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "sportif",
+     "aéroport"
+    ],
+    "cue": "« Une fois que » + « arriveront » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.23",
+    "text": "Dès que nous arriverons à la montagne, je ___ le petit-déjeuner pour tout le monde.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "montagne",
+     "petit-déjeuner"
+    ],
+    "cue": "« Dès que » + « arriverons » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r2.07",
+    "text": "Tu verras, un jour tu ___ un film sur les adolescents.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "film",
+     "adolescent"
+    ],
+    "cue": "« Tu verras, un jour » : prédiction lointaine → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.55",
+    "text": "À l'automne, aussitôt que les pommes du pommier seront mûres, nous ___ de la compote.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "automne",
+     "pommier"
+    ],
+    "cue": "« aussitôt que » + « seront mûres » : événement à venir → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.67",
+    "text": "Le moment venu, vous ___ une semaine de vacances à la plage après votre mariage.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "semaine",
+     "plage",
+     "mariage"
+    ],
+    "cue": "« Le moment venu » : action prévue plus tard → futur simple"
+   },
+   {
+    "id": "faire.ind.futur.r1.06",
+    "text": "Quand mon ami reviendra, je ne ___ plus tous les repas tout seul.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "repas"
+    ],
+    "cue": "« Quand » + « reviendra » : événement à venir → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "faire.subj.present.r1.62",
+    "text": "Bien qu'ils ___ des efforts en ce moment, les chômeurs de ce pays restent découragés.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chômeur",
+     "pays"
+    ],
+    "cue": "« Bien qu' » : concession, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.29",
+    "text": "Ma sœur répond au téléphone en conduisant : j'aimerais qu'elle ___ attention !",
+    "verb": "faire",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "téléphone"
+    ],
+    "cue": "« j'aimerais qu' » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.11",
+    "text": "Avant que nous ___ la valise, on se prend un petit café ?",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "valise",
+     "petit"
+    ],
+    "cue": "« Avant que » : antériorité, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.06",
+    "text": "Papa est content de te laisser aller au concert à condition que tu ___ attention.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "content",
+     "concert"
+    ],
+    "cue": "« à condition que » : condition, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.39",
+    "text": "Je suis content que vous ___ du sport au parc, c'est une bonne habitude à prendre.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "parc",
+     "habitude"
+    ],
+    "cue": "« Je suis content que » : émotion, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.26",
+    "text": "Les enfants sont rentrés, je veux qu'ils ___ leurs devoirs sur la table de la cuisine.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "table"
+    ],
+    "cue": "« je veux qu' » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.24",
+    "text": "Je doute que le match de ce soir ___ plaisir aux parents.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le match de ce soir",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "match",
+     "parents"
+    ],
+    "cue": "« Je doute que » : doute, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.20",
+    "text": "J'aimerais que nous ___ un voyage en Hongrie l'hiver prochain.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Hongrie",
+     "hiver"
+    ],
+    "cue": "« J'aimerais que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.21",
+    "text": "Pour que tu arrives tôt, je préfère que tu ___ le trajet en train.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tôt",
+     "train"
+    ],
+    "cue": "« je préfère que » : préférence, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.28",
+    "text": "Je voudrais que ton frère et toi ne ___ pas de bruit demain, les voisins dorment.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "ton frère et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bruit",
+     "demain"
+    ],
+    "cue": "« Je voudrais que » : souhait à venir, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.67",
+    "text": "Mon équipe attend que je ___ un discours lundi, mais je n'ai pas un mot !",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "lundi",
+     "mot"
+    ],
+    "cue": "« attend que » : attente, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.27",
+    "text": "Pour que le lac gèle, il faut qu'il ___ vraiment froid.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "lac",
+     "vraiment"
+    ],
+    "cue": "« il faut qu' » : nécessité, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.31",
+    "text": "Je suis ravi que nous ___ ce projet de refuge en montagne l'an prochain.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "projet",
+     "montagne"
+    ],
+    "cue": "« Je suis ravi que » : émotion, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.43",
+    "text": "À mon avis, il vaut mieux que tu ne ___ pas pareil que ton frère.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "pareil"
+    ],
+    "cue": "« il vaut mieux que » : conseil, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.71",
+    "text": "J'aimerais que vous ___ un gâteau à la crème pour dimanche.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "gâteau",
+     "crème"
+    ],
+    "cue": "« J'aimerais que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.52",
+    "text": "Bien qu'ils ___ encore beaucoup de sport, mes grands-parents vont souvent à l'hôpital.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "encore",
+     "hôpital"
+    ],
+    "cue": "« Bien qu' » : concession, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.60",
+    "text": "Je souhaite que ce livre ___ plaisir à un proche pour Noël.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ce livre",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "livre",
+     "proche"
+    ],
+    "cue": "« Je souhaite que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.51",
+    "text": "Mon collègue souhaite que nous ne ___ pas de voyage au Royaume-Uni en décembre.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "Royaume-Uni"
+    ],
+    "cue": "« souhaite que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.58",
+    "text": "Je tiens à ce que tu ___ une photo de nous au printemps, avant notre départ.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "photo",
+     "printemps"
+    ],
+    "cue": "« Je tiens à ce que » : exigence, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.40",
+    "text": "Il vaut mieux que vous ne ___ pas de randonnée dimanche : il fera trop froid.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "randonnée",
+     "dimanche",
+     "froid"
+    ],
+    "cue": "« Il vaut mieux que » : conseil, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.53",
+    "text": "Ça te dérange qu'ils ___ un feu dans le jardin ce soir, les voisins ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "feu",
+     "jardin"
+    ],
+    "cue": "« Ça te dérange qu' » : gêne, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.19",
+    "text": "Faut que mon père ___ une promenade avant la nuit, sinon il s'ennuie.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "mon père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "promenade",
+     "nuit"
+    ],
+    "cue": "« Faut que » : nécessité (familier), suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.63",
+    "text": "Mon cousin souhaite que nous ___ un cadeau à nos grands-parents pour leur anniversaire de mariage.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "cadeau"
+    ],
+    "cue": "« souhaite que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.08",
+    "text": "Je voudrais que tu ___ le petit-déjeuner ce week-end : mes amis expatriés dorment chez nous.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "petit-déjeuner",
+     "week-end",
+     "expatrié"
+    ],
+    "cue": "« Je voudrais que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.55",
+    "text": "Pourvu que je ne ___ pas d'erreur à mon entretien demain !",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "erreur",
+     "entretien"
+    ],
+    "cue": "« Pourvu que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.66",
+    "text": "Est-ce que le guide veut que vous ___ du vélo en forêt avec les touristes ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "vélo",
+     "forêt",
+     "touriste"
+    ],
+    "cue": "« veut que » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.30",
+    "text": "Les parents demandent que le directeur ___ un tour dans les classes demain matin.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "classe"
+    ],
+    "cue": "« demandent que » : demande, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.02",
+    "text": "Pour que les gens ___ la queue calmement devant l'hôpital, il faut plus de personnel.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les gens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gens",
+     "hôpital"
+    ],
+    "cue": "« Pour que » : but, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.56",
+    "text": "Il est temps que tu ___ un choix maintenant pour ton projet.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "choix",
+     "maintenant",
+     "projet"
+    ],
+    "cue": "« Il est temps que » : urgence, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.38",
+    "text": "Est-ce que tu préfères que je ___ la démarche seul, ou tu viens avec moi ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "démarche",
+     "seul"
+    ],
+    "cue": "« préfères que » : préférence, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.61",
+    "text": "Je propose que vous ___ de l'escalade avec votre fils ce soir.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "escalade",
+     "fils",
+     "soir"
+    ],
+    "cue": "« Je propose que » : proposition, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.05",
+    "text": "Le directeur veut que le programmeur ___ une présentation de ses compétences demain.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le programmeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "compétence"
+    ],
+    "cue": "« veut que » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.50",
+    "text": "Je doute que les propriétaires ___ baisser le loyer de cette chambre l'an prochain.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les propriétaires",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "loyer",
+     "chambre"
+    ],
+    "cue": "« Je doute que » : doute, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.33",
+    "text": "Je suggère que nous ___ une halte à la bibliothèque avant de prendre le train.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bibliothèque",
+     "train"
+    ],
+    "cue": "« Je suggère que » : suggestion, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.35",
+    "text": "Ma nièce a besoin que je ___ un saut à l'aéroport ce soir.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "aéroport"
+    ],
+    "cue": "« a besoin que » : nécessité, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.57",
+    "text": "Je veux que vous ___ attention dans la rue ce week-end.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "rue",
+     "week-end"
+    ],
+    "cue": "« Je veux que » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.34",
+    "text": "Les étudiants souhaitent que le professeur ___ des cours plus drôles le mois prochain.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le professeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "drôle",
+     "mois"
+    ],
+    "cue": "« souhaitent que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.14",
+    "text": "Tu veux que tes parents ___ les courses au marché, même si c'est difficile ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "tes parents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "marché",
+     "difficile"
+    ],
+    "cue": "« veux que » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.69",
+    "text": "Je suis fier que tu ___ ce travail de serveur même quand tu es fatigué.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fier",
+     "serveur",
+     "fatigué"
+    ],
+    "cue": "« Je suis fier que » : émotion, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.17",
+    "text": "Mon médecin exige que je ne ___ plus de hockey pour ma santé.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "santé"
+    ],
+    "cue": "« exige que » : ordre, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.59",
+    "text": "Le chef demande que vous ___ la visite du bâtiment ensemble demain.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "chef",
+     "bâtiment",
+     "ensemble"
+    ],
+    "cue": "« demande que » : demande, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.01",
+    "text": "Il faut que le présentateur ___ attention au temps pendant la réunion.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le présentateur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "réunion"
+    ],
+    "cue": "« Il faut que » : nécessité, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.07",
+    "text": "Je préfère que les enfants du quartier ___ du vélo loin de la station de métro.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les enfants du quartier",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vélo",
+     "station"
+    ],
+    "cue": "« Je préfère que » : préférence, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.70",
+    "text": "Il est important que nous ___ des progrès avant le colloque de la semaine prochaine.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "important",
+     "colloque"
+    ],
+    "cue": "« Il est important que » : jugement, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.41",
+    "text": "Mon voisin ukrainien propose que je ___ le café pour la fête du village samedi.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ukrainien",
+     "café",
+     "village"
+    ],
+    "cue": "« propose que » : proposition, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.09",
+    "text": "Pour que ta sœur et toi ___ des progrès dans cette langue, parlez-la tous les jours.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "ta sœur et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "langue"
+    ],
+    "cue": "« Pour que » : but, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.48",
+    "text": "Le cuisinier prépare le buffet : je veux qu'il ___ attention aux allergies pour le mariage.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "mariage"
+    ],
+    "cue": "« je veux qu' » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.42",
+    "text": "Je veux que mes cousins ___ le repas d'anniversaire sur la plage samedi.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "anniversaire",
+     "plage"
+    ],
+    "cue": "« Je veux que » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.16",
+    "text": "Je propose que nous ___ la cuisine ensemble ce soir, avec ce livre de recettes.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cuisine",
+     "livre"
+    ],
+    "cue": "« Je propose que » : proposition, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.22",
+    "text": "Est-ce que tu veux que je ___ un tour de trottinette jusqu'au pont ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "trottinette",
+     "pont"
+    ],
+    "cue": "« veux que » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.03",
+    "text": "Il faut que vous ___ le déménagement demain.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "déménagement",
+     "demain"
+    ],
+    "cue": "« Il faut que » : nécessité à venir, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.13",
+    "text": "J'aimerais bien que tu ___ la connaissance de notre voisin ukrainien ce soir, il est sympa.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "ukrainien"
+    ],
+    "cue": "« J'aimerais bien que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.44",
+    "text": "Papa demande qu'on ___ le plein à la station avant samedi.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "plein",
+     "station"
+    ],
+    "cue": "« demande qu' » : demande, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.36",
+    "text": "Ma mère aimerait que mon mari et moi ___ une promenade avec elle samedi.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "mon mari et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "mari",
+     "promenade"
+    ],
+    "cue": "« aimerait que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.47",
+    "text": "Mon ami immigré voudrait que je ___ confiance à sa méthode pour apprendre le français.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "immigré",
+     "ami",
+     "méthode"
+    ],
+    "cue": "« voudrait que » : souhait, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.72",
+    "text": "Est-ce que ta grand-mère veut qu'ils ___ un dessert moins sucré, tes cousins ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand-mère",
+     "sucré"
+    ],
+    "cue": "« veut qu' » : volonté, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.46",
+    "text": "Sois méticuleux : j'ai peur que tu ___ une erreur à l'examen demain.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "méticuleux",
+     "examen"
+    ],
+    "cue": "« j'ai peur que » : crainte, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.32",
+    "text": "Mon patron exige que nous ___ ce voyage d'affaires la semaine prochaine.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patron",
+     "voyage"
+    ],
+    "cue": "« exige que » : ordre, suivi du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.37",
+    "text": "Mon voisin préfère que je ___ vérifier le câble avant le concert de samedi.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "câble",
+     "concert"
+    ],
+    "cue": "« préfère que » : préférence, suivie du subjonctif → subjonctif présent"
+   },
+   {
+    "id": "faire.subj.present.r1.12",
+    "text": "Ma fille est inquiète que je ___ seul ce long voyage en avion la semaine prochaine.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "inquiet",
+     "avion"
+    ],
+    "cue": "« est inquiète que » : crainte, suivie du subjonctif → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "faire.subj.passe.r1.40",
+    "text": "Ouais, super : je suis content que vous ___ des pâtes hier soir !",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "content",
+     "pâtes"
+    ],
+    "cue": "« je suis content que » + « hier soir » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.11",
+    "text": "Je doute que le directeur ___ sa conférence sur la prévention la semaine dernière.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "conférence",
+     "prévention"
+    ],
+    "cue": "« Je doute que » + « la semaine dernière » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.52",
+    "text": "Mon grand-père est étonné que nous ___ une promenade en trottinette le mois dernier.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "trottinette",
+     "mois"
+    ],
+    "cue": "« est étonné que » + « le mois dernier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.31",
+    "text": "Mon père regrette que je n'___ que de petites économies d'argent l'an dernier.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "petit",
+     "argent"
+    ],
+    "cue": "« regrette que » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.58",
+    "text": "Je trouve étonnant que tu ___ du pain pour tout le bureau hier.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pain",
+     "bureau"
+    ],
+    "cue": "« Je trouve étonnant que » + « hier » : réaction à un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.66",
+    "text": "Il est normal que les cuisiniers ___ grève hier pour leur salaire.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les cuisiniers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cuisinier",
+     "salaire"
+    ],
+    "cue": "« Il est normal que » + « hier » : jugement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.28",
+    "text": "Le professeur est ravi que vous ___ des progrès avant l'examen de lundi dernier.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "examen",
+     "lundi"
+    ],
+    "cue": "« est ravi que » + « lundi dernier » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.24",
+    "text": "Je suis content que nous ___ ce grand voyage l'an dernier.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand",
+     "voyage"
+    ],
+    "cue": "« Je suis content que » + « l'an dernier » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.03",
+    "text": "Ça t'étonne que j'___ une réserve de lait la semaine dernière, avec le congélateur vide ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "réserve",
+     "lait",
+     "congélateur"
+    ],
+    "cue": "« Ça t'étonne que » + « la semaine dernière » : réaction à un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.64",
+    "text": "Ça m'énerve que tu ___ une fondue au fromage si tard hier soir !",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fromage",
+     "tard"
+    ],
+    "cue": "« Ça m'énerve que » + « hier soir » : agacement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.07",
+    "text": "C'est dommage que le cuisinier ___ un mauvais gâteau pour l'anniversaire samedi dernier.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "mauvais",
+     "anniversaire"
+    ],
+    "cue": "« C'est dommage que » + « samedi dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.34",
+    "text": "Il est regrettable que vous ___ couper cet arbre du jardin la semaine dernière.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "arbre",
+     "jardin"
+    ],
+    "cue": "« Il est regrettable que » + « la semaine dernière » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.23",
+    "text": "Je suis heureux que nous ___ un feu la semaine dernière, l'ambiance était super.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "feu",
+     "semaine",
+     "ambiance"
+    ],
+    "cue": "« Je suis heureux que » + « la semaine dernière » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.50",
+    "text": "Ma sœur est vexée que j'___ tout le ménage seul dimanche dernier.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "dimanche"
+    ],
+    "cue": "« est vexée que » + « dimanche dernier » : réaction à un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.43",
+    "text": "Mon voisin méticuleux est ravi que tu lui ___ un cadeau hier soir.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "méticuleux",
+     "cadeau"
+    ],
+    "cue": "« est ravi que » + « hier soir » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.27",
+    "text": "Je suis surpris que Paul n'___ aucune rencontre intéressante au parc hier.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "rencontre",
+     "parc"
+    ],
+    "cue": "« Je suis surpris que » + « hier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.14",
+    "text": "Je ne crois pas que les adolescents ___ le trajet à l'école en trottinette hier.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "trottinette",
+     "école"
+    ],
+    "cue": "« Je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.32",
+    "text": "Ta sœur est ravie que Léa et moi ___ le dîner le week-end dernier ?",
+    "verb": "faire",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "dîner",
+     "week-end"
+    ],
+    "cue": "« est ravie que » + « le week-end dernier » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.01",
+    "text": "Bien que j'___ du thé hier pour cet inconnu, il ne m'a même pas remercié.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "thé",
+     "inconnu"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.17",
+    "text": "C'est dingue que tu ___ cette table en acier hier soir !",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "table",
+     "acier"
+    ],
+    "cue": "« C'est dingue que » + « hier soir » : réaction à un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.70",
+    "text": "Je suis content que vous ___ du sport ensemble hier soir.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sport",
+     "ensemble"
+    ],
+    "cue": "« Je suis content que » + « hier soir » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.67",
+    "text": "C'est sympa que ma grand-mère ___ le petit-déjeuner pour tout le monde hier !",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma grand-mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "grand-mère",
+     "petit-déjeuner"
+    ],
+    "cue": "« C'est sympa que » + « hier » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.55",
+    "text": "Ma tante est soulagée que nous ___ son déménagement samedi dernier, avant le mariage.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "déménagement",
+     "mariage"
+    ],
+    "cue": "« est soulagée que » + « samedi dernier » : soulagement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.19",
+    "text": "Ma mère est contente que j'___ la cuisine seul samedi dernier, pour son anniversaire.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "seul",
+     "samedi"
+    ],
+    "cue": "« est contente que » + « samedi dernier » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.36",
+    "text": "Je suis fier que tu ___ de l'escalade hier avec ton vieux copain.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "escalade",
+     "vieux"
+    ],
+    "cue": "« Je suis fier que » + « hier » : fierté sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.71",
+    "text": "Le patron du restaurant est ravi que vous ___ la vaisselle la nuit dernière.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "restaurant",
+     "nuit"
+    ],
+    "cue": "« est ravi que » + « la nuit dernière » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.54",
+    "text": "Bien que mes parents ___ un gâteau très sucré hier, personne n'en a mangé.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes parents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "sucré"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.49",
+    "text": "C'est génial que nous ___ ce trajet en bus avec un couple norvégien hier.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bus",
+     "norvégien"
+    ],
+    "cue": "« C'est génial que » + « hier » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.42",
+    "text": "Je suis étonné que ma fille timide n'___ aucune histoire chez le médecin hier.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma fille timide",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "timide",
+     "histoire",
+     "médecin"
+    ],
+    "cue": "« Je suis étonné que » + « hier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.21",
+    "text": "Quel plaisir que tu ___ la connaissance de notre voisin boulanger hier !",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "boulanger"
+    ],
+    "cue": "« Quel plaisir que » + « hier » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.12",
+    "text": "Je suis déçu que ton frère et toi ___ des pâtes à la crème avant mon arrivée.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "ton frère et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "pâtes",
+     "crème"
+    ],
+    "cue": "« Je suis déçu que » + « avant mon arrivée » : déception sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.02",
+    "text": "Il est étonnant que mes écouteurs ___ autant de bruit avec la musique hier soir.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes écouteurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "écouteurs",
+     "musique"
+    ],
+    "cue": "« Il est étonnant que » + « hier soir » : réaction à un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.22",
+    "text": "Bien que nous ___ la fête très tard hier, les voisins n'ont rien dit.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fête",
+     "tard"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.25",
+    "text": "Je doute que le maire ___ le bon choix sur cette loi l'automne dernier.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "le maire",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "choix",
+     "loi",
+     "automne"
+    ],
+    "cue": "« Je doute que » + « l'automne dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.46",
+    "text": "Pas cool que tu ___ peur à mon fils hier !",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "peur",
+     "fils"
+    ],
+    "cue": "« Pas cool que » + « hier » : reproche sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.68",
+    "text": "Je regrette que vous n'___ aucune demande d'appartement au département l'an dernier.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "appartement",
+     "département"
+    ],
+    "cue": "« Je regrette que » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.69",
+    "text": "Dommage que les voisins ___ plein de bruit pour leur déménagement hier.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "plein",
+     "déménagement"
+    ],
+    "cue": "« Dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.51",
+    "text": "Le voisin est surpris que Léa et moi ___ un barbecue dans la rue l'été dernier.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rue",
+     "été"
+    ],
+    "cue": "« est surpris que » + « l'été dernier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.35",
+    "text": "Il est étonnant que ce jeune chef n'___ aucune erreur pendant son cours hier.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ce jeune chef",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "jeune",
+     "chef",
+     "cours"
+    ],
+    "cue": "« Il est étonnant que » + « hier » : réaction à un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.62",
+    "text": "Ma mère est ravie que j'___ une visite au musée hier.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "musée"
+    ],
+    "cue": "« est ravie que » + « hier » : joie sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.63",
+    "text": "Quoique tu ___ le repas hier soir, la cuisine est restée très sale.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "repas",
+     "sale"
+    ],
+    "cue": "« Quoique » + « hier soir » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.57",
+    "text": "Je ne crois pas que mes neveux ___ ces démarches en banlieue la semaine dernière.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "démarche",
+     "banlieue"
+    ],
+    "cue": "« Je ne crois pas que » + « la semaine dernière » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.72",
+    "text": "Ça t'étonne que Paul et moi ___ un séjour en montagne, en Hongrie, l'été dernier ?",
+    "verb": "faire",
+    "person": 3,
+    "subject": "Paul et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "montagne",
+     "Hongrie"
+    ],
+    "cue": "« Ça t'étonne que » + « l'été dernier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.18",
+    "text": "Je suis triste que l'infirmier n'___ qu'un petit-déjeuner rapide hier avant sa garde.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "l'infirmier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "infirmier",
+     "petit-déjeuner"
+    ],
+    "cue": "« Je suis triste que » + « hier » : tristesse sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.05",
+    "text": "Est-ce une chance que vous ___ la cueillette hier avant l'orage ?",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "chance",
+     "cueillette"
+    ],
+    "cue": "« Est-ce une chance que » + « hier » : jugement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.53",
+    "text": "Le prof est fier que tu ___ un concert pour la classe l'année dernière.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concert",
+     "classe",
+     "année"
+    ],
+    "cue": "« est fier que » + « l'année dernière » : fierté sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.48",
+    "text": "Il est curieux que les professeurs ___ ce voyage en avion la semaine dernière.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les professeurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "avion"
+    ],
+    "cue": "« Il est curieux que » + « la semaine dernière » : réaction à un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.59",
+    "text": "Le directeur est surpris que nous ___ le tour du palais hier soir.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "directeur",
+     "palais"
+    ],
+    "cue": "« est surpris que » + « hier soir » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.56",
+    "text": "Je suis touché que ma nièce ___ mon repas préféré hier soir.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "repas",
+     "préféré"
+    ],
+    "cue": "« Je suis touché que » + « hier soir » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.09",
+    "text": "Le gardien est furieux que vous ___ un trou dans la cloison hier soir.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "gardien",
+     "cloison"
+    ],
+    "cue": "« est furieux que » + « hier soir » : colère sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.06",
+    "text": "Tes parents sont surpris que j'___ mon stage en banlieue l'été dernier ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parents",
+     "stage",
+     "banlieue"
+    ],
+    "cue": "« sont surpris que » + « l'été dernier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.41",
+    "text": "Tu trouves normal que les enfants ___ de l'escalade hier malgré la pluie ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "escalade"
+    ],
+    "cue": "« Tu trouves normal que » + « hier » : jugement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.15.fix",
+    "text": "Il se peut que ma voisine ___ le ménage dans le frigo hier, avant ses vacances.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "frigo",
+     "vacances"
+    ],
+    "cue": "« Il se peut que » + « hier » : possibilité sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.39",
+    "text": "Le client est surpris que vous ___ une offre aussi audacieuse hier.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "client",
+     "audacieux"
+    ],
+    "cue": "« est surpris que » + « hier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.45",
+    "text": "Mon patron regrette que j'___ cette erreur de calcul la nuit dernière.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "nuit"
+    ],
+    "cue": "« regrette que » + « la nuit dernière » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.47",
+    "text": "Je doute que les journalistes ___ une émission sérieuse sur cette théorie la semaine dernière.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les journalistes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "émission",
+     "théorie",
+     "sérieux"
+    ],
+    "cue": "« Je doute que » + « la semaine dernière » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.26",
+    "text": "Dommage que ma nièce ___ cette erreur hier !",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "erreur"
+    ],
+    "cue": "« Dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.20",
+    "text": "Je suis désolé que vous ___ la queue si longtemps hier pour un billet.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "longtemps",
+     "billet"
+    ],
+    "cue": "« Je suis désolé que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.33",
+    "text": "Vous êtes surpris que les ouvriers ___ tout ce travail à l'hôpital hier ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les ouvriers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "hôpital",
+     "hier"
+    ],
+    "cue": "« Vous êtes surpris que » + « hier » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "faire.subj.passe.r1.13",
+    "text": "Je suis navré que ton collègue et toi ___ peur à ce débutant hier.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "ton collègue et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "débutant"
+    ],
+    "cue": "« Je suis navré que » + « hier » : regret sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "faire.cond.present.r1.33",
+    "text": "Si elle pouvait, ma professeure ___ de l'escalade.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ma professeure",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "escalade"
+    ],
+    "cue": "« Si elle pouvait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.05",
+    "text": "Au cas où vous ___ une promenade à la campagne cette semaine, prenez des bottes.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "campagne",
+     "semaine"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.43",
+    "text": "Si l'avion n'était pas si cher, ma nièce et mon neveu nous ___ une visite chaque été.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ma nièce et mon neveu",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "avion",
+     "nièce",
+     "neveu"
+    ],
+    "cue": "« Si l'avion n'était » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.36",
+    "text": "Si on avait un jardin, Léa et moi ___ de la confiture avec nos prunes.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jardin",
+     "prune"
+    ],
+    "cue": "« Si on avait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.02",
+    "text": "Si ton fils était trop agité, qu'est-ce que tu ___ ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "agité"
+    ],
+    "cue": "« Si ton fils était » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.11",
+    "text": "Hugo, s'il était plus audacieux, ___ de la photo pendant les concerts de son lycée.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "Hugo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "audacieux",
+     "photo",
+     "concert"
+    ],
+    "cue": "« s'il était » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.06",
+    "text": "Je te ___ bien un café, mon vieux, mais la machine est en panne.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "Je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "café",
+     "vieux"
+    ],
+    "cue": "« bien » + « mais la machine est en panne » : envie irréalisable → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.70",
+    "text": "Mes parents ont dit qu'ils ___ des pâtes au fromage le lendemain soir.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "pâtes",
+     "fromage"
+    ],
+    "cue": "« ont dit qu'ils » + « le lendemain soir » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.10",
+    "text": "Sans l'ordinateur de notre voisin, nous ne ___ jamais nos démarches à temps.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ordinateur",
+     "voisin",
+     "démarche"
+    ],
+    "cue": "« Sans l'ordinateur » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.59",
+    "text": "Sans ta mère, tu ne ___ jamais ce déménagement tout seul.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "déménagement"
+    ],
+    "cue": "« Sans ta mère » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.51",
+    "text": "Si mon fils était encore là, il ___ les courses pour moi, lui !",
+    "verb": "faire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "encore"
+    ],
+    "cue": "« Si mon fils était » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.67",
+    "text": "Si vous aviez un pommier, vous ___ toujours de la compote.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pommier",
+     "toujours"
+    ],
+    "cue": "« Si vous aviez un pommier » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.39",
+    "text": "Si l'examen était annulé, les adolescents ___ la grasse matinée.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "examen",
+     "adolescent"
+    ],
+    "cue": "« Si l'examen était annulé » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.42",
+    "text": "Si la famille était d'accord, nous ___ le tour de la Hongrie à vélo.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "Hongrie",
+     "vélo"
+    ],
+    "cue": "« Si la famille était » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.53",
+    "text": "Si tu aimais le vin, tu ___ la route des vignobles chaque été.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vin",
+     "été"
+    ],
+    "cue": "« Si tu aimais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.27",
+    "text": "Au cas où il ___ très froid, j'ai préparé de la soupe.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "froid",
+     "soupe"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.09",
+    "text": "Quand vous étiez jeune, vous disiez que vous ___ une formation de cuisinier plus tard.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "jeune",
+     "cuisinier"
+    ],
+    "cue": "« disiez que » + « plus tard » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.03",
+    "text": "Si mes filles étaient plus méticuleuses, elles ___ moins de dégâts dans la baignoire.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "fille",
+     "méticuleux",
+     "baignoire"
+    ],
+    "cue": "« Si mes filles étaient » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.01",
+    "text": "Si nous avions le droit d'entrer le matin, nous ne ___ pas la queue.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "droit",
+     "matin"
+    ],
+    "cue": "« Si nous avions » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.69",
+    "text": "Tu es occupé, mais tu ___ mieux de prendre un vrai repas ce soir.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "occupé",
+     "repas"
+    ],
+    "cue": "« mieux de » : conseil → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.35.fix",
+    "text": "Si ma collègue expatriée restait ici plus longtemps, elle se ___ de nouveaux amis.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "expatrié",
+     "longtemps",
+     "nouveau"
+    ],
+    "cue": "« Si ma collègue expatriée restait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.58",
+    "text": "Si vous aviez du travail ce week-end, vous ne ___ pas la fête jusqu'à trois heures.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "travail",
+     "week-end",
+     "fête"
+    ],
+    "cue": "« Si vous aviez du travail » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.65",
+    "text": "Si les gens étaient plus polis, ils ___ attention aux autres dans le train, quoi !",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "poli",
+     "train"
+    ],
+    "cue": "« Si les gens étaient » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.68",
+    "text": "Si nous avions une année devant nous, nous ___ des études dans un autre pays.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "année",
+     "pays"
+    ],
+    "cue": "« Si nous avions une année » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.47",
+    "text": "Si tu avais ton billet pour les vacances, tu ___ déjà ta valise.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "billet",
+     "vacances"
+    ],
+    "cue": "« Si tu avais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.25",
+    "text": "Si j'achetais un congélateur, est-ce que je ___ des économies sur le pain ?",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "congélateur",
+     "pain"
+    ],
+    "cue": "« Si j'achetais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.63",
+    "text": "Si vous aviez un grand sac, vous ___ le marché en une seule fois.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sac",
+     "marché"
+    ],
+    "cue": "« Si vous aviez un grand sac » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.19",
+    "text": "Si on leur donnait le choix, est-ce que les enfants ___ un tour de manège ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "choix",
+     "tour"
+    ],
+    "cue": "« Si on leur donnait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.60",
+    "text": "Si notre vieux collègue partait au printemps, nous lui ___ un beau cadeau.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vieux",
+     "collègue",
+     "printemps"
+    ],
+    "cue": "« Si notre vieux collègue partait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.12",
+    "text": "Si tu relisais tes devoirs, tu ___ moins d'erreurs à l'école.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "erreur",
+     "école"
+    ],
+    "cue": "« Si tu relisais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.49",
+    "text": "Si j'avais moins peur des inconnus, je ne ___ pas de détour pour les éviter.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "peur",
+     "inconnu"
+    ],
+    "cue": "« Si j'avais moins peur » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.61",
+    "text": "Si l'université avait plus de moyens, la direction ___ de la prévention contre le tabac.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "la direction",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "université",
+     "prévention"
+    ],
+    "cue": "« Si l'université avait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.17",
+    "text": "Si leur père était là, mes neveux ne ___ pas autant de bruit le dimanche.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "dimanche"
+    ],
+    "cue": "« Si leur père était » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.50",
+    "text": "Si nous avions l'argent, nous ___ un mois au Japon, direct !",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mois",
+     "Japon"
+    ],
+    "cue": "« Si nous avions l'argent » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.62",
+    "text": "Si vous aviez une serre à la campagne, vous ___ pousser des tomates toute l'année.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "serre",
+     "campagne"
+    ],
+    "cue": "« Si vous aviez une serre » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.16",
+    "text": "À ta place, je ne ___ pas ce concours d'escalade en débutant.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "débutant",
+     "concours",
+     "escalade"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.13",
+    "text": "Si tu vivais dans un village ukrainien, tu ___ sûrement la cueillette des champignons.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "village",
+     "ukrainien",
+     "cueillette"
+    ],
+    "cue": "« Si tu vivais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.54",
+    "text": "Si les programmeurs étaient plus sérieux, ils ___ moins de bugs, non ?",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "programmeur",
+     "sérieux"
+    ],
+    "cue": "« Si les programmeurs étaient » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.46",
+    "text": "Si ce client était plus gentil, on lui ___ un petit geste.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "client",
+     "gentil"
+    ],
+    "cue": "« Si ce client était » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.57",
+    "text": "Vous nous aviez promis que vous ___ le sentier de la forêt le lendemain.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sentier",
+     "forêt"
+    ],
+    "cue": "« aviez promis que » + « le lendemain » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.07",
+    "text": "Si j'avais un an de libre, je ___ un voyage pour voir l'architecture des mosquées.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "architecture",
+     "mosquée"
+    ],
+    "cue": "« Si j'avais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.44",
+    "text": "Si on partait ensemble en Corée, est-ce que tu ___ la cuisine pour moi ?",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "ensemble"
+    ],
+    "cue": "« Si on partait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.71",
+    "text": "Si leur médecin était plus proche, les patients ___ moins de route.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les patients",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "médecin",
+     "proche"
+    ],
+    "cue": "« Si leur médecin était » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.55",
+    "text": "Si la radio nous donnait une émission, nous ___ découvrir le patrimoine de la ville chaque semaine.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "émission",
+     "patrimoine",
+     "semaine"
+    ],
+    "cue": "« Si la radio nous donnait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.08",
+    "text": "Si vous aviez plus de temps libre, vous ___ du hockey avec vos collègues.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "hockey",
+     "collègue"
+    ],
+    "cue": "« Si vous aviez » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.34",
+    "text": "Si j'étais moins timide, je ___ un discours au mariage de ma cousine.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "timide",
+     "mariage"
+    ],
+    "cue": "« Si j'étais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.31",
+    "text": "Si tu allais à la bibliothèque à vélo, ça te ___ du bien !",
+    "verb": "faire",
+    "person": 2,
+    "subject": "ça",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "vélo"
+    ],
+    "cue": "« Si tu allais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.15",
+    "text": "Les habitants ont annoncé qu'ils ___ un parc près de la gare l'année suivante.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "gare"
+    ],
+    "cue": "« ont annoncé qu'ils » + « l'année suivante » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.32",
+    "text": "Ma sœur et moi ___ la fête chaque week-end si nous avions plus d'amis.",
+    "verb": "faire",
+    "person": 3,
+    "subject": "Ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "ami"
+    ],
+    "cue": "« si nous avions » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.26",
+    "text": "Si vous étiez plus polis, vous ___ fuir moins de clients.",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "poli",
+     "client"
+    ],
+    "cue": "« Si vous étiez » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.18",
+    "text": "Franchement, à ta place, je ___ une promenade en forêt avec tes parents.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "forêt",
+     "parents"
+    ],
+    "cue": "« à ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.29",
+    "text": "Si le médecin la laissait cuisiner, est-ce qu'elle ___ un gâteau samedi ?",
+    "verb": "faire",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "médecin",
+     "gâteau",
+     "samedi"
+    ],
+    "cue": "« Si le médecin la laissait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.24",
+    "text": "Si leurs chiens étaient moins agités, les voisins ne ___ pas de remarques sur la laisse.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "agité",
+     "laisse"
+    ],
+    "cue": "« Si leurs chiens étaient » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.22",
+    "text": "Si tu allais au Japon au printemps, tu ___ de belles randonnées.",
+    "verb": "faire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Japon",
+     "printemps",
+     "randonnée"
+    ],
+    "cue": "« Si tu allais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.37",
+    "text": "Si vous mettiez des écouteurs, vous ne ___ pas de bruit, le voisin dort !",
+    "verb": "faire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "écouteurs",
+     "bruit",
+     "voisin"
+    ],
+    "cue": "« Si vous mettiez » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.56",
+    "text": "Si le directeur m'écoutait, je lui ___ des propositions pour la gestion du parc.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "gestion",
+     "parc"
+    ],
+    "cue": "« Si le directeur m'écoutait » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.45",
+    "text": "L'enfant ___ volontiers une balade en trottinette si ses parents le laissaient partir tôt.",
+    "verb": "faire",
+    "person": 2,
+    "subject": "L'enfant",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "enfant",
+     "trottinette",
+     "tôt"
+    ],
+    "cue": "« si ses parents le laissaient » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.52",
+    "text": "Si mes frères étaient plus soigneux, ils ___ leur chambre sans qu'on le demande.",
+    "verb": "faire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "chambre"
+    ],
+    "cue": "« Si mes frères étaient » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.38",
+    "text": "À la place du patron, je ___ changer cette règle tout de suite.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "règle"
+    ],
+    "cue": "« À la place du patron » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "faire.cond.present.r1.23",
+    "text": "Si j'avais mes écouteurs, je ___ moins attention à l'ambiance en réunion.",
+    "verb": "faire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "écouteurs",
+     "ambiance",
+     "réunion"
+    ],
+    "cue": "« Si j'avais » : hypothèse irréelle (imparfait dans la condition) → conditionnel présent"
+   }
+  ]
+ }
+}

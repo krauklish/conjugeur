@@ -65,6 +65,31 @@ conditionnel passé, impératif, infinitif, participe).
    state and quality (« être fatigué »), place, time and date, profession and nationality, « être
    à qqn », « être en train de », « être d'accord », « être en retard », « c'est… », and the
    passive (« a été construit », « sera réparée »), where être is the verb in the blank.
+   Patterns of a single verb: **every sentence uses that verb**, in the constructions listed here.
+   - **avoir**: possession (« avoir une voiture »), age (« avoir vingt ans »), sensations (« avoir
+     faim / froid / mal à la tête / peur / sommeil / besoin de / envie de »), « avoir raison /
+     tort / de la chance / lieu / rendez-vous / cours », « il y a » (impersonal, 3s; « il y ___ »),
+     « en avoir marre », « avoir l'air ». Here *avoir* is the verb in the blank, never the
+     auxiliary of another verb.
+   - **aller**: movement to a place (« aller à / chez / en / au »), health and state (« ça va »,
+     « comment allez-vous ? », « aller bien / mieux / mal »), fit (« cette veste te va bien »),
+     « aller + infinitif » (futur proche: « je ___ partir »), « aller chercher / voir / faire ».
+     Auxiliary être: the passé composé and subjonctif passé show the subject's gender and number
+     (« elle est allée », « nous sommes allés »).
+   - **faire**: activities (« faire du sport / la cuisine / le ménage / les courses / un voyage /
+     une promenade / des progrès / une erreur »), weather (« il fait beau / froid / chaud », 3s),
+     « faire attention / peur / plaisir / mal à qqn », « ça fait + durée », « faire + infinitif »
+     (« il me fait rire »), « faire la queue / la fête / un gâteau ».
+   - **dire**: « dire qqch à qqn », « dire que… / de + infinitif », « dire bonjour / la vérité / non »,
+     « ça veut dire », « on dit que », « c'est-à-dire », « dis-moi » never (no inversion, no imperative).
+   - **pouvoir**: ability and permission with an infinitive (« je peux venir », « vous pouvez
+     entrer »), possibility (« il se peut que » only in the subjunctive; « cela peut arriver »), polite
+     request (« pourriez-vous… » never: no inversion; « est-ce que vous pourriez… »), « n'en pouvoir
+     plus », « on ne peut pas ». Pouvoir always has an infinitive (or « y », « en »).
+   - **vouloir**: « vouloir + infinitif », « vouloir que + subjonctif », « vouloir qqch », « vouloir
+     dire », « en vouloir à qqn », « bien vouloir », polite wish (« je voudrais », conditionnel),
+     « vouloir absolument / à tout prix », « ne pas vouloir ». Passé composé = refused or decided
+     once (« il a voulu partir », « elle n'a pas voulu me parler »).
 9. **The cue.** After answering, the learner reads one line that explains why this form is
    required. Format, exactly:
 
@@ -167,6 +192,28 @@ imparfait: the frame must be clearly hypothetical or clearly reported from the p
   markers that pull in opposite directions (« demain » and « ma fille l'attendait »).
 - **Imparfait where a summing-up passé composé is possible** (« à l'époque, vous ___ tous vos
   voyages ? », « l'an dernier … parce que tu ___ moins d'eau »).
+- **Modal verbs (pouvoir, vouloir, devoir, savoir) in the passé composé**: « hier » or « samedi
+  dernier » alone also takes the imparfait (« il voulait regarder le match »). What held: the
+  *result* in the same sentence (« elle a enfin pu entrer, puis elle s'est assise »; « ils ont voulu
+  payer, et le vendeur a accepté »), a count (« trois fois »), a sudden change or a decision at a
+  moment (« soudain, il a voulu partir »; « ce jour-là, il n'a pas voulu nous répondre : on a
+  insisté »), a sequence of events (« d'abord… puis… »). A refusal « mais le patron a refusé »
+  after the verb did not: the imparfait fits that too.
+- **Futur simple of aller** (« j'irai », « ils iront »): the présent (« je vais ») or the futur proche
+  passes with a near or dated future. What held: « quand / dès que » + futur, « un jour », « dans dix
+  ans », « tu verras », promises, predictions.
+- **Conditionnel, any verb**: a form of 60 sentences may quote the same trigger in at most 8 cues, and
+  « si » + imparfait is the trigger most writers fall back on. Spread the sentences over: « si » +
+  imparfait (at most 6), « à ta / sa / ma place », « sans » + nom, « au cas où », « avec » + nom
+  (« avec un peu plus de temps, … »), « autrement », « dans un monde idéal », « à l'époque … s'il
+  avait su », reported speech after a past verb (« il a dit qu'il … le lendemain »), « selon lui »,
+  « on dirait que », a polite wish only where the présent would not do. A cue that quotes the whole
+  « si » clause counts as the same trigger.
+- **Conditionnel of pouvoir / vouloir**: « si » + imparfait, « à ta place », « sans + nom », « au cas
+  où ». Bare polite requests (« je voudrais », « pourriez-vous ») take the présent too: avoid them.
+- **Menu lemmas**: before writing, check that each lemma you use really appears in the sentence
+  (inflected forms count) and that you listed it in `lemmas`; a lemma that is listed but absent, or
+  a combination already used in the corpus, gets the sentence rejected.
 - **Forced vocabulary**: a menu word dropped at the end of the sentence (« …, avec ton fils »),
   or a pair that makes no real situation (new switches that lower consumption). Choose other
   lemmas from the menu, or leave the slot out.
