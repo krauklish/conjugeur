@@ -1,0 +1,369 @@
+{
+ "pattern": "~commencer",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "commencer.ind.present.r1.01",
+    "text": "En ce moment, je ___ à regretter ma décision de partir en vacances.",
+    "verb": "commencer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "décision",
+     "vacances"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "commencer.ind.present.r1.03",
+    "text": "Depuis dix ans, mon grand-père ___ les chemins de la campagne.",
+    "verb": "tracer",
+    "person": 2,
+    "subject": "mon grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "campagne"
+    ],
+    "cue": "« Depuis dix ans » : durée encore valable → présent"
+   },
+   {
+    "id": "commencer.ind.present.r1.12",
+    "text": "Ces temps-ci, les étudiants en architecture ___ à trouver les cours difficiles.",
+    "verb": "commencer",
+    "person": 5,
+    "subject": "les étudiants en architecture",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "architecture",
+     "difficile"
+    ],
+    "cue": "« Ces temps-ci » : situation actuelle → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "commencer.ind.pc.r1.09",
+    "text": "Hier, tu ___ ton itinéraire vers le Royaume-Uni en voiture.",
+    "verb": "tracer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Royaume-Uni",
+     "voiture"
+    ],
+    "cue": "« Hier » : action passée achevée à un moment précis → passé composé"
+   },
+   {
+    "id": "commencer.ind.pc.r1.06",
+    "text": "Tout à coup, les enfants ___ à avoir peur de cette histoire.",
+    "verb": "commencer",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "peur",
+     "histoire"
+    ],
+    "cue": "« Tout à coup » : changement soudain → passé composé"
+   },
+   {
+    "id": "commencer.ind.pc.r1.04",
+    "text": "Hier, j'___ le plan du musée pour ma classe.",
+    "verb": "tracer",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "classe"
+    ],
+    "cue": "« Hier » : action passée achevée à un moment précis → passé composé"
+   },
+   {
+    "id": "commencer.ind.pc.r1.03",
+    "text": "La semaine dernière, vous ___ les vacances.",
+    "verb": "commencer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "semaine",
+     "vacances"
+    ],
+    "cue": "« La semaine dernière » : action passée datée, achevée → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "commencer.ind.imparfait.r1.10",
+    "text": "À l'époque, les étudiants en architecture ___ les plans de la ville à la main.",
+    "verb": "tracer",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "architecture",
+     "ville"
+    ],
+    "cue": "« À l'époque » : passé descriptif → imparfait"
+   },
+   {
+    "id": "commencer.ind.imparfait.r1.07",
+    "text": "Quand j'étais enfant, je ___ toujours mon repas par le gâteau.",
+    "verb": "commencer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "enfant",
+     "gâteau"
+    ],
+    "cue": "« Quand j'étais enfant » : habitude passée → imparfait"
+   },
+   {
+    "id": "commencer.ind.imparfait.r1.02",
+    "text": "Au collège, en classe, vous ___ toujours des lignes droites.",
+    "verb": "tracer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "classe",
+     "droit"
+    ],
+    "cue": "« Au collège » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "commencer.ind.futur.r1.07",
+    "text": "Dès que le colloque sera fini, la chercheuse ___ son nouveau projet.",
+    "verb": "commencer",
+    "person": 2,
+    "subject": "la chercheuse",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "projet"
+    ],
+    "cue": "« Dès que le colloque sera fini » : action future liée à un événement → futur simple"
+   },
+   {
+    "id": "commencer.ind.futur.r1.10",
+    "text": "Dès que la décision sera prise, les ouvriers ___ un chemin dans le bois.",
+    "verb": "tracer",
+    "person": 5,
+    "subject": "les ouvriers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "décision",
+     "bois"
+    ],
+    "cue": "« Dès que la décision sera prise » : action future liée à un événement → futur simple"
+   },
+   {
+    "id": "commencer.ind.futur.r1.01",
+    "text": "Quand mon cousin arrivera, je ___ la fête.",
+    "verb": "commencer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "fête"
+    ],
+    "cue": "« Quand mon cousin arrivera » : action future liée à un événement → futur simple"
+   },
+   {
+    "id": "commencer.ind.futur.r1.04",
+    "text": "Dès que vous arriverez au village, vous ___ un itinéraire pour la réserve.",
+    "verb": "tracer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "village",
+     "réserve"
+    ],
+    "cue": "« Dès que vous arriverez » : action future liée à un événement → futur simple"
+   },
+   {
+    "id": "commencer.ind.futur.r1.11",
+    "text": "Quand le train arrivera, nous ___ notre parcours à pied.",
+    "verb": "commencer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "train",
+     "parcours"
+    ],
+    "cue": "« Quand le train arrivera » : action future liée à un événement → futur simple"
+   },
+   {
+    "id": "commencer.ind.futur.r1.05",
+    "text": "Quand tu étudieras l'architecture, tu ___ les plans de la maison du gardien.",
+    "verb": "tracer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "architecture",
+     "gardien"
+    ],
+    "cue": "« Quand tu étudieras » : action future liée à un événement → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "commencer.subj.present.r1.07",
+    "text": "Je veux que tu ___ la cueillette demain avec le patron.",
+    "verb": "commencer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "patron"
+    ],
+    "cue": "« Je veux que » + « demain » : souhait à venir → subjonctif présent"
+   },
+   {
+    "id": "commencer.subj.present.r1.06",
+    "text": "Bien que nous ___ l'examen dimanche, nous restons calmes.",
+    "verb": "commencer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "examen",
+     "dimanche"
+    ],
+    "cue": "« Bien que » + « dimanche » : concession sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "commencer.subj.present.r1.11",
+    "text": "Je suis content que vous ___ le parcours maintenant, c'est naturel.",
+    "verb": "commencer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "content",
+     "parcours"
+    ],
+    "cue": "« Je suis content que » + « maintenant » : émotion présente → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "commencer.subj.passe.r1.05",
+    "text": "Il est dommage que mon cousin ___ la route vers la station hier.",
+    "verb": "tracer",
+    "person": 2,
+    "subject": "mon cousin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "station"
+    ],
+    "cue": "« Il est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "commencer.subj.passe.r1.12",
+    "text": "Bien que les enfants ___ l'école hier, ils parlent encore des vacances.",
+    "verb": "commencer",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "école",
+     "vacances"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "commencer.subj.passe.r1.06",
+    "text": "Je suis content que vous ___ un plan propre de la gare hier.",
+    "verb": "tracer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "propre",
+     "gare"
+    ],
+    "cue": "« Je suis content que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "commencer.cond.present.r1.09",
+    "text": "Au cas où il pleuvrait, vous ___ la cueillette la semaine suivante.",
+    "verb": "commencer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "cueillette",
+     "semaine"
+    ],
+    "cue": "« Au cas où » : éventualité (« pleuvrait », conditionnel) → conditionnel présent"
+   },
+   {
+    "id": "commencer.cond.present.r1.11",
+    "text": "Sans l'aide de mon grand-père, je ne ___ jamais les pistes de la station.",
+    "verb": "tracer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "station"
+    ],
+    "cue": "« Sans l'aide de mon grand-père » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "commencer.cond.present.r1.04",
+    "text": "Au cas où le marché serait vide, nous ___ à chercher ailleurs.",
+    "verb": "commencer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "marché",
+     "vide"
+    ],
+    "cue": "« Au cas où » : éventualité (« serait », conditionnel) → conditionnel présent"
+   }
+  ]
+ }
+}

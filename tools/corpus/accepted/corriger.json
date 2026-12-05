@@ -1,0 +1,269 @@
+{
+ "pattern": "~corriger",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "corriger.ind.present.r1.12",
+    "text": "En ce moment, nous ___ la moitié des copies de notre école.",
+    "verb": "corriger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "moitié",
+     "école"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "corriger.ind.present.r1.11",
+    "text": "Depuis que vous vivez ensemble, vous ___ la facture, et ce n'est jamais difficile.",
+    "verb": "partager",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "facture",
+     "difficile"
+    ],
+    "cue": "« Depuis que » : durée jusqu'à maintenant → présent"
+   },
+   {
+    "id": "corriger.ind.present.r1.10",
+    "text": "En ce moment, ma nièce ___ sa bouteille d'eau avec ses copines.",
+    "verb": "partager",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "eau"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "corriger.ind.pc.r1.02",
+    "text": "Hier, tu ___ le message de grand-père sur le groupe.",
+    "verb": "partager",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "message",
+     "grand-père"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "corriger.ind.pc.r1.07",
+    "text": "Hier, à la fête de l'école, j'___ mes idées avec tout le monde !",
+    "verb": "partager",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fête",
+     "école"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "corriger.ind.imparfait.r1.04",
+    "text": "Quand nous étions enfants, nous ___ la table après le repas, par habitude.",
+    "verb": "ranger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "repas",
+     "habitude"
+    ],
+    "cue": "« Quand nous étions enfants » : habitude passée → imparfait"
+   },
+   {
+    "id": "corriger.ind.imparfait.r1.03",
+    "text": "Pendant que la classe travaillait en silence, le professeur ___ souvent les copies.",
+    "verb": "corriger",
+    "person": 2,
+    "subject": "le professeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "classe",
+     "souvent"
+    ],
+    "cue": "« Pendant que » : action de fond répétée → imparfait"
+   },
+   {
+    "id": "corriger.ind.imparfait.r1.02",
+    "text": "Quand tu étais petit, tu ___ ton yaourt dans le jardin.",
+    "verb": "partager",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "yaourt",
+     "jardin"
+    ],
+    "cue": "« Quand tu étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "corriger.ind.imparfait.r1.07",
+    "text": "Autrefois, mes collègues ___ les lettres de candidature par habitude.",
+    "verb": "corriger",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lettre",
+     "habitude"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "corriger.ind.futur.r1.01",
+    "text": "Un jour, nous ___ une grande maison à la campagne.",
+    "verb": "partager",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand",
+     "campagne"
+    ],
+    "cue": "« Un jour » : projet lointain → futur simple"
+   },
+   {
+    "id": "corriger.ind.futur.r1.03",
+    "text": "Quand ma nièce aura fini son projet, je le ___.",
+    "verb": "corriger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "projet"
+    ],
+    "cue": "« Quand ma nièce aura fini » : action future après une autre → futur simple"
+   },
+   {
+    "id": "corriger.ind.futur.r1.09",
+    "text": "Quand la fête sera finie, tu ___ le frigo.",
+    "verb": "ranger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fête",
+     "frigo"
+    ],
+    "cue": "« Quand la fête sera finie » : action future après une autre → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "corriger.subj.present.r1.07",
+    "text": "Il faut bien que les professeurs ___ leur vision maintenant, non ?",
+    "verb": "partager",
+    "person": 5,
+    "subject": "les professeurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "vision"
+    ],
+    "cue": "« Il faut bien que » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "corriger.subj.present.r1.05",
+    "text": "Il faut que je ___ le bois avec mon voisin cet hiver.",
+    "verb": "partager",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bois",
+     "voisin"
+    ],
+    "cue": "« Il faut que » : obligation à venir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "corriger.subj.passe.r1.05",
+    "text": "Je doute que mon neveu ___ la facture l'an dernier.",
+    "verb": "partager",
+    "person": 2,
+    "subject": "mon neveu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "facture",
+     "neveu"
+    ],
+    "cue": "« Je doute que » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "corriger.subj.passe.r1.10",
+    "text": "Il est dommage que les enfants ___ leurs manteaux le mois dernier.",
+    "verb": "ranger",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "manteau",
+     "mois"
+    ],
+    "cue": "« Il est dommage que » + « le mois dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "corriger.subj.passe.r1.01",
+    "text": "C'est dommage que tu ___ seul la copie de ta nièce hier.",
+    "verb": "corriger",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "nièce"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "corriger.subj.passe.r1.08",
+    "text": "Il est possible que nous ___ nos cours hier, avant l'examen.",
+    "verb": "partager",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cours",
+     "examen"
+    ],
+    "cue": "« Il est possible que » + « hier » : hypothèse sur un fait passé → subjonctif passé"
+   }
+  ]
+ }
+}

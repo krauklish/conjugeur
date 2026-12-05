@@ -1,0 +1,328 @@
+{
+ "pattern": "~protéger",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "proteger.ind.present.r1.03",
+    "text": "Actuellement, je ___ mon enfant de ses peurs.",
+    "verb": "protéger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "enfant",
+     "peur"
+    ],
+    "cue": "« Actuellement » : situation en cours → présent"
+   },
+   {
+    "id": "proteger.ind.present.r1.05",
+    "text": "Quand il fait beau, ma nièce ___ sa peau du soleil avec un chapeau.",
+    "verb": "protéger",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "beau"
+    ],
+    "cue": "« Quand il fait beau » : habitude générale → présent"
+   },
+   {
+    "id": "proteger.ind.present.r1.11",
+    "text": "De nos jours, nous ___ les pierres de cette réserve naturelle.",
+    "verb": "protéger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pierre",
+     "réserve"
+    ],
+    "cue": "« De nos jours » : vérité actuelle → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "proteger.ind.pc.r1.01",
+    "text": "Soudain, un camion a surgi, et le grand-père ___ l'enfant.",
+    "verb": "protéger",
+    "person": 2,
+    "subject": "le grand-père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "enfant"
+    ],
+    "cue": "« Soudain » : événement brusque et daté → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "proteger.ind.imparfait.r1.04",
+    "text": "Autrefois, vous ___ votre porte avec un câble de fer.",
+    "verb": "protéger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "porte",
+     "câble"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "proteger.ind.imparfait.r1.12",
+    "text": "Quand j'étais directeur du restaurant, je ___ mes employés.",
+    "verb": "protéger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "restaurant"
+    ],
+    "cue": "« Quand j'étais directeur » : état passé → imparfait"
+   },
+   {
+    "id": "proteger.ind.imparfait.r1.03",
+    "text": "— À l'époque, le gardien du musée ___ les pierres, tu sais.",
+    "verb": "protéger",
+    "person": 2,
+    "subject": "le gardien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "pierre"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "proteger.ind.imparfait.r1.07",
+    "text": "— Avant, les gars ___ la réserve naturelle, tu te souviens ?",
+    "verb": "protéger",
+    "person": 5,
+    "subject": "les gars",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réserve",
+     "naturel"
+    ],
+    "cue": "« Avant » + « tu te souviens » : habitude passée → imparfait"
+   },
+   {
+    "id": "proteger.ind.imparfait.r1.08",
+    "text": "Quand tu étais petit, tu ___ toujours ton cousin des inconnus.",
+    "verb": "protéger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "inconnu"
+    ],
+    "cue": "« Quand tu étais petit » : passé habituel → imparfait"
+   },
+   {
+    "id": "proteger.ind.imparfait.r1.11",
+    "text": "Quand nous étions jeunes, nous ___ notre gardien au hockey.",
+    "verb": "protéger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "hockey"
+    ],
+    "cue": "« Quand nous étions jeunes » : passé habituel → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "proteger.ind.futur.r1.10",
+    "text": "Quand le colloque sera fini, nous ___ la réserve et son histoire.",
+    "verb": "protéger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "réserve",
+     "histoire"
+    ],
+    "cue": "« Quand le colloque sera fini » : condition future → futur simple"
+   },
+   {
+    "id": "proteger.ind.futur.r1.06",
+    "text": "Quand leurs enfants seront grands, les voisins ___ le patrimoine du village.",
+    "verb": "protéger",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "patrimoine"
+    ],
+    "cue": "« Quand leurs enfants seront grands » : condition future → futur simple"
+   },
+   {
+    "id": "proteger.ind.futur.r1.08",
+    "text": "Quand vous prendrez le bus en ville, vous ___ votre sac.",
+    "verb": "protéger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bus",
+     "ville"
+    ],
+    "cue": "« Quand vous prendrez » : action future liée à une autre action future → futur simple"
+   },
+   {
+    "id": "proteger.ind.futur.r1.04",
+    "text": "Quand je serai patron, je ___ l'ambiance et le droit de chacun.",
+    "verb": "protéger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ambiance",
+     "droit"
+    ],
+    "cue": "« Quand je serai patron » : action future liée à une condition future → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "proteger.subj.present.r1.12",
+    "text": "Je doute que mes enfants ___ leurs écouteurs et leur cadeau maintenant.",
+    "verb": "protéger",
+    "person": 5,
+    "subject": "mes enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "écouteurs",
+     "cadeau"
+    ],
+    "cue": "« Je doute que » + « maintenant » : doute sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "proteger.subj.present.r1.02",
+    "text": "Je suis content que nous ___ le palais demain.",
+    "verb": "protéger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "palais",
+     "content"
+    ],
+    "cue": "« Je suis content que » + « demain » : émotion sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "proteger.subj.present.r1.08",
+    "text": "Il faut que le maire ___ le patrimoine du pont demain.",
+    "verb": "protéger",
+    "person": 2,
+    "subject": "le maire",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "patrimoine",
+     "pont"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "proteger.subj.present.r1.01",
+    "text": "Il faut que je ___ mon grand-père ce soir, il est seul.",
+    "verb": "protéger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "seul"
+    ],
+    "cue": "« Il faut que » + « ce soir » : obligation à venir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "proteger.subj.passe.r1.04",
+    "text": "Est-ce que tu es fier que nous ___ l'architecture de la ville l'an dernier ?",
+    "verb": "protéger",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fier",
+     "architecture"
+    ],
+    "cue": "« fier que » + « l'an dernier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "proteger.subj.passe.r1.08",
+    "text": "Bien que tu ___ ta nièce dimanche dernier, elle a déjà tout oublié.",
+    "verb": "protéger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "dimanche"
+    ],
+    "cue": "« Bien que » + « dimanche dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "proteger.subj.passe.r1.09",
+    "text": "Il est possible que vous ___ le canapé le week-end dernier.",
+    "verb": "protéger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "canapé",
+     "week-end"
+    ],
+    "cue": "« Il est possible que » + « le week-end dernier » : doute sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "proteger.cond.present.r1.10",
+    "text": "Avec un patron plus sympa, je ___ l'ambiance de l'équipe.",
+    "verb": "protéger",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "ambiance"
+    ],
+    "cue": "« Avec un patron plus sympa » : hypothèse irréelle → conditionnel présent"
+   }
+  ]
+ }
+}

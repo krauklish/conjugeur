@@ -1,0 +1,270 @@
+{
+ "pattern": "~sentir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "sentir.ind.present.r1.05",
+    "text": "Quand je marche au bord du lac, je ___ que tout devient facile.",
+    "verb": "sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "facile",
+     "lac"
+    ],
+    "cue": "« Quand je marche » : habitude présente → présent"
+   },
+   {
+    "id": "sentir.ind.present.r1.01",
+    "text": "Tous les matins, tu ___ une odeur sale monter de la porte.",
+    "verb": "sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "porte",
+     "sale"
+    ],
+    "cue": "« Tous les matins » : habitude quotidienne → présent"
+   },
+   {
+    "id": "sentir.ind.present.r1.07",
+    "text": "Depuis un mois, le frigo ne ___ pas bon.",
+    "verb": "sentir",
+    "person": 2,
+    "subject": "le frigo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frigo",
+     "mois"
+    ],
+    "cue": "« Depuis un mois » : situation qui dure encore → présent"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "sentir.ind.imparfait.r1.11",
+    "text": "Tous les soirs, après tes cours en Corée, tu ___ que la vie était douce.",
+    "verb": "sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cours",
+     "Corée"
+    ],
+    "cue": "« Tous les soirs » : habitude passée → imparfait"
+   },
+   {
+    "id": "sentir.ind.imparfait.r1.09",
+    "text": "Chaque dimanche, quand vous visitiez le palais, vous ___ l'odeur des fleurs.",
+    "verb": "sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "dimanche",
+     "palais"
+    ],
+    "cue": "« Chaque dimanche » : habitude passée → imparfait"
+   },
+   {
+    "id": "sentir.ind.imparfait.r1.03",
+    "text": "Chaque semaine, quand nous allions au marché, nous ___ l'odeur de la purée.",
+    "verb": "sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "semaine",
+     "marché",
+     "purée"
+    ],
+    "cue": "« Chaque semaine » : habitude passée → imparfait"
+   },
+   {
+    "id": "sentir.ind.imparfait.r1.10",
+    "text": "Autrefois, les cuisiniers ___ la peur avant chaque service.",
+    "verb": "sentir",
+    "person": 5,
+    "subject": "les cuisiniers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cuisinier",
+     "peur"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "sentir.ind.futur.r1.07",
+    "text": "Quand nous descendrons du train à la campagne, nous ___ l'air pur.",
+    "verb": "sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "train",
+     "campagne"
+    ],
+    "cue": "« Quand » + futur : action future liée à un moment → futur simple"
+   },
+   {
+    "id": "sentir.ind.futur.r1.02",
+    "text": "Dès que la fête commencera, les invités ___ l'odeur de la purée.",
+    "verb": "sentir",
+    "person": 5,
+    "subject": "les invités",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fête",
+     "purée"
+    ],
+    "cue": "« Dès que » + futur : action future liée à un moment → futur simple"
+   },
+   {
+    "id": "sentir.ind.futur.r1.05",
+    "text": "Quand vous arriverez au Royaume-Uni, vous ___ le froid.",
+    "verb": "sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "Royaume-Uni",
+     "froid"
+    ],
+    "cue": "« Quand » + futur : action future liée à un moment → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "sentir.subj.present.r1.01",
+    "text": "Je reste au musée tard, bien que je ___ le froid maintenant.",
+    "verb": "sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "tard"
+    ],
+    "cue": "« bien que » + « maintenant » : concession sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "sentir.subj.present.r1.08",
+    "text": "Allez, je veux que tu ___ l'air de la plage ce soir, même en hiver.",
+    "verb": "sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "plage",
+     "hiver"
+    ],
+    "cue": "« je veux que » + « ce soir » : souhait présent → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "sentir.subj.passe.r1.02",
+    "text": "Je doute que j'___ l'odeur de l'huile hier, dans le train.",
+    "verb": "sentir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "huile",
+     "train"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "sentir.subj.passe.r1.11",
+    "text": "Il est possible que le gardien ___ la fumée l'automne dernier.",
+    "verb": "sentir",
+    "person": 2,
+    "subject": "le gardien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "automne"
+    ],
+    "cue": "« Il est possible que » + « l'automne dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "sentir.subj.passe.r1.10",
+    "text": "Je regrette que tu ___ l'odeur du mégot pendant la fête hier soir.",
+    "verb": "sentir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mégot",
+     "fête"
+    ],
+    "cue": "« Je regrette que » + « hier soir » : regret sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "sentir.cond.present.r1.03",
+    "text": "Si un inconnu rôdait devant chez vous tard le soir, vous ___ le danger.",
+    "verb": "sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "inconnu",
+     "tard"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "sentir.cond.present.r1.07",
+    "text": "Dans un monde idéal, nous ne ___ pas les ordures du quartier.",
+    "verb": "sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ordures",
+     "quartier"
+    ],
+    "cue": "« Dans un monde idéal » : situation imaginaire → conditionnel présent"
+   },
+   {
+    "id": "sentir.cond.present.r1.01",
+    "text": "Si le vent venait du sud, on ___ les ordures dans tout le village.",
+    "verb": "sentir",
+    "person": 2,
+    "subject": "on",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ordures",
+     "village"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

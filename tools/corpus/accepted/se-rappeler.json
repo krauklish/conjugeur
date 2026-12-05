@@ -1,0 +1,286 @@
+{
+ "pattern": "~se rappeler",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "se-rappeler.ind.present.r1.06",
+    "text": "Tu ___ la purée de maman à la campagne chaque fois que tu cuisines.",
+    "verb": "se rappeler",
+    "person": 1,
+    "subject": "Tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "purée",
+     "campagne"
+    ],
+    "cue": "« chaque fois que » : habitude répétée → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "se-rappeler.ind.pc.r1.01",
+    "text": "Tout à coup, nous ___ cette émission qui faisait peur aux enfants.",
+    "verb": "se rappeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "émission",
+     "peur"
+    ],
+    "cue": "« Tout à coup » : souvenir soudain à un moment précis → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "se-rappeler.ind.imparfait.r1.08",
+    "text": "À cette époque-là, vous ne ___ pas le parcours qui passait par le pont.",
+    "verb": "se rappeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "parcours",
+     "pont"
+    ],
+    "cue": "« À cette époque-là » : état passé, négation → imparfait"
+   },
+   {
+    "id": "se-rappeler.ind.imparfait.r1.04",
+    "text": "Autrefois, nous ___ souvent le lac où nous avions peur.",
+    "verb": "se rappeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lac",
+     "peur"
+    ],
+    "cue": "« Autrefois » : passé habituel → imparfait"
+   },
+   {
+    "id": "se-rappeler.ind.imparfait.r1.01",
+    "text": "À l'époque, est-ce que tu ___ chaque semaine les devoirs de ta classe ?",
+    "verb": "se rappeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "classe",
+     "semaine"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-rappeler.ind.imparfait.r1.03",
+    "text": "Pendant que le bus roulait, mes collègues ___ leur école et le musée d'histoire.",
+    "verb": "se rappeler",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "école",
+     "musée"
+    ],
+    "cue": "« Pendant que le bus roulait » : action de fond → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "se-rappeler.ind.futur.r1.02",
+    "text": "Dans dix ans, mon cousin ne ___ pas sa classe de maternelle.",
+    "verb": "se rappeler",
+    "person": 2,
+    "subject": "mon cousin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "classe",
+     "cousin"
+    ],
+    "cue": "« Dans dix ans » : souvenir lointain → futur simple"
+   },
+   {
+    "id": "se-rappeler.ind.futur.r1.04",
+    "text": "Quand vous serez vieux, vous ___ ce restaurant au Royaume-Uni.",
+    "verb": "se rappeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "restaurant",
+     "Royaume-Uni"
+    ],
+    "cue": "« Quand vous serez vieux » : moment futur lointain → futur simple"
+   },
+   {
+    "id": "se-rappeler.ind.futur.r1.09",
+    "text": "Quand mes filles seront grandes, elles ___ le cadeau de Noël.",
+    "verb": "se rappeler",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "fille",
+     "cadeau"
+    ],
+    "cue": "« Quand mes filles seront grandes » : moment futur lointain → futur simple"
+   },
+   {
+    "id": "se-rappeler.ind.futur.r1.06",
+    "text": "Je te promets que je ___ cette grande décision toute ma vie.",
+    "verb": "se rappeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "décision",
+     "grand"
+    ],
+    "cue": "« Je te promets que » : promesse → futur simple"
+   },
+   {
+    "id": "se-rappeler.ind.futur.r1.07",
+    "text": "Quand tu habiteras loin d'ici, tu ___ toujours cet examen d'architecture.",
+    "verb": "se rappeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "examen",
+     "architecture"
+    ],
+    "cue": "« Quand tu habiteras loin d'ici » : moment futur → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "se-rappeler.subj.present.r1.07",
+    "text": "Il est possible que je ___ le message du cuisinier ce soir.",
+    "verb": "se rappeler",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "message",
+     "cuisinier"
+    ],
+    "cue": "« Il est possible que » : possibilité présente → subjonctif présent"
+   },
+   {
+    "id": "se-rappeler.subj.present.r1.05",
+    "text": "Il faut que ma nièce ___ la plage où nous allons demain.",
+    "verb": "se rappeler",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "plage",
+     "demain"
+    ],
+    "cue": "« Il faut que » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "se-rappeler.subj.present.r1.10",
+    "text": "C'est dommage que nous ___ encore aujourd'hui ce voyage et cette lettre.",
+    "verb": "se rappeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voyage",
+     "lettre"
+    ],
+    "cue": "« C'est dommage que » : regret présent → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "se-rappeler.subj.passe.r1.04",
+    "text": "Je ne crois pas que vous ___ le cadeau dimanche dernier.",
+    "verb": "se rappeler",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "cadeau",
+     "dimanche"
+    ],
+    "cue": "« Je ne crois pas que » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-rappeler.subj.passe.r1.10",
+    "text": "Bien que nous ___ le village, nous étions perdus la semaine dernière.",
+    "verb": "se rappeler",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "semaine"
+    ],
+    "cue": "« Bien que » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-rappeler.subj.passe.r1.02",
+    "text": "Ça m'étonne que le serveur ___ la soupe hier !",
+    "verb": "se rappeler",
+    "person": 2,
+    "subject": "le serveur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "serveur",
+     "soupe"
+    ],
+    "cue": "« Ça m'étonne que » : surprise sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-rappeler.subj.passe.r1.03",
+    "text": "Il est possible que les touristes ___ la pierre du château hier.",
+    "verb": "se rappeler",
+    "person": 5,
+    "subject": "les touristes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "touriste",
+     "pierre"
+    ],
+    "cue": "« Il est possible que » : doute sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "se-rappeler.cond.present.r1.02",
+    "text": "Si tu revenais dans cette ville, tu ___ ton professeur.",
+    "verb": "se rappeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ville",
+     "professeur"
+    ],
+    "cue": "« Si tu revenais » : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}
