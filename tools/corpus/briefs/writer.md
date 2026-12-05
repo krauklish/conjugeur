@@ -289,6 +289,32 @@ imparfait: the frame must be clearly hypothetical or clearly reported from the p
 - **The same idea twice in one file** (two sentences about paying a deposit, two about heating a
   dish in the microwave).
 
+## What got batch A sentences rejected (round 1: 1,000 candidates, 426 survived)
+
+- **« combination already used »** was the commonest mechanical rejection (194): two writers pick
+  the same obvious pair of menu words. **Use 3 menu lemmas whenever they fit naturally**, and prefer
+  an unusual but sensible pair/triple over the obvious one (the check refuses a set of lemmas that
+  any earlier sentence of the corpus already used).
+- **« ils » / « elles »** always carry `gender` (`"m"` / `"f"`); « elle » `"f"`, « il » `"m"`.
+- **Passé composé accepted next to the imparfait** (74 sentences): the event must be bounded and
+  unrepeatable. Use « tout à coup », « soudain », « une seule fois », « trois fois », a sequence
+  (« d'abord… puis… »), « ce jour-là », a result, or a second verb in the passé composé. Never a
+  state or a habit, never « hier » alone with a verb of being, feeling or wanting.
+- **Imparfait accepted next to the passé composé / présent**: the frame must be a past habit or
+  description (« quand j'étais petit », « chaque été à cette époque », « pendant que… »), or a
+  background interrupted by a passé composé.
+- **Conditionnel accepted next to the futur or présent**: use « si » + imparfait (max 2), « à ta
+  place », « sans » + noun, « au cas où », reported speech after a past verb. « Sans » + noun alone,
+  with no unreal frame, also takes the futur.
+- **Subjonctif présent accepted next to the passé** and the reverse: the present subjunctive needs a
+  present or future marker (« maintenant », « demain », « ce soir ») outside the form; the passé
+  needs a past marker (« hier », « l'an dernier », « avant mon arrivée »). Never both.
+- **Futur accepted next to the présent**: avoid « demain », « ce soir », « la semaine prochaine ».
+  Use « quand / dès que » + futur, « un jour », « dans dix ans », predictions (« tu verras »).
+- **Unnatural** was the commonest review rejection (133): after writing, read the sentence aloud as a
+  native speaker and ask « est-ce que quelqu'un dirait ça ? ». A weird or forced scene, a verb with
+  the wrong object (« protéger le canapé »), a menu word glued on, all fail.
+
 ## Metadata per sentence
 
 - `slot`: copied from the slots file.
