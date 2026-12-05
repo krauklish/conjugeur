@@ -24,8 +24,10 @@ against this list, one item at a time; rewrite the sentence or leave the slot ou
 3. **The slot's verb and person**: `1s` je · `2s` tu · `3s` il / elle / on / a noun · `1p` nous ·
    `2p` vous · `3p` ils / elles / a plural noun. The subject stands before the blank and is copied
    into `subject`.
-4. **2 or 3 menu lemmas**, really present in the sentence, listed in `lemmas`, forming a natural
-   situation; no word dropped in just to use it.
+4. **3 menu lemmas** (2 only when no third one fits at all), really present in the sentence, listed in
+   `lemmas`, forming a natural situation; no word dropped in just to use it. A pair of lemmas is
+   usually already taken by an earlier sentence of the corpus and the sentence is then thrown away
+   (17 of 22 in one file); a triple almost never is.
 5. **6 to 16 words, one sentence**, natural standard French a person would say; no
    contractions like « t'as », « y a », « j'sais »; B1 vocabulary; no textbook filler.
 6. **The subject agrees with the frame**: « À ta place, **tu** … », not « elle ». A pronoun always
