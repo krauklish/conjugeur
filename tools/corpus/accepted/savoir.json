@@ -325,63 +325,6 @@
   ],
   "subj.present": [
    {
-    "id": "savoir.subj.present.r1.03",
-    "text": "Il faut que les chômeurs de la ville ___ maintenant où trouver du travail.",
-    "verb": "savoir",
-    "person": 5,
-    "subject": "les chômeurs de la ville",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "chômeur",
-     "ville"
-    ],
-    "cue": "« Il faut que » : nécessité, action présente (maintenant) → subjonctif présent"
-   },
-   {
-    "id": "savoir.subj.present.r1.04",
-    "text": "Bien que nous ___ à peine où se trouve le Japon, nous partons aujourd'hui avec notre collègue.",
-    "verb": "savoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "Japon",
-     "collègue"
-    ],
-    "cue": "« Bien que » : concession sur un fait présent (aujourd'hui) → subjonctif présent"
-   },
-   {
-    "id": "savoir.subj.present.r1.07",
-    "text": "Est-ce qu'il faut que tu ___ tout de suite où est le sac du client ?",
-    "verb": "savoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "sac",
-     "client"
-    ],
-    "cue": "« Est-ce qu'il faut que » : nécessité actuelle, question → subjonctif présent"
-   },
-   {
-    "id": "savoir.subj.present.r2.09",
-    "text": "Il faut que mon frère ___ maintenant quel conseil suivre pour sa trottinette.",
-    "verb": "savoir",
-    "person": 2,
-    "subject": "mon frère",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "conseil",
-     "trottinette",
-     "maintenant"
-    ],
-    "cue": "« Il faut que » + « maintenant » : obligation actuelle → subjonctif présent"
-   },
-   {
     "id": "savoir.subj.present.r3.05",
     "text": "Je doute que vous ___ maintenant la moitié des secrets de votre mère.",
     "verb": "savoir",
@@ -394,6 +337,50 @@
      "mère"
     ],
     "cue": "« Je doute que » + « maintenant » : doute sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "savoir.subj.present.r2.03",
+    "text": "— Il faut que les gars ___ maintenant le prix du match de hockey.",
+    "verb": "savoir",
+    "person": 5,
+    "subject": "les gars",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "prix",
+     "hockey",
+     "maintenant"
+    ],
+    "cue": "« Il faut que » + « maintenant » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "savoir.subj.present.r1.11",
+    "text": "Est-ce qu'il faut que tu ___ déjà quel vélo prendre pour le parcours ?",
+    "verb": "savoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vélo",
+     "parcours"
+    ],
+    "cue": "« Est-ce qu'il faut que » : nécessité actuelle, question → subjonctif présent"
+   },
+   {
+    "id": "savoir.subj.present.r2.10",
+    "text": "Il faut que nous ___ vraiment la langue, maintenant, pour lire le journal.",
+    "verb": "savoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "langue",
+     "journal",
+     "vraiment"
+    ],
+    "cue": "« Il faut que » + « maintenant » : obligation actuelle → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -426,20 +413,6 @@
     "cue": "« Je ne crois pas que » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
    },
    {
-    "id": "savoir.subj.passe.r1.02",
-    "text": "Bien que mon frère ___ hier que le feu menaçait le bois, il a attendu.",
-    "verb": "savoir",
-    "person": 2,
-    "subject": "mon frère",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "feu",
-     "bois"
-    ],
-    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
-   },
-   {
     "id": "savoir.subj.passe.r1.04",
     "text": "Bien que tu ___ l'an dernier la règle du parc, tu t'es trompé.",
     "verb": "savoir",
@@ -467,37 +440,23 @@
      "musique"
     ],
     "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "savoir.subj.passe.r4.01",
+    "text": "Je suis content que mon frère ___ la décision hier.",
+    "verb": "savoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "content",
+     "décision"
+    ],
+    "cue": "« content que » + « hier » : émotion sur un fait terminé hier → subjonctif passé"
    }
   ],
   "cond.present": [
-   {
-    "id": "savoir.cond.present.r1.03",
-    "text": "Si on nous proposait ce parcours dans un autre pays, nous ne ___ pas refuser.",
-    "verb": "savoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "parcours",
-     "pays"
-    ],
-    "cue": "« Si » + imparfait : proposition hypothétique → conditionnel présent"
-   },
-   {
-    "id": "savoir.cond.present.r1.09",
-    "text": "Si mes amis visitaient cette ville, ils ___ où aller.",
-    "verb": "savoir",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "ville",
-     "ami"
-    ],
-    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
-   },
    {
     "id": "savoir.cond.present.r2.09",
     "text": "À ta place, je ___ quelle crème acheter au marché pour que le gâteau soit parfait.",
@@ -526,6 +485,35 @@
      "week-end"
     ],
     "cue": "« Imaginez que » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "savoir.cond.present.r4.01",
+    "text": "Si nous avions plus d'argent, nous ___ mieux organiser notre avenir.",
+    "verb": "savoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "argent",
+     "avenir"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "savoir.cond.present.r3.04",
+    "text": "Si le programmeur était là, il ___ garder le secret de l'émission.",
+    "verb": "savoir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "secret",
+     "émission"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

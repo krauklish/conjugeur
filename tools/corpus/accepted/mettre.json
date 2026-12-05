@@ -180,65 +180,6 @@
   ],
   "ind.imparfait": [
    {
-    "id": "mettre.ind.imparfait.r1.10",
-    "text": "Quand j'étais petit, je ___ mon manteau préféré pour aller à la promenade.",
-    "verb": "mettre",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "manteau",
-     "préféré",
-     "promenade"
-    ],
-    "cue": "« Quand j'étais petit » : souvenir d'une habitude passée → imparfait"
-   },
-   {
-    "id": "mettre.ind.imparfait.r1.07",
-    "text": "À l'époque, tu ___ chaque mois ton salaire de côté pour ta sœur.",
-    "verb": "mettre",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "salaire",
-     "sœur"
-    ],
-    "cue": "« À l'époque » : habitude passée → imparfait"
-   },
-   {
-    "id": "mettre.ind.imparfait.r1.12",
-    "text": "À l'époque, mes cousins ___ la soupe au chaud avant de sortir en ville.",
-    "verb": "mettre",
-    "person": 5,
-    "subject": "mes cousins",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "cousin",
-     "soupe",
-     "ville"
-    ],
-    "cue": "« À l'époque » : habitude passée → imparfait"
-   },
-   {
-    "id": "mettre.ind.imparfait.r2.07",
-    "text": "Quand vous étiez adolescents, vous ___ votre trottinette à l'abri, c'était une habitude.",
-    "verb": "mettre",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "adolescent",
-     "trottinette",
-     "habitude"
-    ],
-    "cue": "« Quand vous étiez adolescents » : habitude passée → imparfait"
-   },
-   {
     "id": "mettre.ind.imparfait.r3.06",
     "text": "Quand il était étudiant, dans son appartement, il ___ toujours de l'eau à chauffer.",
     "verb": "mettre",
@@ -251,6 +192,78 @@
      "appartement"
     ],
     "cue": "« Quand il était étudiant » : habitude passée → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r4.05",
+    "text": "À l'époque, vous ___ parfois les pâtes dans une vieille casserole.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pâtes",
+     "parfois",
+     "vieux"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r4.02",
+    "text": "Autrefois, les ouvriers ___ de l'argent de côté chaque automne.",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les ouvriers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "argent",
+     "automne"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r3.04",
+    "text": "Quand tu étais seul, tu ___ toujours la musique très fort !",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "fort"
+    ],
+    "cue": "« Quand tu étais seul » : état et habitude passés → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r3.07",
+    "text": "Quand j'étais jeune, j'étais méticuleux et je ___ longtemps à ranger ma chambre.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "méticuleux",
+     "longtemps"
+    ],
+    "cue": "« Quand j'étais jeune » : état et habitude passés → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r2.05",
+    "text": "À l'époque, nous ___ l'ordinateur de côté pour raconter de bonnes histoires.",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ordinateur",
+     "histoire",
+     "bon"
+    ],
+    "cue": "« À l'époque » : habitude d'autrefois → imparfait"
    }
   ],
   "ind.futur": [
@@ -516,50 +529,6 @@
   ],
   "cond.present": [
    {
-    "id": "mettre.cond.present.r1.04",
-    "text": "Ma sœur m'a demandé si je ___ mes écouteurs pour le trajet au village le lendemain.",
-    "verb": "mettre",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "sœur",
-     "écouteurs",
-     "village"
-    ],
-    "cue": "« m'a demandé si » + « le lendemain » : futur vu du passé → conditionnel présent"
-   },
-   {
-    "id": "mettre.cond.present.r2.01",
-    "text": "Si mon adolescent mangeait plus sain, il ___ moins de crème dans son café.",
-    "verb": "mettre",
-    "person": 2,
-    "subject": "il",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "adolescent",
-     "sain",
-     "crème"
-    ],
-    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
-   },
-   {
-    "id": "mettre.cond.present.r3.03",
-    "text": "Si notre patron nous augmentait, nous ___ la moitié de la prime de côté.",
-    "verb": "mettre",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "patron",
-     "moitié"
-    ],
-    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
-   },
-   {
     "id": "mettre.cond.present.r3.04",
     "text": "Dans un monde idéal, tu ___ de l'argent en réserve pour tes week-ends à la campagne.",
     "verb": "mettre",
@@ -574,18 +543,62 @@
     "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "mettre.cond.present.r3.07",
-    "text": "Au cas où il pleuvrait, vous ne ___ pas la table dehors avec vos proches.",
+    "id": "mettre.cond.present.r4.01",
+    "text": "Si le jardin était grand, est-ce que les voisins ___ un pommier près de la porte ?",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pommier",
+     "porte"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r2.05",
+    "text": "Le programmeur m'a dit aujourd'hui que je ___ une semaine à maîtriser mon nouvel ordinateur.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "aujourd'hui",
+     "ordinateur"
+    ],
+    "cue": "« m'a dit aujourd'hui que » : discours rapporté au passé → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r3.09",
+    "text": "Dans un monde idéal, vous ___ de l'ambiance dans votre jardin.",
     "verb": "mettre",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "table",
-     "proche"
+     "ambiance",
+     "jardin"
     ],
-    "cue": "« Au cas où » : éventualité → conditionnel présent"
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r2.03",
+    "text": "Si mon mari avait le temps dimanche, il ___ un nouveau câble dans le salon.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "dimanche",
+     "câble"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

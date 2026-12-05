@@ -467,21 +467,6 @@
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    },
    {
-    "id": "falloir.cond.present.r1.04",
-    "text": "Si ma sœur réussissait ce concours, il ___ lui offrir un cadeau.",
-    "verb": "falloir",
-    "person": 2,
-    "subject": "il",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "sœur",
-     "concours",
-     "cadeau"
-    ],
-    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
-   },
-   {
     "id": "falloir.cond.present.r2.12",
     "text": "Sans ce défaut, la lampe serait parfaite, et il ___ vraiment la garder.",
     "verb": "falloir",
@@ -524,6 +509,20 @@
      "vraiment"
     ],
     "cue": "« Sans toi » + « serais » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "falloir.cond.present.r3.01",
+    "text": "Si on avait une meilleure méthode, il ___ moins de temps pour corriger chaque erreur.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "méthode",
+     "erreur"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

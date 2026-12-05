@@ -90,51 +90,6 @@
   ],
   "ind.pc": [
    {
-    "id": "soutenir.ind.pc.r1.01",
-    "text": "Hier, au colloque, tu ___ ce présentateur ukrainien devant tout le monde.",
-    "verb": "soutenir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "colloque",
-     "présentateur",
-     "ukrainien"
-    ],
-    "cue": "« Hier » : action ponctuelle passée et achevée → passé composé"
-   },
-   {
-    "id": "soutenir.ind.pc.r1.10",
-    "text": "Samedi dernier, vous ___ votre voisin au concours du village.",
-    "verb": "soutenir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "voisin",
-     "concours",
-     "village"
-    ],
-    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "soutenir.ind.pc.r1.05",
-    "text": "Hier, mes collègues ___ le chômeur par téléphone.",
-    "verb": "soutenir",
-    "person": 5,
-    "subject": "mes collègues",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "collègue",
-     "chômeur",
-     "téléphone"
-    ],
-    "cue": "« Hier » : action ponctuelle passée et achevée → passé composé"
-   },
-   {
     "id": "soutenir.ind.pc.r2.09",
     "text": "Hier au conseil, nous ___ un projet sérieux pour la langue.",
     "verb": "soutenir",
@@ -148,6 +103,48 @@
      "langue"
     ],
     "cue": "« Hier au conseil » : fait ponctuel et daté → passé composé"
+   },
+   {
+    "id": "soutenir.ind.pc.r3.06",
+    "text": "Hier, des chercheurs du Royaume-Uni ___ leur méthode devant le jury.",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "des chercheurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Royaume-Uni",
+     "méthode"
+    ],
+    "cue": "« Hier » : soutenance unique à une date → passé composé"
+   },
+   {
+    "id": "soutenir.ind.pc.r2.05",
+    "text": "Une seule fois, vous ___ un bon projet de puits.",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bon",
+     "puits"
+    ],
+    "cue": "« Une seule fois » : fait unique et borné → passé composé"
+   },
+   {
+    "id": "soutenir.ind.pc.r4.05",
+    "text": "Dis donc, hier, tu ___ ton avis devant tout le monde, quel beau geste !",
+    "verb": "soutenir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avis",
+     "beau"
+    ],
+    "cue": "« hier » : action unique et datée → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -256,20 +253,6 @@
     "cue": "« Quand » + futur : événement à venir → futur simple"
    },
    {
-    "id": "soutenir.ind.futur.r1.04",
-    "text": "Dans dix ans, vous ___ les citoyens qui réclament un meilleur salaire.",
-    "verb": "soutenir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "citoyen",
-     "salaire"
-    ],
-    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
-   },
-   {
     "id": "soutenir.ind.futur.r2.04",
     "text": "Quand notre fils sera adolescent, nous le ___ malgré ses défauts.",
     "verb": "soutenir",
@@ -284,20 +267,6 @@
     "cue": "« Quand notre fils sera » : événement futur → futur simple"
    },
    {
-    "id": "soutenir.ind.futur.r2.10",
-    "text": "Dans dix ans, les adolescents d'aujourd'hui ___ la langue de leurs parents.",
-    "verb": "soutenir",
-    "person": 5,
-    "subject": "les adolescents d'aujourd'hui",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "adolescent",
-     "langue"
-    ],
-    "cue": "« Dans dix ans » : horizon lointain → futur simple"
-   },
-   {
     "id": "soutenir.ind.futur.r2.12",
     "text": "Tu verras, un jour tu ___ ton professeur malgré ses défauts.",
     "verb": "soutenir",
@@ -310,6 +279,48 @@
      "défaut"
     ],
     "cue": "« Tu verras » : prédiction, avenir → futur simple"
+   },
+   {
+    "id": "soutenir.ind.futur.r2.03",
+    "text": "Dans dix ans, vous ne ___ plus la station de recherche de l'archipel.",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "station",
+     "archipel"
+    ],
+    "cue": "« Dans dix ans » : horizon lointain → futur simple"
+   },
+   {
+    "id": "soutenir.ind.futur.r2.09",
+    "text": "Dès que le budget sera voté, les élus du conseil ___ ce projet de puits.",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "les élus du conseil",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conseil",
+     "puits"
+    ],
+    "cue": "« Dès que » + futur : condition future → futur simple"
+   },
+   {
+    "id": "soutenir.ind.futur.r4.06",
+    "text": "Dans dix ans, le nouveau ministre ___ la branche agricole.",
+    "verb": "soutenir",
+    "person": 2,
+    "subject": "le nouveau ministre",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "nouveau",
+     "branche"
+    ],
+    "cue": "« Dans dix ans » : avenir lointain → futur simple"
    }
   ],
   "subj.present": [
@@ -489,21 +500,6 @@
   ],
   "cond.present": [
    {
-    "id": "soutenir.cond.present.r1.01",
-    "text": "Si le client refusait les fenêtres en bois, est-ce que je ___ ce choix ?",
-    "verb": "soutenir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "client",
-     "fenêtre",
-     "bois"
-    ],
-    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
-   },
-   {
     "id": "soutenir.cond.present.r1.05",
     "text": "Avec plus de moyens, est-ce que les bénévoles ___ la rénovation du patrimoine de l'hôpital ?",
     "verb": "soutenir",
@@ -518,33 +514,60 @@
     "cue": "« Avec plus de moyens » : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "soutenir.cond.present.r1.04",
-    "text": "Si le salaire était meilleur, mon collègue ___ le projet de rénovation du parc.",
+    "id": "soutenir.cond.present.r3.02",
+    "text": "Si je pouvais, je ___ mes parents dans leur projet de jardin.",
     "verb": "soutenir",
-    "person": 2,
-    "subject": "mon collègue",
-    "gender": "m",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
     "number": "s",
     "lemmas": [
-     "salaire",
-     "collègue",
-     "parc"
+     "parents",
+     "jardin"
     ],
-    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+    "cue": "« Si » + imparfait (« pouvais ») : hypothèse → conditionnel présent"
    },
    {
-    "id": "soutenir.cond.present.r2.07",
-    "text": "Avec un peu plus d'argent, nous ___ l'équipe de hockey de la station de ski.",
+    "id": "soutenir.cond.present.r3.07",
+    "text": "Avec un peu plus de moyens, est-ce que nous ___ le musée proche de chez nous ?",
     "verb": "soutenir",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "hockey",
-     "station"
+     "musée",
+     "proche"
     ],
-    "cue": "« Avec un peu plus d'argent » : moyens supposés, hypothèse → conditionnel présent"
+    "cue": "« Avec un peu plus de » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "soutenir.cond.present.r4.06",
+    "text": "Au cas où le pont serait fermé, est-ce que le maire ___ les commerçants pour l'avenir ?",
+    "verb": "soutenir",
+    "person": 2,
+    "subject": "le maire",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "pont",
+     "avenir"
+    ],
+    "cue": "« Au cas où » : hypothèse éventuelle → conditionnel présent"
+   },
+   {
+    "id": "soutenir.cond.present.r4.01",
+    "text": "Si la montagne et la forêt étaient menacées, vous ___ la pétition des habitants.",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "montagne",
+     "forêt"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

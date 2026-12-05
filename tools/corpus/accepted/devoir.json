@@ -17,20 +17,6 @@
     "cue": "« En ce moment » : action en cours aujourd'hui → présent"
    },
    {
-    "id": "devoir.ind.present.r1.09",
-    "text": "Dans ce journal, les présentateurs ___ parler vite devant la caméra.",
-    "verb": "devoir",
-    "person": 5,
-    "subject": "les présentateurs",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "présentateur",
-     "vite"
-    ],
-    "cue": "« Dans ce journal » : règle générale → présent"
-   },
-   {
     "id": "devoir.ind.present.r1.08",
     "text": "Depuis deux ans, nous ___ garder ce parc propre.",
     "verb": "devoir",
@@ -73,6 +59,20 @@
      "nouvelle"
     ],
     "cue": "« Depuis trois mois » : durée qui dure encore → présent"
+   },
+   {
+    "id": "devoir.ind.present.r4.01",
+    "text": "Les jardiniers ___ parfois couper une grosse branche.",
+    "verb": "devoir",
+    "person": 5,
+    "subject": "Les jardiniers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "branche",
+     "parfois"
+    ],
+    "cue": "« parfois » : habitude présente → présent"
    }
   ],
   "ind.pc": [
@@ -105,21 +105,6 @@
     "cue": "« Tout à coup » : événement soudain, bref → passé composé"
    },
    {
-    "id": "devoir.ind.pc.r2.04",
-    "text": "Tout à coup, les adolescents ___ arrêter le hockey et couper la musique.",
-    "verb": "devoir",
-    "person": 5,
-    "subject": "les adolescents",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "adolescent",
-     "hockey",
-     "musique"
-    ],
-    "cue": "« Tout à coup » : événement soudain et unique → passé composé"
-   },
-   {
     "id": "devoir.ind.pc.r3.03",
     "text": "Ce matin, vous ___ attendre le bus longtemps.",
     "verb": "devoir",
@@ -146,6 +131,20 @@
      "tard"
     ],
     "cue": "« Une seule fois » : événement unique et borné → passé composé"
+   },
+   {
+    "id": "devoir.ind.pc.r3.10",
+    "text": "Tout à coup, les touristes ___ quitter le musée et courir à la gare.",
+    "verb": "devoir",
+    "person": 5,
+    "subject": "les touristes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "gare"
+    ],
+    "cue": "« Tout à coup » : changement soudain, événement borné → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -238,20 +237,6 @@
   ],
   "ind.futur": [
    {
-    "id": "devoir.ind.futur.r1.04",
-    "text": "Dans dix ans, le présentateur ___ quitter la banlieue pour Paris.",
-    "verb": "devoir",
-    "person": 2,
-    "subject": "le présentateur",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "présentateur",
-     "banlieue"
-    ],
-    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
-   },
-   {
     "id": "devoir.ind.futur.r1.03",
     "text": "Un jour, mes voisins ne ___ plus attendre la réponse du concours.",
     "verb": "devoir",
@@ -293,38 +278,23 @@
      "vieux"
     ],
     "cue": "« Dès que » + futur (« sera tombée ») : moment futur → futur simple"
+   },
+   {
+    "id": "devoir.ind.futur.r4.05.fix",
+    "text": "Dans dix ans, mon fils ___ passer un entretien pour trouver un poste.",
+    "verb": "devoir",
+    "person": 2,
+    "subject": "mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "entretien"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
    }
   ],
   "subj.present": [
-   {
-    "id": "devoir.subj.present.r1.08",
-    "text": "Ce soir, il est possible que ma fille ___ rendre visite au voisin.",
-    "verb": "devoir",
-    "person": 2,
-    "subject": "ma fille",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "fille",
-     "voisin"
-    ],
-    "cue": "« Ce soir » + « il est possible que » : possibilité future → subjonctif présent"
-   },
-   {
-    "id": "devoir.subj.present.r1.05",
-    "text": "Bien que je ___ aller au magasin tôt, je boirai un thé ce soir.",
-    "verb": "devoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "magasin",
-     "tôt",
-     "thé"
-    ],
-    "cue": "« Bien que » + « ce soir » : concession sur un fait futur → subjonctif présent"
-   },
    {
     "id": "devoir.subj.present.r3.12",
     "text": "Il est dommage que mes voisins ___ quitter leur appartement demain, à cause d'une erreur.",
@@ -367,38 +337,37 @@
      "malade"
     ],
     "cue": "« il est possible que » + « ce soir » : hypothèse présente → subjonctif présent"
+   },
+   {
+    "id": "devoir.subj.present.r3.07.fix",
+    "text": "Il est possible que ma sœur ___ faire un voyage le week-end prochain.",
+    "verb": "devoir",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "week-end"
+    ],
+    "cue": "« Il est possible que » : doute sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "devoir.subj.present.r3.11",
+    "text": "Bien que je ___ payer le loyer maintenant, je pense rester longtemps ici.",
+    "verb": "devoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "loyer",
+     "longtemps"
+    ],
+    "cue": "« Bien que » + « maintenant » : concession sur une obligation présente → subjonctif présent"
    }
   ],
   "subj.passe": [
-   {
-    "id": "devoir.subj.passe.r1.09",
-    "text": "Il est possible que le présentateur ___ acheter un cadeau au magasin hier.",
-    "verb": "devoir",
-    "person": 2,
-    "subject": "le présentateur",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "présentateur",
-     "cadeau",
-     "magasin"
-    ],
-    "cue": "« Il est possible que » + « hier » : possibilité sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "devoir.subj.passe.r1.03",
-    "text": "C'est dommage que nous ___ perdre du temps en ville l'an dernier.",
-    "verb": "devoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "temps",
-     "ville"
-    ],
-    "cue": "« C'est dommage que » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
-   },
    {
     "id": "devoir.subj.passe.r1.12",
     "text": "Je doute que tu ___ envoyer une lettre au client hier.",
@@ -429,36 +398,49 @@
     "cue": "« Il est possible que » + « Hier soir » : possibilité sur un fait passé → subjonctif passé"
    },
    {
-    "id": "devoir.subj.passe.r1.11",
-    "text": "C'est dommage que vous ___ quitter le parc tôt hier avec votre sœur.",
+    "id": "devoir.subj.passe.r3.05",
+    "text": "C'est dommage que nous ___ annuler le dîner hier, alors que la table était réservée.",
+    "verb": "devoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "dîner",
+     "table"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "devoir.subj.passe.r3.02",
+    "text": "Je ne crois pas que vous ___ subir un concert ennuyeux hier soir.",
     "verb": "devoir",
     "person": 4,
     "subject": "vous",
     "gender": null,
-    "number": null,
+    "number": "p",
     "lemmas": [
-     "parc",
-     "tôt",
-     "sœur"
+     "concert",
+     "ennuyeux"
     ],
-    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+    "cue": "« Je ne crois pas que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "devoir.subj.passe.r1.08.fix",
+    "text": "Je ne crois pas que mon frère ___ attendre la réponse au téléphone hier.",
+    "verb": "devoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "réponse",
+     "téléphone"
+    ],
+    "cue": "« je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
-   {
-    "id": "devoir.cond.present.r1.03",
-    "text": "À votre place, vous ___ éteindre votre téléphone la nuit, franchement !",
-    "verb": "devoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "téléphone",
-     "nuit"
-    ],
-    "cue": "« À votre place » : conseil → conditionnel présent"
-   },
    {
     "id": "devoir.cond.present.r2.04",
     "text": "Si son mari n'était pas là, Julie ___ faire le gâteau pour leur fils.",
@@ -501,6 +483,20 @@
      "lac"
     ],
     "cue": "« Si » + imparfait (« était ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "devoir.cond.present.r4.07",
+    "text": "Au cas où le pont serait fermé, vous ___ passer par la campagne.",
+    "verb": "devoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pont",
+     "campagne"
+    ],
+    "cue": "« Au cas où » : éventualité non réalisée → conditionnel présent"
    }
   ]
  }

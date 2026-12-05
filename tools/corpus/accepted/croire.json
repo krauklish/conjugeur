@@ -103,21 +103,6 @@
     "cue": "« Soudain » : changement brusque, événement unique → passé composé"
    },
    {
-    "id": "croire.ind.pc.r2.02",
-    "text": "Trois fois, les touristes fatigués ___ apercevoir l'archipel depuis la voiture.",
-    "verb": "croire",
-    "person": 5,
-    "subject": "les touristes fatigués",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "fatigué",
-     "archipel",
-     "voiture"
-    ],
-    "cue": "« Trois fois » : nombre précis d'événements bornés → passé composé"
-   },
-   {
     "id": "croire.ind.pc.r3.04",
     "text": "Trois fois, tu ___ voir ta photo dans l'émission.",
     "verb": "croire",
@@ -144,6 +129,20 @@
      "voyage"
     ],
     "cue": "« D'abord » + « puis » : suite d'actions bornées → passé composé"
+   },
+   {
+    "id": "croire.ind.pc.r3.05",
+    "text": "Une seule fois, les voyageurs ___ que le rendez-vous était à la gare.",
+    "verb": "croire",
+    "person": 5,
+    "subject": "les voyageurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rendez-vous",
+     "gare"
+    ],
+    "cue": "« Une seule fois » : événement unique et borné → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -163,49 +162,6 @@
     "cue": "« Pendant que » : action de fond en cours → imparfait"
    },
    {
-    "id": "croire.ind.imparfait.r1.02",
-    "text": "Quand ma sœur vivait en banlieue, elle ne ___ pas les lettres du maire.",
-    "verb": "croire",
-    "person": 2,
-    "subject": "elle",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "banlieue",
-     "lettre"
-    ],
-    "cue": "« Quand » + imparfait : situation passée décrite, habitude → imparfait"
-   },
-   {
-    "id": "croire.ind.imparfait.r1.09",
-    "text": "Chaque printemps, je ___ le présentateur qui parlait du patrimoine.",
-    "verb": "croire",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "présentateur",
-     "patrimoine",
-     "printemps"
-    ],
-    "cue": "« Chaque printemps » : habitude passée → imparfait"
-   },
-   {
-    "id": "croire.ind.imparfait.r1.08",
-    "text": "Chaque fois que ton cousin racontait une promenade, tu ___ tout.",
-    "verb": "croire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "cousin",
-     "promenade"
-    ],
-    "cue": "« Chaque fois que » : habitude passée → imparfait"
-   },
-   {
     "id": "croire.ind.imparfait.r2.01",
     "text": "Quand vous étiez adolescents, vous ___ à toutes ces histoires.",
     "verb": "croire",
@@ -218,6 +174,48 @@
      "histoire"
     ],
     "cue": "« Quand vous étiez » : description ou habitude passée → imparfait"
+   },
+   {
+    "id": "croire.ind.imparfait.r2.04",
+    "text": "Avant, ce gamin timide ___ à tout, même à la lampe magique.",
+    "verb": "croire",
+    "person": 2,
+    "subject": "ce gamin timide",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "timide",
+     "lampe"
+    ],
+    "cue": "« Avant » : habitude passée, état d'un temps révolu → imparfait"
+   },
+   {
+    "id": "croire.ind.imparfait.r3.03.fix",
+    "text": "Quand j'étais petit, je ___ mes parents et les émissions de télé sans poser de questions.",
+    "verb": "croire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parents",
+     "émission"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "croire.ind.imparfait.r2.06",
+    "text": "Quand tu étais adolescent, tu ___ vraiment à tout ce qu'on te disait.",
+    "verb": "croire",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "vraiment"
+    ],
+    "cue": "« Quand tu étais adolescent » : description ou habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -251,20 +249,6 @@
     "cue": "« Quand » + futur : moment futur lié à une autre action → futur simple"
    },
    {
-    "id": "croire.ind.futur.r1.01",
-    "text": "Un jour, tu ___ le voisin qui te raconte son voyage au Japon.",
-    "verb": "croire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "voisin",
-     "Japon"
-    ],
-    "cue": "« Un jour » : avenir lointain et indéterminé → futur simple"
-   },
-   {
     "id": "croire.ind.futur.r1.11",
     "text": "Quand vous rentrerez de la plage, vous ___ à la beauté de ce pays.",
     "verb": "croire",
@@ -292,6 +276,21 @@
      "vraiment"
     ],
     "cue": "« Quand je verrai » : événement futur attendu, dans la principale → futur simple"
+   },
+   {
+    "id": "croire.ind.futur.r2.04",
+    "text": "Quand tu visiteras la grande mosquée près du marché, tu ne ___ pas tes yeux.",
+    "verb": "croire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mosquée",
+     "grand",
+     "marché"
+    ],
+    "cue": "« Quand tu visiteras » : action future après un événement à venir → futur simple"
    }
   ],
   "subj.present": [
@@ -308,20 +307,6 @@
      "citoyen"
     ],
     "cue": "« Il est important que » + « maintenant » : jugement présent → subjonctif présent"
-   },
-   {
-    "id": "croire.subj.present.r1.05",
-    "text": "Je veux que tu ___ maintenant ton cousin qui revient de l'hôpital.",
-    "verb": "croire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "cousin",
-     "hôpital"
-    ],
-    "cue": "« Je veux que » + « maintenant » : souhait présent → subjonctif présent"
    },
    {
     "id": "croire.subj.present.r1.12",
@@ -364,6 +349,20 @@
      "règle"
     ],
     "cue": "« Il est important que » + « demain » : jugement futur → subjonctif présent"
+   },
+   {
+    "id": "croire.subj.present.r2.01",
+    "text": "Il faut que tu ___ ce conseil, maintenant que tu es prêt.",
+    "verb": "croire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conseil",
+     "prêt"
+    ],
+    "cue": "« Il faut que » : obligation présente, maintenant → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -457,46 +456,58 @@
   ],
   "cond.present": [
    {
-    "id": "croire.cond.present.r1.02",
-    "text": "Si vous participiez au colloque, vous ___ au rôle du patrimoine local.",
+    "id": "croire.cond.present.r2.01",
+    "text": "Si tu lisais cette théorie à la bibliothèque, tu ___ qu'elle est vraie ?",
     "verb": "croire",
-    "person": 4,
-    "subject": "vous",
+    "person": 1,
+    "subject": "tu",
     "gender": null,
-    "number": null,
+    "number": "s",
     "lemmas": [
-     "colloque",
-     "patrimoine"
+     "théorie",
+     "bibliothèque"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    },
    {
-    "id": "croire.cond.present.r1.11",
-    "text": "Le touriste parle ukrainien ; à sa place, je ___ les gens du coin.",
+    "id": "croire.cond.present.r3.08",
+    "text": "À ta place, je ne ___ pas ce programmeur, il est trop gentil pour être honnête.",
     "verb": "croire",
     "person": 0,
     "subject": "je",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "touriste",
-     "ukrainien",
-     "gens"
+     "programmeur",
+     "gentil"
     ],
-    "cue": "« à sa place » : hypothèse, point de vue imaginé → conditionnel présent"
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
    },
    {
-    "id": "croire.cond.present.r1.04",
-    "text": "Si nous habitions en banlieue, est-ce que nous ___ le voisin qui promet le silence ?",
+    "id": "croire.cond.present.r3.05",
+    "text": "Dans un monde idéal, vous ___ vos proches, même après une erreur.",
     "verb": "croire",
-    "person": 3,
-    "subject": "nous",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "proche",
+     "erreur"
+    ],
+    "cue": "« Dans un monde idéal » : situation imaginaire → conditionnel présent"
+   },
+   {
+    "id": "croire.cond.present.r3.01",
+    "text": "Si je racontais ça, mes proches ___ que c'est une mauvaise blague.",
+    "verb": "croire",
+    "person": 5,
+    "subject": "mes proches",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "banlieue",
-     "voisin",
-     "silence"
+     "proche",
+     "mauvais"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }

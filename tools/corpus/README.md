@@ -76,6 +76,9 @@ work/                     hand-over files to and from subagents (git-ignored)
    steps 2 to 5 with new tags until every item has 6 `ok` sentences of the persons it still lacks, or it is clear it will not.
    After round 4 an item that is still short ships short: `npm run corpus -- rebalance` re-picks it
    so that persons and verbs are balanced for the length it ships, and the pull request lists it.
+   Always pass `--pattern`: without it `rebalance` re-picks the items of patterns that already shipped.
+   A pattern with a form that has fewer than 3 sentences cannot ship (the data test needs all seven
+   forms): move its file from `accepted/` to `held/` and say so in the pull request (`falloir`, batch B).
 7. **Accept and build.** `npm run corpus -- accept` chooses 6 per item: one of each person (« il »
    only for falloir), no verb more than its even share (a pattern of 20 verbs shows each verb at
    most once per item), no more than 2 sentences with the same three first words or the same cue

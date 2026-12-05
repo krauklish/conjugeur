@@ -180,79 +180,63 @@
   ],
   "ind.imparfait": [
    {
-    "id": "eteindre.ind.imparfait.r1.03",
-    "text": "À l'époque, est-ce que vous ___ le feu chaque nuit, avec votre voisin ?",
-    "verb": "éteindre",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "feu",
-     "nuit",
-     "voisin"
-    ],
-    "cue": "« À l'époque » : habitude passée → imparfait"
-   },
-   {
-    "id": "eteindre.ind.imparfait.r1.02",
-    "text": "Autrefois, les enfants du village ___ le feu de camp dès qu'il faisait chaud.",
-    "verb": "éteindre",
-    "person": 5,
-    "subject": "les enfants du village",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "village",
-     "chaud"
-    ],
-    "cue": "« Autrefois » : habitude passée → imparfait"
-   },
-   {
-    "id": "eteindre.ind.imparfait.r1.07",
-    "text": "Quand tu étais petit, tu n'___ jamais la lumière, même quand ton ami dormait tôt.",
-    "verb": "éteindre",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "ami",
-     "tôt"
-    ],
-    "cue": "« Quand tu étais petit » : habitude passée → imparfait"
-   },
-   {
-    "id": "eteindre.ind.imparfait.r2.06",
-    "text": "À l'époque, par habitude, j'___ l'ordinateur dès que le travail devenait sérieux.",
+    "id": "eteindre.ind.imparfait.r4.09",
+    "text": "Pendant mes randonnées, quand il faisait froid, j'___ mon téléphone pour économiser la batterie.",
     "verb": "éteindre",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "habitude",
-     "ordinateur",
-     "sérieux"
+     "randonnée",
+     "froid"
+    ],
+    "cue": "« Pendant mes randonnées » : habitude passée → imparfait"
+   },
+   {
+    "id": "eteindre.ind.imparfait.r3.01",
+    "text": "Quand vous payiez encore le loyer, vous ___ toujours la lumière, méticuleux comme vous étiez.",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "loyer",
+     "méticuleux"
+    ],
+    "cue": "« Quand vous payiez » : habitude passée → imparfait"
+   },
+   {
+    "id": "eteindre.ind.imparfait.r3.04",
+    "text": "À l'époque, pendant le dîner, tu ___ la télé dès que l'émission commençait.",
+    "verb": "éteindre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dîner",
+     "émission"
     ],
     "cue": "« À l'époque » : habitude passée → imparfait"
-   }
-  ],
-  "ind.futur": [
+   },
    {
-    "id": "eteindre.ind.futur.r1.03",
-    "text": "Quand le magasin fermera au printemps, ma sœur et moi ___ les lumières.",
+    "id": "eteindre.ind.imparfait.r4.07",
+    "text": "Quand j'étais petit, les vieux du village ___ les feux de forêt.",
     "verb": "éteindre",
-    "person": 3,
-    "subject": "ma sœur et moi",
+    "person": 5,
+    "subject": "les vieux du village",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "magasin",
-     "printemps"
+     "vieux",
+     "forêt"
     ],
-    "cue": "« Quand le magasin fermera » : moment futur lié à un autre → futur simple"
-   },
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
    {
     "id": "eteindre.ind.futur.r1.08",
     "text": "Je te promets que j'___ le sapin après l'anniversaire.",
@@ -266,21 +250,6 @@
      "anniversaire"
     ],
     "cue": "« Je te promets que » : promesse → futur simple"
-   },
-   {
-    "id": "eteindre.ind.futur.r1.01",
-    "text": "Un jour, ma fille ___ la boule à facettes et profitera du silence.",
-    "verb": "éteindre",
-    "person": 2,
-    "subject": "ma fille",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "fille",
-     "boule",
-     "silence"
-    ],
-    "cue": "« Un jour » : prédiction lointaine → futur simple"
    },
    {
     "id": "eteindre.ind.futur.r1.02",
@@ -309,52 +278,37 @@
      "restaurant"
     ],
     "cue": "« Dans dix ans » : projet lointain → futur simple"
-   }
-  ],
-  "subj.present": [
+   },
    {
-    "id": "eteindre.subj.present.r1.08",
-    "text": "Il est urgent que les gens du parc ___ leur radio maintenant, le silence est nécessaire.",
+    "id": "eteindre.ind.futur.r4.04",
+    "text": "Un jour, ma nièce ___ le feu, et elle ramassera les cendres.",
     "verb": "éteindre",
-    "person": 5,
-    "subject": "les gens du parc",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "cendre"
+    ],
+    "cue": "« Un jour » : moment lointain → futur simple"
+   },
+   {
+    "id": "eteindre.ind.futur.r4.01",
+    "text": "Dès que les vacances commenceront, nous ___ les lumières de la classe.",
+    "verb": "éteindre",
+    "person": 3,
+    "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "gens",
-     "parc",
-     "silence"
+     "vacances",
+     "classe"
     ],
-    "cue": "« Il est urgent que » : urgence actuelle → subjonctif présent"
-   },
-   {
-    "id": "eteindre.subj.present.r1.06",
-    "text": "Il est important que tu ___ le feu de bois maintenant, ton collègue arrive.",
-    "verb": "éteindre",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "bois",
-     "collègue"
-    ],
-    "cue": "« Il est important que » : nécessité actuelle → subjonctif présent"
-   },
-   {
-    "id": "eteindre.subj.present.r1.09",
-    "text": "Il faut que j'___ la boule à facettes maintenant que l'anniversaire est fini.",
-    "verb": "éteindre",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "boule",
-     "anniversaire"
-    ],
-    "cue": "« Il faut que » : obligation actuelle → subjonctif présent"
-   },
+    "cue": "« Dès que » + futur : événement à venir → futur simple"
+   }
+  ],
+  "subj.present": [
    {
     "id": "eteindre.subj.present.r1.05",
     "text": "Il ne faut pas que le cuisinier ___ le feu sous le thé maintenant.",
@@ -382,66 +336,51 @@
      "parents"
     ],
     "cue": "« il faut que » : obligation → subjonctif présent"
-   }
-  ],
-  "subj.passe": [
-   {
-    "id": "eteindre.subj.passe.r1.11",
-    "text": "Je suis content que mon cousin et moi ___ les lumières du parc dimanche dernier.",
-    "verb": "éteindre",
-    "person": 3,
-    "subject": "mon cousin et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "cousin",
-     "parc"
-    ],
-    "cue": "« Je suis content que » + « dimanche dernier » : satisfaction sur un fait passé → subjonctif passé"
    },
    {
-    "id": "eteindre.subj.passe.r1.08",
-    "text": "Il est possible que vous ___ le feu sous le thé hier, avant le concours.",
-    "verb": "éteindre",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "thé",
-     "concours"
-    ],
-    "cue": "« Il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "eteindre.subj.passe.r1.09",
-    "text": "Je ne crois pas que les enfants ___ le feu de chêne hier soir.",
+    "id": "eteindre.subj.present.r3.05",
+    "text": "Ce week-end, il faut que les enfants ___ la télé dès la fin de l'émission.",
     "verb": "éteindre",
     "person": 5,
     "subject": "les enfants",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "chêne",
-     "feu"
+     "week-end",
+     "émission"
     ],
-    "cue": "« Je ne crois pas que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+    "cue": "« Ce week-end » + « il faut que » : obligation future → subjonctif présent"
    },
    {
-    "id": "eteindre.subj.passe.r2.03",
-    "text": "Il est possible que mon adolescent ___ lentement la lumière hier matin.",
+    "id": "eteindre.subj.present.r4.06",
+    "text": "À mon avis, il est peu probable que tu ___ le feu en montagne ce soir.",
     "verb": "éteindre",
-    "person": 2,
-    "subject": "mon adolescent",
+    "person": 1,
+    "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "adolescent",
-     "lentement",
-     "matin"
+     "avis",
+     "montagne"
     ],
-    "cue": "« Il est possible que » + « hier matin » : doute sur un fait passé → subjonctif passé"
+    "cue": "« il est peu probable que » : doute → subjonctif présent"
    },
+   {
+    "id": "eteindre.subj.present.r4.02",
+    "text": "Il faut que j'___ la lumière de la cuisine, ça coûte de l'argent.",
+    "verb": "éteindre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cuisine",
+     "argent"
+    ],
+    "cue": "« Il faut que » : obligation → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
    {
     "id": "eteindre.subj.passe.r4.06",
     "text": "C'est dommage que tu ___ la télé devant ton fils, le mois dernier.",
@@ -455,6 +394,76 @@
      "mois"
     ],
     "cue": "« C'est dommage que » + « le mois dernier » : regret d'un fait passé → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r4.01",
+    "text": "Il est possible que j'___ la pancarte lumineuse du camping hier, près de la mer.",
+    "verb": "éteindre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pancarte",
+     "mer"
+    ],
+    "cue": "« Il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r3.02",
+    "text": "Il est dommage que les touristes ___ la lumière du café de la gare hier.",
+    "verb": "éteindre",
+    "person": 5,
+    "subject": "les touristes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gare",
+     "café"
+    ],
+    "cue": "« Il est dommage que » : regret sur un fait passé (hier) → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r4.02",
+    "text": "Je doute qu'il ___ le feu sous le chêne hier, il était déjà dans l'avion.",
+    "verb": "éteindre",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chêne",
+     "avion"
+    ],
+    "cue": "« Je doute qu'il » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r4.04",
+    "text": "Je doute que nous ___ le frigo l'été dernier.",
+    "verb": "éteindre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "frigo",
+     "été"
+    ],
+    "cue": "« Je doute que » + « l'été dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r3.06.fix",
+    "text": "Je suis content que vous ___ la télé pendant le dîner le week-end dernier.",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "week-end",
+     "dîner"
+    ],
+    "cue": "« content que » + « le week-end dernier » : émotion sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -473,21 +482,6 @@
     "cue": "« Si tu étais » + imparfait : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "eteindre.cond.present.r2.04",
-    "text": "En hiver, si vous lisiez le journal après le repas, vous ___ la télé.",
-    "verb": "éteindre",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "hiver",
-     "journal",
-     "repas"
-    ],
-    "cue": "« si » + imparfait : hypothèse → conditionnel présent"
-   },
-   {
     "id": "eteindre.cond.present.r3.01",
     "text": "Si ma sœur partait en voyage, elle ___ toutes les lumières de son appartement.",
     "verb": "éteindre",
@@ -500,6 +494,20 @@
      "appartement"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "eteindre.cond.present.r4.10",
+    "text": "Dans un monde idéal, vous ___ toujours votre téléphone, sans lire le moindre message.",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "toujours",
+     "message"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
    }
   ]
  }

@@ -106,36 +106,6 @@
     "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "passer.ind.pc.r1.07",
-    "text": "Hier, mes deux frères ___ des heures au téléphone pour l'anniversaire.",
-    "verb": "passer",
-    "person": 5,
-    "aux": "avoir",
-    "subject": "mes deux frères",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "téléphone",
-     "anniversaire"
-    ],
-    "cue": "« des heures » : durée bornée, événement terminé → passé composé"
-   },
-   {
-    "id": "passer.ind.pc.r1.08",
-    "text": "Hier, tu ___ la journée au parc, puis à l'aéroport.",
-    "verb": "passer",
-    "person": 1,
-    "aux": "avoir",
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "parc",
-     "aéroport"
-    ],
-    "cue": "« puis » : suite d'événements bornés → passé composé"
-   },
-   {
     "id": "passer.ind.pc.r2.07",
     "text": "Ce jour-là, Paul ___ sous silence le grand défaut de sa voiture.",
     "verb": "passer",
@@ -166,6 +136,37 @@
      "palais"
     ],
     "cue": "« Samedi dernier » : trajet unique terminé → passé composé"
+   },
+   {
+    "id": "passer.ind.pc.r2.03",
+    "text": "Tout à coup, tu ___ chez moi, agité, et tu m'as raconté une drôle d'histoire.",
+    "verb": "passer",
+    "person": 1,
+    "aux": "être",
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "agité",
+     "drôle",
+     "histoire"
+    ],
+    "cue": "« Tout à coup » : changement soudain, événement unique → passé composé"
+   },
+   {
+    "id": "passer.ind.pc.r3.06",
+    "text": "Hier soir, ma mère et mes oncles ___ une mauvaise soirée, franchement !",
+    "verb": "passer",
+    "person": 5,
+    "aux": "avoir",
+    "subject": "ma mère et mes oncles",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "mauvais"
+    ],
+    "cue": "« Hier soir » : soirée bornée et terminée → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -477,21 +478,6 @@
     "cue": "« À ta place » : hypothèse, conseil imaginé → conditionnel présent"
    },
    {
-    "id": "passer.cond.present.r2.03",
-    "text": "Si Paul n'était pas fatigué, il ___ sa soirée à la fête plutôt que devant l'ordinateur.",
-    "verb": "passer",
-    "person": 2,
-    "subject": "il",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "fatigué",
-     "ordinateur",
-     "fête"
-    ],
-    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
-   },
-   {
     "id": "passer.cond.present.r3.07",
     "text": "Dans un monde idéal, mes parents ___ longtemps à la campagne, dans le calme.",
     "verb": "passer",
@@ -505,6 +491,20 @@
      "calme"
     ],
     "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "passer.cond.present.r4.02",
+    "text": "Si la pancarte annonçait des travaux, vous ne ___ pas tout droit.",
+    "verb": "passer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pancarte",
+     "droit"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
    }
   ],
   "subj.passe": [

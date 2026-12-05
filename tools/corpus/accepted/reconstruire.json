@@ -3,49 +3,6 @@
  "forms": {
   "ind.present": [
    {
-    "id": "reconstruire.ind.present.r1.04",
-    "text": "En ce moment, mon collègue, ancien chômeur, ___ la fin de la crise.",
-    "verb": "prédire",
-    "person": 2,
-    "subject": "mon collègue",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "collègue",
-     "chômeur"
-    ],
-    "cue": "« En ce moment » : action en cours → présent"
-   },
-   {
-    "id": "reconstruire.ind.present.r1.01",
-    "text": "En ce moment, mes collègues ukrainiens ___ l'hôpital de la ville.",
-    "verb": "reconstruire",
-    "person": 5,
-    "subject": "mes collègues ukrainiens",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "collègue",
-     "ukrainien",
-     "hôpital"
-    ],
-    "cue": "« En ce moment » : action en cours → présent"
-   },
-   {
-    "id": "reconstruire.ind.present.r3.06",
-    "text": "Tu es fier quand tu ___ juste, et le patron l'admet.",
-    "verb": "prédire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "fier",
-     "patron"
-    ],
-    "cue": "« quand tu » : vérité habituelle, répétée → présent"
-   },
-   {
     "id": "reconstruire.ind.present.r4.11",
     "text": "Depuis trois mois, nous ___ la maison au bord de la mer, et ça coûte cher.",
     "verb": "reconstruire",
@@ -72,6 +29,65 @@
      "libre"
     ],
     "cue": "« Depuis un an » : durée encore en cours → présent"
+   },
+   {
+    "id": "reconstruire.ind.present.r4.08",
+    "text": "Chaque fois que tu prends une décision importante, tu ___ l'avenir de ton entreprise.",
+    "verb": "prédire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "décision",
+     "important",
+     "avenir"
+    ],
+    "cue": "« Chaque fois que » : habitude générale → présent"
+   },
+   {
+    "id": "reconstruire.ind.present.r3.02",
+    "text": "Depuis trois ans, le conservateur ___ le musée du village en Hongrie.",
+    "verb": "reconstruire",
+    "person": 2,
+    "subject": "le conservateur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "Hongrie"
+    ],
+    "cue": "« Depuis trois ans » : durée allant jusqu'à maintenant → présent"
+   },
+   {
+    "id": "reconstruire.ind.present.r1.08",
+    "text": "En ce moment, les experts du colloque ukrainien ___ une réponse rapide du gouvernement.",
+    "verb": "prédire",
+    "person": 5,
+    "subject": "les experts",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "ukrainien",
+     "réponse"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "reconstruire.ind.present.r3.01",
+    "text": "En ce moment, vous ___ une forte hausse du loyer pour le musée.",
+    "verb": "prédire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fort",
+     "loyer",
+     "musée"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
    }
   ],
   "ind.imparfait": [
@@ -165,34 +181,6 @@
   ],
   "ind.futur": [
    {
-    "id": "reconstruire.ind.futur.r1.05",
-    "text": "Un jour, tu ___ ce vieux vélo de la banlieue, tu verras.",
-    "verb": "reconstruire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "vélo",
-     "banlieue"
-    ],
-    "cue": "« Un jour » + « tu verras » : prédiction lointaine → futur simple"
-   },
-   {
-    "id": "reconstruire.ind.futur.r1.04",
-    "text": "Quand le feu sera éteint, est-ce que les ouvriers ___ le magasin ?",
-    "verb": "reconstruire",
-    "person": 5,
-    "subject": "les ouvriers",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "feu",
-     "magasin"
-    ],
-    "cue": "« Quand » + futur (« sera éteint ») : événement futur → futur simple"
-   },
-   {
     "id": "reconstruire.ind.futur.r1.01",
     "text": "Quand il fera beau, nous ___ notre chemin préféré pour la promenade.",
     "verb": "reconstruire",
@@ -219,23 +207,51 @@
      "difficile"
     ],
     "cue": "« Dans dix ans » : prédiction lointaine → futur simple"
-   }
-  ],
-  "subj.present": [
+   },
    {
-    "id": "reconstruire.subj.present.r1.01",
-    "text": "Il faut que tu ___ la cabane préférée des touristes maintenant.",
-    "verb": "reconstruire",
+    "id": "reconstruire.ind.futur.r4.08",
+    "text": "Un jour, tu ___ la météo à ta façon, comme ton grand-père.",
+    "verb": "prédire",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "préféré",
-     "touriste"
+     "façon",
+     "grand-père"
     ],
-    "cue": "« Il faut que » + « maintenant » : obligation présente → subjonctif présent"
+    "cue": "« Un jour » : avenir lointain → futur simple"
    },
+   {
+    "id": "reconstruire.ind.futur.r3.04",
+    "text": "Dès que je pourrai payer le loyer, je ___ la vieille réserve de mon grand-père.",
+    "verb": "reconstruire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "loyer",
+     "réserve"
+    ],
+    "cue": "« Dès que je pourrai » : action future liée à « dès que » → futur simple"
+   },
+   {
+    "id": "reconstruire.ind.futur.r4.04",
+    "text": "Est-ce que les ouvriers ___ la salle de classe dès que l'automne arrivera ?",
+    "verb": "reconstruire",
+    "person": 5,
+    "subject": "les ouvriers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "classe",
+     "automne"
+    ],
+    "cue": "« dès que l'automne arrivera » : action future liée à « dès que » → futur simple"
+   }
+  ],
+  "subj.present": [
    {
     "id": "reconstruire.subj.present.r1.02",
     "text": "Le maire veut que nous ___ le pays vite, maintenant.",
@@ -251,49 +267,35 @@
     "cue": "« veut que » + « maintenant » : souhait présent → subjonctif présent"
    },
    {
-    "id": "reconstruire.subj.present.r1.09",
-    "text": "Est-ce qu'il faut que les ouvriers ___ le parcours du marathon ukrainien maintenant ?",
+    "id": "reconstruire.subj.present.r4.02",
+    "text": "Est-ce qu'il faut que je ___ la porte cette semaine ?",
     "verb": "reconstruire",
-    "person": 5,
-    "subject": "les ouvriers",
+    "person": 0,
+    "subject": "je",
     "gender": null,
-    "number": "p",
+    "number": "s",
     "lemmas": [
-     "parcours",
-     "ukrainien"
+     "porte",
+     "semaine"
     ],
-    "cue": "« Est-ce qu'il faut que » + « maintenant » : obligation présente → subjonctif présent"
+    "cue": "« Est-ce qu'il faut que » : obligation à venir → subjonctif présent"
    },
    {
-    "id": "reconstruire.subj.present.r3.04",
-    "text": "Il faut que vous ___ maintenant la fin de l'émission, sans faire d'erreur.",
+    "id": "reconstruire.subj.present.r4.07",
+    "text": "Il faut que vous ___ la météo de la semaine prochaine, pour que chacun soit content.",
     "verb": "prédire",
     "person": 4,
     "subject": "vous",
     "gender": null,
-    "number": "p",
+    "number": null,
     "lemmas": [
-     "émission",
-     "erreur"
+     "semaine",
+     "content"
     ],
-    "cue": "« Il faut que » + « maintenant » : nécessité présente → subjonctif présent"
+    "cue": "« Il faut que » : obligation à venir → subjonctif présent"
    }
   ],
   "cond.present": [
-   {
-    "id": "reconstruire.cond.present.r1.02",
-    "text": "Si le séisme détruisait l'hôpital, tu ___ ce bâtiment en acier, pierre après pierre.",
-    "verb": "reconstruire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "hôpital",
-     "acier"
-    ],
-    "cue": "« Si » + imparfait (« détruisait ») : hypothèse → conditionnel présent"
-   },
    {
     "id": "reconstruire.cond.present.r3.06",
     "text": "Le cuisinier est triste ; à ta place, je ___ la cuisine.",
@@ -321,39 +323,23 @@
      "mari"
     ],
     "cue": "« Au cas où » : hypothèse → conditionnel présent"
-   }
-  ],
-  "ind.pc": [
-   {
-    "id": "reconstruire.ind.pc.r2.01",
-    "text": "Hier, vous ___ la fin de la mondialisation, puis vous êtes rentrés lentement, fatigués.",
-    "verb": "prédire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "mondialisation",
-     "fatigué",
-     "lentement"
-    ],
-    "cue": "« Hier » + « puis » : suite d'événements terminés → passé composé"
    },
    {
-    "id": "reconstruire.ind.pc.r2.04",
-    "text": "Hier, après un bon match de hockey, j'___ le mur couvert de lierre.",
-    "verb": "reconstruire",
-    "person": 0,
-    "subject": "j'",
+    "id": "reconstruire.cond.present.r4.01",
+    "text": "Si tu suivais le match avec ton mari, tu ___ le score sans hésiter.",
+    "verb": "prédire",
+    "person": 1,
+    "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "hockey",
-     "lierre",
-     "bon"
+     "match",
+     "mari"
     ],
-    "cue": "« Hier » : événement unique et terminé → passé composé"
-   },
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ],
+  "ind.pc": [
    {
     "id": "reconstruire.ind.pc.r3.10",
     "text": "Hier soir, tu ___ une mauvaise surprise : la facture du dîner était énorme.",
@@ -396,6 +382,34 @@
      "important"
     ],
     "cue": "« La semaine dernière » : événement passé terminé → passé composé"
+   },
+   {
+    "id": "reconstruire.ind.pc.r4.07",
+    "text": "Samedi dernier, vous n'___ que la clôture en acier.",
+    "verb": "reconstruire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "samedi",
+     "acier"
+    ],
+    "cue": "« Samedi dernier » : événement passé terminé → passé composé"
+   },
+   {
+    "id": "reconstruire.ind.pc.r4.01",
+    "text": "Est-ce que j'___ la pluie pour la randonnée dans mon message d'hier ?",
+    "verb": "prédire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "message"
+    ],
+    "cue": "« d'hier » : événement passé daté et terminé → passé composé"
    }
   ],
   "subj.passe": [
@@ -412,34 +426,6 @@
      "samedi"
     ],
     "cue": "« Je suis ravi que » + « samedi dernier » : émotion sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "reconstruire.subj.passe.r3.03",
-    "text": "Je suis fier que vous ___ le gagnant de l'émission hier.",
-    "verb": "prédire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "fier",
-     "émission"
-    ],
-    "cue": "« Je suis fier que » + « hier » : émotion sur un fait passé → subjonctif passé"
-   },
-   {
-    "id": "reconstruire.subj.passe.r3.09",
-    "text": "Je doute que les ouvriers ___ le musée hier, car ils étaient malades.",
-    "verb": "reconstruire",
-    "person": 5,
-    "subject": "les ouvriers",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "musée",
-     "malade"
-    ],
-    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
    },
    {
     "id": "reconstruire.subj.passe.r4.05",
@@ -468,6 +454,34 @@
      "sportif"
     ],
     "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "reconstruire.subj.passe.r4.13",
+    "text": "Je doute que Karim et toi ___ l'effet de la loi sur le département hier.",
+    "verb": "prédire",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "loi",
+     "département"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "reconstruire.subj.passe.r4.01",
+    "text": "Je doute que les experts étrangers ___ le retard de l'avion hier.",
+    "verb": "prédire",
+    "person": 5,
+    "subject": "les experts étrangers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "étranger",
+     "avion"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
    }
   ]
  }

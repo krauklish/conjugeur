@@ -377,6 +377,16 @@ imparfait: the frame must be clearly hypothetical or clearly reported from the p
 - **Stacked time phrases** that do not belong together (« pendant le match, après le dîner, hier soir »).
 - **A whole sentence in guillemets** unless it is a real quotation with a speaker.
 
+## What the reader of the batch B pull request found
+
+Batch B rejected about 40 % of what was written. In order of frequency: a menu adjective or adverb
+tacked on where it does not belong (« drôle », « fatigué », « lentement », « prêt à tout »); a
+conditionnel frame in which the futur fits as well (« Avec un peu de temps… »; use « si » + imparfait);
+a passé composé that the imparfait also fits (« il a fallu » / « il fallait » never separate: do not
+write `falloir` in the passé composé without a frame the imparfait cannot take, and expect to fail);
+a subject that contradicts the frame (« À ta place » with a third person); colloquial words (« mes
+vieux », « quoi », « gamins »). Use 2 lemmas when the third would be forced.
+
 ## Metadata per sentence
 
 - `slot`: copied from the slots file.

@@ -536,21 +536,6 @@
   ],
   "cond.present": [
    {
-    "id": "prevoir.cond.present.r1.08",
-    "text": "À la place des organisateurs, nous ___ déjà un téléphone de secours pour le concours.",
-    "verb": "prévoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "concours",
-     "téléphone",
-     "déjà"
-    ],
-    "cue": "« À la place des organisateurs » : point de vue imaginé → conditionnel présent"
-   },
-   {
     "id": "prevoir.cond.present.r1.04",
     "text": "Si la nuit était longue, vous ___ des écouteurs et un yaourt.",
     "verb": "prévoir",
@@ -564,21 +549,6 @@
      "yaourt"
     ],
     "cue": "« Si » + imparfait (« était ») : hypothèse → conditionnel présent"
-   },
-   {
-    "id": "prevoir.cond.present.r1.01",
-    "text": "Si ma sœur partait à la plage, elle ___ un livre et des écouteurs.",
-    "verb": "prévoir",
-    "person": 2,
-    "subject": "elle",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "sœur",
-     "plage",
-     "écouteurs"
-    ],
-    "cue": "« Si » + imparfait (« partait ») : hypothèse → conditionnel présent"
    },
    {
     "id": "prevoir.cond.present.r3.05",
@@ -595,18 +565,32 @@
     "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "prevoir.cond.present.r4.08",
-    "text": "Dans un monde idéal, où le billet serait moins cher, je ___ des vacances au soleil.",
+    "id": "prevoir.cond.present.r4.04",
+    "text": "À ta place, je ___ des chaussures d'escalade.",
     "verb": "prévoir",
     "person": 0,
     "subject": "je",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "cher",
-     "vacances"
+     "chaussures",
+     "escalade"
     ],
-    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+    "cue": "« À ta place » : conseil, hypothèse → conditionnel présent"
+   },
+   {
+    "id": "prevoir.cond.present.r4.01",
+    "text": "Si le temps était beau, nous ___ un pique-nique festif au bord de la mer.",
+    "verb": "prévoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "beau",
+     "festif"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

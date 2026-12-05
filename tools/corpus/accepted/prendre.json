@@ -32,21 +32,6 @@
     "cue": "« Actuellement » : action en cours → présent"
    },
    {
-    "id": "prendre.ind.present.r1.11",
-    "text": "En ce moment, le présentateur ___ déjà sa soupe, car le direct commence.",
-    "verb": "prendre",
-    "person": 2,
-    "subject": "le présentateur",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "présentateur",
-     "soupe",
-     "déjà"
-    ],
-    "cue": "« En ce moment » : action en cours → présent"
-   },
-   {
     "id": "prendre.ind.present.r2.10",
     "text": "Quand ils sont fatigués, mes amis timides ___ souvent la voiture.",
     "verb": "prendre",
@@ -568,34 +553,6 @@
     "cue": "« Dans un monde idéal » : situation irréelle → conditionnel présent"
    },
    {
-    "id": "prendre.cond.present.r1.05",
-    "text": "Léa et moi ___ un sac au magasin, si nous avions de l'argent.",
-    "verb": "prendre",
-    "person": 3,
-    "subject": "Léa et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "sac",
-     "magasin"
-    ],
-    "cue": "« si » + imparfait : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "prendre.cond.present.r2.05",
-    "text": "Franchement, à ma place, vous ___ le journal du matin.",
-    "verb": "prendre",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "journal",
-     "matin"
-    ],
-    "cue": "« à ma place » : conseil hypothétique → conditionnel présent"
-   },
-   {
     "id": "prendre.cond.present.r4.05",
     "text": "Si mes amies avaient plus de temps, elles ___ une décision mieux réfléchie pour leur avenir.",
     "verb": "prendre",
@@ -608,6 +565,48 @@
      "avenir"
     ],
     "cue": "« Si » + imparfait (« avaient ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r4.04",
+    "text": "Si tu avais une soirée libre, est-ce que tu ___ un verre de vin avec moi ?",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "libre",
+     "vin"
+    ],
+    "cue": "« Si » + imparfait (« avais ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r4.06",
+    "text": "Bon, au cas où le pont serait fermé, nous ___ un nouveau chemin.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pont",
+     "nouveau"
+    ],
+    "cue": "« au cas où » : hypothèse éventuelle → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r3.02.fix",
+    "text": "Avec un peu plus de temps, vous ___ votre dîner calmement.",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "dîner",
+     "calmement"
+    ],
+    "cue": "« Avec un peu plus de temps » : hypothèse → conditionnel présent"
    }
   ]
  }
