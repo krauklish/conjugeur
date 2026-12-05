@@ -1,0 +1,429 @@
+{
+ "pattern": "~falloir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "falloir.ind.present.r1.12",
+    "text": "Est-ce qu'il ___ une réponse à la lettre de ma sœur, maintenant ?",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "réponse",
+     "lettre",
+     "sœur"
+    ],
+    "cue": "« maintenant » : moment présent → présent"
+   },
+   {
+    "id": "falloir.ind.present.r1.08",
+    "text": "Ça fait deux jours qu'il ___ aller à l'aéroport pour le colloque.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "colloque"
+    ],
+    "cue": "« Ça fait deux jours » : durée qui dure encore → présent"
+   },
+   {
+    "id": "falloir.ind.present.r1.11",
+    "text": "Actuellement, il ___ couper du bois pour le feu de mon collègue.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "bois",
+     "feu",
+     "collègue"
+    ],
+    "cue": "« Actuellement » : situation actuelle → présent"
+   },
+   {
+    "id": "falloir.ind.present.r1.06",
+    "text": "Tous les jours, quand les enfants rentrent du parc, il ___ vite les rendre propres.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "parc",
+     "vite",
+     "propre"
+    ],
+    "cue": "« Tous les jours » : habitude actuelle → présent"
+   },
+   {
+    "id": "falloir.ind.present.r1.01",
+    "text": "En ce moment, ma sœur est à l'hôpital, alors il ___ prévenir son collègue.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "hôpital",
+     "collègue"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "falloir.ind.imparfait.r1.03",
+    "text": "Quand ta fille était petite, est-ce qu'il ___ mettre des écouteurs la nuit ?",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "écouteurs",
+     "nuit"
+    ],
+    "cue": "« Quand ta fille était petite » : habitude passée → imparfait"
+   },
+   {
+    "id": "falloir.ind.imparfait.r1.04",
+    "text": "À l'époque, pour préparer le concours, il ___ se lever tôt.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "tôt"
+    ],
+    "cue": "« À l'époque » : époque passée → imparfait"
+   },
+   {
+    "id": "falloir.ind.imparfait.r1.08",
+    "text": "Quand ma sœur et son ami venaient, est-ce qu'il ___ fermer la fenêtre ?",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "ami",
+     "fenêtre"
+    ],
+    "cue": "« Quand ma sœur et son ami venaient » : visites répétées → imparfait"
+   },
+   {
+    "id": "falloir.ind.imparfait.r1.06",
+    "text": "Chaque printemps, dès qu'il faisait chaud, il ___ faire une promenade.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "printemps",
+     "chaud",
+     "promenade"
+    ],
+    "cue": "« Chaque printemps » : habitude passée → imparfait"
+   },
+   {
+    "id": "falloir.ind.imparfait.r1.07",
+    "text": "Pendant que ma fille jouait à la boule dans le parc, il ___ rester vigilant.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "boule",
+     "parc"
+    ],
+    "cue": "« Pendant que ma fille jouait » : situation en cours dans le passé, sans début ni fin précis → imparfait"
+   },
+   {
+    "id": "falloir.ind.imparfait.r1.09",
+    "text": "À l'époque, avec un petit salaire, il ___ être audacieux pour convaincre le client.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "audacieux",
+     "client"
+    ],
+    "cue": "« À l'époque » : époque passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "falloir.ind.futur.r1.06",
+    "text": "Quand le printemps viendra, il ___ partir au Japon avec ma sœur.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "printemps",
+     "Japon",
+     "sœur"
+    ],
+    "cue": "« Quand » + futur : moment à venir → futur simple"
+   },
+   {
+    "id": "falloir.ind.futur.r1.05",
+    "text": "Dans dix ans, il ___ changer les fenêtres à cause du bruit du parc.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fenêtre",
+     "bruit",
+     "parc"
+    ],
+    "cue": "« Dans dix ans » : projet lointain → futur simple"
+   },
+   {
+    "id": "falloir.ind.futur.r1.03",
+    "text": "Bon, dès qu'on rentrera du Japon, il ___ un cadeau pour toi.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "Japon",
+     "cadeau"
+    ],
+    "cue": "« dès qu'on » + futur : action à venir → futur simple"
+   },
+   {
+    "id": "falloir.ind.futur.r1.04",
+    "text": "Quand le concours sera fini, est-ce qu'il ___ un vélo pour rentrer en banlieue ?",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "vélo",
+     "banlieue"
+    ],
+    "cue": "« Quand » + futur : moment à venir → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "falloir.subj.present.r1.08",
+    "text": "Je suis triste qu'il ___ écrire une lettre à ma grand-mère au Japon en ce moment.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "lettre",
+     "grand-mère",
+     "Japon"
+    ],
+    "cue": "« Je suis triste » : émotion sur une situation actuelle → subjonctif présent"
+   },
+   {
+    "id": "falloir.subj.present.r1.03",
+    "text": "Est-ce que tu doutes qu'il ___ protéger le patrimoine du pays maintenant ?",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "patrimoine",
+     "pays"
+    ],
+    "cue": "« Est-ce que tu doutes » : doute sur un fait actuel → subjonctif présent"
+   },
+   {
+    "id": "falloir.subj.present.r1.10",
+    "text": "Je ne pense pas qu'il ___ des écouteurs contre le bruit de la banlieue ce soir.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "écouteurs",
+     "bruit",
+     "banlieue"
+    ],
+    "cue": "« Je ne pense pas qu' » : opinion niée, le verbe qui suit se met au subjonctif → subjonctif présent"
+   },
+   {
+    "id": "falloir.subj.present.r1.06",
+    "text": "Il est possible qu'il ___ aller à l'aéroport chercher mon ami ukrainien ce soir.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "ami",
+     "ukrainien"
+    ],
+    "cue": "« Il est possible qu'il » : possibilité future → subjonctif présent"
+   },
+   {
+    "id": "falloir.subj.present.r1.07",
+    "text": "Écoute, je ne crois pas qu'il ___ un cadeau pour l'anniversaire du voisin demain.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cadeau",
+     "anniversaire",
+     "voisin"
+    ],
+    "cue": "« je ne crois pas » : doute sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "falloir.subj.present.r1.02",
+    "text": "Franchement, je ne pense pas qu'il ___ aller à l'aéroport pour ce concours maintenant.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "concours"
+    ],
+    "cue": "« je ne pense pas » : doute sur un fait actuel → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "falloir.subj.passe.r1.08",
+    "text": "Franchement, je doute qu'il ___ aller en banlieue pour un client hier.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "client"
+    ],
+    "cue": "« je doute » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "falloir.subj.passe.r1.03",
+    "text": "C'est dommage qu'il ___ envoyer mon cadeau préféré au Japon l'an dernier.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cadeau",
+     "préféré",
+     "Japon"
+    ],
+    "cue": "« C'est dommage » + « l'an dernier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "falloir.subj.passe.r1.12",
+    "text": "Je ne pense pas qu'il ___ attendre le touriste à l'aéroport l'an dernier.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "aéroport"
+    ],
+    "cue": "« Je ne pense pas » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "falloir.subj.passe.r1.04",
+    "text": "Bien qu'il ___ partir tôt hier, mon cousin ukrainien est arrivé à l'heure.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "tôt",
+     "cousin",
+     "ukrainien"
+    ],
+    "cue": "« Bien qu'il » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "falloir.subj.passe.r1.09",
+    "text": "Je regrette qu'il ___ emmener un proche à l'hôpital la semaine dernière.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "proche",
+     "hôpital"
+    ],
+    "cue": "« Je regrette » + « la semaine dernière » : regret sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "falloir.cond.present.r1.02",
+    "text": "Si je partais au Japon au printemps, il ___ arriver tôt à l'aéroport.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "Japon",
+     "printemps",
+     "aéroport"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "falloir.cond.present.r1.04",
+    "text": "Si ma sœur réussissait ce concours, il ___ lui offrir un cadeau.",
+    "verb": "falloir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "concours",
+     "cadeau"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

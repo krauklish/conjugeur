@@ -1,0 +1,381 @@
+{
+ "pattern": "~soutenir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "soutenir.ind.present.r1.03",
+    "text": "Actuellement, je ___ une étudiante ukrainienne qui cherche un appartement propre avec une grande fenêtre.",
+    "verb": "soutenir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ukrainien",
+     "propre",
+     "fenêtre"
+    ],
+    "cue": "« Actuellement » : situation en cours → présent"
+   },
+   {
+    "id": "soutenir.ind.present.r1.08",
+    "text": "Le lundi, vous ___ l'hôpital du village.",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "hôpital",
+     "village"
+    ],
+    "cue": "« Le lundi » : habitude hebdomadaire → présent"
+   },
+   {
+    "id": "soutenir.ind.present.r1.07",
+    "text": "Ça fait deux ans que nous ___ un présentateur ukrainien.",
+    "verb": "soutenir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ukrainien",
+     "présentateur"
+    ],
+    "cue": "« Ça fait deux ans que » : durée qui dure encore → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "soutenir.ind.pc.r1.01",
+    "text": "Hier, au colloque, tu ___ ce présentateur ukrainien devant tout le monde.",
+    "verb": "soutenir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "présentateur",
+     "ukrainien"
+    ],
+    "cue": "« Hier » : action ponctuelle passée et achevée → passé composé"
+   },
+   {
+    "id": "soutenir.ind.pc.r1.10",
+    "text": "Samedi dernier, vous ___ votre voisin au concours du village.",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voisin",
+     "concours",
+     "village"
+    ],
+    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "soutenir.ind.pc.r1.05",
+    "text": "Hier, mes collègues ___ le chômeur par téléphone.",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "chômeur",
+     "téléphone"
+    ],
+    "cue": "« Hier » : action ponctuelle passée et achevée → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "soutenir.ind.imparfait.r1.10",
+    "text": "Quand tu travaillais à l'hôpital, tu ___ le personnel malgré un salaire bas.",
+    "verb": "soutenir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "salaire"
+    ],
+    "cue": "« Quand tu travaillais » : habitude passée → imparfait"
+   },
+   {
+    "id": "soutenir.ind.imparfait.r1.02",
+    "text": "Quand j'habitais en banlieue, je ___ souvent les habitants qui voulaient un parc dans ma ville.",
+    "verb": "soutenir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "parc",
+     "ville"
+    ],
+    "cue": "« Quand j'habitais » : habitude passée → imparfait"
+   },
+   {
+    "id": "soutenir.ind.imparfait.r1.01",
+    "text": "À l'époque, les étudiants ___ ce présentateur chaque fois qu'il organisait un colloque audacieux.",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "colloque",
+     "audacieux"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "soutenir.ind.futur.r1.05",
+    "text": "Quand mon ami rentrera du Japon, je ___ son projet de concours.",
+    "verb": "soutenir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "Japon",
+     "concours"
+    ],
+    "cue": "« Quand » + futur : événement à venir → futur simple"
+   },
+   {
+    "id": "soutenir.ind.futur.r1.04",
+    "text": "Dans dix ans, vous ___ les citoyens qui réclament un meilleur salaire.",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "citoyen",
+     "salaire"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "soutenir.subj.present.r1.09",
+    "text": "Aujourd'hui, les parents veulent que leurs enfants ___ le concours de la banlieue.",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "leurs enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "concours",
+     "banlieue"
+    ],
+    "cue": "« veulent que » + « Aujourd'hui » : souhait présent → subjonctif présent"
+   },
+   {
+    "id": "soutenir.subj.present.r1.08",
+    "text": "Demain, il faut que je ___ mon cousin ukrainien dans son village.",
+    "verb": "soutenir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "ukrainien",
+     "village"
+    ],
+    "cue": "« Demain » + « il faut que » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "soutenir.subj.present.r1.07",
+    "text": "Il est possible que tu ___ ta fille ce soir, si tu en as envie.",
+    "verb": "soutenir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "envie"
+    ],
+    "cue": "« Il est possible que » + « ce soir » : éventualité présente → subjonctif présent"
+   },
+   {
+    "id": "soutenir.subj.present.r1.10",
+    "text": "Il faut que nous ___ ce présentateur audacieux maintenant, puisque la presse l'attaque.",
+    "verb": "soutenir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "audacieux"
+    ],
+    "cue": "« Il faut que » + « maintenant » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "soutenir.subj.present.r1.12",
+    "text": "Il est urgent que vous ___ l'hôpital du pays, puisque les citoyens l'ont réclamé maintenant.",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "hôpital",
+     "pays",
+     "citoyen"
+    ],
+    "cue": "« Il est urgent que » + « maintenant » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "soutenir.subj.present.r1.03",
+    "text": "Maintenant, il est important que Léa ___ ce chômeur qui n'a pas de manteau.",
+    "verb": "soutenir",
+    "person": 2,
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "manteau"
+    ],
+    "cue": "« il est important que » + « Maintenant » : nécessité présente → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "soutenir.subj.passe.r1.05",
+    "text": "C'est dommage que vous ___ votre voisin hier, au téléphone.",
+    "verb": "soutenir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "voisin",
+     "téléphone"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "soutenir.subj.passe.r1.09",
+    "text": "Les parents du village sont tristes que leurs enfants ___ le directeur hier.",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "leurs enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "directeur"
+    ],
+    "cue": "« sont tristes que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "soutenir.subj.passe.r1.12",
+    "text": "Je regrette que tu ___ sa démarche hier soir, après l'anniversaire.",
+    "verb": "soutenir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "démarche",
+     "anniversaire"
+    ],
+    "cue": "« Je regrette que » + « hier soir » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "soutenir.subj.passe.r1.08",
+    "text": "Je ne pense pas que nous ___ notre proche dans son parcours, l'an dernier.",
+    "verb": "soutenir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "proche",
+     "parcours"
+    ],
+    "cue": "« Je ne pense pas que » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "soutenir.subj.passe.r1.04",
+    "text": "Tu doutes que ton ami Karim ___ le patrimoine de la banlieue l'an dernier ?",
+    "verb": "soutenir",
+    "person": 2,
+    "subject": "ton ami Karim",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "patrimoine",
+     "banlieue"
+    ],
+    "cue": "« doutes que » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "soutenir.cond.present.r1.01",
+    "text": "Si le client refusait les fenêtres en bois, est-ce que je ___ ce choix ?",
+    "verb": "soutenir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "client",
+     "fenêtre",
+     "bois"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "soutenir.cond.present.r1.05",
+    "text": "Avec plus de moyens, est-ce que les bénévoles ___ la rénovation du patrimoine de l'hôpital ?",
+    "verb": "soutenir",
+    "person": 5,
+    "subject": "les bénévoles",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patrimoine",
+     "hôpital"
+    ],
+    "cue": "« Avec plus de moyens » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "soutenir.cond.present.r1.04",
+    "text": "Si le salaire était meilleur, mon collègue ___ le projet de rénovation du parc.",
+    "verb": "soutenir",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "collègue",
+     "parc"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

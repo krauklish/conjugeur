@@ -1,0 +1,313 @@
+{
+ "pattern": "~savoir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "savoir.ind.present.r1.11",
+    "text": "Quand il neige, les habitants du village ___ toujours où se trouve le bois.",
+    "verb": "savoir",
+    "person": 5,
+    "subject": "les habitants du village",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "bois"
+    ],
+    "cue": "« Quand il neige » : fait habituel, vérité générale → présent"
+   },
+   {
+    "id": "savoir.ind.present.r1.07",
+    "text": "Est-ce que tu ___ où ton collègue a rangé son sac ?",
+    "verb": "savoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "sac"
+    ],
+    "cue": "« Est-ce que tu » : question sur un fait actuel → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "savoir.ind.pc.r1.01",
+    "text": "Soudain, tu ___ que le colloque tombait le jour de ton anniversaire.",
+    "verb": "savoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "anniversaire"
+    ],
+    "cue": "« Soudain » : information apprise brusquement, à un moment précis → passé composé"
+   },
+   {
+    "id": "savoir.ind.pc.r1.06",
+    "text": "En écoutant le présentateur, vous ___ soudain que la plage était fermée.",
+    "verb": "savoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "présentateur",
+     "plage"
+    ],
+    "cue": "« soudain » : événement brusque, unique → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "savoir.ind.imparfait.r1.04",
+    "text": "Quand je suis arrivé, mon collègue ___ déjà la réponse.",
+    "verb": "savoir",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "réponse"
+    ],
+    "cue": "« Quand je suis arrivé » : état en arrière-plan, pc → imparfait"
+   },
+   {
+    "id": "savoir.ind.imparfait.r1.08",
+    "text": "Quand tu étais petit, tu ___ déjà reconnaître les gens à leur manteau.",
+    "verb": "savoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "manteau",
+     "gens"
+    ],
+    "cue": "« Quand tu étais petit » : habitude d'enfance → imparfait"
+   },
+   {
+    "id": "savoir.ind.imparfait.r1.09",
+    "text": "Mes cousins ___ cuisiner la soupe, autrefois.",
+    "verb": "savoir",
+    "person": 5,
+    "subject": "Mes cousins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "soupe"
+    ],
+    "cue": "« autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "savoir.ind.imparfait.r1.12",
+    "text": "Quand nous étions petits, nous ___ reconnaître les touristes du village.",
+    "verb": "savoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "touriste",
+     "village"
+    ],
+    "cue": "« Quand nous étions petits » : habitude d'enfance → imparfait"
+   },
+   {
+    "id": "savoir.ind.imparfait.r1.01",
+    "text": "À l'époque, je ___ déjà que mon voisin aimait la soupe.",
+    "verb": "savoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "soupe"
+    ],
+    "cue": "« À l'époque » : situation passée, description → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "savoir.ind.futur.r1.09",
+    "text": "Dès que tu arriveras à l'aéroport, tu ___ si ta fille t'attend.",
+    "verb": "savoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "fille"
+    ],
+    "cue": "« Dès que tu arriveras » : action future déclenchante → futur simple"
+   },
+   {
+    "id": "savoir.ind.futur.r1.12",
+    "text": "Dans quelques années, je ___ tout sur le patrimoine du Japon.",
+    "verb": "savoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patrimoine",
+     "Japon"
+    ],
+    "cue": "« Dans quelques années » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "savoir.ind.futur.r1.06",
+    "text": "Quand vous serez grands, vous ___ appliquer la règle, même la nuit.",
+    "verb": "savoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "règle",
+     "nuit"
+    ],
+    "cue": "« Quand vous serez grands » : événement futur lointain → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "savoir.subj.present.r1.03",
+    "text": "Il faut que les chômeurs de la ville ___ maintenant où trouver du travail.",
+    "verb": "savoir",
+    "person": 5,
+    "subject": "les chômeurs de la ville",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chômeur",
+     "ville"
+    ],
+    "cue": "« Il faut que » : nécessité, action présente (maintenant) → subjonctif présent"
+   },
+   {
+    "id": "savoir.subj.present.r1.04",
+    "text": "Bien que nous ___ à peine où se trouve le Japon, nous partons aujourd'hui avec notre collègue.",
+    "verb": "savoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Japon",
+     "collègue"
+    ],
+    "cue": "« Bien que » : concession sur un fait présent (aujourd'hui) → subjonctif présent"
+   },
+   {
+    "id": "savoir.subj.present.r1.07",
+    "text": "Est-ce qu'il faut que tu ___ tout de suite où est le sac du client ?",
+    "verb": "savoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sac",
+     "client"
+    ],
+    "cue": "« Est-ce qu'il faut que » : nécessité actuelle, question → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "savoir.subj.passe.r1.07",
+    "text": "Est-ce qu'il est possible que les clients ___ hier le nouveau processus du magasin ?",
+    "verb": "savoir",
+    "person": 5,
+    "subject": "les clients",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "magasin",
+     "processus"
+    ],
+    "cue": "« Est-ce qu'il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "savoir.subj.passe.r1.05",
+    "text": "Je ne crois pas que j'___ l'an dernier que le présentateur partait au Japon.",
+    "verb": "savoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "Japon"
+    ],
+    "cue": "« Je ne crois pas que » + « l'an dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "savoir.subj.passe.r1.02",
+    "text": "Bien que mon frère ___ hier que le feu menaçait le bois, il a attendu.",
+    "verb": "savoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "feu",
+     "bois"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "savoir.subj.passe.r1.04",
+    "text": "Bien que tu ___ l'an dernier la règle du parc, tu t'es trompé.",
+    "verb": "savoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "règle",
+     "parc"
+    ],
+    "cue": "« Bien que » + « l'an dernier » : concession sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "savoir.cond.present.r1.03",
+    "text": "Si on nous proposait ce parcours dans un autre pays, nous ne ___ pas refuser.",
+    "verb": "savoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parcours",
+     "pays"
+    ],
+    "cue": "« Si » + imparfait : proposition hypothétique → conditionnel présent"
+   },
+   {
+    "id": "savoir.cond.present.r1.09",
+    "text": "Si mes amis visitaient cette ville, ils ___ où aller.",
+    "verb": "savoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ville",
+     "ami"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

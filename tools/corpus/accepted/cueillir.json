@@ -1,0 +1,248 @@
+{
+ "pattern": "~cueillir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "cueillir.ind.present.r1.09",
+    "text": "Actuellement, la sœur de Léa ___ des champignons dans le bois.",
+    "verb": "cueillir",
+    "person": 2,
+    "subject": "la sœur de Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "bois"
+    ],
+    "cue": "« Actuellement » : action en cours → présent"
+   },
+   {
+    "id": "cueillir.ind.present.r1.06",
+    "text": "En ce moment, les enfants ___ des baies sucrées dans le bois près du parc.",
+    "verb": "cueillir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sucré",
+     "bois",
+     "parc"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "cueillir.ind.present.r1.02",
+    "text": "En ce moment, nous ___ des fraises sucrées avec ma sœur.",
+    "verb": "cueillir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sucré",
+     "sœur"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "cueillir.ind.pc.r1.05",
+    "text": "Mais ça y est, vous ___ les champignons du bois et rempli le sac !",
+    "verb": "cueillir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bois",
+     "sac"
+    ],
+    "cue": "« Ça y est » : résultat d'une action achevée → passé composé"
+   },
+   {
+    "id": "cueillir.ind.pc.r1.07",
+    "text": "Est-ce que tu ___ des fraises sucrées au parc, puis tu les as mangées ?",
+    "verb": "cueillir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sucré",
+     "parc"
+    ],
+    "cue": "« puis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "cueillir.ind.pc.r1.01",
+    "text": "Hier, nous ___ des herbes pour la soupe, puis nous sommes rentrés tôt.",
+    "verb": "cueillir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soupe",
+     "tôt"
+    ],
+    "cue": "« Hier » + « puis » : événements enchaînés et terminés → passé composé"
+   },
+   {
+    "id": "cueillir.ind.pc.r1.08",
+    "text": "Les enfants ___ des coquillages sur la plage, puis ils ont visité la ville.",
+    "verb": "cueillir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "plage",
+     "ville"
+    ],
+    "cue": "« puis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "cueillir.ind.pc.r1.10",
+    "text": "Hier, mon collègue ___ des champignons pour la soupe, au village.",
+    "verb": "cueillir",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "soupe",
+     "village"
+    ],
+    "cue": "« Hier » : événement unique et terminé → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "cueillir.ind.imparfait.r1.01",
+    "text": "Quand j'étais petit, le voisin ___ des fraises sucrées pour l'anniversaire de ses enfants.",
+    "verb": "cueillir",
+    "person": 2,
+    "subject": "le voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "sucré",
+     "anniversaire"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "cueillir.ind.imparfait.r1.02",
+    "text": "À l'époque, vous ___ des fleurs dans la banlieue avec vos amis.",
+    "verb": "cueillir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "banlieue",
+     "ami"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "cueillir.ind.futur.r1.02",
+    "text": "Quand nous aurons le temps, nous ___ des fleurs avec ma sœur dans la banlieue.",
+    "verb": "cueillir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "temps",
+     "sœur",
+     "banlieue"
+    ],
+    "cue": "« Quand » + futur : action future liée à une condition → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "cueillir.subj.present.r1.11",
+    "text": "Est-ce que le directeur veut que je ___ des champignons dans le bois ce soir ?",
+    "verb": "cueillir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "bois"
+    ],
+    "cue": "« veut que » + « ce soir » : souhait pour une action présente → subjonctif présent"
+   },
+   {
+    "id": "cueillir.subj.present.r1.07",
+    "text": "Il faut que vous ___ des fraises sucrées pour l'anniversaire de votre collègue demain.",
+    "verb": "cueillir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "sucré",
+     "anniversaire",
+     "collègue"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation future → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "cueillir.subj.passe.r1.05",
+    "text": "Il est dommage que vous ___ des fleurs pendant la promenade avec votre ami hier.",
+    "verb": "cueillir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "promenade",
+     "ami"
+    ],
+    "cue": "« Il est dommage que » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "cueillir.subj.passe.r1.06",
+    "text": "Bien que nous ___ des fleurs près de l'hôpital hier, notre voisin n'a rien dit.",
+    "verb": "cueillir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hôpital",
+     "voisin"
+    ],
+    "cue": "« Bien que » : concession sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "cueillir.cond.present.r1.05",
+    "text": "Mon voisin a dit que nous ___ des pommes dans la banlieue le lendemain.",
+    "verb": "cueillir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "banlieue"
+    ],
+    "cue": "« a dit que » : futur vu du passé → conditionnel présent"
+   }
+  ]
+ }
+}

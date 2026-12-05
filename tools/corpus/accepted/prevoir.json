@@ -1,0 +1,370 @@
+{
+ "pattern": "~prévoir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "prevoir.ind.present.r1.04",
+    "text": "En ce moment, nous ___ une soupe pour notre collègue et notre sœur.",
+    "verb": "prévoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soupe",
+     "collègue",
+     "sœur"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "prevoir.ind.present.r1.08",
+    "text": "Les organisateurs du colloque ukrainien ___ toujours un interprète par téléphone.",
+    "verb": "prévoir",
+    "person": 5,
+    "subject": "Les organisateurs du colloque ukrainien",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "ukrainien",
+     "téléphone"
+    ],
+    "cue": "« toujours » : habitude présente → présent"
+   },
+   {
+    "id": "prevoir.ind.present.r1.03",
+    "text": "— Moi, je ___ toujours du sucré pour ma sœur et ma collègue, tu sais !",
+    "verb": "prévoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sucré",
+     "sœur",
+     "collègue"
+    ],
+    "cue": "« toujours » : habitude présente → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "prevoir.ind.pc.r1.06",
+    "text": "Trois fois, tu ___ un déjeuner à l'aéroport avec ton collègue.",
+    "verb": "prévoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "aéroport",
+     "collègue"
+    ],
+    "cue": "« Trois fois » : nombre précis d'occurrences → passé composé"
+   },
+   {
+    "id": "prevoir.ind.pc.r1.09",
+    "text": "Une fois, j'___ une soupe pour ma fille avant la sortie au parc.",
+    "verb": "prévoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soupe",
+     "fille",
+     "parc"
+    ],
+    "cue": "« Une fois » : événement unique → passé composé"
+   },
+   {
+    "id": "prevoir.ind.pc.r1.07",
+    "text": "Une seule fois, les gens de l'hôpital ___ des boissons chaudes.",
+    "verb": "prévoir",
+    "person": 5,
+    "subject": "les gens de l'hôpital",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gens",
+     "hôpital",
+     "chaud"
+    ],
+    "cue": "« Une seule fois » : événement unique et borné → passé composé"
+   },
+   {
+    "id": "prevoir.ind.pc.r1.01",
+    "text": "Tout à coup, ma sœur ___ un taxi pour l'hôpital, après un coup de téléphone.",
+    "verb": "prévoir",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "hôpital",
+     "téléphone"
+    ],
+    "cue": "« Tout à coup » : événement soudain et unique → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "prevoir.ind.imparfait.r1.02",
+    "text": "Quand tu étais enfant, tu ___ toujours du sucré dans ton sac.",
+    "verb": "prévoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sucré",
+     "sac"
+    ],
+    "cue": "« Quand tu étais enfant » : habitude passée → imparfait"
+   },
+   {
+    "id": "prevoir.ind.imparfait.r1.07",
+    "text": "Il y a vingt ans, chaque été, les citoyens de la banlieue ___ de partir tôt.",
+    "verb": "prévoir",
+    "person": 5,
+    "subject": "les citoyens de la banlieue",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "citoyen",
+     "banlieue",
+     "tôt"
+    ],
+    "cue": "« Il y a vingt ans » + « chaque été » : habitude passée → imparfait"
+   },
+   {
+    "id": "prevoir.ind.imparfait.r1.11",
+    "text": "Mon voisin ___ une promenade avec sa collègue quand je suis arrivé.",
+    "verb": "prévoir",
+    "person": 2,
+    "subject": "Mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "promenade",
+     "collègue"
+    ],
+    "cue": "« quand » + passé composé (« suis arrivé ») : action de fond interrompue → imparfait"
+   },
+   {
+    "id": "prevoir.ind.imparfait.r1.01",
+    "text": "À l'époque, nous ___ chaque année un voyage audacieux avec un ami.",
+    "verb": "prévoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "audacieux",
+     "ami"
+    ],
+    "cue": "« À l'époque » + « chaque année » : habitude passée → imparfait"
+   },
+   {
+    "id": "prevoir.ind.imparfait.r1.04",
+    "text": "Autrefois, vous ___ toujours de passer au magasin tôt, avec votre collègue.",
+    "verb": "prévoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "magasin",
+     "collègue",
+     "tôt"
+    ],
+    "cue": "« Autrefois » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "prevoir.ind.imparfait.r1.08",
+    "text": "Je ___ une sortie au parc avec mon ami quand ma fille m'a appelé.",
+    "verb": "prévoir",
+    "person": 0,
+    "subject": "Je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parc",
+     "ami",
+     "fille"
+    ],
+    "cue": "« quand » + passé composé (« m'a appelé ») : action de fond interrompue → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "prevoir.ind.futur.r1.02",
+    "text": "Dans dix ans, les employés ___ un voyage au Japon pour le directeur.",
+    "verb": "prévoir",
+    "person": 5,
+    "subject": "les employés",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "directeur",
+     "Japon"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "prevoir.ind.futur.r1.08",
+    "text": "Je te promets que je ___ un tour à vélo pour découvrir le patrimoine.",
+    "verb": "prévoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vélo",
+     "patrimoine"
+    ],
+    "cue": "« Je te promets que » : promesse → futur simple"
+   },
+   {
+    "id": "prevoir.ind.futur.r1.07",
+    "text": "Dès que ton salaire augmentera, tu ___ vite une semaine à la plage.",
+    "verb": "prévoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "plage",
+     "vite"
+    ],
+    "cue": "« Dès que » + futur (« augmentera ») : événement futur → futur simple"
+   },
+   {
+    "id": "prevoir.ind.futur.r1.05",
+    "text": "Dans quelques années, nous ___ de fêter l'anniversaire du directeur.",
+    "verb": "prévoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "anniversaire",
+     "directeur"
+    ],
+    "cue": "« Dans quelques années » : échéance lointaine → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "prevoir.subj.present.r1.11",
+    "text": "— Ce printemps, il faut que tu ___ un cadeau pour ta sœur !",
+    "verb": "prévoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "printemps",
+     "sœur"
+    ],
+    "cue": "« il faut que » + « Ce printemps » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "prevoir.subj.present.r1.03",
+    "text": "Maintenant, il est important que je ___ une nuit à la plage, loin de la ville.",
+    "verb": "prévoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nuit",
+     "plage",
+     "ville"
+    ],
+    "cue": "« il est important que » + « Maintenant » : jugement présent → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "prevoir.subj.passe.r1.06",
+    "text": "La semaine dernière, bien que nous ___ une promenade, nous avons oublié nos manteaux.",
+    "verb": "prévoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "promenade",
+     "manteau"
+    ],
+    "cue": "« bien que » + « La semaine dernière » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prevoir.subj.passe.r1.11",
+    "text": "L'an dernier, bien que j'___ une visite du patrimoine, j'ai manqué de temps.",
+    "verb": "prévoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patrimoine",
+     "temps"
+    ],
+    "cue": "« bien que » + « L'an dernier » : concession sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "prevoir.cond.present.r1.08",
+    "text": "À la place des organisateurs, nous ___ déjà un téléphone de secours pour le concours.",
+    "verb": "prévoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "concours",
+     "téléphone",
+     "déjà"
+    ],
+    "cue": "« À la place des organisateurs » : point de vue imaginé → conditionnel présent"
+   },
+   {
+    "id": "prevoir.cond.present.r1.04",
+    "text": "Si la nuit était longue, vous ___ des écouteurs et un yaourt.",
+    "verb": "prévoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "nuit",
+     "écouteurs",
+     "yaourt"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "prevoir.cond.present.r1.01",
+    "text": "Si ma sœur partait à la plage, elle ___ un livre et des écouteurs.",
+    "verb": "prévoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "plage",
+     "écouteurs"
+    ],
+    "cue": "« Si » + imparfait (« partait ») : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

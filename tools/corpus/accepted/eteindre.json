@@ -1,0 +1,318 @@
+{
+ "pattern": "~éteindre",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "eteindre.ind.present.r1.09",
+    "text": "Actuellement, nous n'___ pas le feu de bois, c'est l'anniversaire de Léa.",
+    "verb": "éteindre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bois",
+     "anniversaire"
+    ],
+    "cue": "« Actuellement » : action en cours, dite au moment présent → présent"
+   },
+   {
+    "id": "eteindre.ind.present.r1.07",
+    "text": "Les participants du colloque ___ vite leur téléphone en ce moment.",
+    "verb": "éteindre",
+    "person": 5,
+    "subject": "Les participants du colloque",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "téléphone",
+     "vite"
+    ],
+    "cue": "« en ce moment » : action en cours aujourd'hui → présent"
+   },
+   {
+    "id": "eteindre.ind.present.r1.02",
+    "text": "En ce moment, votre collègue et vous ___ la boule à facettes.",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "votre collègue et vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "boule"
+    ],
+    "cue": "« En ce moment » : action en cours aujourd'hui → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "eteindre.ind.pc.r1.05",
+    "text": "Est-ce que ton ami ___ le chauffage d'un coup, parce qu'il avait chaud ?",
+    "verb": "éteindre",
+    "person": 2,
+    "subject": "ton ami",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "chaud"
+    ],
+    "cue": "« d'un coup » : action soudaine et terminée → passé composé"
+   },
+   {
+    "id": "eteindre.ind.pc.r1.12",
+    "text": "Est-ce que j'___ le feu trop vite hier devant mon collègue ?",
+    "verb": "éteindre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "feu",
+     "vite",
+     "collègue"
+    ],
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "eteindre.ind.pc.r1.03",
+    "text": "Quand le colloque s'est enfin terminé, nous ___ les lumières, et les gens sont partis.",
+    "verb": "éteindre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "gens"
+    ],
+    "cue": "« Quand le colloque s'est enfin terminé » : fin unique d'un événement → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "eteindre.ind.imparfait.r1.03",
+    "text": "À l'époque, est-ce que vous ___ le feu chaque nuit, avec votre voisin ?",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "feu",
+     "nuit",
+     "voisin"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "eteindre.ind.imparfait.r1.02",
+    "text": "Autrefois, les enfants du village ___ le feu de camp dès qu'il faisait chaud.",
+    "verb": "éteindre",
+    "person": 5,
+    "subject": "les enfants du village",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "chaud"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "eteindre.ind.imparfait.r1.07",
+    "text": "Quand tu étais petit, tu n'___ jamais la lumière, même quand ton ami dormait tôt.",
+    "verb": "éteindre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "tôt"
+    ],
+    "cue": "« Quand tu étais petit » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "eteindre.ind.futur.r1.03",
+    "text": "Quand le magasin fermera au printemps, ma sœur et moi ___ les lumières.",
+    "verb": "éteindre",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "magasin",
+     "printemps"
+    ],
+    "cue": "« Quand le magasin fermera » : moment futur lié à un autre → futur simple"
+   },
+   {
+    "id": "eteindre.ind.futur.r1.08",
+    "text": "Je te promets que j'___ le sapin après l'anniversaire.",
+    "verb": "éteindre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sapin",
+     "anniversaire"
+    ],
+    "cue": "« Je te promets que » : promesse → futur simple"
+   },
+   {
+    "id": "eteindre.ind.futur.r1.01",
+    "text": "Un jour, ma fille ___ la boule à facettes et profitera du silence.",
+    "verb": "éteindre",
+    "person": 2,
+    "subject": "ma fille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "boule",
+     "silence"
+    ],
+    "cue": "« Un jour » : prédiction lointaine → futur simple"
+   },
+   {
+    "id": "eteindre.ind.futur.r1.02",
+    "text": "Quand vous arriverez au Japon, vous ___ votre téléphone pour vous reposer.",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "Japon",
+     "téléphone"
+    ],
+    "cue": "« Quand vous arriverez au Japon » : moment futur → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "eteindre.subj.present.r1.08",
+    "text": "Il est urgent que les gens du parc ___ leur radio maintenant, le silence est nécessaire.",
+    "verb": "éteindre",
+    "person": 5,
+    "subject": "les gens du parc",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gens",
+     "parc",
+     "silence"
+    ],
+    "cue": "« Il est urgent que » : urgence actuelle → subjonctif présent"
+   },
+   {
+    "id": "eteindre.subj.present.r1.06",
+    "text": "Il est important que tu ___ le feu de bois maintenant, ton collègue arrive.",
+    "verb": "éteindre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bois",
+     "collègue"
+    ],
+    "cue": "« Il est important que » : nécessité actuelle → subjonctif présent"
+   },
+   {
+    "id": "eteindre.subj.present.r1.09",
+    "text": "Il faut que j'___ la boule à facettes maintenant que l'anniversaire est fini.",
+    "verb": "éteindre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "boule",
+     "anniversaire"
+    ],
+    "cue": "« Il faut que » : obligation actuelle → subjonctif présent"
+   },
+   {
+    "id": "eteindre.subj.present.r1.05",
+    "text": "Il ne faut pas que le cuisinier ___ le feu sous le thé maintenant.",
+    "verb": "éteindre",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "thé",
+     "feu"
+    ],
+    "cue": "« Il ne faut pas que » : interdiction actuelle → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "eteindre.subj.passe.r1.11",
+    "text": "Je suis content que mon cousin et moi ___ les lumières du parc dimanche dernier.",
+    "verb": "éteindre",
+    "person": 3,
+    "subject": "mon cousin et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "parc"
+    ],
+    "cue": "« Je suis content que » + « dimanche dernier » : satisfaction sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r1.08",
+    "text": "Il est possible que vous ___ le feu sous le thé hier, avant le concours.",
+    "verb": "éteindre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "thé",
+     "concours"
+    ],
+    "cue": "« Il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "eteindre.subj.passe.r1.09",
+    "text": "Je ne crois pas que les enfants ___ le feu de chêne hier soir.",
+    "verb": "éteindre",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chêne",
+     "feu"
+    ],
+    "cue": "« Je ne crois pas que » + « hier soir » : doute sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "eteindre.cond.present.r1.03",
+    "text": "Si tu étais au Japon, tu ___ ton téléphone à l'aéroport.",
+    "verb": "éteindre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Japon",
+     "aéroport"
+    ],
+    "cue": "« Si tu étais » + imparfait : hypothèse irréelle → conditionnel présent"
+   }
+  ]
+ }
+}

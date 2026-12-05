@@ -1,0 +1,185 @@
+{
+ "pattern": "~reconstruire",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "reconstruire.ind.present.r1.04",
+    "text": "En ce moment, mon collègue, ancien chômeur, ___ la fin de la crise.",
+    "verb": "prédire",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "chômeur"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "reconstruire.ind.present.r1.01",
+    "text": "En ce moment, mes collègues ukrainiens ___ l'hôpital de la ville.",
+    "verb": "reconstruire",
+    "person": 5,
+    "subject": "mes collègues ukrainiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "ukrainien",
+     "hôpital"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "reconstruire.ind.imparfait.r1.12",
+    "text": "Autrefois, le chômeur de la plage ___ la pluie aux touristes.",
+    "verb": "prédire",
+    "person": 2,
+    "subject": "le chômeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "plage",
+     "touriste"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "reconstruire.ind.imparfait.r1.09",
+    "text": "Pendant la guerre, vous ___ le magasin de la ville chaque nuit.",
+    "verb": "reconstruire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "magasin",
+     "nuit"
+    ],
+    "cue": "« chaque nuit » : habitude passée → imparfait"
+   },
+   {
+    "id": "reconstruire.ind.imparfait.r1.06",
+    "text": "Autrefois, les clients de la plage ___ la pluie, parce que le ciel restait gris.",
+    "verb": "prédire",
+    "person": 5,
+    "subject": "les clients de la plage",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "client",
+     "plage"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "reconstruire.ind.futur.r1.05",
+    "text": "Un jour, tu ___ ce vieux vélo de la banlieue, tu verras.",
+    "verb": "reconstruire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vélo",
+     "banlieue"
+    ],
+    "cue": "« Un jour » + « tu verras » : prédiction lointaine → futur simple"
+   },
+   {
+    "id": "reconstruire.ind.futur.r1.04",
+    "text": "Quand le feu sera éteint, est-ce que les ouvriers ___ le magasin ?",
+    "verb": "reconstruire",
+    "person": 5,
+    "subject": "les ouvriers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "feu",
+     "magasin"
+    ],
+    "cue": "« Quand » + futur (« sera éteint ») : événement futur → futur simple"
+   },
+   {
+    "id": "reconstruire.ind.futur.r1.01",
+    "text": "Quand il fera beau, nous ___ notre chemin préféré pour la promenade.",
+    "verb": "reconstruire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "préféré",
+     "promenade"
+    ],
+    "cue": "« Quand » + futur (« fera ») : action future liée à une condition → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "reconstruire.subj.present.r1.01",
+    "text": "Il faut que tu ___ la cabane préférée des touristes maintenant.",
+    "verb": "reconstruire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "préféré",
+     "touriste"
+    ],
+    "cue": "« Il faut que » + « maintenant » : obligation présente → subjonctif présent"
+   },
+   {
+    "id": "reconstruire.subj.present.r1.02",
+    "text": "Le maire veut que nous ___ le pays vite, maintenant.",
+    "verb": "reconstruire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pays",
+     "vite"
+    ],
+    "cue": "« veut que » + « maintenant » : souhait présent → subjonctif présent"
+   },
+   {
+    "id": "reconstruire.subj.present.r1.09",
+    "text": "Est-ce qu'il faut que les ouvriers ___ le parcours du marathon ukrainien maintenant ?",
+    "verb": "reconstruire",
+    "person": 5,
+    "subject": "les ouvriers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parcours",
+     "ukrainien"
+    ],
+    "cue": "« Est-ce qu'il faut que » + « maintenant » : obligation présente → subjonctif présent"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "reconstruire.cond.present.r1.02",
+    "text": "Si le séisme détruisait l'hôpital, tu ___ ce bâtiment en acier, pierre après pierre.",
+    "verb": "reconstruire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "acier"
+    ],
+    "cue": "« Si » + imparfait (« détruisait ») : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}
