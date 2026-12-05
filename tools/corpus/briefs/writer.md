@@ -65,6 +65,31 @@ conditionnel passé, impératif, infinitif, participe).
    state and quality (« être fatigué »), place, time and date, profession and nationality, « être
    à qqn », « être en train de », « être d'accord », « être en retard », « c'est… », and the
    passive (« a été construit », « sera réparée »), where être is the verb in the blank.
+   Patterns of a single verb: **every sentence uses that verb**, in the constructions listed here.
+   - **avoir**: possession (« avoir une voiture »), age (« avoir vingt ans »), sensations (« avoir
+     faim / froid / mal à la tête / peur / sommeil / besoin de / envie de »), « avoir raison /
+     tort / de la chance / lieu / rendez-vous / cours », « il y a » (impersonal, 3s; « il y ___ »),
+     « en avoir marre », « avoir l'air ». Here *avoir* is the verb in the blank, never the
+     auxiliary of another verb.
+   - **aller**: movement to a place (« aller à / chez / en / au »), health and state (« ça va »,
+     « comment allez-vous ? », « aller bien / mieux / mal »), fit (« cette veste te va bien »),
+     « aller + infinitif » (futur proche: « je ___ partir »), « aller chercher / voir / faire ».
+     Auxiliary être: the passé composé and subjonctif passé show the subject's gender and number
+     (« elle est allée », « nous sommes allés »).
+   - **faire**: activities (« faire du sport / la cuisine / le ménage / les courses / un voyage /
+     une promenade / des progrès / une erreur »), weather (« il fait beau / froid / chaud », 3s),
+     « faire attention / peur / plaisir / mal à qqn », « ça fait + durée », « faire + infinitif »
+     (« il me fait rire »), « faire la queue / la fête / un gâteau ».
+   - **dire**: « dire qqch à qqn », « dire que… / de + infinitif », « dire bonjour / la vérité / non »,
+     « ça veut dire », « on dit que », « c'est-à-dire », « dis-moi » never (no inversion, no imperative).
+   - **pouvoir**: ability and permission with an infinitive (« je peux venir », « vous pouvez
+     entrer »), possibility (« il se peut que » only in the subjunctive; « cela peut arriver »), polite
+     request (« pourriez-vous… » never: no inversion; « est-ce que vous pourriez… »), « n'en pouvoir
+     plus », « on ne peut pas ». Pouvoir always has an infinitive (or « y », « en »).
+   - **vouloir**: « vouloir + infinitif », « vouloir que + subjonctif », « vouloir qqch », « vouloir
+     dire », « en vouloir à qqn », « bien vouloir », polite wish (« je voudrais », conditionnel),
+     « vouloir absolument / à tout prix », « ne pas vouloir ». Passé composé = refused or decided
+     once (« il a voulu partir », « elle n'a pas voulu me parler »).
 9. **The cue.** After answering, the learner reads one line that explains why this form is
    required. Format, exactly:
 
