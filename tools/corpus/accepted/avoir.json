@@ -869,163 +869,18 @@
   ],
   "ind.pc": [
    {
-    "id": "avoir.ind.pc.r1.55",
-    "text": "Au dernier colloque, tu ___ un vrai moment de gloire devant les étudiants.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "colloque",
-     "étudiant"
-    ],
-    "cue": "« Au dernier colloque » : événement passé achevé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.25",
-    "text": "Vendredi dernier, Clara ___ son salaire et s'est acheté des écouteurs.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "Clara",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "salaire",
-     "écouteurs"
-    ],
-    "cue": "« Vendredi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.13",
-    "text": "Dimanche matin, après la promenade, j'___ un choc : un voisin avait cueilli mes prunes.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "matin",
-     "promenade",
-     "prune"
-    ],
-    "cue": "« Dimanche matin » + « après » : événement ponctuel dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.45",
-    "text": "Quand le chef a accepté, les programmeurs ___ deux semaines de vacances.",
+    "id": "avoir.ind.pc.r1.39",
+    "text": "Ce matin, les ouvriers ___ une réunion de deux heures à propos du salaire.",
     "verb": "avoir",
     "person": 5,
-    "subject": "les programmeurs",
+    "subject": "les ouvriers",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "chef",
-     "programmeur",
-     "vacances"
+     "réunion",
+     "salaire"
     ],
-    "cue": "« Quand » + « a accepté » : suite d'événements passés → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.15",
-    "text": "Samedi dernier, au parc, vous ___ un fou rire avec votre sœur et votre mère.",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "parc",
-     "sœur",
-     "mère"
-    ],
-    "cue": "« Samedi dernier » : événement ponctuel dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.26",
-    "text": "Il y a un mois, tu ___ un accident de trottinette devant tes parents.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "trottinette",
-     "parents"
-    ],
-    "cue": "« Il y a un mois » : moment précis dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.52",
-    "text": "Le mois dernier, est-ce que nous ___ une facture pour la fenêtre ?",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "facture",
-     "fenêtre"
-    ],
-    "cue": "« Le mois dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.53",
-    "text": "Jeudi soir, j'___ un message de mon voisin : il voulait du silence.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "message",
-     "voisin",
-     "silence"
-    ],
-    "cue": "« Jeudi soir » + « voulait » : récit d'un fait passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.27",
-    "text": "Quand le feu a pris, les clients ___ très peur.",
-    "verb": "avoir",
-    "person": 5,
-    "subject": "les clients",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "feu",
-     "client"
-    ],
-    "cue": "« Quand » + « a pris » : réaction à un événement ponctuel → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.46",
-    "text": "À minuit, ma mère ___ un coup de téléphone : elle était très inquiète.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "ma mère",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "mère",
-     "téléphone",
-     "inquiet"
-    ],
-    "cue": "« À minuit » : moment précis dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.29",
-    "text": "Cette nuit-là, tu ___ froid pendant trois heures, seul dans ta chambre.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "seul",
-     "chambre"
-    ],
-    "cue": "« pendant trois heures » : durée limitée dans le passé → passé composé"
+    "cue": "« de deux heures » : durée limitée dans le passé → passé composé"
    },
    {
     "id": "avoir.ind.pc.r1.04",
@@ -1040,363 +895,6 @@
      "neveu"
     ],
     "cue": "« Dimanche dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.17",
-    "text": "En 2019, j'___ une grosse dispute avec mon collègue programmeur à cause d'une cloison.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "collègue",
-     "programmeur",
-     "cloison"
-    ],
-    "cue": "« En 2019 » : événement daté, terminé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.21",
-    "text": "Hier, au dîner, Yann et Awa ___ une mauvaise surprise : plus d'argent !",
-    "verb": "avoir",
-    "person": 5,
-    "subject": "Yann et Awa",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "dîner",
-     "argent"
-    ],
-    "cue": "« Hier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.57",
-    "text": "Samedi dernier, mon cousin ___ un accident en sortant de la serre.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "mon cousin",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "cousin",
-     "serre"
-    ],
-    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.67",
-    "text": "Vous ___ une classe de langue ce matin, et c'était ennuyeux ?",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "Vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "classe",
-     "langue",
-     "ennuyeux"
-    ],
-    "cue": "« ce matin » + « c'était » : événement terminé dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.50",
-    "text": "Quand les enfants ont crié dans la gare, Léa et moi ___ envie de partir.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "Léa et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "enfant",
-     "gare",
-     "envie"
-    ],
-    "cue": "« Quand » + « ont crié » : réaction à un événement ponctuel → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.10",
-    "text": "Ce week-end, j'___ ma nièce au téléphone ; elle semblait très inquiète.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "nièce",
-     "inquiet"
-    ],
-    "cue": "« Ce week-end » + « semblait » : récit d'un fait passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.09",
-    "text": "Hier, pendant la promenade au parc, tu ___ un malaise, on t'a conduit à l'hôpital.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "promenade",
-     "parc",
-     "hôpital"
-    ],
-    "cue": "« Hier » + « on t'a conduit » : événements qui s'enchaînent → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.18",
-    "text": "Mardi dernier, le présentateur ___ un accident dans la rue.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "le présentateur",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "présentateur",
-     "rue"
-    ],
-    "cue": "« Mardi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.10",
-    "text": "Ce matin, mes collègues ___ une longue réunion, ils ont commencé très tôt.",
-    "verb": "avoir",
-    "person": 5,
-    "subject": "mes collègues",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "collègue",
-     "tôt"
-    ],
-    "cue": "« Ce matin » : événement terminé dans la journée → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.11",
-    "text": "Hier soir, ma sœur et moi, nous ___ une drôle de surprise à l'université.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "soir",
-     "sœur",
-     "université"
-    ],
-    "cue": "« Hier soir » : événement ponctuel dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.03",
-    "text": "Ouais, au mariage de Paul, j'___ mal au ventre trois fois, j'étais malade !",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "mariage",
-     "malade"
-    ],
-    "cue": "« trois fois » : événement répété un nombre précis de fois → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.19",
-    "text": "Alors, hier, vous ___ enfin ma mère au téléphone ? Elle était inquiète !",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "mère",
-     "inquiet"
-    ],
-    "cue": "« hier » + « enfin » : fait précis et terminé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.35",
-    "text": "Cet été, Lola ___ mal aux pieds trois jours parce que ses chaussures étaient neuves.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "Lola",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "été",
-     "chaussures"
-    ],
-    "cue": "« trois jours » : durée limitée dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.16",
-    "text": "Il y a trois jours, tu ___ la visite du médecin juste après la conférence.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "médecin",
-     "conférence"
-    ],
-    "cue": "« Il y a trois jours » : moment précis dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.61",
-    "text": "Quand le câble a lâché, Marc et moi ___ un très mauvais moment dans l'ascenseur.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "Marc et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "câble",
-     "mauvais"
-    ],
-    "cue": "« Quand » + « a lâché » : réaction à un événement ponctuel → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.72",
-    "text": "Mardi dernier, j'___ une discussion avec le patron au sujet de mon salaire.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "patron",
-     "salaire"
-    ],
-    "cue": "« Mardi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.40",
-    "text": "Le mois dernier, vous ___ un déménagement et un concours.",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "déménagement",
-     "concours"
-    ],
-    "cue": "« Le mois dernier » : période passée terminée → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.66",
-    "text": "Pour son anniversaire, Hugo ___ des chaussures de hockey, mais elles étaient trop petites.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "Hugo",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "anniversaire",
-     "chaussures",
-     "hockey"
-    ],
-    "cue": "« elles étaient » : cadeau reçu une fois, récit au passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.05",
-    "text": "L'an dernier, tu ___ ta sœur malade pendant trois semaines, tu te souviens ?",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "sœur",
-     "malade"
-    ],
-    "cue": "« L'an dernier » + « pendant trois semaines » : durée limitée dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.63",
-    "text": "Tout à l'heure, nous ___ un souci : la valise s'est coincée dans la porte !",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "valise",
-     "porte"
-    ],
-    "cue": "« s'est coincée » : suite d'événements passés → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r2.06",
-    "text": "Hier, pendant ma promenade, j'___ un mauvais accident de trottinette.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "promenade",
-     "mauvais",
-     "trottinette"
-    ],
-    "cue": "« Hier » : accident ponctuel, événement terminé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.36",
-    "text": "Il y a une semaine, vous ___ un bon conseil sur l'architecture de la maison.",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "conseil",
-     "architecture"
-    ],
-    "cue": "« Il y a une semaine » : moment précis dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.49",
-    "text": "Le dîner de la classe ___ lieu en juin dernier chez Paul.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "Le dîner de la classe",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "dîner",
-     "classe"
-    ],
-    "cue": "« en juin dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.70",
-    "text": "L'an dernier, le jour de leur mariage, Léa et Tom n'___ qu'un repas rapide.",
-    "verb": "avoir",
-    "person": 5,
-    "subject": "Léa et Tom",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "mariage",
-     "repas"
-    ],
-    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.44",
-    "text": "Tout à coup, tu ___ une idée géniale pour le jardin !",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "idée",
-     "jardin"
-    ],
-    "cue": "« Tout à coup » : changement brusque dans le passé → passé composé"
    },
    {
     "id": "avoir.ind.pc.r1.07",
@@ -1427,33 +925,18 @@
     "cue": "« Lundi dernier » : événement ponctuel dans le passé → passé composé"
    },
    {
-    "id": "avoir.ind.pc.r2.16",
-    "text": "Hier soir, mon mari et moi, nous ___ enfin une soirée tranquille devant un film.",
+    "id": "avoir.ind.pc.r4.02",
+    "text": "Sérieux, l'an dernier au Japon, tu ___ trois chambres en six mois ?",
     "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
+    "person": 1,
+    "subject": "tu",
     "gender": null,
-    "number": "p",
-    "lemmas": [
-     "mari",
-     "tranquille",
-     "film"
-    ],
-    "cue": "« Hier soir » : événement précis, terminé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.51",
-    "text": "L'an dernier, pour son anniversaire, Léo ___ un cadeau de ses parents.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "Léo",
-    "gender": "m",
     "number": "s",
     "lemmas": [
-     "cadeau",
-     "parents"
+     "Japon",
+     "chambre"
     ],
-    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
+    "cue": "« l'an dernier » : événement daté dans le passé → passé composé"
    },
    {
     "id": "avoir.ind.pc.r1.56",
@@ -1470,19 +953,118 @@
     "cue": "« Au printemps dernier » : période passée terminée → passé composé"
    },
    {
-    "id": "avoir.ind.pc.r1.14",
-    "text": "Ce matin, j'___ du retard : mon petit frère a raté le bus.",
+    "id": "avoir.ind.pc.r1.50",
+    "text": "Quand les enfants ont crié dans la gare, Léa et moi ___ envie de partir.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "enfant",
+     "gare",
+     "envie"
+    ],
+    "cue": "« Quand » + « ont crié » : réaction à un événement ponctuel → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.53",
+    "text": "Jeudi soir, j'___ un message de mon voisin : il voulait du silence.",
     "verb": "avoir",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "retard",
-     "frère",
-     "petit"
+     "message",
+     "voisin",
+     "silence"
     ],
-    "cue": "« Ce matin » : événement terminé dans la journée passée → passé composé"
+    "cue": "« Jeudi soir » + « voulait » : récit d'un fait passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.35",
+    "text": "Cet été, Lola ___ mal aux pieds trois jours parce que ses chaussures étaient neuves.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "Lola",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "été",
+     "chaussures"
+    ],
+    "cue": "« trois jours » : durée limitée dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.36",
+    "text": "Il y a une semaine, vous ___ un bon conseil sur l'architecture de la maison.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "conseil",
+     "architecture"
+    ],
+    "cue": "« Il y a une semaine » : moment précis dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r2.10",
+    "text": "Ce matin, mes collègues ___ une longue réunion, ils ont commencé très tôt.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "tôt"
+    ],
+    "cue": "« Ce matin » : événement terminé dans la journée → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.08",
+    "text": "Après le voyage de l'an dernier, est-ce que nous ___ des nouvelles du département ?",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voyage",
+     "département"
+    ],
+    "cue": "« l'an dernier » : événement passé achevé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.10",
+    "text": "Ce week-end, j'___ ma nièce au téléphone ; elle semblait très inquiète.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "inquiet"
+    ],
+    "cue": "« Ce week-end » + « semblait » : récit d'un fait passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r4.03",
+    "text": "Alors, est-ce que tu ___ les résultats du concours samedi dernier ?",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "samedi"
+    ],
+    "cue": "« samedi dernier » : moment précis du passé → passé composé"
    },
    {
     "id": "avoir.ind.pc.r1.11",
@@ -1499,47 +1081,32 @@
     "cue": "« hier » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "avoir.ind.pc.r1.06",
-    "text": "L'été dernier, dans un village du Japon, nous ___ très chaud pendant trois jours.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "Japon",
-     "village"
-    ],
-    "cue": "« pendant trois jours » : durée limitée dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.13",
-    "text": "Le mois dernier, dans l'avion, ma sœur ___ froid pendant sept heures.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "ma sœur",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "sœur",
-     "avion",
-     "froid"
-    ],
-    "cue": "« pendant sept heures » : durée limitée dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.39",
-    "text": "Ce matin, les ouvriers ___ une réunion de deux heures à propos du salaire.",
+    "id": "avoir.ind.pc.r1.27",
+    "text": "Quand le feu a pris, les clients ___ très peur.",
     "verb": "avoir",
     "person": 5,
-    "subject": "les ouvriers",
+    "subject": "les clients",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "réunion",
-     "salaire"
+     "feu",
+     "client"
     ],
-    "cue": "« de deux heures » : durée limitée dans le passé → passé composé"
+    "cue": "« Quand » + « a pris » : réaction à un événement ponctuel → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.09",
+    "text": "Il y a deux ans, ma famille et moi ___ une discussion sur la politique.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "ma famille et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "famille",
+     "politique"
+    ],
+    "cue": "« Il y a deux ans » : moment précis dans le passé → passé composé"
    },
    {
     "id": "avoir.ind.pc.r2.20",
@@ -1557,6 +1124,336 @@
     "cue": "« Ce matin » + « est arrivé » : fait ponctuel terminé → passé composé"
    },
    {
+    "id": "avoir.ind.pc.r1.29",
+    "text": "Cette nuit-là, tu ___ froid pendant trois heures, seul dans ta chambre.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "chambre"
+    ],
+    "cue": "« pendant trois heures » : durée limitée dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.25",
+    "text": "Vendredi dernier, Clara ___ son salaire et s'est acheté des écouteurs.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "Clara",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "écouteurs"
+    ],
+    "cue": "« Vendredi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.21",
+    "text": "Hier, au dîner, Yann et Awa ___ une mauvaise surprise : plus d'argent !",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "Yann et Awa",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "dîner",
+     "argent"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.52",
+    "text": "Le mois dernier, est-ce que nous ___ une facture pour la fenêtre ?",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "facture",
+     "fenêtre"
+    ],
+    "cue": "« Le mois dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.14",
+    "text": "Ce matin, j'___ du retard : mon petit frère a raté le bus.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "retard",
+     "frère",
+     "petit"
+    ],
+    "cue": "« Ce matin » : événement terminé dans la journée passée → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.26",
+    "text": "Il y a un mois, tu ___ un accident de trottinette devant tes parents.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "trottinette",
+     "parents"
+    ],
+    "cue": "« Il y a un mois » : moment précis dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.57",
+    "text": "Samedi dernier, mon cousin ___ un accident en sortant de la serre.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "mon cousin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "serre"
+    ],
+    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.45",
+    "text": "Quand le chef a accepté, les programmeurs ___ deux semaines de vacances.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "les programmeurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chef",
+     "programmeur",
+     "vacances"
+    ],
+    "cue": "« Quand » + « a accepté » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.63",
+    "text": "Tout à l'heure, nous ___ un souci : la valise s'est coincée dans la porte !",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "valise",
+     "porte"
+    ],
+    "cue": "« s'est coincée » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r2.03",
+    "text": "Ouais, au mariage de Paul, j'___ mal au ventre trois fois, j'étais malade !",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mariage",
+     "malade"
+    ],
+    "cue": "« trois fois » : événement répété un nombre précis de fois → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r2.09",
+    "text": "Hier, pendant la promenade au parc, tu ___ un malaise, on t'a conduit à l'hôpital.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "promenade",
+     "parc",
+     "hôpital"
+    ],
+    "cue": "« Hier » + « on t'a conduit » : événements qui s'enchaînent → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.51",
+    "text": "L'an dernier, pour son anniversaire, Léo ___ un cadeau de ses parents.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "Léo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cadeau",
+     "parents"
+    ],
+    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.67",
+    "text": "Vous ___ une classe de langue ce matin, et c'était ennuyeux ?",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "Vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "classe",
+     "langue",
+     "ennuyeux"
+    ],
+    "cue": "« ce matin » + « c'était » : événement terminé dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r2.16",
+    "text": "Hier soir, mon mari et moi, nous ___ enfin une soirée tranquille devant un film.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "tranquille",
+     "film"
+    ],
+    "cue": "« Hier soir » : événement précis, terminé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.72",
+    "text": "Mardi dernier, j'___ une discussion avec le patron au sujet de mon salaire.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "salaire"
+    ],
+    "cue": "« Mardi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r4.01",
+    "text": "Après les pâtes, soudain, tu ___ si mal au ventre que j'ai appelé le médecin.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pâtes",
+     "médecin"
+    ],
+    "cue": "« soudain » : événement ponctuel dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.70",
+    "text": "L'an dernier, le jour de leur mariage, Léa et Tom n'___ qu'un repas rapide.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "Léa et Tom",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mariage",
+     "repas"
+    ],
+    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.49",
+    "text": "Le dîner de la classe ___ lieu en juin dernier chez Paul.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "Le dîner de la classe",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "dîner",
+     "classe"
+    ],
+    "cue": "« en juin dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r2.15",
+    "text": "Samedi dernier, au parc, vous ___ un fou rire avec votre sœur et votre mère.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "parc",
+     "sœur",
+     "mère"
+    ],
+    "cue": "« Samedi dernier » : événement ponctuel dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r2.06",
+    "text": "Hier, pendant ma promenade, j'___ un mauvais accident de trottinette.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "promenade",
+     "mauvais",
+     "trottinette"
+    ],
+    "cue": "« Hier » : accident ponctuel, événement terminé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.44",
+    "text": "Tout à coup, tu ___ une idée géniale pour le jardin !",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "idée",
+     "jardin"
+    ],
+    "cue": "« Tout à coup » : changement brusque dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.06",
+    "text": "L'été dernier, dans un village du Japon, nous ___ très chaud pendant trois jours.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Japon",
+     "village"
+    ],
+    "cue": "« pendant trois jours » : durée limitée dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.66",
+    "text": "Pour son anniversaire, Hugo ___ des chaussures de hockey, mais elles étaient trop petites.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "Hugo",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "anniversaire",
+     "chaussures",
+     "hockey"
+    ],
+    "cue": "« elles étaient » : cadeau reçu une fois, récit au passé → passé composé"
+   },
+   {
     "id": "avoir.ind.pc.r1.69",
     "text": "L'hiver dernier, vous ___ votre fils à la maison pendant trois mois.",
     "verb": "avoir",
@@ -1571,74 +1468,33 @@
     "cue": "« pendant trois mois » : durée limitée dans le passé → passé composé"
    },
    {
-    "id": "avoir.ind.pc.r1.08",
-    "text": "Après le voyage de l'an dernier, est-ce que nous ___ des nouvelles du département ?",
+    "id": "avoir.ind.pc.r2.13",
+    "text": "Dimanche matin, après la promenade, j'___ un choc : un voisin avait cueilli mes prunes.",
     "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
+    "person": 0,
+    "subject": "j'",
     "gender": null,
-    "number": "p",
-    "lemmas": [
-     "voyage",
-     "département"
-    ],
-    "cue": "« l'an dernier » : événement passé achevé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.01",
-    "text": "Hier, Inès ___ un malaise au colloque de santé.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "Inès",
-    "gender": "f",
     "number": "s",
     "lemmas": [
-     "colloque",
-     "santé"
+     "matin",
+     "promenade",
+     "prune"
     ],
-    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+    "cue": "« Dimanche matin » + « après » : événement ponctuel dans le passé → passé composé"
    },
    {
-    "id": "avoir.ind.pc.r1.38",
-    "text": "Jeudi dernier, après le film, Inès et Paul ___ une rencontre avec le réalisateur.",
+    "id": "avoir.ind.pc.r2.05",
+    "text": "L'an dernier, tu ___ ta sœur malade pendant trois semaines, tu te souviens ?",
     "verb": "avoir",
-    "person": 5,
-    "subject": "Inès et Paul",
+    "person": 1,
+    "subject": "tu",
     "gender": null,
-    "number": "p",
+    "number": "s",
     "lemmas": [
-     "film",
-     "rencontre"
+     "sœur",
+     "malade"
     ],
-    "cue": "« Jeudi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.15",
-    "text": "Cette année-là, vous ___ le concours, et la lettre est arrivée en juin.",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "concours",
-     "lettre"
-    ],
-    "cue": "« Cette année-là » : fait ponctuel dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.30",
-    "text": "L'autre jour, avec Tom, nous ___ une crevaison et on a poussé le vélo longtemps !",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "vélo",
-     "longtemps"
-    ],
-    "cue": "« L'autre jour » : événement passé ponctuel → passé composé"
+    "cue": "« L'an dernier » + « pendant trois semaines » : durée limitée dans le passé → passé composé"
    },
    {
     "id": "avoir.ind.pc.r1.03",
@@ -1655,32 +1511,119 @@
     "cue": "« Ce matin » : événement terminé dans la journée passée → passé composé"
    },
    {
-    "id": "avoir.ind.pc.r1.24",
-    "text": "L'an dernier, quand vous avez écrit à l'hôpital, vous ___ une réponse ?",
+    "id": "avoir.ind.pc.r1.46",
+    "text": "À minuit, ma mère ___ un coup de téléphone : elle était très inquiète.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "ma mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "téléphone",
+     "inquiet"
+    ],
+    "cue": "« À minuit » : moment précis dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.61",
+    "text": "Quand le câble a lâché, Marc et moi ___ un très mauvais moment dans l'ascenseur.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "Marc et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "câble",
+     "mauvais"
+    ],
+    "cue": "« Quand » + « a lâché » : réaction à un événement ponctuel → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r2.17",
+    "text": "En 2019, j'___ une grosse dispute avec mon collègue programmeur à cause d'une cloison.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "programmeur",
+     "cloison"
+    ],
+    "cue": "« En 2019 » : événement daté, terminé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.16",
+    "text": "Il y a trois jours, tu ___ la visite du médecin juste après la conférence.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "médecin",
+     "conférence"
+    ],
+    "cue": "« Il y a trois jours » : moment précis dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.38",
+    "text": "Jeudi dernier, après le film, Inès et Paul ___ une rencontre avec le réalisateur.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "Inès et Paul",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "film",
+     "rencontre"
+    ],
+    "cue": "« Jeudi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.01",
+    "text": "Hier, Inès ___ un malaise au colloque de santé.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "santé"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r2.11",
+    "text": "Hier soir, ma sœur et moi, nous ___ une drôle de surprise à l'université.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soir",
+     "sœur",
+     "université"
+    ],
+    "cue": "« Hier soir » : événement ponctuel dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.40",
+    "text": "Le mois dernier, vous ___ un déménagement et un concours.",
     "verb": "avoir",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "hôpital",
-     "réponse"
+     "déménagement",
+     "concours"
     ],
-    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "avoir.ind.pc.r1.09",
-    "text": "Il y a deux ans, ma famille et moi ___ une discussion sur la politique.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "ma famille et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "famille",
-     "politique"
-    ],
-    "cue": "« Il y a deux ans » : moment précis dans le passé → passé composé"
+    "cue": "« Le mois dernier » : période passée terminée → passé composé"
    },
    {
     "id": "avoir.ind.pc.r1.05",
@@ -1695,65 +1638,135 @@
      "concert"
     ],
     "cue": "« ont gagné » : suite d'événements passés → passé composé"
-   }
-  ],
-  "ind.imparfait": [
-   {
-    "id": "avoir.ind.imparfait.r1.64",
-    "text": "Petit, dans ma famille, je n'___ aucune envie de jouer au hockey, mais mon père insistait.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "famille",
-     "hockey"
-    ],
-    "cue": "« Petit » + imparfait (« insistait ») : état passé → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.55",
-    "text": "Enfant, est-ce que tu ___ un jardin pour jouer avec ton frère ?",
+    "id": "avoir.ind.pc.r1.55",
+    "text": "Au dernier colloque, tu ___ un vrai moment de gloire devant les étudiants.",
     "verb": "avoir",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "jardin",
-     "frère"
+     "colloque",
+     "étudiant"
     ],
-    "cue": "« Enfant » : situation passée durable → imparfait"
+    "cue": "« Au dernier colloque » : événement passé achevé → passé composé"
    },
    {
-    "id": "avoir.ind.imparfait.r1.26",
-    "text": "Quand elles étaient petites, mes sœurs ___ tendance à se coucher tard.",
+    "id": "avoir.ind.pc.r1.18",
+    "text": "Mardi dernier, le présentateur ___ un accident dans la rue.",
     "verb": "avoir",
-    "person": 5,
-    "subject": "mes sœurs",
-    "gender": "f",
+    "person": 2,
+    "subject": "le présentateur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "rue"
+    ],
+    "cue": "« Mardi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.30",
+    "text": "L'autre jour, avec Tom, nous ___ une crevaison et on a poussé le vélo longtemps !",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
     "number": "p",
     "lemmas": [
-     "sœur",
-     "tendance",
-     "tard"
+     "vélo",
+     "longtemps"
     ],
-    "cue": "« Quand elles étaient petites » : habitude passée → imparfait"
+    "cue": "« L'autre jour » : événement passé ponctuel → passé composé"
    },
    {
-    "id": "avoir.ind.imparfait.r1.37",
-    "text": "Avant, vous ___ un patron sympa ; maintenant, c'est la galère !",
+    "id": "avoir.ind.pc.r1.24",
+    "text": "L'an dernier, quand vous avez écrit à l'hôpital, vous ___ une réponse ?",
     "verb": "avoir",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "patron",
-     "maintenant"
+     "hôpital",
+     "réponse"
     ],
-    "cue": "« Avant » + « maintenant » : contraste avec le passé → imparfait"
+    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.13",
+    "text": "Le mois dernier, dans l'avion, ma sœur ___ froid pendant sept heures.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "avion",
+     "froid"
+    ],
+    "cue": "« pendant sept heures » : durée limitée dans le passé → passé composé"
+   },
+   {
+    "id": "avoir.ind.pc.r1.15",
+    "text": "Cette année-là, vous ___ le concours, et la lettre est arrivée en juin.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "concours",
+     "lettre"
+    ],
+    "cue": "« Cette année-là » : fait ponctuel dans le passé → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "avoir.ind.imparfait.r1.15",
+    "text": "Le dimanche, nos anciens voisins ___ toujours la télé à fond.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "nos anciens voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "dimanche",
+     "télé"
+    ],
+    "cue": "« Le dimanche » + « toujours » : habitude ; « anciens » place la scène dans le passé → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.14",
+    "text": "Si tu ___ plus de temps, tu irais voir ta mère demain.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "demain"
+    ],
+    "cue": "« Si » + conditionnel (« irais ») : hypothèse irréelle → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.45",
+    "text": "Chaque fois que notre père était malade, ma sœur et moi ___ très peur.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "malade",
+     "peur"
+    ],
+    "cue": "« Chaque fois que » + imparfait (« était ») : habitude passée → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.48",
@@ -1771,131 +1784,61 @@
     "cue": "« Pendant que » : état en arrière-plan d'une action passée → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.57",
-    "text": "Dans mon ancien appartement, je n'___ pas la place pour un grand dîner.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "appartement",
-     "dîner"
-    ],
-    "cue": "« ancien » : état dans un passé révolu → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.41",
-    "text": "Quand tu faisais ton stage en Hongrie, tu ___ toujours un dictionnaire sur toi.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "stage",
-     "Hongrie"
-    ],
-    "cue": "« Quand tu faisais » + « toujours » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.59",
-    "text": "Mes cousins venaient chez nous le week-end, et ils ___ leur propre chambre.",
-    "verb": "avoir",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "week-end",
-     "chambre"
-    ],
-    "cue": "« venaient » : situation habituelle dans le passé, décrite à l'imparfait → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.45",
-    "text": "Chaque fois que notre père était malade, ma sœur et moi ___ très peur.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "ma sœur et moi",
-    "gender": "f",
-    "number": "p",
-    "lemmas": [
-     "malade",
-     "peur"
-    ],
-    "cue": "« Chaque fois que » + imparfait (« était ») : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.38",
-    "text": "Dis, à l'époque, vous ___ encore la photo de mariage dans le salon ?",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "photo",
-     "mariage"
-    ],
-    "cue": "« à l'époque » : situation passée, état → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.42",
-    "text": "Avant, j'___ un autre avis sur le sport, mais aujourd'hui je m'y mets.",
+    "id": "avoir.ind.imparfait.r1.13",
+    "text": "Quand j'étais petit, j'___ parfois peur des histoires de ma grand-mère.",
     "verb": "avoir",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "avis",
-     "sport",
-     "aujourd'hui"
+     "petit",
+     "parfois",
+     "histoire"
     ],
-    "cue": "« Avant » + « aujourd'hui » : état passé opposé au présent → imparfait"
+    "cue": "« Quand j'étais petit » + « parfois » : habitude passée → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.14",
-    "text": "Si tu ___ plus de temps, tu irais voir ta mère demain.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "mère",
-     "demain"
-    ],
-    "cue": "« Si » + conditionnel (« irais ») : hypothèse irréelle → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.15",
-    "text": "Le dimanche, nos anciens voisins ___ toujours la télé à fond.",
+    "id": "avoir.ind.imparfait.r1.16",
+    "text": "Chaque été, mes cousins n'___ pas le choix : ils aidaient à la ferme.",
     "verb": "avoir",
     "person": 5,
-    "subject": "nos anciens voisins",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "dimanche",
-     "télé"
-    ],
-    "cue": "« Le dimanche » + « toujours » : habitude ; « anciens » place la scène dans le passé → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.09",
-    "text": "Quand nous étions petits, mon frère et moi ___ un canapé où nous sautions tout le temps.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "mon frère et moi",
+    "subject": "mes cousins",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "frère",
-     "canapé"
+     "été",
+     "choix"
     ],
-    "cue": "« Quand nous étions petits » + « sautions » : habitude passée → imparfait"
+    "cue": "« Chaque été » + imparfait (« aidaient ») : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.47",
+    "text": "Quand tu étais adolescent, est-ce que tu ___ la télé dans ta chambre ?",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "adolescent",
+     "télé"
+    ],
+    "cue": "« Quand tu étais adolescent » : situation passée durable → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.34",
+    "text": "Avant, vous ___ une maison dans cette rue ?",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "maison",
+     "rue"
+    ],
+    "cue": "« Avant » : situation passée, état → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.22",
@@ -1912,32 +1855,18 @@
     "cue": "« Quand elle était enfant » : état dans le passé → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.01",
-    "text": "Quand j'étais étudiant, j'___ toujours du retard à la bibliothèque, tu te rappelles ?",
+    "id": "avoir.ind.imparfait.r1.31",
+    "text": "Quand je vivais au Japon, je n'___ jamais peur la nuit.",
     "verb": "avoir",
     "person": 0,
-    "subject": "j'",
+    "subject": "je",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "retard",
-     "bibliothèque"
+     "Japon",
+     "nuit"
     ],
-    "cue": "« Quand j'étais étudiant » : habitude dans le passé → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.52",
-    "text": "Avant, tu ___ du temps pour le hockey.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "temps",
-     "hockey"
-    ],
-    "cue": "« Avant » : situation passée, état → imparfait"
+    "cue": "« Quand je vivais » + « jamais » : habitude passée → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.29",
@@ -1955,62 +1884,60 @@
     "cue": "« Quand elles étaient petites » + « toujours » : habitude passée → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.68",
-    "text": "Quand les enfants étaient petits, nous ___ plein d'idées pour les week-ends en famille.",
+    "id": "avoir.ind.imparfait.r1.51",
+    "text": "Autrefois, mes parents et moi ___ un livre de contes que nous lisions chaque soir.",
     "verb": "avoir",
     "person": 3,
-    "subject": "nous",
+    "subject": "mes parents et moi",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "plein",
-     "idée",
-     "famille"
+     "parents",
+     "livre"
     ],
-    "cue": "« Quand les enfants étaient petits » : situation passée durable → imparfait"
+    "cue": "« Autrefois » + « chaque soir » : habitude passée → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.05",
-    "text": "À l'époque, le week-end, vous ___ toujours des amis à la maison.",
+    "id": "avoir.ind.imparfait.r1.52",
+    "text": "Avant, tu ___ du temps pour le hockey.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "temps",
+     "hockey"
+    ],
+    "cue": "« Avant » : situation passée, état → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r4.04",
+    "text": "À l'époque de votre stage, Karim et toi, vous ___ du retard chaque matin ?",
     "verb": "avoir",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "week-end",
-     "ami"
+     "stage",
+     "retard"
     ],
-    "cue": "« À l'époque » + « toujours » : habitude passée → imparfait"
+    "cue": "« À l'époque de votre stage » : habitude dans le passé → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.13",
-    "text": "Quand j'étais petit, j'___ parfois peur des histoires de ma grand-mère.",
+    "id": "avoir.ind.imparfait.r1.46",
+    "text": "Au collège, j'___ un gros défaut : je bavardais tout le temps en classe.",
     "verb": "avoir",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "petit",
-     "parfois",
-     "histoire"
+     "défaut",
+     "classe"
     ],
-    "cue": "« Quand j'étais petit » + « parfois » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.47",
-    "text": "Quand tu étais adolescent, est-ce que tu ___ la télé dans ta chambre ?",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "adolescent",
-     "télé"
-    ],
-    "cue": "« Quand tu étais adolescent » : situation passée durable → imparfait"
+    "cue": "« Au collège » + imparfait (« bavardais ») : état passé → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.54",
@@ -2041,47 +1968,47 @@
     "cue": "« avant chaque examen » : répétition dans le passé → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.35",
-    "text": "Quand vous étiez petits, Karim et toi ___ toujours mille questions pour notre voisin.",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "Karim et toi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "question",
-     "voisin"
-    ],
-    "cue": "« Quand vous étiez petits » + « toujours » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.27",
-    "text": "Avant, en promenade, j'___ toujours mes écouteurs.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "écouteurs",
-     "promenade"
-    ],
-    "cue": "« Avant » + « toujours » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.71",
-    "text": "Le dimanche, à l'époque, tu ___ toujours ton téléphone éteint pour ne pas penser au travail.",
+    "id": "avoir.ind.imparfait.r1.43",
+    "text": "Avant ton déménagement, tu ___ ton ordinateur sur les genoux tous les soirs.",
     "verb": "avoir",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "dimanche",
-     "téléphone",
-     "travail"
+     "déménagement",
+     "ordinateur",
+     "soir"
     ],
-    "cue": "« à l'époque » + « toujours » : habitude passée → imparfait"
+    "cue": "« Avant ton déménagement » + « tous les soirs » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.37",
+    "text": "Avant, vous ___ un patron sympa ; maintenant, c'est la galère !",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "patron",
+     "maintenant"
+    ],
+    "cue": "« Avant » + « maintenant » : contraste avec le passé → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r4.06",
+    "text": "Quand j'étais enfant, j'___ toujours trop chaud chez ma grand-mère en été.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chaud",
+     "grand-mère"
+    ],
+    "cue": "« Quand j'étais enfant » : état habituel dans le passé → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.21",
@@ -2096,6 +2023,93 @@
      "idée"
     ],
     "cue": "« Autrefois » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.07",
+    "text": "À l'époque, au Royaume-Uni, nous ___ un collègue timide qui parlait peu.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "Royaume-Uni",
+     "collègue",
+     "timide"
+    ],
+    "cue": "« À l'époque » : description d'une situation passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.70",
+    "text": "Quand tu étais jeune, tu n'___ pas encore d'ordinateur chez toi.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jeune",
+     "ordinateur",
+     "encore"
+    ],
+    "cue": "« Quand tu étais jeune » : état dans le passé → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.39",
+    "text": "Quand vous étiez petits, Sophie et toi ___ toujours une crème glacée au parc.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "Sophie et toi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "crème"
+    ],
+    "cue": "« Quand vous étiez petits » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.01",
+    "text": "Quand j'étais étudiant, j'___ toujours du retard à la bibliothèque, tu te rappelles ?",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "retard",
+     "bibliothèque"
+    ],
+    "cue": "« Quand j'étais étudiant » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.26",
+    "text": "Quand elles étaient petites, mes sœurs ___ tendance à se coucher tard.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "tendance",
+     "tard"
+    ],
+    "cue": "« Quand elles étaient petites » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.28",
+    "text": "À l'époque, ma femme et moi ___ un petit salaire et une vieille voiture.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "ma femme et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "salaire",
+     "voiture"
+    ],
+    "cue": "« À l'époque » : situation passée, description → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.62",
@@ -2128,47 +2142,92 @@
     "cue": "« Quand vous habitiez » + « toujours » : habitude passée → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.31",
-    "text": "Quand je vivais au Japon, je n'___ jamais peur la nuit.",
+    "id": "avoir.ind.imparfait.r1.42",
+    "text": "Avant, j'___ un autre avis sur le sport, mais aujourd'hui je m'y mets.",
     "verb": "avoir",
     "person": 0,
-    "subject": "je",
+    "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "Japon",
-     "nuit"
+     "avis",
+     "sport",
+     "aujourd'hui"
     ],
-    "cue": "« Quand je vivais » + « jamais » : habitude passée → imparfait"
+    "cue": "« Avant » + « aujourd'hui » : état passé opposé au présent → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.43",
-    "text": "Avant ton déménagement, tu ___ ton ordinateur sur les genoux tous les soirs.",
+    "id": "avoir.ind.imparfait.r4.02",
+    "text": "Autrefois, les infirmiers ___ rendez-vous avec le chef chaque lundi matin.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "les infirmiers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "infirmier",
+     "chef",
+     "rendez-vous"
+    ],
+    "cue": "« Autrefois » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.71",
+    "text": "Le dimanche, à l'époque, tu ___ toujours ton téléphone éteint pour ne pas penser au travail.",
     "verb": "avoir",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "déménagement",
-     "ordinateur",
-     "soir"
+     "dimanche",
+     "téléphone",
+     "travail"
     ],
-    "cue": "« Avant ton déménagement » + « tous les soirs » : habitude passée → imparfait"
+    "cue": "« à l'époque » + « toujours » : habitude passée → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.51",
-    "text": "Autrefois, mes parents et moi ___ un livre de contes que nous lisions chaque soir.",
+    "id": "avoir.ind.imparfait.r1.68",
+    "text": "Quand les enfants étaient petits, nous ___ plein d'idées pour les week-ends en famille.",
     "verb": "avoir",
     "person": 3,
-    "subject": "mes parents et moi",
+    "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "parents",
-     "livre"
+     "plein",
+     "idée",
+     "famille"
     ],
-    "cue": "« Autrefois » + « chaque soir » : habitude passée → imparfait"
+    "cue": "« Quand les enfants étaient petits » : situation passée durable → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.35",
+    "text": "Quand vous étiez petits, Karim et toi ___ toujours mille questions pour notre voisin.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "question",
+     "voisin"
+    ],
+    "cue": "« Quand vous étiez petits » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.33",
+    "text": "Dans mon enfance, j'___ un pommier préféré dans le jardin de ma mère.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pommier",
+     "mère"
+    ],
+    "cue": "« Dans mon enfance » : situation passée, description → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.30",
@@ -2185,76 +2244,32 @@
     "cue": "« Quand j'étais petit » : règle habituelle du passé → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.39",
-    "text": "Quand vous étiez petits, Sophie et toi ___ toujours une crème glacée au parc.",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "Sophie et toi",
-    "gender": "f",
-    "number": "p",
-    "lemmas": [
-     "parc",
-     "crème"
-    ],
-    "cue": "« Quand vous étiez petits » + « toujours » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.46",
-    "text": "Au collège, j'___ un gros défaut : je bavardais tout le temps en classe.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "défaut",
-     "classe"
-    ],
-    "cue": "« Au collège » + imparfait (« bavardais ») : état passé → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.70",
-    "text": "Quand tu étais jeune, tu n'___ pas encore d'ordinateur chez toi.",
+    "id": "avoir.ind.imparfait.r1.55",
+    "text": "Enfant, est-ce que tu ___ un jardin pour jouer avec ton frère ?",
     "verb": "avoir",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "jeune",
-     "ordinateur",
-     "encore"
+     "jardin",
+     "frère"
     ],
-    "cue": "« Quand tu étais jeune » : état dans le passé → imparfait"
+    "cue": "« Enfant » : situation passée durable → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.28",
-    "text": "À l'époque, ma femme et moi ___ un petit salaire et une vieille voiture.",
+    "id": "avoir.ind.imparfait.r1.53",
+    "text": "À l'époque, dans notre studio, nous ___ un petit frigo et une table pliante.",
     "verb": "avoir",
     "person": 3,
-    "subject": "ma femme et moi",
+    "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "salaire",
-     "voiture"
+     "frigo",
+     "table"
     ],
-    "cue": "« À l'époque » : situation passée, description → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.49",
-    "text": "Autrefois, la gare de ma banlieue ___ un seul téléphone public.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "la gare de ma banlieue",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "gare",
-     "banlieue",
-     "téléphone"
-    ],
-    "cue": "« Autrefois » : description d'une situation passée → imparfait"
+    "cue": "« À l'époque » : description d'une situation passée → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.11",
@@ -2272,18 +2287,76 @@
     "cue": "« Quand vous étiez petits » : état dans le passé → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.33",
-    "text": "Dans mon enfance, j'___ un pommier préféré dans le jardin de ma mère.",
+    "id": "avoir.ind.imparfait.r4.03",
+    "text": "Dans mon enfance, les gens du village ___ peu de choix et mangeaient du pain.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "les gens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gens",
+     "choix",
+     "pain"
+    ],
+    "cue": "« Dans mon enfance » : situation habituelle passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.49",
+    "text": "Autrefois, la gare de ma banlieue ___ un seul téléphone public.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "la gare de ma banlieue",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "gare",
+     "banlieue",
+     "téléphone"
+    ],
+    "cue": "« Autrefois » : description d'une situation passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.64",
+    "text": "Petit, dans ma famille, je n'___ aucune envie de jouer au hockey, mais mon père insistait.",
     "verb": "avoir",
     "person": 0,
-    "subject": "j'",
+    "subject": "je",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "pommier",
-     "mère"
+     "famille",
+     "hockey"
     ],
-    "cue": "« Dans mon enfance » : situation passée, description → imparfait"
+    "cue": "« Petit » + imparfait (« insistait ») : état passé → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.09",
+    "text": "Quand nous étions petits, mon frère et moi ___ un canapé où nous sautions tout le temps.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "canapé"
+    ],
+    "cue": "« Quand nous étions petits » + « sautions » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.05",
+    "text": "À l'époque, le week-end, vous ___ toujours des amis à la maison.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "week-end",
+     "ami"
+    ],
+    "cue": "« À l'époque » + « toujours » : habitude passée → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.10",
@@ -2298,133 +2371,6 @@
      "fatigué"
     ],
     "cue": "« tous les soirs » + « travaillais » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.19",
-    "text": "Quand j'étais petit, mon grand-père et moi ___ rendez-vous au marché tous les samedis.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "mon grand-père et moi",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "grand-père",
-     "marché"
-    ],
-    "cue": "« Quand j'étais petit » + « tous les samedis » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.18",
-    "text": "Quand tu étais petit, ton père médecin ___ le temps de prendre le petit-déjeuner ?",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "ton père médecin",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "médecin",
-     "petit-déjeuner"
-    ],
-    "cue": "« Quand tu étais petit » : habitude dans le passé → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.06",
-    "text": "À l'époque, vous ___ l'habitude de ramasser des prunes chaque automne ?",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "habitude",
-     "prune"
-    ],
-    "cue": "« À l'époque » + « chaque automne » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.24",
-    "text": "Quand j'habitais en banlieue, j'___ cours très tôt, donc je me levais à cinq heures.",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "banlieue",
-     "cours"
-    ],
-    "cue": "« Quand j'habitais » + « me levais » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.58",
-    "text": "Pendant nos voyages en hiver, tu ___ toujours froid aux pieds.",
-    "verb": "avoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "voyage",
-     "froid"
-    ],
-    "cue": "« Pendant nos voyages » + « toujours » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.16",
-    "text": "Chaque été, mes cousins n'___ pas le choix : ils aidaient à la ferme.",
-    "verb": "avoir",
-    "person": 5,
-    "subject": "mes cousins",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "été",
-     "choix"
-    ],
-    "cue": "« Chaque été » + imparfait (« aidaient ») : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.23",
-    "text": "Quand elle vivait en Corée, ma collègue ___ souvent un problème de bus le matin.",
-    "verb": "avoir",
-    "person": 2,
-    "subject": "ma collègue",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "Corée",
-     "problème",
-     "bus"
-    ],
-    "cue": "« Quand elle vivait » + « souvent » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.34",
-    "text": "Avant, vous ___ une maison dans cette rue ?",
-    "verb": "avoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "maison",
-     "rue"
-    ],
-    "cue": "« Avant » : situation passée, état → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.53",
-    "text": "À l'époque, dans notre studio, nous ___ un petit frigo et une table pliante.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "frigo",
-     "table"
-    ],
-    "cue": "« À l'époque » : description d'une situation passée → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.32",
@@ -2442,18 +2388,118 @@
     "cue": "« Quand je vivais » + « souvent » : habitude passée → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.25",
-    "text": "Autrefois, le magasin du village n'___ jamais d'huile d'olive en hiver.",
+    "id": "avoir.ind.imparfait.r1.27",
+    "text": "Avant, en promenade, j'___ toujours mes écouteurs.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "écouteurs",
+     "promenade"
+    ],
+    "cue": "« Avant » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.18",
+    "text": "Quand tu étais petit, ton père médecin ___ le temps de prendre le petit-déjeuner ?",
     "verb": "avoir",
     "person": 2,
-    "subject": "le magasin du village",
+    "subject": "ton père médecin",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "magasin",
-     "huile"
+     "médecin",
+     "petit-déjeuner"
     ],
-    "cue": "« Autrefois » + « jamais » : situation habituelle passée → imparfait"
+    "cue": "« Quand tu étais petit » : habitude dans le passé → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.38",
+    "text": "Dis, à l'époque, vous ___ encore la photo de mariage dans le salon ?",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "photo",
+     "mariage"
+    ],
+    "cue": "« à l'époque » : situation passée, état → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.41",
+    "text": "Quand tu faisais ton stage en Hongrie, tu ___ toujours un dictionnaire sur toi.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "Hongrie"
+    ],
+    "cue": "« Quand tu faisais » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.59",
+    "text": "Mes cousins venaient chez nous le week-end, et ils ___ leur propre chambre.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "week-end",
+     "chambre"
+    ],
+    "cue": "« venaient » : situation habituelle dans le passé, décrite à l'imparfait → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.24",
+    "text": "Quand j'habitais en banlieue, j'___ cours très tôt, donc je me levais à cinq heures.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "cours"
+    ],
+    "cue": "« Quand j'habitais » + « me levais » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.23",
+    "text": "Quand elle vivait en Corée, ma collègue ___ souvent un problème de bus le matin.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "ma collègue",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "Corée",
+     "problème",
+     "bus"
+    ],
+    "cue": "« Quand elle vivait » + « souvent » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r4.05",
+    "text": "Au lycée, chaque été, mes amis et moi, nous ___ une seule valise pour tous.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "été",
+     "ami",
+     "valise"
+    ],
+    "cue": "« Au lycée, chaque été » : habitude dans le passé → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.69",
@@ -2471,34 +2517,46 @@
     "cue": "« Quand vous faisiez » + « le samedi matin » : habitude passée → imparfait"
    },
    {
-    "id": "avoir.ind.imparfait.r1.66",
-    "text": "Quand nous étions petits, notre oncle cuisinier ___ toujours un cadeau pour nous.",
+    "id": "avoir.ind.imparfait.r1.58",
+    "text": "Pendant nos voyages en hiver, tu ___ toujours froid aux pieds.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "froid"
+    ],
+    "cue": "« Pendant nos voyages » + « toujours » : habitude passée → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.57",
+    "text": "Dans mon ancien appartement, je n'___ pas la place pour un grand dîner.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "appartement",
+     "dîner"
+    ],
+    "cue": "« ancien » : état dans un passé révolu → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.25",
+    "text": "Autrefois, le magasin du village n'___ jamais d'huile d'olive en hiver.",
     "verb": "avoir",
     "person": 2,
-    "subject": "notre oncle cuisinier",
+    "subject": "le magasin du village",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "cuisinier",
-     "toujours",
-     "cadeau"
+     "magasin",
+     "huile"
     ],
-    "cue": "« Quand nous étions petits » + « toujours » : habitude passée → imparfait"
-   },
-   {
-    "id": "avoir.ind.imparfait.r1.07",
-    "text": "À l'époque, au Royaume-Uni, nous ___ un collègue timide qui parlait peu.",
-    "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "Royaume-Uni",
-     "collègue",
-     "timide"
-    ],
-    "cue": "« À l'époque » : description d'une situation passée → imparfait"
+    "cue": "« Autrefois » + « jamais » : situation habituelle passée → imparfait"
    },
    {
     "id": "avoir.ind.imparfait.r1.12",
@@ -2513,6 +2571,21 @@
      "plage"
     ],
     "cue": "« Quand j'étais ado » : situation passée durable → imparfait"
+   },
+   {
+    "id": "avoir.ind.imparfait.r1.66",
+    "text": "Quand nous étions petits, notre oncle cuisinier ___ toujours un cadeau pour nous.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "notre oncle cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "toujours",
+     "cadeau"
+    ],
+    "cue": "« Quand nous étions petits » + « toujours » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -5106,6 +5179,203 @@
   ],
   "cond.present": [
    {
+    "id": "avoir.cond.present.r4.11",
+    "text": "Au cas où vous n'___ aucune réponse du boulanger, appelez-moi.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "réponse",
+     "boulanger"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.23",
+    "text": "Sans notre congélateur, nous ___ vite un frigo vide, et nous mangerions mal.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "congélateur",
+     "vide"
+    ],
+    "cue": "« Sans notre congélateur » : hypothèse irréelle (« nous mangerions ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r1.01",
+    "text": "Si ma sœur habitait plus près, j'___ vraiment envie de la voir tous les week-ends !",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "vraiment"
+    ],
+    "cue": "« Si » + imparfait (« habitait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.57",
+    "text": "Avec un parcours comme le mien, tu n'___ pas autant de choix, crois-moi.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parcours",
+     "choix"
+    ],
+    "cue": "« Avec un parcours comme le mien » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.50",
+    "text": "Avec une voiture, nos étudiants ___ plus de liberté le week-end ; ils n'en ont pas.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "nos étudiants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "voiture",
+     "étudiant"
+    ],
+    "cue": "« Avec une voiture » : hypothèse irréelle (« ils n'en ont pas ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.39",
+    "text": "Au cas où mon ordinateur n'___ plus de batterie, j'ai imprimé le plan du palais.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "mon ordinateur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ordinateur",
+     "palais"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.59",
+    "text": "Vos parents ont payé l'inscription au concours ; sinon, vous ___ un gros souci d'argent.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "parents",
+     "concours"
+    ],
+    "cue": "« sinon » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.40",
+    "text": "J'___ peur d'une erreur dans ce livre, à ta place.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "J'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "erreur",
+     "livre"
+    ],
+    "cue": "« à ta place » : hypothèse, on se met à la place de l'autre → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r1.13",
+    "text": "Si tu vivais à l'étranger, tu ___ souvent le mal du pays.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "étranger",
+     "souvent"
+    ],
+    "cue": "« Si » + imparfait (« vivais ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.37",
+    "text": "Sans pain ni pâtes, nous ___ vite faim ; heureusement, le placard est plein.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pain",
+     "pâtes"
+    ],
+    "cue": "« Sans pain ni pâtes » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.22",
+    "text": "Au cas où la rencontre n'___ pas lieu cet été, les immigrés seraient prévenus.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "la rencontre",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "rencontre",
+     "été",
+     "immigré"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.60",
+    "text": "Dans une autre vie, vous ___ un cuisinier à domicile et une télé géante.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "cuisinier",
+     "télé"
+    ],
+    "cue": "« Dans une autre vie » : situation imaginée, irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.34",
+    "text": "À sa place, j'___ honte de le dire à mes parents ou à ma grand-mère.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parents",
+     "grand-mère"
+    ],
+    "cue": "« À sa place » : hypothèse, on se met à la place de l'autre → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.61",
+    "text": "Un ami t'a expliqué la démarche ; sinon, tu ___ mille questions sur ton visa en Corée.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "démarche",
+     "Corée"
+    ],
+    "cue": "« sinon » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
+   },
+   {
     "id": "avoir.cond.present.r1.05",
     "text": "Si la mairie donnait plus d'argent, les jeunes du quartier ___ enfin un vrai terrain de sport.",
     "verb": "avoir",
@@ -5118,6 +5388,177 @@
      "argent"
     ],
     "cue": "« Si » + imparfait (« donnait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.38",
+    "text": "Mes amis partent au Japon ; à leur place, nous ___ intérêt à attendre un an.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "Japon",
+     "intérêt"
+    ],
+    "cue": "« à leur place » : hypothèse, on se met à la place des autres → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.29",
+    "text": "Sans la compétence de ce médecin, vous ___ peur du résultat, et nous aussi.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "compétence",
+     "médecin"
+    ],
+    "cue": "« Sans la compétence de ce médecin » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.13",
+    "text": "Le présentateur a expliqué que l'aéroport ___ un nouveau terminal deux ans plus tard.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "l'aéroport",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "aéroport"
+    ],
+    "cue": "« a expliqué que » + « deux ans plus tard » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.42",
+    "text": "Sans ce manteau, j'___ très froid cette nuit, et je tomberais malade.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "manteau",
+     "nuit"
+    ],
+    "cue": "« Sans ce manteau » : hypothèse irréelle (« je tomberais ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.48",
+    "text": "Sans vélo, mes neveux n'___ aucun choix : ils marcheraient deux heures.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "vélo",
+     "neveu",
+     "choix"
+    ],
+    "cue": "« Sans vélo » : hypothèse irréelle (« ils marcheraient ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.08",
+    "text": "Est-ce que le client norvégien nous attendrait, au cas où nous ___ du retard ?",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "client",
+     "norvégien"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.33",
+    "text": "Avec un professeur comme lui, vous ___ vite une autre vision, mais il a démissionné.",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "professeur",
+     "vite",
+     "vision"
+    ],
+    "cue": "« Avec un professeur comme lui » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.21",
+    "text": "Mon voisin a juré que son fils ___ le temps le lendemain.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "son fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "temps"
+    ],
+    "cue": "« le lendemain » : futur vu du passé (« a juré que ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.56",
+    "text": "Dans une autre vie, est-ce que j'___ la compétence pour être présentateur ?",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "compétence",
+     "présentateur"
+    ],
+    "cue": "« Dans une autre vie » : situation imaginée, irréelle → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.47",
+    "text": "Dans un monde idéal, les journalistes ___ encore le temps de vérifier chaque nouvelle, mais non.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "les journalistes",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "nouvelle",
+     "encore"
+    ],
+    "cue": "« Dans un monde idéal » : situation irréelle (« mais non ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.18",
+    "text": "Hier, tu étais fatigué ; au cas où tu ___ sommeil ce soir, le canapé est libre.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hier",
+     "fatigué"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.51",
+    "text": "Heureusement que le chauffage est inclus dans le loyer ; sinon, nous ___ une facture énorme, franchement.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "facture",
+     "franchement"
+    ],
+    "cue": "« sinon » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
    },
    {
     "id": "avoir.cond.present.r1.23",
@@ -5135,6 +5576,34 @@
     "cue": "« S'il » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
    },
    {
+    "id": "avoir.cond.present.r4.62",
+    "text": "Dans une autre vie, j'___ une valise toujours prête et je parlerais toutes les langues.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "valise",
+     "langue"
+    ],
+    "cue": "« Dans une autre vie » : situation imaginée (« je parlerais ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r1.14",
+    "text": "Si on augmentait le salaire, mes collègues ___ plus envie de finir le projet.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "salaire",
+     "projet"
+    ],
+    "cue": "« Si » + imparfait (« augmentait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
     "id": "avoir.cond.present.r1.02.fix",
     "text": "À ma place, tu n'___ pas peur d'ouvrir la porte à un inconnu ?",
     "verb": "avoir",
@@ -5149,18 +5618,151 @@
     "cue": "« À ma place » : situation imaginée, conseil → conditionnel présent"
    },
    {
-    "id": "avoir.cond.present.r1.04",
-    "text": "Si c'était possible, mon mari et moi ___ une petite maison à la campagne.",
+    "id": "avoir.cond.present.r4.35",
+    "text": "Le guide norvégien nous disait que, sans chaussures de marche, nous ___ du retard le lendemain.",
     "verb": "avoir",
     "person": 3,
-    "subject": "mon mari et moi",
+    "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "possible",
-     "campagne"
+     "norvégien",
+     "chaussures",
+     "retard"
     ],
-    "cue": "« Si » + imparfait (« c'était ») : rêve irréalisé → conditionnel présent"
+    "cue": "« le lendemain » : futur vu du passé (« disait que ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.54",
+    "text": "Hier, j'ai payé le loyer de mon frère ; autrement, il ___ des problèmes avec son propriétaire.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "hier",
+     "loyer",
+     "frère"
+    ],
+    "cue": "« autrement » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.27",
+    "text": "Je n'___ jamais l'idée de couper ce chêne, à ta place.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "idée",
+     "chêne",
+     "jamais"
+    ],
+    "cue": "« à ta place » : hypothèse, on se met à la place de l'autre → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.24",
+    "text": "Est-ce que tu ferais du thé, au cas où les invités ___ froid dimanche ?",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "les invités",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "dimanche",
+     "thé"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.44",
+    "text": "Heureusement que la mer est proche ; sinon, tu ___ déjà trop chaud.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mer",
+     "proche",
+     "déjà"
+    ],
+    "cue": "« sinon » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.14",
+    "text": "Avec une télé dans la cuisine, nous ___ toujours du bruit, ce serait insupportable !",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "télé",
+     "cuisine",
+     "bruit"
+    ],
+    "cue": "« Avec une télé dans la cuisine » : hypothèse (« ce serait ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.25",
+    "text": "Ma sœur a promis que mon frère ___ rendez-vous avec le présentateur le lendemain.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "présentateur",
+     "rendez-vous"
+    ],
+    "cue": "« le lendemain » : futur vu du passé (« a promis que ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.41",
+    "text": "Pour rien au monde, je n'___ envie d'un déménagement en Corée en plein hiver.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "déménagement",
+     "Corée"
+    ],
+    "cue": "« Pour rien au monde » : situation imaginée, refus catégorique → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.19",
+    "text": "On a promis aux étudiants que, le printemps suivant, ils ___ un ordinateur neuf.",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "étudiant",
+     "printemps",
+     "ordinateur"
+    ],
+    "cue": "« le printemps suivant » : futur vu du passé (« a promis ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.58",
+    "text": "Ta grand-mère t'a prêté son téléphone ; sinon, tu ___ peur de rentrer seul ce soir.",
+    "verb": "avoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-mère",
+     "téléphone"
+    ],
+    "cue": "« sinon » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
    },
    {
     "id": "avoir.cond.present.r1.21",
@@ -5178,32 +5780,102 @@
     "cue": "« Si » + imparfait (« renforciez ») : hypothèse → conditionnel présent"
    },
    {
-    "id": "avoir.cond.present.r1.12",
-    "text": "Si je déménageais près du lac, j'___ un grand parc pour courir le matin.",
+    "id": "avoir.cond.present.r4.55",
+    "text": "Léo regarde la télé avec des écouteurs ; autrement, sa voisine ___ raison de se plaindre.",
+    "verb": "avoir",
+    "person": 2,
+    "subject": "sa voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "télé",
+     "écouteurs"
+    ],
+    "cue": "« autrement » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.04",
+    "text": "Avec un meilleur salaire, j'___ une baignoire, mais je gagne à peine le SMIC.",
     "verb": "avoir",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "lac",
-     "parc"
+     "salaire",
+     "baignoire"
     ],
-    "cue": "« Si » + imparfait (« déménageais ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« Avec un meilleur salaire » : hypothèse contraire à la réalité → conditionnel présent"
    },
    {
-    "id": "avoir.cond.present.r1.07",
-    "text": "Si Julie apprenait notre secret, elle ___ sûrement envie de venir à la fête.",
+    "id": "avoir.cond.present.r4.45",
+    "text": "Heureusement qu'on a de la soupe ; sinon, nous ___ très faim en haut de la montagne.",
+    "verb": "avoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soupe",
+     "montagne"
+    ],
+    "cue": "« sinon » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r1.17",
+    "text": "Si on fermait le marché, est-ce que les commerçants ___ un autre bâtiment ?",
+    "verb": "avoir",
+    "person": 5,
+    "subject": "les commerçants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "marché",
+     "bâtiment"
+    ],
+    "cue": "« Si » + imparfait (« fermait ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.52",
+    "text": "Avec un petit boulanger à côté, vous ___ du pain frais, mais vous habitez loin !",
+    "verb": "avoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "petit",
+     "boulanger"
+    ],
+    "cue": "« Avec un petit boulanger à côté » : hypothèse irréelle (« mais ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.32",
+    "text": "Notre fille a dit que l'été suivant, elle ___ assez d'argent pour voyager.",
     "verb": "avoir",
     "person": 2,
     "subject": "elle",
     "gender": "f",
     "number": "s",
     "lemmas": [
-     "secret",
-     "fête"
+     "fille",
+     "argent"
     ],
-    "cue": "« Si » + imparfait (« apprenait ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« l'été suivant » : futur vu du passé (« a dit que ») → conditionnel présent"
+   },
+   {
+    "id": "avoir.cond.present.r4.43",
+    "text": "Dans une autre vie, j'___ un travail à l'étranger et une chambre avec vue sur la mer.",
+    "verb": "avoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "travail",
+     "chambre"
+    ],
+    "cue": "« Dans une autre vie » : situation imaginée, irréelle → conditionnel présent"
    },
    {
     "id": "avoir.cond.present.r1.06",
@@ -5221,32 +5893,19 @@
     "cue": "« Si » + imparfait (« réservait ») : hypothèse → conditionnel présent"
    },
    {
-    "id": "avoir.cond.present.r1.03",
-    "text": "Si le concert était annulé demain, nous ___ enfin une soirée tranquille.",
+    "id": "avoir.cond.present.r4.53",
+    "text": "Heureusement que notre travail est terminé ; sinon, la réunion ___ lieu samedi matin.",
     "verb": "avoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "concert",
-     "demain"
-    ],
-    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "avoir.cond.present.r1.01",
-    "text": "Si ma sœur habitait plus près, j'___ vraiment envie de la voir tous les week-ends !",
-    "verb": "avoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
+    "person": 2,
+    "subject": "la réunion",
+    "gender": "f",
     "number": "s",
     "lemmas": [
-     "sœur",
-     "vraiment"
+     "travail",
+     "réunion",
+     "samedi"
     ],
-    "cue": "« Si » + imparfait (« habitait ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« sinon » : ce qui arriverait sans cette condition (irréel) → conditionnel présent"
    }
   ]
  }

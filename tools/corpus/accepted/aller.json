@@ -865,19 +865,218 @@
   ],
   "ind.pc": [
    {
-    "id": "aller.ind.pc.r1.56",
-    "text": "Il y a deux ans, mes frères ___ au Japon et ont adoré le thé.",
+    "id": "aller.ind.pc.r1.21",
+    "text": "Dimanche dernier, les gens de notre pays ___ voter en masse.",
     "verb": "aller",
     "person": 5,
-    "subject": "mes frères",
+    "subject": "les gens de notre pays",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "frère",
-     "Japon",
-     "thé"
+     "gens",
+     "pays"
     ],
-    "cue": "« Il y a deux ans » : action située dans le passé → passé composé"
+    "cue": "« Dimanche dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.05",
+    "text": "Le week-end dernier, vous ___ au restaurant ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "week-end",
+     "restaurant"
+    ],
+    "cue": "« Le week-end dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.23",
+    "text": "Hier matin, le boulanger ___ à l'école chercher sa fille avant d'ouvrir.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le boulanger",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "boulanger",
+     "école"
+    ],
+    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.08",
+    "text": "Hier soir, tu ___ acheter du pain alors que tu étais fatigué ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "pain",
+     "fatigué"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.14",
+    "text": "Jeudi dernier, je ___ à la mer à vélo avec mon frère, trop bien !",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mer",
+     "vélo",
+     "frère"
+    ],
+    "cue": "« Jeudi dernier » : action terminée à une date passée → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.39",
+    "text": "Il y a trois ans, nous ___ au Japon en avion, sans aucun problème.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "avion",
+     "problème"
+    ],
+    "cue": "« Il y a trois ans » : action située dans le passé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r2.12",
+    "text": "Est-ce que vous ___ voir l'appartement lundi dernier, avant le mariage de Sophie ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "appartement",
+     "lundi",
+     "mariage"
+    ],
+    "cue": "« lundi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.57",
+    "text": "Faute d'argent, Karim n'___ qu'une seule fois au restaurant l'hiver dernier.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Karim",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "argent",
+     "hiver"
+    ],
+    "cue": "« l'hiver dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.12",
+    "text": "Dimanche dernier, tu ___ au musée avec ton voisin, c'était sympa ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "musée",
+     "voisin"
+    ],
+    "cue": "« Dimanche dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.21",
+    "text": "Ce matin, Samir et Inès ___ chez le boulanger de la rue, puis au marché.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "Samir et Inès",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "boulanger",
+     "rue"
+    ],
+    "cue": "« Ce matin » : suite d'actions terminées → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.69",
+    "text": "Hier, je ___ écouter de la musique chez mon cousin.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "musique",
+     "cousin"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.13",
+    "text": "Hier soir, vous ___ chercher votre fille au club sportif ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fille",
+     "sportif"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.05",
+    "text": "Il faisait chaud, et soudain Inès ___ au puits chercher de l'eau.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "chaud",
+     "puits"
+    ],
+    "cue": "« soudain » : changement brusque, événement passé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.11",
+    "text": "L'an dernier, tu ___ voir ton fils à l'étranger : quelle bonne idée !",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "idée",
+     "étranger"
+    ],
+    "cue": "« L'an dernier » : action terminée à une date passée → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.34",
+    "text": "Jeudi dernier, les employés du bureau ___ à l'anniversaire du chef.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les employés du bureau",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "bureau",
+     "anniversaire",
+     "chef"
+    ],
+    "cue": "« Jeudi dernier » : action terminée à un moment précis → passé composé"
    },
    {
     "id": "aller.ind.pc.r1.49",
@@ -895,75 +1094,32 @@
     "cue": "« Hier » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "aller.ind.pc.r1.63",
-    "text": "Vendredi dernier, nous ___ à la fête de Léo même si nous étions très fatigués.",
-    "verb": "aller",
-    "person": 3,
-    "subject": "nous",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "fête",
-     "fatigué"
-    ],
-    "cue": "« Vendredi dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.61",
-    "text": "T'as vu ? Ma mère ___ au bureau malgré sa grippe, la semaine dernière !",
-    "verb": "aller",
-    "person": 2,
-    "subject": "ma mère",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "mère",
-     "bureau"
-    ],
-    "cue": "« la semaine dernière » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r3.12",
-    "text": "Dimanche dernier, tu ___ au musée avec ton voisin, c'était sympa ?",
-    "verb": "aller",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "musée",
-     "voisin"
-    ],
-    "cue": "« Dimanche dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.59",
-    "text": "Mardi dernier, les gens du quartier ___ à la réunion pour parler du projet.",
-    "verb": "aller",
-    "person": 5,
-    "subject": "les gens du quartier",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "gens",
-     "réunion",
-     "projet"
-    ],
-    "cue": "« Mardi dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r3.05",
-    "text": "Le week-end dernier, vous ___ au restaurant ?",
+    "id": "aller.ind.pc.r2.11",
+    "text": "Samedi dernier, Tom et toi ___ à l'hôpital, puis au cinéma voir un film.",
     "verb": "aller",
     "person": 4,
-    "subject": "vous",
+    "subject": "Tom et toi",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "week-end",
-     "restaurant"
+     "hôpital",
+     "film"
     ],
-    "cue": "« Le week-end dernier » : action terminée à un moment précis → passé composé"
+    "cue": "« Samedi dernier » + « puis » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.02",
+    "text": "Hier soir, le gardien de l'immeuble ___ à la réunion, puis il est rentré.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le gardien de l'immeuble",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "réunion"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
    },
    {
     "id": "aller.ind.pc.r1.46",
@@ -978,6 +1134,135 @@
      "lac"
     ],
     "cue": "« Dès que nous avons reçu » : événement passé qui suit un autre événement passé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.47",
+    "text": "Le mois dernier, trois chômeurs ___ en Corée pour chercher du travail.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "trois chômeurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "mois",
+     "chômeur",
+     "Corée"
+    ],
+    "cue": "« Le mois dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.12",
+    "text": "Alors, tu ___ en randonnée avec ton frère hier, malgré le froid ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "randonnée",
+     "frère",
+     "froid"
+    ],
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r2.03",
+    "text": "Hier matin, Karim et toi ___ chercher de la crème pour votre fils malade.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "crème",
+     "malade"
+    ],
+    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.06",
+    "text": "La semaine dernière, je ___ au département des achats pour présenter mon projet.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "semaine",
+     "département",
+     "projet"
+    ],
+    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.42",
+    "text": "Ma sœur n'___ qu'une fois en Hongrie, en 2019.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "Hongrie"
+    ],
+    "cue": "« en 2019 » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.22",
+    "text": "Le mois dernier, nous ___ voir un vieux modèle de moto chez un collectionneur.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "vieux",
+     "modèle"
+    ],
+    "cue": "« Le mois dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r3.03",
+    "text": "Hier soir, tu ___ seul à la station ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "station"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.25",
+    "text": "Hier matin, vous ___ à la gare acheter les billets pour dimanche ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "billet",
+     "dimanche"
+    ],
+    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.38",
+    "text": "Hier, je ___ payer mon loyer, puis je suis rentrée en trottinette.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "loyer",
+     "trottinette"
+    ],
+    "cue": "« Hier » : suite d'actions terminées dans le passé → passé composé"
    },
    {
     "id": "aller.ind.pc.r1.33",
@@ -995,6 +1280,50 @@
     "cue": "« Hier après-midi » : action terminée à un moment précis → passé composé"
    },
    {
+    "id": "aller.ind.pc.r1.63",
+    "text": "Vendredi dernier, nous ___ à la fête de Léo même si nous étions très fatigués.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fête",
+     "fatigué"
+    ],
+    "cue": "« Vendredi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.70",
+    "text": "L'été dernier, tu ___ en forêt à vélo et tu as perdu ton téléphone ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "forêt",
+     "vélo",
+     "téléphone"
+    ],
+    "cue": "« L'été dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.40",
+    "text": "Hier soir, vous ___ à l'anniversaire de Jo, ou vous avez regardé la télé ?",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "soir",
+     "anniversaire",
+     "télé"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
     "id": "aller.ind.pc.r1.55",
     "text": "Hier, je ___ chercher ma nièce à la station.",
     "verb": "aller",
@@ -1009,58 +1338,101 @@
     "cue": "« Hier » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "aller.ind.pc.r1.21",
-    "text": "Dimanche dernier, les gens de notre pays ___ voter en masse.",
+    "id": "aller.ind.pc.r1.56",
+    "text": "Il y a deux ans, mes frères ___ au Japon et ont adoré le thé.",
     "verb": "aller",
     "person": 5,
-    "subject": "les gens de notre pays",
+    "subject": "mes frères",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "gens",
-     "pays"
+     "frère",
+     "Japon",
+     "thé"
     ],
-    "cue": "« Dimanche dernier » : action terminée à un moment précis → passé composé"
+    "cue": "« Il y a deux ans » : action située dans le passé → passé composé"
    },
    {
-    "id": "aller.ind.pc.r1.36",
-    "text": "La semaine dernière, vous ___ à la fête, et les photos sont superbes.",
+    "id": "aller.ind.pc.r4.06",
+    "text": "Hier matin, nous ___ à la bibliothèque, puis au magasin.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bibliothèque",
+     "magasin"
+    ],
+    "cue": "« Hier matin » : suite d'actions terminées → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.61",
+    "text": "T'as vu ? Ma mère ___ au bureau malgré sa grippe, la semaine dernière !",
+    "verb": "aller",
+    "person": 2,
+    "subject": "ma mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "bureau"
+    ],
+    "cue": "« la semaine dernière » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.16",
+    "text": "En juin dernier, vous ___ en Hongrie avec votre chef, non ?",
     "verb": "aller",
     "person": 4,
     "subject": "vous",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "fête",
-     "photo"
+     "Hongrie",
+     "chef"
     ],
-    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
+    "cue": "« En juin dernier » : voyage terminé à une date passée → passé composé"
    },
    {
-    "id": "aller.ind.pc.r3.08",
-    "text": "Le mois dernier, tu n'___ qu'une fois au lac, parce qu'il pleuvait souvent.",
+    "id": "aller.ind.pc.r1.07",
+    "text": "L'année dernière, je ___ trois fois chez ma famille en Bretagne.",
     "verb": "aller",
-    "person": 1,
-    "subject": "tu",
+    "person": 0,
+    "subject": "je",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "mois",
-     "lac"
+     "année",
+     "famille"
     ],
-    "cue": "« Le mois dernier » + « qu'une fois » : nombre de fois précis → passé composé"
+    "cue": "« L'année dernière » : événements comptés dans le passé → passé composé"
    },
    {
-    "id": "aller.ind.pc.r1.02",
-    "text": "Hier soir, le gardien de l'immeuble ___ à la réunion, puis il est rentré.",
+    "id": "aller.ind.pc.r4.12",
+    "text": "Mardi dernier, les présentateurs ___ au salon du livre, puis ils ont dîné ensemble.",
     "verb": "aller",
-    "person": 2,
-    "subject": "le gardien de l'immeuble",
+    "person": 5,
+    "subject": "les présentateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "livre"
+    ],
+    "cue": "« Mardi dernier » : suite d'actions terminées → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.01",
+    "text": "Hier soir, tu ___ dans ta chambre sans dire bonsoir à personne.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "gardien",
-     "réunion"
+     "soir",
+     "chambre"
     ],
     "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
    },
@@ -1079,75 +1451,18 @@
     "cue": "« Hier » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "aller.ind.pc.r1.07",
-    "text": "L'année dernière, je ___ trois fois chez ma famille en Bretagne.",
-    "verb": "aller",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "année",
-     "famille"
-    ],
-    "cue": "« L'année dernière » : événements comptés dans le passé → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.25",
-    "text": "Hier matin, vous ___ à la gare acheter les billets pour dimanche ?",
+    "id": "aller.ind.pc.r1.36",
+    "text": "La semaine dernière, vous ___ à la fête, et les photos sont superbes.",
     "verb": "aller",
     "person": 4,
     "subject": "vous",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "billet",
-     "dimanche"
+     "fête",
+     "photo"
     ],
-    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.70",
-    "text": "L'été dernier, tu ___ en forêt à vélo et tu as perdu ton téléphone ?",
-    "verb": "aller",
-    "person": 1,
-    "subject": "tu",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "forêt",
-     "vélo",
-     "téléphone"
-    ],
-    "cue": "« L'été dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.57",
-    "text": "Faute d'argent, Karim n'___ qu'une seule fois au restaurant l'hiver dernier.",
-    "verb": "aller",
-    "person": 2,
-    "subject": "Karim",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "argent",
-     "hiver"
-    ],
-    "cue": "« l'hiver dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.44",
-    "text": "Hier, nos voisins ___ chez des amis.",
-    "verb": "aller",
-    "person": 5,
-    "subject": "nos voisins",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "voisin",
-     "ami"
-    ],
-    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
    },
    {
     "id": "aller.ind.pc.r2.20",
@@ -1165,263 +1480,6 @@
     "cue": "« L'an dernier » : événement daté et terminé → passé composé"
    },
    {
-    "id": "aller.ind.pc.r3.13",
-    "text": "Hier soir, vous ___ chercher votre fille au club sportif ?",
-    "verb": "aller",
-    "person": 4,
-    "subject": "vous",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "fille",
-     "sportif"
-    ],
-    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.19",
-    "text": "Lundi dernier, nous ___ à notre rendez-vous en train.",
-    "verb": "aller",
-    "person": 3,
-    "subject": "nous",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "lundi",
-     "rendez-vous",
-     "train"
-    ],
-    "cue": "« Lundi dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.23",
-    "text": "Hier matin, le boulanger ___ à l'école chercher sa fille avant d'ouvrir.",
-    "verb": "aller",
-    "person": 2,
-    "subject": "le boulanger",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "boulanger",
-     "école"
-    ],
-    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.34",
-    "text": "Jeudi dernier, les employés du bureau ___ à l'anniversaire du chef.",
-    "verb": "aller",
-    "person": 5,
-    "subject": "les employés du bureau",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "bureau",
-     "anniversaire",
-     "chef"
-    ],
-    "cue": "« Jeudi dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.38",
-    "text": "Hier, je ___ payer mon loyer, puis je suis rentrée en trottinette.",
-    "verb": "aller",
-    "person": 0,
-    "subject": "je",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "loyer",
-     "trottinette"
-    ],
-    "cue": "« Hier » : suite d'actions terminées dans le passé → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r3.03",
-    "text": "Hier soir, tu ___ seul à la station ?",
-    "verb": "aller",
-    "person": 1,
-    "subject": "tu",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "seul",
-     "station"
-    ],
-    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r2.11",
-    "text": "Samedi dernier, Tom et toi ___ à l'hôpital, puis au cinéma voir un film.",
-    "verb": "aller",
-    "person": 4,
-    "subject": "Tom et toi",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "hôpital",
-     "film"
-    ],
-    "cue": "« Samedi dernier » + « puis » : suite d'événements passés → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.39",
-    "text": "Il y a trois ans, nous ___ au Japon en avion, sans aucun problème.",
-    "verb": "aller",
-    "person": 3,
-    "subject": "nous",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "avion",
-     "problème"
-    ],
-    "cue": "« Il y a trois ans » : action située dans le passé → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.42",
-    "text": "Ma sœur n'___ qu'une fois en Hongrie, en 2019.",
-    "verb": "aller",
-    "person": 2,
-    "subject": "ma sœur",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "sœur",
-     "Hongrie"
-    ],
-    "cue": "« en 2019 » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.47",
-    "text": "Le mois dernier, trois chômeurs ___ en Corée pour chercher du travail.",
-    "verb": "aller",
-    "person": 5,
-    "subject": "trois chômeurs",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "mois",
-     "chômeur",
-     "Corée"
-    ],
-    "cue": "« Le mois dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.01",
-    "text": "Hier soir, tu ___ dans ta chambre sans dire bonsoir à personne.",
-    "verb": "aller",
-    "person": 1,
-    "subject": "tu",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "soir",
-     "chambre"
-    ],
-    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r2.03",
-    "text": "Hier matin, Karim et toi ___ chercher de la crème pour votre fils malade.",
-    "verb": "aller",
-    "person": 4,
-    "subject": "Karim et toi",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "crème",
-     "malade"
-    ],
-    "cue": "« Hier matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.04",
-    "text": "Pour le projet, je ne ___ qu'une fois chez eux, mardi dernier, en voiture.",
-    "verb": "aller",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "projet",
-     "voiture"
-    ],
-    "cue": "« mardi dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.06",
-    "text": "Eh ben, hier, mon frère ___ à la plage et il a eu chaud !",
-    "verb": "aller",
-    "person": 2,
-    "subject": "mon frère",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "plage",
-     "chaud"
-    ],
-    "cue": "« hier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.22",
-    "text": "Le mois dernier, nous ___ voir un vieux modèle de moto chez un collectionneur.",
-    "verb": "aller",
-    "person": 3,
-    "subject": "nous",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "vieux",
-     "modèle"
-    ],
-    "cue": "« Le mois dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.08",
-    "text": "Hier soir, tu ___ acheter du pain alors que tu étais fatigué ?",
-    "verb": "aller",
-    "person": 1,
-    "subject": "tu",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "pain",
-     "fatigué"
-    ],
-    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r2.12",
-    "text": "Est-ce que vous ___ voir l'appartement lundi dernier, avant le mariage de Sophie ?",
-    "verb": "aller",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "appartement",
-     "lundi",
-     "mariage"
-    ],
-    "cue": "« lundi dernier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r3.06",
-    "text": "La semaine dernière, je ___ au département des achats pour présenter mon projet.",
-    "verb": "aller",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "semaine",
-     "département",
-     "projet"
-    ],
-    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
-   },
-   {
     "id": "aller.ind.pc.r1.11",
     "text": "Samedi dernier, Inès et Yanis ___ ensemble à la mosquée du quartier.",
     "verb": "aller",
@@ -1435,6 +1493,21 @@
      "mosquée"
     ],
     "cue": "« Samedi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.13",
+    "text": "Hier soir, l'étudiant ___ à l'anniversaire de son ami, puis il est rentré tard.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "l'étudiant",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "étudiant",
+     "anniversaire",
+     "ami"
+    ],
+    "cue": "« Hier soir » : suite d'actions terminées → passé composé"
    },
    {
     "id": "aller.ind.pc.r1.20",
@@ -1451,34 +1524,46 @@
     "cue": "« Hier » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "aller.ind.pc.r1.40",
-    "text": "Hier soir, vous ___ à l'anniversaire de Jo, ou vous avez regardé la télé ?",
-    "verb": "aller",
-    "person": 4,
-    "subject": "vous",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "soir",
-     "anniversaire",
-     "télé"
-    ],
-    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "aller.ind.pc.r1.12",
-    "text": "Alors, tu ___ en randonnée avec ton frère hier, malgré le froid ?",
+    "id": "aller.ind.pc.r3.08",
+    "text": "Le mois dernier, tu n'___ qu'une fois au lac, parce qu'il pleuvait souvent.",
     "verb": "aller",
     "person": 1,
     "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mois",
+     "lac"
+    ],
+    "cue": "« Le mois dernier » + « qu'une fois » : nombre de fois précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.04",
+    "text": "Pour le projet, je ne ___ qu'une fois chez eux, mardi dernier, en voiture.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "projet",
+     "voiture"
+    ],
+    "cue": "« mardi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.22",
+    "text": "Il y a une heure, le fils de ma voisine ___ jouer près d'un arbre.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "le fils de ma voisine",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "randonnée",
-     "frère",
-     "froid"
+     "fils",
+     "arbre"
     ],
-    "cue": "« hier » : action terminée à un moment précis → passé composé"
+    "cue": "« Il y a une heure » : action terminée à un moment précis → passé composé"
    },
    {
     "id": "aller.ind.pc.r1.05",
@@ -1493,6 +1578,79 @@
      "retard"
     ],
     "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.01",
+    "text": "Une fois, nous ___ ensemble à un stage de vin en Bourgogne.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "stage",
+     "vin",
+     "ensemble"
+    ],
+    "cue": "« Une fois » : événement unique et terminé → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r4.20",
+    "text": "Le mois dernier, mes neveux ___ à leur premier rendez-vous chez le dentiste.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "neveu",
+     "rendez-vous"
+    ],
+    "cue": "« Le mois dernier » : action terminée à une date passée → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.06",
+    "text": "Eh ben, hier, mon frère ___ à la plage et il a eu chaud !",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "plage",
+     "chaud"
+    ],
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.59",
+    "text": "Mardi dernier, les gens du quartier ___ à la réunion pour parler du projet.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les gens du quartier",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gens",
+     "réunion",
+     "projet"
+    ],
+    "cue": "« Mardi dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "aller.ind.pc.r1.19",
+    "text": "Lundi dernier, nous ___ à notre rendez-vous en train.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "lundi",
+     "rendez-vous",
+     "train"
+    ],
+    "cue": "« Lundi dernier » : action terminée à un moment précis → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -4880,76 +5038,46 @@
   ],
   "cond.present": [
    {
-    "id": "aller.cond.present.r1.64",
-    "text": "Emporte un livre, au cas où tu ___ chez ton voisin et devrais attendre.",
+    "id": "aller.cond.present.r1.11",
+    "text": "Est-ce que les infirmiers ___ travailler en Hongrie si on les payait mieux ?",
     "verb": "aller",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "livre",
-     "voisin"
-    ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.51",
-    "text": "Si le parcours était plus facile, Inès ___ plus souvent courir dans ce quartier.",
-    "verb": "aller",
-    "person": 2,
-    "subject": "Inès",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "parcours",
-     "souvent",
-     "quartier"
-    ],
-    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.04",
-    "text": "S'il faisait beau ce soir, nous ___ à vélo.",
-    "verb": "aller",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
+    "person": 5,
+    "subject": "les infirmiers",
+    "gender": "m",
     "number": "p",
     "lemmas": [
-     "vélo",
-     "soir"
+     "infirmier",
+     "Hongrie"
     ],
-    "cue": "« S'il » + imparfait (« faisait ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« si » + imparfait (« payait ») : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "aller.cond.present.r1.67",
-    "text": "À ta place, j'___ parler au professeur de ton avenir.",
+    "id": "aller.cond.present.r1.18",
+    "text": "Au travail, j'ai annoncé que j'___ au Japon le mois suivant.",
     "verb": "aller",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "professeur",
-     "avenir"
+     "travail",
+     "Japon"
     ],
-    "cue": "« À ta place » : situation imaginée, conseil → conditionnel présent"
+    "cue": "« j'ai annoncé » + « le mois suivant » : futur vu du passé → conditionnel présent"
    },
    {
-    "id": "aller.cond.present.r1.20",
-    "text": "Dis, tes amis ___ voir ce match s'ils étaient libres samedi ?",
+    "id": "aller.cond.present.r4.37",
+    "text": "Sans ce rendez-vous, vous n'___ pas à l'entretien : le patron l'a organisé.",
     "verb": "aller",
-    "person": 5,
-    "subject": "tes amis",
-    "gender": "m",
-    "number": "p",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
     "lemmas": [
-     "ami",
-     "match",
-     "libre"
+     "rendez-vous",
+     "entretien"
     ],
-    "cue": "« s'ils » + imparfait (« étaient ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« Sans ce rendez-vous » : situation irréelle → conditionnel présent"
    },
    {
     "id": "aller.cond.present.r1.55",
@@ -4964,6 +5092,34 @@
      "déménagement"
     ],
     "cue": "« À ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.06",
+    "text": "Avec un meilleur salaire, nous ___ plus souvent à la montagne.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "salaire",
+     "montagne"
+    ],
+    "cue": "« Avec un meilleur salaire » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.24",
+    "text": "Le maire a annoncé que les adolescents ___ au concert gratuitement dès l'année suivante.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "concert"
+    ],
+    "cue": "« a annoncé que » + « l'année suivante » : futur vu du passé → conditionnel présent"
    },
    {
     "id": "aller.cond.present.r1.07",
@@ -4981,21 +5137,6 @@
     "cue": "« Si » + imparfait (« démarrait ») : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "aller.cond.present.r1.28",
-    "text": "Garde cette lettre, au cas où nous ___ voir ma sœur en Corée.",
-    "verb": "aller",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "lettre",
-     "sœur",
-     "Corée"
-    ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
     "id": "aller.cond.present.r1.13",
     "text": "À ta place, j'___ proposer cette solution au programmeur.",
     "verb": "aller",
@@ -5010,20 +5151,6 @@
     "cue": "« À ta place » : situation imaginée, conseil → conditionnel présent"
    },
    {
-    "id": "aller.cond.present.r1.24",
-    "text": "Le maire a annoncé que les adolescents ___ au concert gratuitement dès l'année suivante.",
-    "verb": "aller",
-    "person": 5,
-    "subject": "les adolescents",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "adolescent",
-     "concert"
-    ],
-    "cue": "« a annoncé que » + « l'année suivante » : futur vu du passé → conditionnel présent"
-   },
-   {
     "id": "aller.cond.present.r1.05",
     "text": "Franchement, à ma place, vous ___ au mariage avec ces chaussures ?",
     "verb": "aller",
@@ -5036,6 +5163,234 @@
      "chaussures"
     ],
     "cue": "« à ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.19",
+    "text": "Dans un monde idéal, nous ___ voir tous les matchs en Hongrie, mais on travaille.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "match",
+     "Hongrie"
+    ],
+    "cue": "« Dans un monde idéal » : souhait irréel → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.08",
+    "text": "Sans mon conseil, tu ___ encore plus mal, malade comme tu es.",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conseil",
+     "malade"
+    ],
+    "cue": "« Sans » + nom : condition contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.15",
+    "text": "Hier, Anna a dit qu'elle ___ à l'anniversaire de Tom si son rendez-vous finissait tôt.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "anniversaire",
+     "rendez-vous"
+    ],
+    "cue": "« a dit qu' » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.39",
+    "text": "Moi, à ta place, j'___ voir le gardien du domaine tout de suite !",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "domaine"
+    ],
+    "cue": "« à ta place » : situation imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.13",
+    "text": "Heureusement que vos neveux insistent : autrement, vous n'___ jamais au palais en été.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "neveu",
+     "palais",
+     "été"
+    ],
+    "cue": "« autrement » : sinon, situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.03",
+    "text": "Garde un cadeau, au cas où nous ___ à la fête de Lucie.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cadeau",
+     "fête"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.15",
+    "text": "Si tu pouvais choisir, tu ___ habiter dans un village près de la plage ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "village",
+     "plage"
+    ],
+    "cue": "« Si » + imparfait (« pouvais ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.41",
+    "text": "Dans un monde idéal, mon directeur ___ à la rencontre de ses employés tous les matins.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "mon directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "rencontre"
+    ],
+    "cue": "« Dans un monde idéal » : souhait irréel → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.08",
+    "text": "À ta place, j'___ au Japon avant que le prix des billets augmente.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Japon",
+     "prix"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.35",
+    "text": "Avec un nouveau visa, vous ___ voir ce pays au printemps, mais l'attente est longue, hélas.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "nouveau",
+     "pays",
+     "printemps"
+    ],
+    "cue": "« Avec un nouveau visa » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.20",
+    "text": "Dis, tes amis ___ voir ce match s'ils étaient libres samedi ?",
+    "verb": "aller",
+    "person": 5,
+    "subject": "tes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "match",
+     "libre"
+    ],
+    "cue": "« s'ils » + imparfait (« étaient ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.09",
+    "text": "Si le gardien était d'accord, mon équipe et moi ___ visiter l'usine d'acier.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "mon équipe et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "équipe",
+     "acier"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.14",
+    "text": "À ma place, est-ce que tu ___ goûter le vin de ce chef ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vin",
+     "chef"
+    ],
+    "cue": "« À ma place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.67",
+    "text": "À ta place, j'___ parler au professeur de ton avenir.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "professeur",
+     "avenir"
+    ],
+    "cue": "« À ta place » : situation imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.31",
+    "text": "Réservez une table, au cas où vous ___ au restaurant avec votre mari.",
+    "verb": "aller",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "restaurant",
+     "mari"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.27",
+    "text": "Sans cette rencontre, ils n'___ pas à l'étranger.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "rencontre",
+     "étranger"
+    ],
+    "cue": "« Sans cette rencontre » : situation irréelle → conditionnel présent"
    },
    {
     "id": "aller.cond.present.r1.36",
@@ -5053,131 +5408,18 @@
     "cue": "« Si » + imparfait (« avait ») : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "aller.cond.present.r1.03",
-    "text": "Garde un cadeau, au cas où nous ___ à la fête de Lucie.",
-    "verb": "aller",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "cadeau",
-     "fête"
-    ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.18",
-    "text": "Au travail, j'ai annoncé que j'___ au Japon le mois suivant.",
-    "verb": "aller",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "travail",
-     "Japon"
-    ],
-    "cue": "« j'ai annoncé » + « le mois suivant » : futur vu du passé → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.08",
-    "text": "Sans mon conseil, tu ___ encore plus mal, malade comme tu es.",
+    "id": "aller.cond.present.r4.34",
+    "text": "Heureusement que ton voisin t'emmène : autrement, tu n'___ jamais à ce match.",
     "verb": "aller",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "conseil",
-     "malade"
+     "voisin",
+     "match"
     ],
-    "cue": "« Sans » + nom : condition contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.11",
-    "text": "Est-ce que les infirmiers ___ travailler en Hongrie si on les payait mieux ?",
-    "verb": "aller",
-    "person": 5,
-    "subject": "les infirmiers",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "infirmier",
-     "Hongrie"
-    ],
-    "cue": "« si » + imparfait (« payait ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.31",
-    "text": "Réservez une table, au cas où vous ___ au restaurant avec votre mari.",
-    "verb": "aller",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "restaurant",
-     "mari"
-    ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.39",
-    "text": "Moi, à ta place, j'___ voir le gardien du domaine tout de suite !",
-    "verb": "aller",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "gardien",
-     "domaine"
-    ],
-    "cue": "« à ta place » : situation imaginée, conseil → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.33",
-    "text": "Sans ce prêt, Fatou n'___ jamais dans un hôpital privé.",
-    "verb": "aller",
-    "person": 2,
-    "subject": "Fatou",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "prêt",
-     "hôpital",
-     "jamais"
-    ],
-    "cue": "« Sans » + nom : condition contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.15",
-    "text": "Si tu pouvais choisir, tu ___ habiter dans un village près de la plage ?",
-    "verb": "aller",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "village",
-     "plage"
-    ],
-    "cue": "« Si » + imparfait (« pouvais ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "aller.cond.present.r1.10",
-    "text": "Garde des pâtes, au cas où mes neveux ___ chez toi en rentrant.",
-    "verb": "aller",
-    "person": 5,
-    "subject": "mes neveux",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "pâtes",
-     "neveu"
-    ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+    "cue": "« autrement » : sinon, situation irréelle → conditionnel présent"
    },
    {
     "id": "aller.cond.present.r1.69",
@@ -5208,19 +5450,90 @@
     "cue": "« Sans » + nom : condition contraire à la réalité → conditionnel présent"
    },
    {
-    "id": "aller.cond.present.r1.09",
-    "text": "Si le gardien était d'accord, mon équipe et moi ___ visiter l'usine d'acier.",
+    "id": "aller.cond.present.r4.12",
+    "text": "J'ai acheté un cadeau au cas où mes proches ___ à la fête.",
     "verb": "aller",
-    "person": 3,
-    "subject": "mon équipe et moi",
+    "person": 5,
+    "subject": "mes proches",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "gardien",
-     "équipe",
-     "acier"
+     "cadeau",
+     "proche"
     ],
-    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« au cas où » : éventualité possible → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.04",
+    "text": "S'il faisait beau ce soir, nous ___ à vélo.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vélo",
+     "soir"
+    ],
+    "cue": "« S'il » + imparfait (« faisait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.02",
+    "text": "À ma place, est-ce que tu ___ à la plage cet été avec Tom ?",
+    "verb": "aller",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "plage",
+     "été"
+    ],
+    "cue": "« À ma place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.21",
+    "text": "Sans mon neveu, je n'___ jamais en Corée à l'automne.",
+    "verb": "aller",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "neveu",
+     "Corée",
+     "automne"
+    ],
+    "cue": "« Sans mon neveu » : situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.39",
+    "text": "Mon frère prend le métro maintenant ; autrement, il ___ à l'aéroport en voiture.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "aéroport",
+     "maintenant"
+    ],
+    "cue": "« autrement » : sinon, situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.10",
+    "text": "Garde des pâtes, au cas où mes neveux ___ chez toi en rentrant.",
+    "verb": "aller",
+    "person": 5,
+    "subject": "mes neveux",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "pâtes",
+     "neveu"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
    },
    {
     "id": "aller.cond.present.r1.02",
@@ -5237,18 +5550,63 @@
     "cue": "« Si » + imparfait (« quittais ») : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "aller.cond.present.r1.16",
-    "text": "Si le temps était mauvais ce week-end, vous n'___ pas en randonnée avec nous ?",
+    "id": "aller.cond.present.r4.28",
+    "text": "À ma place, tu ___ chez ton frère avec ta valise, franchement.",
     "verb": "aller",
-    "person": 4,
-    "subject": "vous",
+    "person": 1,
+    "subject": "tu",
     "gender": null,
-    "number": null,
+    "number": "s",
     "lemmas": [
-     "temps",
-     "randonnée"
+     "frère",
+     "valise",
+     "franchement"
     ],
-    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« À ma place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.33",
+    "text": "Sans ce prêt, Fatou n'___ jamais dans un hôpital privé.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "Fatou",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "prêt",
+     "hôpital",
+     "jamais"
+    ],
+    "cue": "« Sans » + nom : condition contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r1.28",
+    "text": "Garde cette lettre, au cas où nous ___ voir ma sœur en Corée.",
+    "verb": "aller",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "lettre",
+     "sœur",
+     "Corée"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "aller.cond.present.r4.23",
+    "text": "Julie prépare un plan B pour son travail au cas où l'entretien ___ mal.",
+    "verb": "aller",
+    "person": 2,
+    "subject": "l'entretien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "travail",
+     "entretien"
+    ],
+    "cue": "« au cas où » : éventualité possible → conditionnel présent"
    }
   ]
  }

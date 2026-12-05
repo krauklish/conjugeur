@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { checkSentence, checkSet, splitMarked, slugOf, triggerOf } from '../tools/corpus/lib.mjs';
 import { hasLemma, VOCAB } from '../tools/corpus/vocab.mjs';
-import { patterns, conj, renderModule, personsOf } from '../tools/corpus/pipeline.mjs';
+import { patterns, conj, renderModule, personsOf, chooseWithin } from '../tools/corpus/pipeline.mjs';
 
 const ctx = { conj, patterns };
 const good = {
@@ -177,4 +177,16 @@ test('reflexive verbs: the pronoun is inside the blank and the answer', () => {
   // Verbs with an apostrophe in the pronoun elide as the conjugator says: « je m'arrête », « tu t'arrêtes ».
   assert.deepEqual(check({ verb: 'se lever', person: 1, subject: 'tu', answer: 'te lèves', text: 'Le dimanche, tu ___ tard parce que tu dors beaucoup.' }), []);
   assert.deepEqual(checkSentence({ ...lever, pattern: "~s'arrêter", verb: "s'arrêter", answer: "m'arrête", text: 'Le soir, je ___ de travailler à dix-huit heures précises.', lemmas: ['soir', 'travail'], cue: '« Le soir » : habitude → présent' }, ctx).filter((p) => !/^lemmas/.test(p)), []);
+});
+
+test('accept picks within the variety caps of the size it ends up with', () => {
+  // 30 candidates, 24 of them quoting « si »: a full item (60) would allow 8 of those, but an item
+  // that can only hold the 6 other cues plus some « si » must obey the caps scaled to its own size.
+  const cands = [];
+  for (let i = 0; i < 24; i++) cands.push({ verb: 'parler', person: i % 6, text: `Phrase ${i} sur un sujet ${'x'.repeat(i + 1)} ___ ici.`, lemmas: [`a${i}`], cue: `« Si » + imparfait : hypothèse → conditionnel présent` });
+  for (let i = 0; i < 6; i++) cands.push({ verb: 'parler', person: i % 6, text: `Autre ${i} sujet ${'y'.repeat(i + 1)} ___ là.`, lemmas: [`b${i}`], cue: `« à ta place${i} » : conseil → conditionnel présent` });
+  const picked = chooseWithin(cands, 60, ['parler']);
+  const si = picked.filter((c) => triggerOf(c.cue) === 'si').length;
+  assert.ok(si <= Math.max(2, Math.ceil((8 * picked.length) / 60)), `${si} « si » cues in ${picked.length}`);
+  assert.ok(picked.length >= 6 && picked.length < 30);
 });

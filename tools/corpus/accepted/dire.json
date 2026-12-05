@@ -868,19 +868,48 @@
   ],
   "ind.pc": [
    {
-    "id": "dire.ind.pc.r1.59",
-    "text": "Dimanche dernier, mon neveu m'___ qu'il adorait mon gâteau.",
+    "id": "dire.ind.pc.r1.64",
+    "text": "Lundi dernier, au retour de leur voyage, mes cousins m'___ qu'ils avaient adoré le lac.",
     "verb": "dire",
-    "person": 2,
-    "subject": "mon neveu",
+    "person": 5,
+    "subject": "mes cousins",
     "gender": "m",
-    "number": "s",
+    "number": "p",
     "lemmas": [
-     "dimanche",
-     "neveu",
-     "gâteau"
+     "cousin",
+     "voyage",
+     "lac"
     ],
-    "cue": "« Dimanche dernier » : événement daté dans le passé → passé composé"
+    "cue": "« Lundi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r4.04",
+    "text": "Cette nuit, nous ___ merci à l'infirmier, puis nous sommes partis.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "nuit",
+     "infirmier"
+    ],
+    "cue": "« Cette nuit » + « puis » : actions passées terminées, en suite → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.30",
+    "text": "Mardi dernier, vous ___ à votre neveu de ne pas rester seul dans le bureau.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "neveu",
+     "seul",
+     "bureau"
+    ],
+    "cue": "« Mardi dernier » : événement daté dans le passé → passé composé"
    },
    {
     "id": "dire.ind.pc.r1.01",
@@ -898,74 +927,77 @@
     "cue": "« Hier » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.41",
-    "text": "Mercredi dernier, vous ___ au vendeur du magasin que votre voiture était en panne.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "magasin",
-     "voiture"
-    ],
-    "cue": "« Mercredi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.48",
-    "text": "Hier soir, ils m'___ que la soupe était trop salée.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "soir",
-     "soupe"
-    ],
-    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.65",
-    "text": "Samedi dernier, Léa et moi ___ à Tom au téléphone que son idée était bonne.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "Léa et moi",
-    "gender": "f",
-    "number": "p",
-    "lemmas": [
-     "téléphone",
-     "idée"
-    ],
-    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.72",
-    "text": "Il y a dix minutes, j'___ à mon neveu de mettre ses chaussures.",
+    "id": "dire.ind.pc.r1.35",
+    "text": "Ce midi, j'___ à mon enfant de manger sa purée avant de sortir.",
     "verb": "dire",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "neveu",
-     "chaussures"
+     "enfant",
+     "purée"
     ],
-    "cue": "« Il y a dix minutes » : événement daté dans le passé → passé composé"
+    "cue": "« Ce midi » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "dire.ind.pc.r2.02",
-    "text": "Le voisin chômeur m'___ hier qu'il avait lu mon nom dans le journal !",
+    "id": "dire.ind.pc.r1.57",
+    "text": "Ce matin, mes deux sœurs m'___ un secret dans le parc.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "mes deux sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "secret",
+     "parc"
+    ],
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.58.fix",
+    "text": "La semaine dernière, nous ___ au revoir à la directrice de l'école.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "semaine",
+     "école"
+    ],
+    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.59",
+    "text": "Dimanche dernier, mon neveu m'___ qu'il adorait mon gâteau.",
     "verb": "dire",
     "person": 2,
-    "subject": "Le voisin chômeur",
+    "subject": "mon neveu",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "chômeur",
-     "journal"
+     "dimanche",
+     "neveu",
+     "gâteau"
     ],
-    "cue": "« hier » : action terminée à un moment précis → passé composé"
+    "cue": "« Dimanche dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.26",
+    "text": "Mardi dernier, à la bibliothèque de l'université, tu m'___ que ma théorie était fausse.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "université",
+     "théorie"
+    ],
+    "cue": "« Mardi dernier » : événement daté dans le passé → passé composé"
    },
    {
     "id": "dire.ind.pc.r1.19",
@@ -1011,279 +1043,18 @@
     "cue": "« L'été dernier » : événement daté dans le passé → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.15",
-    "text": "Ben quoi ? Ce matin, j'___ au serveur que le jardin était réservé !",
+    "id": "dire.ind.pc.r1.72",
+    "text": "Il y a dix minutes, j'___ à mon neveu de mettre ses chaussures.",
     "verb": "dire",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
-    "lemmas": [
-     "matin",
-     "serveur",
-     "jardin"
-    ],
-    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r2.08",
-    "text": "Tu sais, le directeur de l'université nous ___ hier que les trottinettes étaient interdites !",
-    "verb": "dire",
-    "person": 2,
-    "subject": "le directeur de l'université",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "université",
-     "trottinette"
-    ],
-    "cue": "« hier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.39",
-    "text": "Mercredi dernier, à la station, vous ___ à un adolescent de ne pas courir.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "station",
-     "adolescent"
-    ],
-    "cue": "« Mercredi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.11",
-    "text": "Il y a deux jours, ils m'___ que les écouteurs étaient trop chers.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "écouteurs",
-     "cher"
-    ],
-    "cue": "« Il y a deux jours » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.06",
-    "text": "La semaine dernière, tu ___ à tes parents que le musée était fermé.",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "semaine",
-     "parents",
-     "musée"
-    ],
-    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.35",
-    "text": "Ce midi, j'___ à mon enfant de manger sa purée avant de sortir.",
-    "verb": "dire",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "enfant",
-     "purée"
-    ],
-    "cue": "« Ce midi » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.02",
-    "text": "Ce matin, le chef m'___ de sortir les ordures.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "le chef",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "chef",
-     "ordures"
-    ],
-    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.30",
-    "text": "Mardi dernier, vous ___ à votre neveu de ne pas rester seul dans le bureau.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
     "lemmas": [
      "neveu",
-     "seul",
-     "bureau"
+     "chaussures"
     ],
-    "cue": "« Mardi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r2.05",
-    "text": "Tu sais, les adolescents du club m'___ hier qu'ils voulaient créer un journal !",
-    "verb": "dire",
-    "person": 5,
-    "subject": "les adolescents du club",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "adolescent",
-     "journal"
-    ],
-    "cue": "« hier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.03",
-    "text": "Il y a trois jours, tu ___ à l'école que ton fils était à l'hôpital.",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "école",
-     "hôpital"
-    ],
-    "cue": "« Il y a trois jours » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.17",
-    "text": "Dimanche dernier, j'___ à mon mari que le frigo était en panne.",
-    "verb": "dire",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "dimanche",
-     "mari",
-     "frigo"
-    ],
-    "cue": "« Dimanche dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.05",
-    "text": "Le boulanger de ma rue m'___ la semaine dernière qu'il fait de l'escalade !",
-    "verb": "dire",
-    "person": 2,
-    "subject": "Le boulanger de ma rue",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "boulanger",
-     "rue",
-     "escalade"
-    ],
-    "cue": "« la semaine dernière » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.38",
-    "text": "Après la réunion de jeudi dernier, vous nous ___ que la politique vous fatiguait.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "réunion",
-     "politique"
-    ],
-    "cue": "« jeudi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.64",
-    "text": "Lundi dernier, au retour de leur voyage, mes cousins m'___ qu'ils avaient adoré le lac.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "mes cousins",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "cousin",
-     "voyage",
-     "lac"
-    ],
-    "cue": "« Lundi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.26",
-    "text": "Mardi dernier, à la bibliothèque de l'université, tu m'___ que ma théorie était fausse.",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "bibliothèque",
-     "université",
-     "théorie"
-    ],
-    "cue": "« Mardi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.53",
-    "text": "Vendredi dernier, je n'___ à mon mari qu'une chose : le concert était nul.",
-    "verb": "dire",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "mari",
-     "concert"
-    ],
-    "cue": "« Vendredi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.58.fix",
-    "text": "La semaine dernière, nous ___ au revoir à la directrice de l'école.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "semaine",
-     "école"
-    ],
-    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.32",
-    "text": "Samedi dernier, vous ___ au gardien de venir vite.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "samedi",
-     "gardien",
-     "vite"
-    ],
-    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.44",
-    "text": "Jeudi dernier, il m'___ que mon fils avait gagné le prix du cours.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "il",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "fils",
-     "prix",
-     "cours"
-    ],
-    "cue": "« Jeudi dernier » : événement daté dans le passé → passé composé"
+    "cue": "« Il y a dix minutes » : événement daté dans le passé → passé composé"
    },
    {
     "id": "dire.ind.pc.r1.50",
@@ -1301,146 +1072,45 @@
     "cue": "« Lundi dernier » : événement daté dans le passé → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.71",
-    "text": "Le lendemain matin, j'___ à ma grand-mère que j'avais regardé le match toute la nuit.",
-    "verb": "dire",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "grand-mère",
-     "match",
-     "nuit"
-    ],
-    "cue": "« Le lendemain matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.33",
-    "text": "Dimanche dernier, au téléphone, nous ___ à Léa que le déménagement était prévu en mai.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "téléphone",
-     "déménagement"
-    ],
-    "cue": "« Dimanche dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.07",
-    "text": "Alors, qu'est-ce que vous ___ avant-hier à la famille sur la santé de papa ?",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "famille",
-     "santé"
-    ],
-    "cue": "« avant-hier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.60",
-    "text": "Mercredi dernier, elle m'___ qu'elle avait mis le fromage au congélateur.",
+    "id": "dire.ind.pc.r1.44",
+    "text": "Jeudi dernier, il m'___ que mon fils avait gagné le prix du cours.",
     "verb": "dire",
     "person": 2,
-    "subject": "elle",
-    "gender": "f",
+    "subject": "il",
+    "gender": "m",
     "number": "s",
     "lemmas": [
-     "fromage",
-     "congélateur"
+     "fils",
+     "prix",
+     "cours"
     ],
-    "cue": "« Mercredi dernier » : événement daté dans le passé → passé composé"
+    "cue": "« Jeudi dernier » : événement daté dans le passé → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.31",
-    "text": "L'année dernière, tu ___ calmement à ton père que tu étais fier de ton parcours.",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "calmement",
-     "fier",
-     "parcours"
-    ],
-    "cue": "« L'année dernière » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.47",
-    "text": "Lundi dernier, les gardiens m'___ que la baignoire du deuxième fuyait encore.",
+    "id": "dire.ind.pc.r2.05",
+    "text": "Tu sais, les adolescents du club m'___ hier qu'ils voulaient créer un journal !",
     "verb": "dire",
     "person": 5,
-    "subject": "les gardiens",
+    "subject": "les adolescents du club",
     "gender": "m",
     "number": "p",
     "lemmas": [
-     "gardien",
-     "baignoire"
+     "adolescent",
+     "journal"
     ],
-    "cue": "« Lundi dernier » : événement daté dans le passé → passé composé"
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.61",
-    "text": "Il y a deux mois, nous ___ au patron que notre stage était trop court.",
+    "id": "dire.ind.pc.r1.45",
+    "text": "Eh oui, nous ___ à Marc l'autre jour que sa décision n'était pas drôle !",
     "verb": "dire",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "patron",
-     "stage"
-    ],
-    "cue": "« Il y a deux mois » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.54.fix",
-    "text": "Avant-hier, vous ___ à votre ami que vous n'aviez pas assez d'argent pour la trottinette.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "ami",
-     "trottinette",
-     "argent"
-    ],
-    "cue": "« Avant-hier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r2.03",
-    "text": "Ce matin, mon collègue m'___ qu'il était malade, mais je ne l'ai pas cru.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "mon collègue",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "collègue",
-     "malade"
-    ],
-    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.63",
-    "text": "Tu ___ à tes parents que ta fille avait perdu son sac, l'autre jour ?",
-    "verb": "dire",
-    "person": 1,
-    "subject": "Tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "parents",
-     "fille",
-     "sac"
+     "décision",
+     "drôle"
     ],
     "cue": "« l'autre jour » : événement passé terminé → passé composé"
    },
@@ -1459,118 +1129,77 @@
     "cue": "« Dimanche dernier » : événement daté dans le passé → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.14",
-    "text": "Samedi dernier, ma femme et moi ___ à notre fils que le parc était fermé.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "ma femme et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "fils",
-     "parc"
-    ],
-    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.49",
-    "text": "Cet après-midi, ils m'___ que mon travail était vraiment méticuleux.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "travail",
-     "méticuleux"
-    ],
-    "cue": "« Cet après-midi » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.13",
-    "text": "Ce matin, il m'___ que cette huile venait d'un autre pays.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "il",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "huile",
-     "pays"
-    ],
-    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.10",
-    "text": "Le mois dernier, tu ___ à ta sœur que ton rendez-vous en banlieue était annulé.",
+    "id": "dire.ind.pc.r1.06",
+    "text": "La semaine dernière, tu ___ à tes parents que le musée était fermé.",
     "verb": "dire",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "sœur",
-     "rendez-vous",
-     "banlieue"
+     "semaine",
+     "parents",
+     "musée"
     ],
-    "cue": "« Le mois dernier » : action terminée à un moment précis → passé composé"
+    "cue": "« La semaine dernière » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.08",
-    "text": "À la plage, j'___ deux fois à mon fils de tenir le chien en laisse.",
+    "id": "dire.ind.pc.r1.02",
+    "text": "Ce matin, le chef m'___ de sortir les ordures.",
     "verb": "dire",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
+    "person": 2,
+    "subject": "le chef",
+    "gender": "m",
     "number": "s",
     "lemmas": [
-     "plage",
-     "laisse"
+     "chef",
+     "ordures"
     ],
-    "cue": "« deux fois » : fait compté, terminé → passé composé"
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.12",
-    "text": "Lors de l'entretien de mardi dernier, nous n'___ que la moitié du problème.",
+    "id": "dire.ind.pc.r1.38",
+    "text": "Après la réunion de jeudi dernier, vous nous ___ que la politique vous fatiguait.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "réunion",
+     "politique"
+    ],
+    "cue": "« jeudi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.29",
+    "text": "Hier soir, nous ___ aux étudiants de laisser leurs manteaux avant le dîner.",
     "verb": "dire",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "entretien",
-     "moitié",
-     "problème"
+     "étudiant",
+     "manteau",
+     "dîner"
     ],
-    "cue": "« mardi dernier » : événement daté dans le passé → passé composé"
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.04.fix",
-    "text": "Hier, les débutants nous ___ merci pour le conseil.",
+    "id": "dire.ind.pc.r1.17",
+    "text": "Dimanche dernier, j'___ à mon mari que le frigo était en panne.",
     "verb": "dire",
-    "person": 5,
-    "subject": "les débutants",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "débutant",
-     "conseil"
-    ],
-    "cue": "« Hier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.20",
-    "text": "L'an dernier, au retour de ses vacances, Julie nous ___ qu'elle avait aimé le Royaume-Uni.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "Julie",
-    "gender": "f",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
     "number": "s",
     "lemmas": [
-     "vacances",
-     "Royaume-Uni"
+     "dimanche",
+     "mari",
+     "frigo"
     ],
-    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
+    "cue": "« Dimanche dernier » : événement daté dans le passé → passé composé"
    },
    {
     "id": "dire.ind.pc.r1.56",
@@ -1588,6 +1217,292 @@
     "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
    },
    {
+    "id": "dire.ind.pc.r1.05",
+    "text": "Le boulanger de ma rue m'___ la semaine dernière qu'il fait de l'escalade !",
+    "verb": "dire",
+    "person": 2,
+    "subject": "Le boulanger de ma rue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "boulanger",
+     "rue",
+     "escalade"
+    ],
+    "cue": "« la semaine dernière » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.41",
+    "text": "Mercredi dernier, vous ___ au vendeur du magasin que votre voiture était en panne.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "magasin",
+     "voiture"
+    ],
+    "cue": "« Mercredi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.47",
+    "text": "Lundi dernier, les gardiens m'___ que la baignoire du deuxième fuyait encore.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "les gardiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "baignoire"
+    ],
+    "cue": "« Lundi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.53",
+    "text": "Vendredi dernier, je n'___ à mon mari qu'une chose : le concert était nul.",
+    "verb": "dire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "concert"
+    ],
+    "cue": "« Vendredi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.03",
+    "text": "Il y a trois jours, tu ___ à l'école que ton fils était à l'hôpital.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "école",
+     "hôpital"
+    ],
+    "cue": "« Il y a trois jours » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r2.02",
+    "text": "Le voisin chômeur m'___ hier qu'il avait lu mon nom dans le journal !",
+    "verb": "dire",
+    "person": 2,
+    "subject": "Le voisin chômeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "journal"
+    ],
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.33",
+    "text": "Dimanche dernier, au téléphone, nous ___ à Léa que le déménagement était prévu en mai.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "téléphone",
+     "déménagement"
+    ],
+    "cue": "« Dimanche dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.32",
+    "text": "Samedi dernier, vous ___ au gardien de venir vite.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "samedi",
+     "gardien",
+     "vite"
+    ],
+    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.71",
+    "text": "Le lendemain matin, j'___ à ma grand-mère que j'avais regardé le match toute la nuit.",
+    "verb": "dire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-mère",
+     "match",
+     "nuit"
+    ],
+    "cue": "« Le lendemain matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.31",
+    "text": "L'année dernière, tu ___ calmement à ton père que tu étais fier de ton parcours.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "calmement",
+     "fier",
+     "parcours"
+    ],
+    "cue": "« L'année dernière » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r2.08",
+    "text": "Tu sais, le directeur de l'université nous ___ hier que les trottinettes étaient interdites !",
+    "verb": "dire",
+    "person": 2,
+    "subject": "le directeur de l'université",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "université",
+     "trottinette"
+    ],
+    "cue": "« hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.61",
+    "text": "Il y a deux mois, nous ___ au patron que notre stage était trop court.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patron",
+     "stage"
+    ],
+    "cue": "« Il y a deux mois » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.48",
+    "text": "Hier soir, ils m'___ que la soupe était trop salée.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "soir",
+     "soupe"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.07",
+    "text": "Alors, qu'est-ce que vous ___ avant-hier à la famille sur la santé de papa ?",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "famille",
+     "santé"
+    ],
+    "cue": "« avant-hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.63",
+    "text": "Tu ___ à tes parents que ta fille avait perdu son sac, l'autre jour ?",
+    "verb": "dire",
+    "person": 1,
+    "subject": "Tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parents",
+     "fille",
+     "sac"
+    ],
+    "cue": "« l'autre jour » : événement passé terminé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.08",
+    "text": "À la plage, j'___ deux fois à mon fils de tenir le chien en laisse.",
+    "verb": "dire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "plage",
+     "laisse"
+    ],
+    "cue": "« deux fois » : fait compté, terminé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.14",
+    "text": "Samedi dernier, ma femme et moi ___ à notre fils que le parc était fermé.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "ma femme et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fils",
+     "parc"
+    ],
+    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.13",
+    "text": "Ce matin, il m'___ que cette huile venait d'un autre pays.",
+    "verb": "dire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "huile",
+     "pays"
+    ],
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.39",
+    "text": "Mercredi dernier, à la station, vous ___ à un adolescent de ne pas courir.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "station",
+     "adolescent"
+    ],
+    "cue": "« Mercredi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.10",
+    "text": "Le mois dernier, tu ___ à ta sœur que ton rendez-vous en banlieue était annulé.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "rendez-vous",
+     "banlieue"
+    ],
+    "cue": "« Le mois dernier » : action terminée à un moment précis → passé composé"
+   },
+   {
     "id": "dire.ind.pc.r1.18",
     "text": "Hier soir, j'___ à mes proches que j'avais peur de la nouvelle méthode.",
     "verb": "dire",
@@ -1603,48 +1518,61 @@
     "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.45",
-    "text": "Eh oui, nous ___ à Marc l'autre jour que sa décision n'était pas drôle !",
+    "id": "dire.ind.pc.r1.12",
+    "text": "Lors de l'entretien de mardi dernier, nous n'___ que la moitié du problème.",
     "verb": "dire",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "décision",
-     "drôle"
+     "entretien",
+     "moitié",
+     "problème"
     ],
-    "cue": "« l'autre jour » : événement passé terminé → passé composé"
+    "cue": "« mardi dernier » : événement daté dans le passé → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.57",
-    "text": "Ce matin, mes deux sœurs m'___ un secret dans le parc.",
+    "id": "dire.ind.pc.r1.49",
+    "text": "Cet après-midi, ils m'___ que mon travail était vraiment méticuleux.",
     "verb": "dire",
     "person": 5,
-    "subject": "mes deux sœurs",
-    "gender": "f",
+    "subject": "ils",
+    "gender": "m",
     "number": "p",
     "lemmas": [
-     "sœur",
-     "secret",
-     "parc"
+     "travail",
+     "méticuleux"
     ],
-    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
+    "cue": "« Cet après-midi » : action terminée à un moment précis → passé composé"
    },
    {
-    "id": "dire.ind.pc.r1.27",
-    "text": "Il y a deux semaines, tu ___ à ma fille d'acheter du lait et de la crème.",
+    "id": "dire.ind.pc.r4.03",
+    "text": "Samedi dernier, vous ___ non à mon frère.",
     "verb": "dire",
-    "person": 1,
-    "subject": "tu",
+    "person": 4,
+    "subject": "vous",
     "gender": null,
+    "number": null,
+    "lemmas": [
+     "samedi",
+     "frère"
+    ],
+    "cue": "« Samedi dernier » : événement ponctuel et terminé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r2.03",
+    "text": "Ce matin, mon collègue m'___ qu'il était malade, mais je ne l'ai pas cru.",
+    "verb": "dire",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
     "number": "s",
     "lemmas": [
-     "fille",
-     "lait",
-     "crème"
+     "collègue",
+     "malade"
     ],
-    "cue": "« Il y a deux semaines » : événement daté dans le passé → passé composé"
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
    },
    {
     "id": "dire.ind.pc.r1.46",
@@ -1676,6 +1604,121 @@
     "cue": "« Après la promenade de dimanche » : action terminée, datée → passé composé"
    },
    {
+    "id": "dire.ind.pc.r1.04.fix",
+    "text": "Hier, les débutants nous ___ merci pour le conseil.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "les débutants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "débutant",
+     "conseil"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.54.fix",
+    "text": "Avant-hier, vous ___ à votre ami que vous n'aviez pas assez d'argent pour la trottinette.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ami",
+     "trottinette",
+     "argent"
+    ],
+    "cue": "« Avant-hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.60",
+    "text": "Mercredi dernier, elle m'___ qu'elle avait mis le fromage au congélateur.",
+    "verb": "dire",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "fromage",
+     "congélateur"
+    ],
+    "cue": "« Mercredi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.27",
+    "text": "Il y a deux semaines, tu ___ à ma fille d'acheter du lait et de la crème.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fille",
+     "lait",
+     "crème"
+    ],
+    "cue": "« Il y a deux semaines » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.65",
+    "text": "Samedi dernier, Léa et moi ___ à Tom au téléphone que son idée était bonne.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "téléphone",
+     "idée"
+    ],
+    "cue": "« Samedi dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.15",
+    "text": "Ben quoi ? Ce matin, j'___ au serveur que le jardin était réservé !",
+    "verb": "dire",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "serveur",
+     "jardin"
+    ],
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.20",
+    "text": "L'an dernier, au retour de ses vacances, Julie nous ___ qu'elle avait aimé le Royaume-Uni.",
+    "verb": "dire",
+    "person": 2,
+    "subject": "Julie",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "vacances",
+     "Royaume-Uni"
+    ],
+    "cue": "« L'an dernier » : événement daté dans le passé → passé composé"
+   },
+   {
+    "id": "dire.ind.pc.r1.11",
+    "text": "Il y a deux jours, ils m'___ que les écouteurs étaient trop chers.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "écouteurs",
+     "cher"
+    ],
+    "cue": "« Il y a deux jours » : événement daté dans le passé → passé composé"
+   },
+   {
     "id": "dire.ind.pc.r1.22",
     "text": "Ce matin, au petit-déjeuner, vous ___ à votre nièce que le vélo était trop grand.",
     "verb": "dire",
@@ -1689,35 +1732,6 @@
      "vélo"
     ],
     "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.68",
-    "text": "Hier, au village, tu ___ à tout le monde que le repas était prêt.",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "village",
-     "repas"
-    ],
-    "cue": "« Hier » : action terminée à un moment précis → passé composé"
-   },
-   {
-    "id": "dire.ind.pc.r1.29",
-    "text": "Hier soir, nous ___ aux étudiants de laisser leurs manteaux avant le dîner.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "étudiant",
-     "manteau",
-     "dîner"
-    ],
-    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -5189,149 +5203,6 @@
   ],
   "cond.present": [
    {
-    "id": "dire.cond.present.r1.70",
-    "text": "Nous avions garanti au directeur que nous ne ___ rien de la réserve avant l'ouverture.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "directeur",
-     "réserve"
-    ],
-    "cue": "« avions garanti au directeur que » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r2.09",
-    "text": "À ma place, vous ne ___ rien à vos collègues avant la conférence.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "collègue",
-     "conférence"
-    ],
-    "cue": "« À ma place » : conseil hypothétique → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.29",
-    "text": "Ta sœur m'avait juré que tu ___ la nouvelle à toute la famille le lendemain.",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "nouvelle",
-     "famille"
-    ],
-    "cue": "« avait juré que » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.16",
-    "text": "Sans une langue commune, les gens de la maison d'à côté ne nous ___ pas bonjour !",
-    "verb": "dire",
-    "person": 5,
-    "subject": "les gens",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "langue",
-     "maison"
-    ],
-    "cue": "« Sans une langue commune » : hypothèse contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.68",
-    "text": "Franchement, à ta place, je ne ___ pas non : présentateur au Royaume-Uni, ça ne se refuse pas !",
-    "verb": "dire",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "présentateur",
-     "Royaume-Uni"
-    ],
-    "cue": "« à ta place » : conseil, situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.23",
-    "text": "Mes amis hésitent ; à leur place, nous ___ oui à ce travail pour l'émission de l'été.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "travail",
-     "émission",
-     "été"
-    ],
-    "cue": "« à leur place » : situation imaginée à la place d'autres personnes → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.28",
-    "text": "À notre place, vous ne ___ jamais oui à ce déménagement : le bureau est trop cher.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "déménagement",
-     "bureau",
-     "cher"
-    ],
-    "cue": "« À notre place » : situation imaginée à la place d'autres personnes → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.71",
-    "text": "Sans un verre de vin, tu ne ___ jamais ça à ton patron !",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "vin",
-     "patron"
-    ],
-    "cue": "« Sans un verre de vin » : hypothèse contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.72",
-    "text": "Les programmeurs, très occupés, ont déclaré qu'ils nous ___ tout sur le stage le lendemain.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "programmeur",
-     "occupé",
-     "stage"
-    ],
-    "cue": "« ont déclaré qu'ils » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.20",
-    "text": "Je t'avais promis que je ne ___ rien de ce mariage ; arrête tes questions !",
-    "verb": "dire",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "mariage",
-     "question"
-    ],
-    "cue": "« t'avais promis que » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
     "id": "dire.cond.present.r1.34",
     "text": "Nous répétons avant la rencontre, au cas où nous ne ___ pas pareil sur le projet.",
     "verb": "dire",
@@ -5342,250 +5213,6 @@
     "lemmas": [
      "rencontre",
      "projet"
-    ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.60",
-    "text": "Sans cette ambiance, vous ___ non à ce village de montagne.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "ambiance",
-     "village"
-    ],
-    "cue": "« Sans cette ambiance » : hypothèse contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.04",
-    "text": "Si ton cuisinier servait un vin bouchonné, tu lui ___ ton avis ?",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "cuisinier",
-     "vin",
-     "avis"
-    ],
-    "cue": "« Si » + imparfait (« servait ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.61",
-    "text": "Les vendeurs du magasin ont garanti qu'ils nous ___ la vérité sur le canapé le lendemain.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "magasin",
-     "canapé"
-    ],
-    "cue": "« ont garanti qu'ils » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.03",
-    "text": "Sans ton conseil, le gardien ne nous ___ jamais où se trouve la porte de service.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "le gardien",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "gardien",
-     "conseil",
-     "porte"
-    ],
-    "cue": "« Sans ton conseil » : hypothèse contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.08",
-    "text": "Nous avions juré à nos collègues que nous ne ___ rien du secret.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "collègue",
-     "secret"
-    ],
-    "cue": "« avions juré à nos collègues que » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.63",
-    "text": "Sans l'entretien avec le médecin, vous ne ___ pas à votre mari de changer de méthode.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "entretien",
-     "mari",
-     "méthode"
-    ],
-    "cue": "« Sans l'entretien » : hypothèse contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.55",
-    "text": "J'avais annoncé à l'équipe que tu ___ quelques mots au colloque le lundi suivant.",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "équipe",
-     "colloque",
-     "lundi"
-    ],
-    "cue": "« avais annoncé à l'équipe que » + « suivant » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.01",
-    "text": "Mes sœurs avaient prévenu qu'elles ___ au jardinier de couper le pommier dès le lendemain.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "elles",
-    "gender": "f",
-    "number": "p",
-    "lemmas": [
-     "sœur",
-     "pommier"
-    ],
-    "cue": "« avaient prévenu qu'elles » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.59",
-    "text": "À ta place, je ___ la vérité sur cette erreur avant le départ de l'avion.",
-    "verb": "dire",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "erreur",
-     "avion"
-    ],
-    "cue": "« À ta place » : conseil, situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.52",
-    "text": "À la place de ce citoyen, nous ___ merci à l'inconnu qui a réparé son vélo.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "citoyen",
-     "inconnu",
-     "vélo"
-    ],
-    "cue": "« À la place de ce citoyen » : situation imaginée à la place d'un autre → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.33",
-    "text": "Laissez un mot sur le frigo, au cas où vous ne me ___ rien.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "mot",
-     "frigo"
-    ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r2.07",
-    "text": "Si on éteignait la musique plus tôt, mon voisin ne ___ plus rien.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "mon voisin",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "musique",
-     "tôt"
-    ],
-    "cue": "« Si » + imparfait (« éteignait ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.22",
-    "text": "Mes parents m'ont répondu qu'ils me ___ la vérité le lendemain de la réunion.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "parents",
-     "réunion"
-    ],
-    "cue": "« ont répondu qu'ils » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.64",
-    "text": "À ta place, je ___ au touriste que sa théorie sur ton pays est fausse.",
-    "verb": "dire",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "touriste",
-     "théorie",
-     "pays"
-    ],
-    "cue": "« À ta place » : conseil, situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.35",
-    "text": "Sans le défaut de la cuisine, nous ___ que c'est notre appartement préféré.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "défaut",
-     "préféré"
-    ],
-    "cue": "« Sans le défaut » : hypothèse contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.57",
-    "text": "Un passager sans billet monte dans la voiture ; à ma place, tu lui ___ quoi ?",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "billet",
-     "voiture"
-    ],
-    "cue": "« à ma place » : situation imaginée à la place d'un autre → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.31",
-    "text": "J'ai préparé une autre réponse, au cas où vous me ___ non aujourd'hui.",
-    "verb": "dire",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "réponse",
-     "aujourd'hui"
     ],
     "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
    },
@@ -5605,48 +5232,32 @@
     "cue": "« ont assuré qu'ils » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r1.02",
-    "text": "Notre présentateur préféré, s'il avait peur, il ne le ___ jamais !",
-    "verb": "dire",
-    "person": 2,
-    "subject": "il",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "présentateur",
-     "peur"
-    ],
-    "cue": "« s'il » + imparfait (« avait ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.10",
-    "text": "Sans la pluie, ma mère et moi, nous ___ oui à une promenade jusqu'à la gare.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "mère",
-     "promenade",
-     "gare"
-    ],
-    "cue": "« Sans la pluie » : hypothèse contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r2.04",
-    "text": "Si ton collègue était à l'hôpital, est-ce que tu lui ___ un petit mot ?",
+    "id": "dire.cond.present.r1.57",
+    "text": "Un passager sans billet monte dans la voiture ; à ma place, tu lui ___ quoi ?",
     "verb": "dire",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "collègue",
-     "hôpital",
-     "mot"
+     "billet",
+     "voiture"
     ],
-    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« à ma place » : situation imaginée à la place d'un autre → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.36",
+    "text": "Si le médecin voyait cette photo, est-ce qu'il te ___ que c'est important ?",
+    "verb": "dire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "photo",
+     "important"
+    ],
+    "cue": "« Si » + imparfait (« voyait ») : hypothèse irréelle → conditionnel présent"
    },
    {
     "id": "dire.cond.present.r1.26",
@@ -5664,47 +5275,205 @@
     "cue": "« à sa place » : situation imaginée à la place d'un autre → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r2.03",
-    "text": "À ma place, vous ___ la vérité aux programmeurs de l'équipe, non ?",
+    "id": "dire.cond.present.r1.31",
+    "text": "J'ai préparé une autre réponse, au cas où vous me ___ non aujourd'hui.",
     "verb": "dire",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "programmeur",
-     "équipe"
+     "réponse",
+     "aujourd'hui"
     ],
-    "cue": "« À ma place » : conseil hypothétique → conditionnel présent"
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r1.38",
-    "text": "Elle a promis qu'elle me ___ la solution le mois suivant.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "elle",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "solution",
-     "mois"
-    ],
-    "cue": "« a promis qu'elle » + « suivant » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.58",
-    "text": "Nous avions promis au chef que nous ne ___ rien des ordures aux journalistes jusqu'à l'été.",
+    "id": "dire.cond.present.r1.17",
+    "text": "Nous avions assuré aux expatriés que nous ne ___ jamais rien de leur démarche.",
     "verb": "dire",
     "person": 3,
     "subject": "nous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "chef",
-     "ordures",
-     "été"
+     "expatrié",
+     "démarche",
+     "jamais"
     ],
-    "cue": "« avions promis au chef que » : futur vu depuis le passé → conditionnel présent"
+    "cue": "« avions assuré aux expatriés que » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r4.08",
+    "text": "À ma place, tu ne ___ rien à ta famille avant l'entretien.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "entretien"
+    ],
+    "cue": "« À ma place » : situation imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r4.09",
+    "text": "Sans cette photo de la montagne, mes collègues ne ___ jamais que je fais de l'escalade.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "photo",
+     "montagne",
+     "escalade"
+    ],
+    "cue": "« Sans cette photo » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.09",
+    "text": "Mon voisin norvégien, il te ___ bonjour, si tu avais l'air plus content !",
+    "verb": "dire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "norvégien",
+     "content"
+    ],
+    "cue": "« si » + imparfait (« avais ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.11",
+    "text": "À ta place, je ___ non à cet appartement : il est trop grand.",
+    "verb": "dire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "appartement",
+     "grand"
+    ],
+    "cue": "« À ta place » : conseil, situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.37",
+    "text": "Sans votre protestation, nous ne ___ rien de la fermeture du musée.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "protestation",
+     "musée"
+    ],
+    "cue": "« Sans votre protestation » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r4.01",
+    "text": "Tu as promis à ton fils que tu ___ la vérité sur le loyer le lendemain.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "loyer"
+    ],
+    "cue": "« as promis à ton fils que » + « le lendemain » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.49",
+    "text": "Sans notre habitude de parler ensemble, mes enfants ne nous ___ jamais qu'ils sont malades.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "mes enfants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "habitude",
+     "ensemble",
+     "malade"
+    ],
+    "cue": "« Sans notre habitude » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r2.07",
+    "text": "Si on éteignait la musique plus tôt, mon voisin ne ___ plus rien.",
+    "verb": "dire",
+    "person": 2,
+    "subject": "mon voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "musique",
+     "tôt"
+    ],
+    "cue": "« Si » + imparfait (« éteignait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r4.10",
+    "text": "À ta place, je ne ___ jamais ça aux gens de l'immeuble.",
+    "verb": "dire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "gens",
+     "jamais"
+    ],
+    "cue": "« À ta place » : situation imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.63",
+    "text": "Sans l'entretien avec le médecin, vous ne ___ pas à votre mari de changer de méthode.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "entretien",
+     "mari",
+     "méthode"
+    ],
+    "cue": "« Sans l'entretien » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.54",
+    "text": "Sans cette ambassade, tu ne ___ pas que ton ami immigré a de la chance.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ambassade",
+     "immigré",
+     "chance"
+    ],
+    "cue": "« Sans cette ambassade » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.70",
+    "text": "Nous avions garanti au directeur que nous ne ___ rien de la réserve avant l'ouverture.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "directeur",
+     "réserve"
+    ],
+    "cue": "« avions garanti au directeur que » : futur vu depuis le passé → conditionnel présent"
    },
    {
     "id": "dire.cond.present.r1.24",
@@ -5736,34 +5505,105 @@
     "cue": "« avais juré à ma famille que » : futur vu depuis le passé → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r1.19",
-    "text": "J'ai fait un gâteau, au cas où vous ___ non à mon idée de voyage.",
+    "id": "dire.cond.present.r2.09",
+    "text": "À ma place, vous ne ___ rien à vos collègues avant la conférence.",
     "verb": "dire",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "gâteau",
-     "idée",
-     "voyage"
+     "collègue",
+     "conférence"
     ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+    "cue": "« À ma place » : conseil hypothétique → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r1.54",
-    "text": "Sans cette ambassade, tu ne ___ pas que ton ami immigré a de la chance.",
+    "id": "dire.cond.present.r1.18",
+    "text": "Je prépare des questions sur ton stage, au cas où tu ne me ___ rien demain.",
     "verb": "dire",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "ambassade",
-     "immigré",
-     "chance"
+     "stage",
+     "demain"
     ],
-    "cue": "« Sans cette ambassade » : hypothèse contraire à la réalité → conditionnel présent"
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.10",
+    "text": "Sans la pluie, ma mère et moi, nous ___ oui à une promenade jusqu'à la gare.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "promenade",
+     "gare"
+    ],
+    "cue": "« Sans la pluie » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.01",
+    "text": "Mes sœurs avaient prévenu qu'elles ___ au jardinier de couper le pommier dès le lendemain.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "pommier"
+    ],
+    "cue": "« avaient prévenu qu'elles » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r4.12",
+    "text": "À la place de mon frère, je ___ franchement au chef que sa méthode est mauvaise.",
+    "verb": "dire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "chef",
+     "méthode"
+    ],
+    "cue": "« À la place de » : situation imaginée, conseil → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r2.03",
+    "text": "À ma place, vous ___ la vérité aux programmeurs de l'équipe, non ?",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "programmeur",
+     "équipe"
+    ],
+    "cue": "« À ma place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.04",
+    "text": "Si ton cuisinier servait un vin bouchonné, tu lui ___ ton avis ?",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "vin",
+     "avis"
+    ],
+    "cue": "« Si » + imparfait (« servait ») : hypothèse irréelle → conditionnel présent"
    },
    {
     "id": "dire.cond.present.r1.41",
@@ -5781,18 +5621,305 @@
     "cue": "« Sans le prix » : hypothèse contraire à la réalité → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r1.09",
-    "text": "Mon voisin norvégien, il te ___ bonjour, si tu avais l'air plus content !",
+    "id": "dire.cond.present.r1.61",
+    "text": "Les vendeurs du magasin ont garanti qu'ils nous ___ la vérité sur le canapé le lendemain.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "magasin",
+     "canapé"
+    ],
+    "cue": "« ont garanti qu'ils » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.64",
+    "text": "À ta place, je ___ au touriste que sa théorie sur ton pays est fausse.",
+    "verb": "dire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "théorie",
+     "pays"
+    ],
+    "cue": "« À ta place » : conseil, situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.38",
+    "text": "Elle a promis qu'elle me ___ la solution le mois suivant.",
+    "verb": "dire",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "solution",
+     "mois"
+    ],
+    "cue": "« a promis qu'elle » + « suivant » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r2.04",
+    "text": "Si ton collègue était à l'hôpital, est-ce que tu lui ___ un petit mot ?",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "hôpital",
+     "mot"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.52",
+    "text": "À la place de ce citoyen, nous ___ merci à l'inconnu qui a réparé son vélo.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "citoyen",
+     "inconnu",
+     "vélo"
+    ],
+    "cue": "« À la place de ce citoyen » : situation imaginée à la place d'un autre → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.16",
+    "text": "Sans une langue commune, les gens de la maison d'à côté ne nous ___ pas bonjour !",
+    "verb": "dire",
+    "person": 5,
+    "subject": "les gens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "langue",
+     "maison"
+    ],
+    "cue": "« Sans une langue commune » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.68",
+    "text": "Franchement, à ta place, je ne ___ pas non : présentateur au Royaume-Uni, ça ne se refuse pas !",
+    "verb": "dire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "Royaume-Uni"
+    ],
+    "cue": "« à ta place » : conseil, situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.60",
+    "text": "Sans cette ambiance, vous ___ non à ce village de montagne.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ambiance",
+     "village"
+    ],
+    "cue": "« Sans cette ambiance » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.29",
+    "text": "Ta sœur m'avait juré que tu ___ la nouvelle à toute la famille le lendemain.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nouvelle",
+     "famille"
+    ],
+    "cue": "« avait juré que » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.08",
+    "text": "Nous avions juré à nos collègues que nous ne ___ rien du secret.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "secret"
+    ],
+    "cue": "« avions juré à nos collègues que » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.22",
+    "text": "Mes parents m'ont répondu qu'ils me ___ la vérité le lendemain de la réunion.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "réunion"
+    ],
+    "cue": "« ont répondu qu'ils » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.59",
+    "text": "À ta place, je ___ la vérité sur cette erreur avant le départ de l'avion.",
+    "verb": "dire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "erreur",
+     "avion"
+    ],
+    "cue": "« À ta place » : conseil, situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.33",
+    "text": "Laissez un mot sur le frigo, au cas où vous ne me ___ rien.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mot",
+     "frigo"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.02",
+    "text": "Notre présentateur préféré, s'il avait peur, il ne le ___ jamais !",
     "verb": "dire",
     "person": 2,
     "subject": "il",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "norvégien",
-     "content"
+     "présentateur",
+     "peur"
     ],
-    "cue": "« si » + imparfait (« avais ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« s'il » + imparfait (« avait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.35",
+    "text": "Sans le défaut de la cuisine, nous ___ que c'est notre appartement préféré.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "défaut",
+     "préféré"
+    ],
+    "cue": "« Sans le défaut » : hypothèse contraire à la réalité → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.55",
+    "text": "J'avais annoncé à l'équipe que tu ___ quelques mots au colloque le lundi suivant.",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "colloque",
+     "lundi"
+    ],
+    "cue": "« avais annoncé à l'équipe que » + « suivant » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.20",
+    "text": "Je t'avais promis que je ne ___ rien de ce mariage ; arrête tes questions !",
+    "verb": "dire",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mariage",
+     "question"
+    ],
+    "cue": "« t'avais promis que » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.19",
+    "text": "J'ai fait un gâteau, au cas où vous ___ non à mon idée de voyage.",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "gâteau",
+     "idée",
+     "voyage"
+    ],
+    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r2.06",
+    "text": "Si une loi interdisait les promenades dans le parc, les voisins ___ que c'est absurde.",
+    "verb": "dire",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "loi",
+     "promenade",
+     "parc"
+    ],
+    "cue": "« Si » + imparfait (« interdisait ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r4.11",
+    "text": "Le présentateur de la télé a annoncé qu'il ___ tout sur son erreur le lendemain.",
+    "verb": "dire",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "télé",
+     "erreur"
+    ],
+    "cue": "« a annoncé qu'il » + « le lendemain » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.71",
+    "text": "Sans un verre de vin, tu ne ___ jamais ça à ton patron !",
+    "verb": "dire",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vin",
+     "patron"
+    ],
+    "cue": "« Sans un verre de vin » : hypothèse contraire à la réalité → conditionnel présent"
    },
    {
     "id": "dire.cond.present.r1.14",
@@ -5810,105 +5937,34 @@
     "cue": "« À ta place » : conseil, situation imaginée → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r1.49",
-    "text": "Sans notre habitude de parler ensemble, mes enfants ne nous ___ jamais qu'ils sont malades.",
-    "verb": "dire",
-    "person": 5,
-    "subject": "mes enfants",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "habitude",
-     "ensemble",
-     "malade"
-    ],
-    "cue": "« Sans notre habitude » : hypothèse contraire à la réalité → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.18",
-    "text": "Je prépare des questions sur ton stage, au cas où tu ne me ___ rien demain.",
-    "verb": "dire",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "stage",
-     "demain"
-    ],
-    "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.17",
-    "text": "Nous avions assuré aux expatriés que nous ne ___ jamais rien de leur démarche.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "expatrié",
-     "démarche",
-     "jamais"
-    ],
-    "cue": "« avions assuré aux expatriés que » : futur vu depuis le passé → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r2.12",
-    "text": "Si on lui proposait une maison en banlieue, mon mari ___ sûrement non.",
-    "verb": "dire",
-    "person": 2,
-    "subject": "mon mari",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "maison",
-     "banlieue",
-     "mari"
-    ],
-    "cue": "« Si » + imparfait (« proposait ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.07",
-    "text": "À ma place, vous ___ quoi à ce citoyen qui se plaint de l'hôpital ?",
+    "id": "dire.cond.present.r1.28",
+    "text": "À notre place, vous ne ___ jamais oui à ce déménagement : le bureau est trop cher.",
     "verb": "dire",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "citoyen",
-     "hôpital"
+     "déménagement",
+     "bureau",
+     "cher"
     ],
-    "cue": "« À ma place » : situation imaginée à la place d'un autre → conditionnel présent"
+    "cue": "« À notre place » : situation imaginée à la place d'autres personnes → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r1.11",
-    "text": "À ta place, je ___ non à cet appartement : il est trop grand.",
+    "id": "dire.cond.present.r1.72",
+    "text": "Les programmeurs, très occupés, ont déclaré qu'ils nous ___ tout sur le stage le lendemain.",
     "verb": "dire",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "appartement",
-     "grand"
-    ],
-    "cue": "« À ta place » : conseil, situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "dire.cond.present.r1.37",
-    "text": "Sans votre protestation, nous ne ___ rien de la fermeture du musée.",
-    "verb": "dire",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
     "number": "p",
     "lemmas": [
-     "protestation",
-     "musée"
+     "programmeur",
+     "occupé",
+     "stage"
     ],
-    "cue": "« Sans votre protestation » : hypothèse contraire à la réalité → conditionnel présent"
+    "cue": "« ont déclaré qu'ils » + « le lendemain » : futur vu depuis le passé → conditionnel présent"
    },
    {
     "id": "dire.cond.present.r2.02",
@@ -5925,18 +5981,77 @@
     "cue": "« Si » + imparfait (« annonçait ») : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "dire.cond.present.r1.36",
-    "text": "Si le médecin voyait cette photo, est-ce qu'il te ___ que c'est important ?",
+    "id": "dire.cond.present.r1.58",
+    "text": "Nous avions promis au chef que nous ne ___ rien des ordures aux journalistes jusqu'à l'été.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chef",
+     "ordures",
+     "été"
+    ],
+    "cue": "« avions promis au chef que » : futur vu depuis le passé → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.07",
+    "text": "À ma place, vous ___ quoi à ce citoyen qui se plaint de l'hôpital ?",
+    "verb": "dire",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "citoyen",
+     "hôpital"
+    ],
+    "cue": "« À ma place » : situation imaginée à la place d'un autre → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r4.06",
+    "text": "Sans son titre de médecin, personne ne ___ qu'il est si jeune.",
     "verb": "dire",
     "person": 2,
-    "subject": "il",
+    "subject": "personne",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "titre",
+     "médecin"
+    ],
+    "cue": "« Sans son titre » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.23",
+    "text": "Mes amis hésitent ; à leur place, nous ___ oui à ce travail pour l'émission de l'été.",
+    "verb": "dire",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "travail",
+     "émission",
+     "été"
+    ],
+    "cue": "« à leur place » : situation imaginée à la place d'autres personnes → conditionnel présent"
+   },
+   {
+    "id": "dire.cond.present.r1.03",
+    "text": "Sans ton conseil, le gardien ne nous ___ jamais où se trouve la porte de service.",
+    "verb": "dire",
+    "person": 2,
+    "subject": "le gardien",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "photo",
-     "important"
+     "gardien",
+     "conseil",
+     "porte"
     ],
-    "cue": "« Si » + imparfait (« voyait ») : hypothèse irréelle → conditionnel présent"
+    "cue": "« Sans ton conseil » : hypothèse contraire à la réalité → conditionnel présent"
    }
   ]
  }

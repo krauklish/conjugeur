@@ -867,179 +867,34 @@
   ],
   "ind.pc": [
    {
-    "id": "pouvoir.ind.pc.r1.11",
-    "text": "Lors du déménagement de samedi dernier, vous ___ porter le canapé seuls ?",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "déménagement",
-     "canapé"
-    ],
-    "cue": "« samedi dernier » : événement précis terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.34",
-    "text": "Après deux ans, le chômeur ___ passer un entretien, puis il a signé son contrat.",
+    "id": "pouvoir.ind.pc.r1.44",
+    "text": "L'hiver dernier, mon présentateur préféré ___ interviewer le maire en direct.",
     "verb": "pouvoir",
     "person": 2,
-    "subject": "le chômeur",
+    "subject": "mon présentateur préféré",
     "gender": "m",
     "number": "s",
+    "lemmas": [
+     "hiver",
+     "présentateur",
+     "préféré"
+    ],
+    "cue": "« L'hiver dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.68",
+    "text": "L'an dernier, trois chômeurs ___ monter un projet ensemble.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "trois chômeurs",
+    "gender": "m",
+    "number": "p",
     "lemmas": [
      "chômeur",
-     "entretien"
+     "projet",
+     "ensemble"
     ],
-    "cue": "« puis il a signé » : événements terminés enchaînés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.49",
-    "text": "Alors, tu ___ avoir une réponse de ta mère la semaine dernière ?",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "réponse",
-     "mère",
-     "semaine"
-    ],
-    "cue": "« la semaine dernière » : fait précis et terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.72",
-    "text": "Hier, les habitants du quartier ___ visiter la vieille prison pendant les Journées du patrimoine.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "les habitants du quartier",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "quartier",
-     "prison",
-     "patrimoine"
-    ],
-    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.32",
-    "text": "Après la randonnée, mon cousin et moi ___ parler au serveur, puis nous avons commandé.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "mon cousin et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "randonnée",
-     "cousin",
-     "serveur"
-    ],
-    "cue": "« puis nous avons commandé » : événements passés enchaînés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.28",
-    "text": "Ce matin, est-ce que vous ___ joindre le programmeur, puis lui annoncer la nouvelle ?",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "matin",
-     "programmeur",
-     "nouvelle"
-    ],
-    "cue": "« Ce matin » + « puis » : actions terminées enchaînées → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.20",
-    "text": "Samedi dernier, Inès ___ poser sa question à ses parents pendant la cueillette.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "Inès",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "question",
-     "parents",
-     "cueillette"
-    ],
-    "cue": "« Samedi dernier » : fait précis et terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.36",
-    "text": "Lundi dernier, tu ___ montrer ton village à ton fils ?",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "lundi",
-     "village",
-     "fils"
-    ],
-    "cue": "« Lundi dernier » : fait précis et terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.57",
-    "text": "Est-ce que les adolescents ___ acheter un billet hier malgré le retard du train ?",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "les adolescents",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "adolescent",
-     "billet",
-     "retard"
-    ],
-    "cue": "« hier » : fait ponctuel terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.25",
-    "text": "Hier soir, Lucas et moi ___ assister au concert à moitié prix.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "Lucas et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "concert",
-     "moitié"
-    ],
-    "cue": "« Hier soir » : fait ponctuel terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.43",
-    "text": "Ce matin, j'___ expliquer à mon collègue comment changer un interrupteur.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "collègue",
-     "interrupteur"
-    ],
-    "cue": "« Ce matin » : action réussie à un moment précis du passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.36",
-    "text": "Après le match, l'entraîneur ___ expliquer sa décision, puis il est parti.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "l'entraîneur",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "match",
-     "décision"
-    ],
-    "cue": "« puis il est parti » : événements passés enchaînés → passé composé"
+    "cue": "« L'an dernier » : fait précis et terminé dans le passé → passé composé"
    },
    {
     "id": "pouvoir.ind.pc.r2.10",
@@ -1057,33 +912,88 @@
     "cue": "« puis tu as dormi » : événements passés enchaînés → passé composé"
    },
    {
-    "id": "pouvoir.ind.pc.r2.07",
-    "text": "Hier, les adolescents ___ lire la pancarte, puis ils ont fait demi-tour.",
+    "id": "pouvoir.ind.pc.r2.27",
+    "text": "Lundi dernier, dès que le professeur est sorti, vous ___ écouter de la musique.",
     "verb": "pouvoir",
-    "person": 5,
-    "subject": "les adolescents",
-    "gender": "m",
-    "number": "p",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
     "lemmas": [
-     "adolescent",
-     "pancarte"
+     "lundi",
+     "musique"
     ],
-    "cue": "« Hier » + « puis ils ont fait » : événements terminés → passé composé"
+    "cue": "« dès que » + passé composé : suite d'événements passés → passé composé"
    },
    {
-    "id": "pouvoir.ind.pc.r1.64",
-    "text": "Ouf, nous ___ retrouver la clé de la chambre, elle était au café !",
+    "id": "pouvoir.ind.pc.r1.12",
+    "text": "Hier soir, j'___ offrir un repas chaud à un inconnu dans la rue.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "repas",
+     "inconnu"
+    ],
+    "cue": "« Hier soir » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.08",
+    "text": "Samedi dernier, mon mari et moi ___ monter la cloison, puis nous avons fêté ça.",
     "verb": "pouvoir",
     "person": 3,
-    "subject": "nous",
+    "subject": "mon mari et moi",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "clé",
-     "chambre",
-     "café"
+     "mari",
+     "cloison"
     ],
-    "cue": "« Ouf » : succès ponctuel dans le passé, résultat acquis → passé composé"
+    "cue": "« Samedi dernier » + « puis » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.59",
+    "text": "Hier, les plombiers ___ installer la baignoire dans la maison.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les plombiers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "baignoire",
+     "maison"
+    ],
+    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.05",
+    "text": "Ce matin, tu ___ faire du sport, puis tu as appelé ta mère.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sport",
+     "mère"
+    ],
+    "cue": "« Ce matin » + « puis » : actions terminées enchaînées → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r4.05",
+    "text": "Alors, vous ___ dormir cette nuit, ou le bruit vous a réveillés ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nuit",
+     "bruit"
+    ],
+    "cue": "« cette nuit » + « a réveillés » : épisode passé et son résultat → passé composé"
    },
    {
     "id": "pouvoir.ind.pc.r1.31",
@@ -1116,191 +1026,6 @@
     "cue": "« Hier soir » : action réussie à un moment précis du passé → passé composé"
    },
    {
-    "id": "pouvoir.ind.pc.r2.05",
-    "text": "Ce matin, tu ___ faire du sport, puis tu as appelé ta mère.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "sport",
-     "mère"
-    ],
-    "cue": "« Ce matin » + « puis » : actions terminées enchaînées → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.08",
-    "text": "Deux immigrés ___ passer un entretien hier.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "Deux immigrés",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "immigré",
-     "entretien"
-    ],
-    "cue": "« hier » : fait ponctuel terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.08",
-    "text": "Samedi dernier, mon mari et moi ___ monter la cloison, puis nous avons fêté ça.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "mon mari et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "mari",
-     "cloison"
-    ],
-    "cue": "« Samedi dernier » + « puis » : événements terminés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.27",
-    "text": "Lundi dernier, dès que le professeur est sorti, vous ___ écouter de la musique.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "lundi",
-     "musique"
-    ],
-    "cue": "« dès que » + passé composé : suite d'événements passés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.04",
-    "text": "Enfin, notre équipe ___ publier sa théorie dans le journal, puis elle a trinqué.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "notre équipe",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "équipe",
-     "théorie",
-     "journal"
-    ],
-    "cue": "« puis elle a trinqué » : événements enchaînés dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.12",
-    "text": "Hier soir, après le cours, tu ___ résoudre ton problème, puis tu as mangé.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "soir",
-     "cours",
-     "problème"
-    ],
-    "cue": "« Hier soir » + « puis tu as mangé » : événements terminés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.20",
-    "text": "Ce matin, j'___ faire le tour de la forêt, puis j'ai déjeuné.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "tour",
-     "forêt"
-    ],
-    "cue": "« Ce matin » + « puis j'ai déjeuné » : événements terminés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.59",
-    "text": "Hier, les plombiers ___ installer la baignoire dans la maison.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "les plombiers",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "baignoire",
-     "maison"
-    ],
-    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.02",
-    "text": "Après la conférence, Léa et moi ___ boire un café, puis nous avons payé.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "Léa et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "conférence",
-     "café"
-    ],
-    "cue": "« puis nous avons payé » : suite d'événements passés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.44",
-    "text": "L'hiver dernier, mon présentateur préféré ___ interviewer le maire en direct.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "mon présentateur préféré",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "hiver",
-     "présentateur",
-     "préféré"
-    ],
-    "cue": "« L'hiver dernier » : fait précis et terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.21",
-    "text": "Samedi dernier, est-ce que tu ___ faire du sport, puis poser ta question ?",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "sport",
-     "question"
-    ],
-    "cue": "« Samedi dernier » + « puis » : actions terminées enchaînées → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.12",
-    "text": "Hier soir, j'___ offrir un repas chaud à un inconnu dans la rue.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "repas",
-     "inconnu"
-    ],
-    "cue": "« Hier soir » : action réussie à un moment précis du passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.25",
-    "text": "Les élèves de ma classe ___ visiter la prison, puis ils ont écrit un texte.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "Les élèves de ma classe",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "classe",
-     "prison"
-    ],
-    "cue": "« puis ils ont écrit » : événements passés enchaînés → passé composé"
-   },
-   {
     "id": "pouvoir.ind.pc.r1.61",
     "text": "Hier, un client et moi ___ monter dans le train malgré la foule.",
     "verb": "pouvoir",
@@ -1315,178 +1040,18 @@
     "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
    },
    {
-    "id": "pouvoir.ind.pc.r2.09",
-    "text": "Ce matin, ma sœur ___ cueillir des prunes, puis elle a fait de la confiture.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "ma sœur",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "sœur",
-     "prune",
-     "matin"
-    ],
-    "cue": "« Ce matin » + « puis elle a fait » : événements terminés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.16",
-    "text": "Au colloque de mardi, tu ___ raconter l'histoire du film, puis la salle a applaudi.",
+    "id": "pouvoir.ind.pc.r2.21",
+    "text": "Samedi dernier, est-ce que tu ___ faire du sport, puis poser ta question ?",
     "verb": "pouvoir",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "colloque",
-     "histoire",
-     "film"
+     "sport",
+     "question"
     ],
-    "cue": "« puis la salle a applaudi » : événements terminés enchaînés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.19",
-    "text": "Hier soir, vous ___ prendre l'avion de justesse, puis vous êtes arrivés à la maison.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "soir",
-     "avion",
-     "maison"
-    ],
-    "cue": "« Hier soir » + « puis vous êtes arrivés » : événements terminés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.17",
-    "text": "Le week-end dernier, j'___ assister à la rencontre malgré le retard de mon train.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "week-end",
-     "rencontre",
-     "retard"
-    ],
-    "cue": "« Le week-end dernier » : fait précis et terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.13",
-    "text": "L'an dernier, Léa et moi ___ visiter l'ancienne prison, puis nous avons laissé un avis.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "Léa et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "prison",
-     "avis"
-    ],
-    "cue": "« L'an dernier » + « puis » : événements terminés → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.63",
-    "text": "Samedi dernier, mes sœurs ___ traverser la forêt jusqu'à la gare.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "mes sœurs",
-    "gender": "f",
-    "number": "p",
-    "lemmas": [
-     "sœur",
-     "forêt",
-     "gare"
-    ],
-    "cue": "« Samedi dernier » : fait précis et terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.32",
-    "text": "Noël dernier, tu ___ offrir un cadeau à chacun : quelle chance !",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "cadeau",
-     "chance"
-    ],
-    "cue": "« Noël dernier » : fait précis et terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.46",
-    "text": "Hier, vous ___ réparer la table de votre fils ?",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "table",
-     "fils"
-    ],
-    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.19",
-    "text": "Tu sais quoi ? Ce matin, j'___ parler en classe sans avoir peur !",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "classe",
-     "peur"
-    ],
-    "cue": "« Ce matin » : action réussie à un moment précis du passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.18",
-    "text": "Super, le gardien ___ nous laisser entrer dans le parc hier soir !",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "le gardien",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "gardien",
-     "parc"
-    ],
-    "cue": "« hier soir » : fait ponctuel terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r1.68",
-    "text": "L'an dernier, trois chômeurs ___ monter un projet ensemble.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "trois chômeurs",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "chômeur",
-     "projet",
-     "ensemble"
-    ],
-    "cue": "« L'an dernier » : fait précis et terminé dans le passé → passé composé"
-   },
-   {
-    "id": "pouvoir.ind.pc.r2.11",
-    "text": "Le mois dernier, après trois jours à l'hôpital, tu ___ rentrer et manger un gâteau.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "hôpital",
-     "gâteau"
-    ],
-    "cue": "« Le mois dernier » : événement passé terminé → passé composé"
+    "cue": "« Samedi dernier » + « puis » : actions terminées enchaînées → passé composé"
    },
    {
     "id": "pouvoir.ind.pc.r2.33",
@@ -1519,48 +1084,249 @@
     "cue": "« Ce matin » : action réussie à un moment précis du passé → passé composé"
    },
    {
-    "id": "pouvoir.ind.pc.r2.17",
-    "text": "Lundi dernier, tu ___ faire une promenade en trottinette, puis tu as acheté du pain.",
+    "id": "pouvoir.ind.pc.r2.34",
+    "text": "Après deux ans, le chômeur ___ passer un entretien, puis il a signé son contrat.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le chômeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "entretien"
+    ],
+    "cue": "« puis il a signé » : événements terminés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.13",
+    "text": "L'an dernier, Léa et moi ___ visiter l'ancienne prison, puis nous avons laissé un avis.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "prison",
+     "avis"
+    ],
+    "cue": "« L'an dernier » + « puis » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.16",
+    "text": "Au colloque de mardi, tu ___ raconter l'histoire du film, puis la salle a applaudi.",
     "verb": "pouvoir",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "promenade",
-     "trottinette",
-     "lundi"
+     "colloque",
+     "histoire",
+     "film"
     ],
-    "cue": "« Lundi dernier » + « puis » : événements terminés → passé composé"
+    "cue": "« puis la salle a applaudi » : événements terminés enchaînés → passé composé"
    },
    {
-    "id": "pouvoir.ind.pc.r1.06",
-    "text": "L'automne dernier, Karim et toi ___ visiter le bâtiment de l'école d'architecture.",
+    "id": "pouvoir.ind.pc.r2.19",
+    "text": "Hier soir, vous ___ prendre l'avion de justesse, puis vous êtes arrivés à la maison.",
     "verb": "pouvoir",
     "person": 4,
-    "subject": "Karim et toi",
+    "subject": "vous",
     "gender": null,
     "number": "p",
     "lemmas": [
-     "automne",
-     "bâtiment",
-     "architecture"
+     "soir",
+     "avion",
+     "maison"
     ],
-    "cue": "« L'automne dernier » : fait précis et terminé dans le passé → passé composé"
+    "cue": "« Hier soir » + « puis vous êtes arrivés » : événements terminés → passé composé"
    },
    {
-    "id": "pouvoir.ind.pc.r1.07",
-    "text": "Hier soir, bien que fatigué, j'___ sortir les ordures.",
+    "id": "pouvoir.ind.pc.r1.19",
+    "text": "Tu sais quoi ? Ce matin, j'___ parler en classe sans avoir peur !",
     "verb": "pouvoir",
     "person": 0,
     "subject": "j'",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "fatigué",
-     "ordures"
+     "classe",
+     "peur"
     ],
-    "cue": "« Hier soir » : action réussie à un moment précis du passé → passé composé"
+    "cue": "« Ce matin » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r4.03",
+    "text": "Samedi dernier, mon ami ___ visiter la mosquée, puis il a acheté un livre.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon ami",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "mosquée",
+     "livre"
+    ],
+    "cue": "« Samedi dernier » + « puis » : suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r4.12",
+    "text": "L'an dernier, les médecins ___ sauver mon père, et toute la famille les a remerciés.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les médecins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "médecin",
+     "famille"
+    ],
+    "cue": "« L'an dernier » + « les a remerciés » : événement passé et son résultat → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.36",
+    "text": "Lundi dernier, tu ___ montrer ton village à ton fils ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lundi",
+     "village",
+     "fils"
+    ],
+    "cue": "« Lundi dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.25",
+    "text": "Hier soir, Lucas et moi ___ assister au concert à moitié prix.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Lucas et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "concert",
+     "moitié"
+    ],
+    "cue": "« Hier soir » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.20",
+    "text": "Ce matin, j'___ faire le tour de la forêt, puis j'ai déjeuné.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tour",
+     "forêt"
+    ],
+    "cue": "« Ce matin » + « puis j'ai déjeuné » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.11",
+    "text": "Lors du déménagement de samedi dernier, vous ___ porter le canapé seuls ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "déménagement",
+     "canapé"
+    ],
+    "cue": "« samedi dernier » : événement précis terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.57",
+    "text": "Est-ce que les adolescents ___ acheter un billet hier malgré le retard du train ?",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "billet",
+     "retard"
+    ],
+    "cue": "« hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.32",
+    "text": "Noël dernier, tu ___ offrir un cadeau à chacun : quelle chance !",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cadeau",
+     "chance"
+    ],
+    "cue": "« Noël dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.18",
+    "text": "Super, le gardien ___ nous laisser entrer dans le parc hier soir !",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le gardien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gardien",
+     "parc"
+    ],
+    "cue": "« hier soir » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.64",
+    "text": "Ouf, nous ___ retrouver la clé de la chambre, elle était au café !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "clé",
+     "chambre",
+     "café"
+    ],
+    "cue": "« Ouf » : succès ponctuel dans le passé, résultat acquis → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.28",
+    "text": "Ce matin, est-ce que vous ___ joindre le programmeur, puis lui annoncer la nouvelle ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "matin",
+     "programmeur",
+     "nouvelle"
+    ],
+    "cue": "« Ce matin » + « puis » : actions terminées enchaînées → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r4.07",
+    "text": "Mes frères ___ aller au Japon, et ils nous ont envoyé des photos !",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "Japon"
+    ],
+    "cue": "« et ils nous ont envoyé » : suite d'événements terminés → passé composé"
    },
    {
     "id": "pouvoir.ind.pc.r2.24",
@@ -1578,6 +1344,163 @@
     "cue": "« puis tu as lu » : événements passés enchaînés → passé composé"
    },
    {
+    "id": "pouvoir.ind.pc.r1.07",
+    "text": "Hier soir, bien que fatigué, j'___ sortir les ordures.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fatigué",
+     "ordures"
+    ],
+    "cue": "« Hier soir » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.36",
+    "text": "Après le match, l'entraîneur ___ expliquer sa décision, puis il est parti.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "l'entraîneur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "match",
+     "décision"
+    ],
+    "cue": "« puis il est parti » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.46",
+    "text": "Hier, vous ___ réparer la table de votre fils ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "table",
+     "fils"
+    ],
+    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.25",
+    "text": "Les élèves de ma classe ___ visiter la prison, puis ils ont écrit un texte.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "Les élèves de ma classe",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "classe",
+     "prison"
+    ],
+    "cue": "« puis ils ont écrit » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.11",
+    "text": "Le mois dernier, après trois jours à l'hôpital, tu ___ rentrer et manger un gâteau.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "gâteau"
+    ],
+    "cue": "« Le mois dernier » : événement passé terminé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r4.10",
+    "text": "Pendant mon stage, j'___ faire de l'escalade deux fois, puis je me suis blessé.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "escalade"
+    ],
+    "cue": "« deux fois » + « puis » : faits comptés, en suite → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.09",
+    "text": "Ce matin, ma sœur ___ cueillir des prunes, puis elle a fait de la confiture.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "prune",
+     "matin"
+    ],
+    "cue": "« Ce matin » + « puis elle a fait » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.02",
+    "text": "Après la conférence, Léa et moi ___ boire un café, puis nous avons payé.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "Léa et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conférence",
+     "café"
+    ],
+    "cue": "« puis nous avons payé » : suite d'événements passés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.08",
+    "text": "Deux immigrés ___ passer un entretien hier.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "Deux immigrés",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "immigré",
+     "entretien"
+    ],
+    "cue": "« hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.12",
+    "text": "Hier soir, après le cours, tu ___ résoudre ton problème, puis tu as mangé.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soir",
+     "cours",
+     "problème"
+    ],
+    "cue": "« Hier soir » + « puis tu as mangé » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.17",
+    "text": "Le week-end dernier, j'___ assister à la rencontre malgré le retard de mon train.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "week-end",
+     "rencontre",
+     "retard"
+    ],
+    "cue": "« Le week-end dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
     "id": "pouvoir.ind.pc.r2.06",
     "text": "Alors, ce matin, vous ___ entrer à l'ambassade, puis poser votre question ?",
     "verb": "pouvoir",
@@ -1590,6 +1513,168 @@
      "question"
     ],
     "cue": "« ce matin » + « puis » : actions terminées enchaînées → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.32",
+    "text": "Après la randonnée, mon cousin et moi ___ parler au serveur, puis nous avons commandé.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "mon cousin et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "randonnée",
+     "cousin",
+     "serveur"
+    ],
+    "cue": "« puis nous avons commandé » : événements passés enchaînés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.37",
+    "text": "Super : hier, l'équipe ___ arriver à l'heure grâce au bus !",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "l'équipe",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "bus"
+    ],
+    "cue": "« hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.63",
+    "text": "Samedi dernier, mes sœurs ___ traverser la forêt jusqu'à la gare.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "forêt",
+     "gare"
+    ],
+    "cue": "« Samedi dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.17",
+    "text": "Lundi dernier, tu ___ faire une promenade en trottinette, puis tu as acheté du pain.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "promenade",
+     "trottinette",
+     "lundi"
+    ],
+    "cue": "« Lundi dernier » + « puis » : événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.43",
+    "text": "Ce matin, j'___ expliquer à mon collègue comment changer un interrupteur.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "interrupteur"
+    ],
+    "cue": "« Ce matin » : action réussie à un moment précis du passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r4.01",
+    "text": "Enfin, nous ___ payer le loyer, puis nous avons acheté du vin.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "loyer",
+     "vin"
+    ],
+    "cue": "« Enfin » + « puis » : réussite, suite d'événements terminés → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r2.04",
+    "text": "Enfin, notre équipe ___ publier sa théorie dans le journal, puis elle a trinqué.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "notre équipe",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "équipe",
+     "théorie",
+     "journal"
+    ],
+    "cue": "« puis elle a trinqué » : événements enchaînés dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.72",
+    "text": "Hier, les habitants du quartier ___ visiter la vieille prison pendant les Journées du patrimoine.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les habitants du quartier",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "quartier",
+     "prison",
+     "patrimoine"
+    ],
+    "cue": "« Hier » : fait ponctuel terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.06",
+    "text": "L'automne dernier, Karim et toi ___ visiter le bâtiment de l'école d'architecture.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "Karim et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "automne",
+     "bâtiment",
+     "architecture"
+    ],
+    "cue": "« L'automne dernier » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.49",
+    "text": "Alors, tu ___ avoir une réponse de ta mère la semaine dernière ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "réponse",
+     "mère",
+     "semaine"
+    ],
+    "cue": "« la semaine dernière » : fait précis et terminé dans le passé → passé composé"
+   },
+   {
+    "id": "pouvoir.ind.pc.r1.20",
+    "text": "Samedi dernier, Inès ___ poser sa question à ses parents pendant la cueillette.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "question",
+     "parents",
+     "cueillette"
+    ],
+    "cue": "« Samedi dernier » : fait précis et terminé dans le passé → passé composé"
    },
    {
     "id": "pouvoir.ind.pc.r1.48",
@@ -5074,569 +5159,18 @@
   ],
   "cond.present": [
    {
-    "id": "pouvoir.cond.present.r1.31",
-    "text": "Les programmeurs ont annoncé qu'ils ___ partir en vacances dès le mois suivant.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "ils",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "programmeur",
-     "vacances"
-    ],
-    "cue": "« ont annoncé qu' » + « le mois suivant » : futur vu du passé → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.46",
-    "text": "Imaginons que le gardien nous prête la serre : nous ___ y faire pousser des légumes l'hiver.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "gardien",
-     "serre",
-     "hiver"
-    ],
-    "cue": "« Imaginons que » : situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.26",
-    "text": "Si j'avais un meilleur salaire, je ___ emmener ma famille en Corée, où habite mon frère.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "salaire",
-     "famille",
-     "Corée"
-    ],
-    "cue": "« Si j'avais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.18",
-    "text": "Si tu étais plus jeune, est-ce que tu ___ redevenir étudiant ?",
+    "id": "pouvoir.cond.present.r4.10",
+    "text": "À ma place, tu ne ___ pas boire ton vin avec ce bruit.",
     "verb": "pouvoir",
     "person": 1,
     "subject": "tu",
     "gender": null,
     "number": "s",
     "lemmas": [
-     "jeune",
-     "étudiant"
-    ],
-    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.44",
-    "text": "Imaginez que le boulanger ferme : vous ne ___ plus acheter de bon pain.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "boulanger",
-     "bon"
-    ],
-    "cue": "« Imaginez que » : situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.03",
-    "text": "Mes sœurs ___ gagner le match si elles avaient une meilleure idée.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "mes sœurs",
-    "gender": "f",
-    "number": "p",
-    "lemmas": [
-     "sœur",
-     "match",
-     "idée"
-    ],
-    "cue": "« si elles avaient » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.19",
-    "text": "Ouais, si nos parents n'étaient pas si inquiets, nous ___ sortir plus tôt !",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "parents",
-     "inquiet",
-     "tôt"
-    ],
-    "cue": "« si nos parents n'étaient pas » : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.24",
-    "text": "Sans ce problème de bus, je ___ participer à la cueillette avec vous.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "problème",
-     "bus",
-     "cueillette"
-    ],
-    "cue": "« Sans ce problème de bus » : situation irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.52",
-    "text": "Ce serait une vraie chance : tu ___ enfin diriger ton propre projet.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "chance",
-     "projet"
-    ],
-    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.02",
-    "text": "Si vous parliez ukrainien, vous ___ lire cette pancarte à la gare.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "ukrainien",
-     "pancarte"
-    ],
-    "cue": "« Si vous parliez » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.29",
-    "text": "Avec moins de stress, Inès ___ passer son entretien calmement.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "Inès",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "calmement",
-     "entretien"
-    ],
-    "cue": "« Avec moins de stress » : condition irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r3.01",
-    "text": "Si nous avions des manteaux plus chauds, Léa et moi ___ camper ce week-end.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "Léa et moi",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "manteau",
-     "week-end"
-    ],
-    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.48",
-    "text": "À ta place, je ___ envoyer un message au programmeur pour savoir s'il viendra au colloque.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "message",
-     "programmeur",
-     "colloque"
-    ],
-    "cue": "« À ta place » : conseil dans une situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.18",
-    "text": "Ta grand-mère m'a promis que tu ___ aller au lac l'hiver suivant, quand il gèlerait.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "grand-mère",
-     "lac",
-     "hiver"
-    ],
-    "cue": "« m'a promis que » + « l'hiver suivant » : futur vu du passé → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.43",
-    "text": "Imaginez que votre frère vienne ce week-end : vous ___ lui faire visiter le village.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "frère",
-     "village"
-    ],
-    "cue": "« Imaginez que » : situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.51",
-    "text": "Ce serait ennuyeux : les enfants ne ___ plus regarder la télé le soir.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "les enfants",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "ennuyeux",
-     "télé"
-    ],
-    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.11",
-    "text": "Si nous avions moins de loyer à payer, nous ___ aller au Japon voir ma mère.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "loyer",
-     "Japon",
-     "mère"
-    ],
-    "cue": "« Si nous avions » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r3.05",
-    "text": "Si Léa était en vacances, elle ___ venir dimanche.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "elle",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "vacances",
-     "dimanche"
-    ],
-    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.28",
-    "text": "À ta place, je ne ___ pas dormir sur un canapé à côté de la baignoire !",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "canapé",
-     "baignoire"
-    ],
-    "cue": "« À ta place » : situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.35",
-    "text": "À ma place, est-ce que tu ___ vraiment faire ce choix ?",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "vraiment",
-     "choix"
+     "vin",
+     "bruit"
     ],
     "cue": "« À ma place » : situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.21",
-    "text": "Sans le bruit de la plage, les présentateurs ___ enregistrer dehors.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "les présentateurs",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "présentateur",
-     "bruit",
-     "plage"
-    ],
-    "cue": "« Sans le bruit de la plage » : situation irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.57",
-    "text": "Ce serait un bon modèle : vous ___ ouvrir un bureau dans chaque pays.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "modèle",
-     "bureau",
-     "pays"
-    ],
-    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.30",
-    "text": "Le boulanger ___ ouvrir plus tard si son équipe était plus grande.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "le boulanger",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "boulanger",
-     "tard",
-     "équipe"
-    ],
-    "cue": "« si son équipe était » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.16",
-    "text": "À ta place, je ne ___ pas relire ce journal plein de souvenirs.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "journal",
-     "souvenir"
-    ],
-    "cue": "« À ta place » : situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.10",
-    "text": "À ma place, tu ne ___ pas supporter ce voyage ennuyeux avec ton neveu.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "voyage",
-     "ennuyeux",
-     "neveu"
-    ],
-    "cue": "« À ma place » : situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.01",
-    "text": "Si notre rendez-vous finissait plus tôt, nous ___ prendre un café avant l'avion.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "rendez-vous",
-     "café",
-     "avion"
-    ],
-    "cue": "« Si » + imparfait (« finissait ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.39",
-    "text": "Si vous mangiez du yaourt au petit-déjeuner, vous ___ être moins agités.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "yaourt",
-     "petit-déjeuner",
-     "agité"
-    ],
-    "cue": "« Si vous mangiez » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.59",
-    "text": "Ce serait chouette : mes amis ___ nous donner leurs billets.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "mes amis",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "ami",
-     "billet"
-    ],
-    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.12",
-    "text": "À ta place, je ne ___ pas quitter ma famille pour devenir expatrié.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "famille",
-     "expatrié"
-    ],
-    "cue": "« À ta place » : situation imaginée → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.09",
-    "text": "Sans sa peur du vide, mon frère ___ monter en haut de la tour.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "mon frère",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "peur",
-     "frère",
-     "tour"
-    ],
-    "cue": "« Sans sa peur du vide » : situation irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.15",
-    "text": "Si notre café avait plus de clients, nous ___ embaucher notre fils.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "café",
-     "client",
-     "fils"
-    ],
-    "cue": "« Si notre café avait » : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.24",
-    "text": "Si ton grand-père était fatigué, tu ___ le remplacer.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "grand-père",
-     "fatigué"
-    ],
-    "cue": "« Si ton grand-père était » : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.03",
-    "text": "Si vous aviez un billet ouvert, vous ___ rester longtemps au Japon.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "billet",
-     "longtemps",
-     "Japon"
-    ],
-    "cue": "« Si » + imparfait (« aviez ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.53",
-    "text": "Ce serait agréable : je ___ boire mon thé sur la plage en été.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "thé",
-     "plage"
-    ],
-    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.13",
-    "text": "Avec un meilleur salaire, les serveurs ___ faire un voyage chaque année.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "les serveurs",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "salaire",
-     "serveur",
-     "voyage"
-    ],
-    "cue": "« Avec un meilleur salaire » : condition irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.35",
-    "text": "Au cas où nous ne ___ pas visiter la mosquée, nous irions voir le palais.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "mosquée",
-     "palais"
-    ],
-    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.27",
-    "text": "Si tu étais plus méticuleux, tu ___ enseigner à l'université.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "méticuleux",
-     "université"
-    ],
-    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.20",
-    "text": "Si vous organisiez la protestation devant l'ambassade, vous ___ être arrêtés.",
-    "verb": "pouvoir",
-    "person": 4,
-    "subject": "vous",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "protestation",
-     "ambassade"
-    ],
-    "cue": "« Si vous organisiez » : hypothèse irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r3.02",
-    "text": "Si le village avait une plage, ma nièce ___ y nager tout l'été.",
-    "verb": "pouvoir",
-    "person": 2,
-    "subject": "ma nièce",
-    "gender": "f",
-    "number": "s",
-    "lemmas": [
-     "village",
-     "plage",
-     "nièce"
-    ],
-    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
    },
    {
     "id": "pouvoir.cond.present.r2.05",
@@ -5654,76 +5188,19 @@
     "cue": "« Si j'avais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
    },
    {
-    "id": "pouvoir.cond.present.r2.17",
-    "text": "Au cas où mes cousins ukrainiens ne ___ pas venir à l'aéroport, appelle-moi.",
-    "verb": "pouvoir",
-    "person": 5,
-    "subject": "mes cousins ukrainiens",
-    "gender": "m",
-    "number": "p",
-    "lemmas": [
-     "cousin",
-     "ukrainien",
-     "aéroport"
-    ],
-    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r1.04",
-    "text": "Avec un peu plus de silence, nous ___ enfin trouver une solution.",
-    "verb": "pouvoir",
-    "person": 3,
-    "subject": "nous",
-    "gender": null,
-    "number": "p",
-    "lemmas": [
-     "silence",
-     "solution"
-    ],
-    "cue": "« Avec un peu plus de silence » : condition irréelle → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.21",
-    "text": "Si tu étais infirmier dans mon pays, tu ___ soigner beaucoup de malades.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": "m",
-    "number": "s",
-    "lemmas": [
-     "infirmier",
-     "pays",
-     "malade"
-    ],
-    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r3.03",
-    "text": "Si la cueillette était annulée, est-ce que le domaine ___ payer ses employés ?",
+    "id": "pouvoir.cond.present.r2.30",
+    "text": "Le boulanger ___ ouvrir plus tard si son équipe était plus grande.",
     "verb": "pouvoir",
     "person": 2,
-    "subject": "le domaine",
+    "subject": "le boulanger",
     "gender": "m",
     "number": "s",
     "lemmas": [
-     "cueillette",
-     "domaine"
+     "boulanger",
+     "tard",
+     "équipe"
     ],
-    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
-   },
-   {
-    "id": "pouvoir.cond.present.r2.40",
-    "text": "Si j'avais un soir libre, je ___ voir ce film.",
-    "verb": "pouvoir",
-    "person": 0,
-    "subject": "je",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "soir",
-     "film"
-    ],
-    "cue": "« Si j'avais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+    "cue": "« si son équipe était » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
    },
    {
     "id": "pouvoir.cond.present.r2.13",
@@ -5740,18 +5217,249 @@
     "cue": "« Si la mairie leur donnait » : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "pouvoir.cond.present.r2.31",
-    "text": "Au cas où vous ne ___ pas retirer d'argent, demandez au serveur.",
+    "id": "pouvoir.cond.present.r1.57",
+    "text": "Ce serait un bon modèle : vous ___ ouvrir un bureau dans chaque pays.",
     "verb": "pouvoir",
     "person": 4,
     "subject": "vous",
     "gender": null,
     "number": null,
     "lemmas": [
-     "argent",
-     "serveur"
+     "modèle",
+     "bureau",
+     "pays"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.10",
+    "text": "À ma place, tu ne ___ pas supporter ce voyage ennuyeux avec ton neveu.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "voyage",
+     "ennuyeux",
+     "neveu"
+    ],
+    "cue": "« À ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.40",
+    "text": "Si j'avais un soir libre, je ___ voir ce film.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soir",
+     "film"
+    ],
+    "cue": "« Si j'avais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.03",
+    "text": "Si la cueillette était annulée, est-ce que le domaine ___ payer ses employés ?",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "le domaine",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cueillette",
+     "domaine"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.17",
+    "text": "Au cas où mes cousins ukrainiens ne ___ pas venir à l'aéroport, appelle-moi.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes cousins ukrainiens",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "ukrainien",
+     "aéroport"
     ],
     "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.44",
+    "text": "Imaginez que le boulanger ferme : vous ne ___ plus acheter de bon pain.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "boulanger",
+     "bon"
+    ],
+    "cue": "« Imaginez que » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.01",
+    "text": "Si tu faisais de la politique, tu ___ changer la collecte des ordures dans ta ville.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "politique",
+     "ordures"
+    ],
+    "cue": "« Si tu faisais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.19",
+    "text": "Ouais, si nos parents n'étaient pas si inquiets, nous ___ sortir plus tôt !",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "inquiet",
+     "tôt"
+    ],
+    "cue": "« si nos parents n'étaient pas » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.02",
+    "text": "Si le village avait une plage, ma nièce ___ y nager tout l'été.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "village",
+     "plage",
+     "nièce"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.16",
+    "text": "À ta place, je ne ___ pas relire ce journal plein de souvenirs.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "journal",
+     "souvenir"
+    ],
+    "cue": "« À ta place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.02",
+    "text": "Si vous parliez ukrainien, vous ___ lire cette pancarte à la gare.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ukrainien",
+     "pancarte"
+    ],
+    "cue": "« Si vous parliez » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.18",
+    "text": "Ta grand-mère m'a promis que tu ___ aller au lac l'hiver suivant, quand il gèlerait.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-mère",
+     "lac",
+     "hiver"
+    ],
+    "cue": "« m'a promis que » + « l'hiver suivant » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.04",
+    "text": "Avec un peu plus de silence, nous ___ enfin trouver une solution.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "silence",
+     "solution"
+    ],
+    "cue": "« Avec un peu plus de silence » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.29",
+    "text": "Avec moins de stress, Inès ___ passer son entretien calmement.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "Inès",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "calmement",
+     "entretien"
+    ],
+    "cue": "« Avec moins de stress » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.24",
+    "text": "Sans ce problème de bus, je ___ participer à la cueillette avec vous.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "problème",
+     "bus",
+     "cueillette"
+    ],
+    "cue": "« Sans ce problème de bus » : situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.43",
+    "text": "Imaginez que votre frère vienne ce week-end : vous ___ lui faire visiter le village.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "frère",
+     "village"
+    ],
+    "cue": "« Imaginez que » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.27",
+    "text": "Si tu étais plus méticuleux, tu ___ enseigner à l'université.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "méticuleux",
+     "université"
+    ],
+    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
    },
    {
     "id": "pouvoir.cond.present.r1.30",
@@ -5783,6 +5491,264 @@
     "cue": "« Si » + imparfait (« n'était ») : hypothèse irréelle → conditionnel présent"
    },
    {
+    "id": "pouvoir.cond.present.r1.13",
+    "text": "Avec un meilleur salaire, les serveurs ___ faire un voyage chaque année.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les serveurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "salaire",
+     "serveur",
+     "voyage"
+    ],
+    "cue": "« Avec un meilleur salaire » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.20",
+    "text": "Si vous organisiez la protestation devant l'ambassade, vous ___ être arrêtés.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "protestation",
+     "ambassade"
+    ],
+    "cue": "« Si vous organisiez » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.35",
+    "text": "À ma place, est-ce que tu ___ vraiment faire ce choix ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "vraiment",
+     "choix"
+    ],
+    "cue": "« À ma place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r4.04",
+    "text": "Au cas où le café fermerait, mon frère et moi ___ reprendre la cuisine.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "cuisine"
+    ],
+    "cue": "« Au cas où le café fermerait » : éventualité exprimée au conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.05",
+    "text": "Si Léa était en vacances, elle ___ venir dimanche.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "vacances",
+     "dimanche"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.03",
+    "text": "Mes sœurs ___ gagner le match si elles avaient une meilleure idée.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "match",
+     "idée"
+    ],
+    "cue": "« si elles avaient » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.39",
+    "text": "Si vous mangiez du yaourt au petit-déjeuner, vous ___ être moins agités.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "yaourt",
+     "petit-déjeuner",
+     "agité"
+    ],
+    "cue": "« Si vous mangiez » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.21",
+    "text": "Si tu étais infirmier dans mon pays, tu ___ soigner beaucoup de malades.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "infirmier",
+     "pays",
+     "malade"
+    ],
+    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.26",
+    "text": "Si j'avais un meilleur salaire, je ___ emmener ma famille en Corée, où habite mon frère.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "famille",
+     "Corée"
+    ],
+    "cue": "« Si j'avais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.08",
+    "text": "Si on manquait d'huile pour les beignets, la fête ne ___ pas avoir lieu.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "la fête",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "huile",
+     "fête"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.59",
+    "text": "Ce serait chouette : mes amis ___ nous donner leurs billets.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "billet"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.31",
+    "text": "Au cas où vous ne ___ pas retirer d'argent, demandez au serveur.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "argent",
+     "serveur"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.18",
+    "text": "Si tu étais plus jeune, est-ce que tu ___ redevenir étudiant ?",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jeune",
+     "étudiant"
+    ],
+    "cue": "« Si tu étais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.28",
+    "text": "À ta place, je ne ___ pas dormir sur un canapé à côté de la baignoire !",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "canapé",
+     "baignoire"
+    ],
+    "cue": "« À ta place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r3.09",
+    "text": "Si son salaire était plus élevé, ce sportif ___ s'acheter une maison.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "ce sportif",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "salaire",
+     "sportif"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.51",
+    "text": "Ce serait ennuyeux : les enfants ne ___ plus regarder la télé le soir.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ennuyeux",
+     "télé"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.15",
+    "text": "Si notre café avait plus de clients, nous ___ embaucher notre fils.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "café",
+     "client",
+     "fils"
+    ],
+    "cue": "« Si notre café avait » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r4.08",
+    "text": "À ma place, est-ce que vous ___ pardonner cette petite erreur ?",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "petit",
+     "erreur"
+    ],
+    "cue": "« À ma place » : situation imaginée → conditionnel présent"
+   },
+   {
     "id": "pouvoir.cond.present.r1.26",
     "text": "À ta place, je ___ demander à ma sœur, elle connaît bien l'université.",
     "verb": "pouvoir",
@@ -5795,6 +5761,50 @@
      "université"
     ],
     "cue": "« À ta place » : conseil dans une situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.09",
+    "text": "Sans sa peur du vide, mon frère ___ monter en haut de la tour.",
+    "verb": "pouvoir",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "peur",
+     "frère",
+     "tour"
+    ],
+    "cue": "« Sans sa peur du vide » : situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.52",
+    "text": "Ce serait une vraie chance : tu ___ enfin diriger ton propre projet.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chance",
+     "projet"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.01",
+    "text": "Si notre rendez-vous finissait plus tôt, nous ___ prendre un café avant l'avion.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rendez-vous",
+     "café",
+     "avion"
+    ],
+    "cue": "« Si » + imparfait (« finissait ») : hypothèse irréelle → conditionnel présent"
    },
    {
     "id": "pouvoir.cond.present.r2.37",
@@ -5811,20 +5821,6 @@
     "cue": "« si mes collègues lisaient » : hypothèse irréelle → conditionnel présent"
    },
    {
-    "id": "pouvoir.cond.present.r2.01",
-    "text": "Si tu faisais de la politique, tu ___ changer la collecte des ordures dans ta ville.",
-    "verb": "pouvoir",
-    "person": 1,
-    "subject": "tu",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "politique",
-     "ordures"
-    ],
-    "cue": "« Si tu faisais » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
-   },
-   {
     "id": "pouvoir.cond.present.r1.34",
     "text": "Le médecin a dit que vous ___ reprendre la randonnée le mois suivant.",
     "verb": "pouvoir",
@@ -5839,18 +5835,163 @@
     "cue": "« a dit que » + « le mois suivant » : futur vu du passé → conditionnel présent"
    },
    {
-    "id": "pouvoir.cond.present.r3.08",
-    "text": "Si on manquait d'huile pour les beignets, la fête ne ___ pas avoir lieu.",
+    "id": "pouvoir.cond.present.r2.12",
+    "text": "À ta place, je ne ___ pas quitter ma famille pour devenir expatrié.",
     "verb": "pouvoir",
-    "person": 2,
-    "subject": "la fête",
-    "gender": "f",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
     "number": "s",
     "lemmas": [
-     "huile",
-     "fête"
+     "famille",
+     "expatrié"
     ],
-    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+    "cue": "« À ta place » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.24",
+    "text": "Si ton grand-père était fatigué, tu ___ le remplacer.",
+    "verb": "pouvoir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "fatigué"
+    ],
+    "cue": "« Si ton grand-père était » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r4.02",
+    "text": "Sans ce retard, nous ___ encore visiter la mosquée avant la fermeture.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "retard",
+     "mosquée"
+    ],
+    "cue": "« Sans ce retard » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.21",
+    "text": "Sans le bruit de la plage, les présentateurs ___ enregistrer dehors.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "les présentateurs",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "bruit",
+     "plage"
+    ],
+    "cue": "« Sans le bruit de la plage » : situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.03",
+    "text": "Si vous aviez un billet ouvert, vous ___ rester longtemps au Japon.",
+    "verb": "pouvoir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "billet",
+     "longtemps",
+     "Japon"
+    ],
+    "cue": "« Si » + imparfait (« aviez ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.48",
+    "text": "À ta place, je ___ envoyer un message au programmeur pour savoir s'il viendra au colloque.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "message",
+     "programmeur",
+     "colloque"
+    ],
+    "cue": "« À ta place » : conseil dans une situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.46",
+    "text": "Imaginons que le gardien nous prête la serre : nous ___ y faire pousser des légumes l'hiver.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "gardien",
+     "serre",
+     "hiver"
+    ],
+    "cue": "« Imaginons que » : situation imaginée → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.31",
+    "text": "Les programmeurs ont annoncé qu'ils ___ partir en vacances dès le mois suivant.",
+    "verb": "pouvoir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "programmeur",
+     "vacances"
+    ],
+    "cue": "« ont annoncé qu' » + « le mois suivant » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r1.53",
+    "text": "Ce serait agréable : je ___ boire mon thé sur la plage en été.",
+    "verb": "pouvoir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "thé",
+     "plage"
+    ],
+    "cue": "« Ce serait » : situation hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.35",
+    "text": "Au cas où nous ne ___ pas visiter la mosquée, nous irions voir le palais.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mosquée",
+     "palais"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "pouvoir.cond.present.r2.11",
+    "text": "Si nous avions moins de loyer à payer, nous ___ aller au Japon voir ma mère.",
+    "verb": "pouvoir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "loyer",
+     "Japon",
+     "mère"
+    ],
+    "cue": "« Si nous avions » : hypothèse irréelle, imparfait + conditionnel → conditionnel présent"
    }
   ]
  }
