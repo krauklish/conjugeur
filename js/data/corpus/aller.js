@@ -402,7 +402,6 @@ export default {
       {"t":"Sans mon neveu, je n'___ jamais en Corée à l'automne.","v":"aller","p":0,"n":"s","c":"« Sans mon neveu » : situation irréelle → conditionnel présent"},
       {"t":"Mon frère prend le métro maintenant ; autrement, il ___ à l'aéroport en voiture.","v":"aller","p":2,"g":"m","n":"s","c":"« autrement » : sinon, situation irréelle → conditionnel présent"},
       {"t":"Garde des pâtes, au cas où mes neveux ___ chez toi en rentrant.","v":"aller","p":5,"g":"m","n":"p","c":"« au cas où » : éventualité hypothétique → conditionnel présent"},
-      {"t":"Si je quittais mon bureau, j'___ au Royaume-Uni.","v":"aller","p":0,"n":"s","c":"« Si » + imparfait (« quittais ») : hypothèse irréelle → conditionnel présent"},
       {"t":"À ma place, tu ___ chez ton frère avec ta valise, franchement.","v":"aller","p":1,"n":"s","c":"« À ma place » : conseil hypothétique → conditionnel présent"},
       {"t":"Sans ce prêt, Fatou n'___ jamais dans un hôpital privé.","v":"aller","p":2,"g":"f","n":"s","c":"« Sans » + nom : condition contraire à la réalité → conditionnel présent"},
       {"t":"Garde cette lettre, au cas où nous ___ voir ma sœur en Corée.","v":"aller","p":3,"n":"p","c":"« au cas où » : éventualité hypothétique → conditionnel présent"},

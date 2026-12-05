@@ -75,7 +75,6 @@ export default {
       {"t":"Hier, le professeur ___ voir l'adolescent, puis il a appelé ses parents.","v":"vouloir","p":2,"g":"m","n":"s","c":"« Hier » + « puis » : suite d'événements terminés → passé composé"},
       {"t":"Pourquoi est-ce que j'___ tout à coup sortir dans le jardin par ce froid ?","v":"vouloir","p":0,"n":"s","c":"« tout à coup » : décision soudaine dans le passé → passé composé"},
       {"t":"Un jour, au Japon, mes amis ___ goûter le thé du pays, et ils ont adoré.","v":"vouloir","p":5,"n":"p","c":"« Un jour » + « ils ont adoré » : suite d'événements passés → passé composé"},
-      {"t":"Après le match, vous ___ du vin, puis vous avez renversé la bouteille !","v":"vouloir","p":4,"c":"« Après le match » + « puis » : suite d'événements passés → passé composé"},
       {"t":"Trois fois, nous ___ décorer le sapin dans la cuisine, et trois fois il est tombé.","v":"vouloir","p":3,"n":"p","c":"« Trois fois » : événement répété et compté, terminé → passé composé"},
       {"t":"Soudain, mon neveu ___ raconter son histoire.","v":"vouloir","p":2,"g":"m","n":"s","c":"« Soudain » : changement brusque à un moment précis du passé → passé composé"},
       {"t":"Un matin, tu ___ sortir les ordures en chaussures légères, et tu as glissé dans la neige.","v":"vouloir","p":1,"n":"s","c":"« Un matin » + « et tu as glissé » : événement et résultat → passé composé"},

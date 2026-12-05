@@ -5536,20 +5536,6 @@
     "cue": "« au cas où » : éventualité hypothétique → conditionnel présent"
    },
    {
-    "id": "aller.cond.present.r1.02",
-    "text": "Si je quittais mon bureau, j'___ au Royaume-Uni.",
-    "verb": "aller",
-    "person": 0,
-    "subject": "j'",
-    "gender": null,
-    "number": "s",
-    "lemmas": [
-     "bureau",
-     "Royaume-Uni"
-    ],
-    "cue": "« Si » + imparfait (« quittais ») : hypothèse irréelle → conditionnel présent"
-   },
-   {
     "id": "aller.cond.present.r4.28",
     "text": "À ma place, tu ___ chez ton frère avec ta valise, franchement.",
     "verb": "aller",

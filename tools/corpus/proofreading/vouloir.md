@@ -183,7 +183,7 @@
    *vouloir · 1p · « En ce moment » : projet actuel → présent*  
    `vouloir.ind.present.r1.23` · frère, frigo, entretien
 
-## Passé composé (36)
+## Passé composé (35)
 
 1. Hier, devant le juge, Samir **a voulu** garder le silence, puis il n'a plus dit un mot.  
    *vouloir · 3s · « Hier » + « puis » : suite d'événements terminés → passé composé*  
@@ -209,88 +209,85 @@
 8. Un jour, au Japon, mes amis **ont voulu** goûter le thé du pays, et ils ont adoré.  
    *vouloir · 3p · « Un jour » + « ils ont adoré » : suite d'événements passés → passé composé*  
    `vouloir.ind.pc.r1.46` · Japon, ami, thé
-9. Après le match, vous **avez voulu** du vin, puis vous avez renversé la bouteille !  
-   *vouloir · 2p · « Après le match » + « puis » : suite d'événements passés → passé composé*  
-   `vouloir.ind.pc.r4.22` · match, vin
-10. Trois fois, nous **avons voulu** décorer le sapin dans la cuisine, et trois fois il est tombé.  
+9. Trois fois, nous **avons voulu** décorer le sapin dans la cuisine, et trois fois il est tombé.  
    *vouloir · 1p · « Trois fois » : événement répété et compté, terminé → passé composé*  
    `vouloir.ind.pc.r4.02` · sapin, cuisine
-11. Soudain, mon neveu **a voulu** raconter son histoire.  
+10. Soudain, mon neveu **a voulu** raconter son histoire.  
    *vouloir · 3s · « Soudain » : changement brusque à un moment précis du passé → passé composé*  
    `vouloir.ind.pc.r1.64` · neveu, histoire
-12. Un matin, tu **as voulu** sortir les ordures en chaussures légères, et tu as glissé dans la neige.  
+11. Un matin, tu **as voulu** sortir les ordures en chaussures légères, et tu as glissé dans la neige.  
    *vouloir · 2s · « Un matin » + « et tu as glissé » : événement et résultat → passé composé*  
    `vouloir.ind.pc.r4.24` · ordures, chaussures
-13. Finalement, les gardiens **ont voulu** annuler la randonnée à cause du retard.  
+12. Finalement, les gardiens **ont voulu** annuler la randonnée à cause du retard.  
    *vouloir · 3p · « Finalement » : décision prise une fois dans le passé → passé composé*  
    `vouloir.ind.pc.r1.42` · gardien, randonnée, retard
-14. Vous **avez voulu** réparer la fenêtre de ma grand-mère, et voilà, le bois est fendu !  
+13. Vous **avez voulu** réparer la fenêtre de ma grand-mère, et voilà, le bois est fendu !  
    *vouloir · 2p · « et voilà » : action ponctuelle avec résultat actuel → passé composé*  
    `vouloir.ind.pc.r4.39` · fenêtre, grand-mère, bois
-15. Quand j'ai vu le prix du nouveau téléphone, j'**ai voulu** l'acheter aussitôt.  
+14. Quand j'ai vu le prix du nouveau téléphone, j'**ai voulu** l'acheter aussitôt.  
    *vouloir · 1s · « Quand j'ai vu » + « aussitôt » : réaction immédiate à un événement → passé composé*  
    `vouloir.ind.pc.r4.37` · prix, téléphone
-16. Trois fois, mon ami **a voulu** prendre rendez-vous chez le dentiste, et trois fois il a oublié.  
+15. Trois fois, mon ami **a voulu** prendre rendez-vous chez le dentiste, et trois fois il a oublié.  
    *vouloir · 3s · « Trois fois » : événement répété et compté, terminé → passé composé*  
    `vouloir.ind.pc.r4.40` · ami, rendez-vous
-17. Soudain, mon mari et moi **avons voulu** quitter le palais : le feu approchait !  
+16. Soudain, mon mari et moi **avons voulu** quitter le palais : le feu approchait !  
    *vouloir · 1p · « Soudain » : changement brusque, événement ponctuel → passé composé*  
    `vouloir.ind.pc.r2.21` · mari, palais, feu
-18. La semaine dernière, tu **as voulu** offrir un cadeau au gardien, trois fois de suite.  
+17. La semaine dernière, tu **as voulu** offrir un cadeau au gardien, trois fois de suite.  
    *vouloir · 2s · « trois fois de suite » : action comptée dans le passé → passé composé*  
    `vouloir.ind.pc.r3.15` · semaine, cadeau, gardien
-19. Après le mariage, est-ce que vous **avez voulu** prendre un café avec ma mère, puis vous êtes partis ?  
+18. Après le mariage, est-ce que vous **avez voulu** prendre un café avec ma mère, puis vous êtes partis ?  
    *vouloir · 2p · « puis vous êtes partis » : suite d'événements terminés → passé composé*  
    `vouloir.ind.pc.r2.10` · mariage, café, mère
-20. Deux fois, j'**ai voulu** inviter ce collègue à un repas.  
+19. Deux fois, j'**ai voulu** inviter ce collègue à un repas.  
    *vouloir · 1s · « Deux fois » : nombre de fois précis dans le passé → passé composé*  
    `vouloir.ind.pc.r2.08` · collègue, repas
-21. Tout à coup, le programmeur **a voulu** abandonner son examen.  
+20. Tout à coup, le programmeur **a voulu** abandonner son examen.  
    *vouloir · 3s · « Tout à coup » : événement soudain dans le passé → passé composé*  
    `vouloir.ind.pc.r1.11` · programmeur, examen
-22. Soudain, les citoyens **ont voulu** défendre la forêt.  
+21. Soudain, les citoyens **ont voulu** défendre la forêt.  
    *vouloir · 3p · « Soudain » : changement brusque à un moment précis du passé → passé composé*  
    `vouloir.ind.pc.r1.32` · citoyen, forêt
-23. Hier, tu **as voulu** gagner ce concours, et tu as eu de la chance.  
+22. Hier, tu **as voulu** gagner ce concours, et tu as eu de la chance.  
    *vouloir · 2s · « Hier » + « tu as eu » : suite d'événements passés → passé composé*  
    `vouloir.ind.pc.r1.44` · concours, chance
-24. Un soir, ma sœur et moi **avons voulu** éteindre la télé, puis nous avons parlé jusqu'à minuit.  
+23. Un soir, ma sœur et moi **avons voulu** éteindre la télé, puis nous avons parlé jusqu'à minuit.  
    *vouloir · 1p · « puis nous avons parlé » : suite d'événements passés → passé composé*  
    `vouloir.ind.pc.r1.22` · sœur, télé
-25. Deux fois ce matin, j'**ai voulu** appeler ma mère, mais elle n'a pas répondu.  
+24. Deux fois ce matin, j'**ai voulu** appeler ma mère, mais elle n'a pas répondu.  
    *vouloir · 1s · « Deux fois ce matin » : nombre de fois précis dans le passé → passé composé*  
    `vouloir.ind.pc.r2.05` · matin, mère
-26. Soudain, vous **avez voulu** quitter la bibliothèque devant tous ces gens.  
+25. Soudain, vous **avez voulu** quitter la bibliothèque devant tous ces gens.  
    *vouloir · 2p · « Soudain » : changement brusque à un moment précis du passé → passé composé*  
    `vouloir.ind.pc.r1.01` · bibliothèque, gens
-27. Lundi, les voisins **ont voulu** voir le gardien, puis ils sont partis.  
+26. Lundi, les voisins **ont voulu** voir le gardien, puis ils sont partis.  
    *vouloir · 3p · « puis ils sont partis » : suite d'événements passés → passé composé*  
    `vouloir.ind.pc.r1.28` · lundi, voisin, gardien
-28. Finalement, est-ce que tu **as voulu** parler au directeur de ton droit à une pause, hier ?  
+27. Finalement, est-ce que tu **as voulu** parler au directeur de ton droit à une pause, hier ?  
    *vouloir · 2s · « Finalement » + « hier » : action ponctuelle dans le passé → passé composé*  
    `vouloir.ind.pc.r1.67` · directeur, droit
-29. Après mon séjour à l'hôpital, j'**ai voulu** suivre ce conseil, et j'ai arrêté de fumer.  
+28. Après mon séjour à l'hôpital, j'**ai voulu** suivre ce conseil, et j'ai arrêté de fumer.  
    *vouloir · 1s · « et j'ai arrêté » : événement terminé et son résultat → passé composé*  
    `vouloir.ind.pc.r2.20` · hôpital, conseil
-30. Soudain, vous **avez voulu** couper la musique, et vous avez appuyé sur l'interrupteur.  
+29. Soudain, vous **avez voulu** couper la musique, et vous avez appuyé sur l'interrupteur.  
    *vouloir · 2p · « Soudain » : changement brusque, événement ponctuel → passé composé*  
    `vouloir.ind.pc.r2.16` · musique, interrupteur
-31. Hier soir, les professeurs **ont voulu** voter la décision, puis ils ont signé.  
+30. Hier soir, les professeurs **ont voulu** voter la décision, puis ils ont signé.  
    *vouloir · 3p · « Hier soir » + « puis » : suite d'événements terminés → passé composé*  
    `vouloir.ind.pc.r2.23` · professeur, décision
-32. Alors tu **as voulu** inviter tous ces gens à la réunion, et personne n'est venu ?  
+31. Alors tu **as voulu** inviter tous ces gens à la réunion, et personne n'est venu ?  
    *vouloir · 2s · « et personne n'est venu » : événement passé avec résultat → passé composé*  
    `vouloir.ind.pc.r4.25` · gens, réunion
-33. Tout à coup, j'**ai voulu** m'inscrire au concours d'escalade.  
+32. Tout à coup, j'**ai voulu** m'inscrire au concours d'escalade.  
    *vouloir · 1s · « Tout à coup » : décision soudaine dans le passé → passé composé*  
    `vouloir.ind.pc.r1.21` · concours, escalade
-34. Lundi dernier, tu **as voulu** poser une question à l'ambassade, puis tu es reparti sans réponse.  
+33. Lundi dernier, tu **as voulu** poser une question à l'ambassade, puis tu es reparti sans réponse.  
    *vouloir · 2s · « Lundi dernier » + « puis » : suite d'événements terminés → passé composé*  
    `vouloir.ind.pc.r2.04` · lundi, question, ambassade
-35. Deux fois, mes collègues **ont voulu** quitter cette réunion ennuyeuse, et deux fois le directeur les a retenus.  
+34. Deux fois, mes collègues **ont voulu** quitter cette réunion ennuyeuse, et deux fois le directeur les a retenus.  
    *vouloir · 3p · « Deux fois » : événement répété et compté, terminé → passé composé*  
    `vouloir.ind.pc.r4.28` · réunion, ennuyeux, directeur
-36. Samedi dernier, j'**ai voulu** réparer l'interrupteur, puis j'ai demandé de l'aide à mon fils.  
+35. Samedi dernier, j'**ai voulu** réparer l'interrupteur, puis j'ai demandé de l'aide à mon fils.  
    *vouloir · 1s · « Samedi dernier » + « puis » : suite d'événements terminés → passé composé*  
    `vouloir.ind.pc.r2.41` · samedi, interrupteur, fils
 

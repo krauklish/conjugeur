@@ -996,20 +996,6 @@
     "cue": "« Un jour » + « ils ont adoré » : suite d'événements passés → passé composé"
    },
    {
-    "id": "vouloir.ind.pc.r4.22",
-    "text": "Après le match, vous ___ du vin, puis vous avez renversé la bouteille !",
-    "verb": "vouloir",
-    "person": 4,
-    "subject": "vous",
-    "gender": null,
-    "number": null,
-    "lemmas": [
-     "match",
-     "vin"
-    ],
-    "cue": "« Après le match » + « puis » : suite d'événements passés → passé composé"
-   },
-   {
     "id": "vouloir.ind.pc.r4.02",
     "text": "Trois fois, nous ___ décorer le sapin dans la cuisine, et trois fois il est tombé.",
     "verb": "vouloir",

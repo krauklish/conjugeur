@@ -1068,7 +1068,7 @@
    *aller · 1s · « est contente que » + « le week-end dernier » : émotion, fait passé → subjonctif passé*  
    `aller.subj.passe.r1.44` · restaurant, enfant, week-end
 
-## Conditionnel · Présent (40)
+## Conditionnel · Présent (39)
 
 1. Est-ce que les infirmiers **iraient** travailler en Hongrie si on les payait mieux ?  
    *aller · 3p · « si » + imparfait (« payait ») : hypothèse irréelle → conditionnel présent*  
@@ -1175,18 +1175,15 @@
 35. Garde des pâtes, au cas où mes neveux **iraient** chez toi en rentrant.  
    *aller · 3p · « au cas où » : éventualité hypothétique → conditionnel présent*  
    `aller.cond.present.r1.10` · pâtes, neveu
-36. Si je quittais mon bureau, j'**irais** au Royaume-Uni.  
-   *aller · 1s · « Si » + imparfait (« quittais ») : hypothèse irréelle → conditionnel présent*  
-   `aller.cond.present.r1.02` · bureau, Royaume-Uni
-37. À ma place, tu **irais** chez ton frère avec ta valise, franchement.  
+36. À ma place, tu **irais** chez ton frère avec ta valise, franchement.  
    *aller · 2s · « À ma place » : conseil hypothétique → conditionnel présent*  
    `aller.cond.present.r4.28` · frère, valise, franchement
-38. Sans ce prêt, Fatou n'**irait** jamais dans un hôpital privé.  
+37. Sans ce prêt, Fatou n'**irait** jamais dans un hôpital privé.  
    *aller · 3s · « Sans » + nom : condition contraire à la réalité → conditionnel présent*  
    `aller.cond.present.r1.33` · prêt, hôpital, jamais
-39. Garde cette lettre, au cas où nous **irions** voir ma sœur en Corée.  
+38. Garde cette lettre, au cas où nous **irions** voir ma sœur en Corée.  
    *aller · 1p · « au cas où » : éventualité hypothétique → conditionnel présent*  
    `aller.cond.present.r1.28` · lettre, sœur, Corée
-40. Julie prépare un plan B pour son travail au cas où l'entretien **irait** mal.  
+39. Julie prépare un plan B pour son travail au cas où l'entretien **irait** mal.  
    *aller · 3s · « au cas où » : éventualité possible → conditionnel présent*  
    `aller.cond.present.r4.23` · travail, entretien
