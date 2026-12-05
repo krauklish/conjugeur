@@ -13,7 +13,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { FORMS } from '../js/data/forms.js';
 import { checkSentence, checkSet, ITEM_SIZE } from './corpus/lib.mjs';
-import { patterns, conj, acceptedPatterns, loadAccepted, shippedFiles } from './corpus/pipeline.mjs';
+import { patterns, conj, personsOf, acceptedPatterns, loadAccepted, shippedFiles } from './corpus/pipeline.mjs';
 
 // accepted: [{ pattern, forms }] (default: the files on disk).
 // Returns { errors, warnings, count }.
@@ -39,7 +39,7 @@ export function validateCorpus(accepted = acceptedPatterns().map(loadAccepted)) 
     }
     for (const form of Object.keys(acc.forms)) if (!FORMS.some((f) => f.id === form)) errors.push(`${model}: unknown form ${form}`);
   }
-  errors.push(...checkSet(all, { verbsOf: patterns.verbsOf }));
+  errors.push(...checkSet(all, { verbsOf: patterns.verbsOf, personsOf }));
   return { errors, warnings, count: all.length };
 }
 

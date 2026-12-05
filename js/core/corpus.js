@@ -9,7 +9,9 @@
 // are computed here by the conjugator, exactly as for generated sentences, so
 // a writer's slip can never become an accepted answer.
 //
-// Sentence: { t: 'Hier, nous ___ de toi.', v: 'parler', p: 3, g?: 'm'|'f', n?: 's'|'p', c: cue }
+// Sentence: { t: 'Hier, nous ___ de toi.', v: 'parler', p: 3, x?: 'être'|'avoir', g?: 'm'|'f', n?: 's'|'p', c: cue }
+// x is the auxiliary, stored only for a verb whose auxiliary depends on the meaning (passer):
+// the sentence's meaning decides it, as a complement's `aux` does for a generated sentence.
 
 import { createConjugator } from './conjugator.js';
 
@@ -53,7 +55,7 @@ export function createCorpus({ packs, verbs }) {
     const [before, after] = s.t.split(BLANK);
     // Unknown gender or number: every agreeing variant is accepted, as for a
     // generated sentence.
-    const answers = conj.conjugate(s.v, formId, { person: s.p, gender: s.g ?? null, number: s.n ?? null });
+    const answers = conj.conjugate(s.v, formId, { person: s.p, gender: s.g ?? null, number: s.n ?? null }, s.x ? { aux: s.x } : {});
     if (!answers?.length) throw new Error(`No form of ${s.v} ${formId} for corpus sentence #${index}`);
     return {
       before,
@@ -63,7 +65,7 @@ export function createCorpus({ packs, verbs }) {
       cue: s.c,
       formId,
       person: s.p,
-      aux: null,
+      aux: s.x ?? null,
       // frameId keeps the "same sentence twice running" test of the practice view working.
       ref: { verb: s.v, frameId: `corpus:${index}`, corpus: index },
     };

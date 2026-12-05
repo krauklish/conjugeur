@@ -132,6 +132,25 @@ place, dans un monde idéal, sans + noun (« sans ton aide, je… »), au cas o�
 after a past reporting verb (« il a dit qu'il ___ le lendemain »). Beware the futur and the
 imparfait: the frame must be clearly hypothetical or clearly reported from the past.
 
+## Special patterns
+
+- **Reflexive verbs** (se lever, s'arrêter, se rappeler, se sentir…): the pronoun is part of the
+  blank and of the answer: « je [me lève] », « elle [s'est arrêtée] », « nous [nous levons] »
+  (the subject word *nous* / *vous* stands before the blank, the pronoun inside it). Nothing may
+  stand between the subject and the blank except « ne » (« je ne [me lève] pas »): no « y », « en »,
+  « le ». Do not put me / te / se before the blank.
+- **Verbs with être as auxiliary** (aller, venir, entrer, partir, reflexives…): the participle
+  agrees with the subject. Show the subject's gender and number where it is natural (a first name,
+  « elle », « mes sœurs », an agreeing adjective) and set `gender` / `number` accordingly.
+- **A slot with `aux`** (passer, compound forms): the slot says which auxiliary the sentence must
+  need. Write the meaning that forces it: *avoir* for « passer » + direct object (un examen, du
+  temps, un coup de fil, le sel à qqn), *être* for the intransitive uses (passer par / chez / devant /
+  à la douane, le temps est passé, passer en classe supérieure, ça est passé vite). A blind solver
+  will read only the sentence, so the object or the place must be there.
+- **Impersonal verbs** (falloir): only « il » exists; the slot's person is `3s` and the subject is
+  « il » (impersonal, `gender` `"m"`, `number` `"s"`).
+- **Forms that cannot be forced naturally**: leave the slot out; do not write a forced sentence.
+
 ## What got sentences rejected in the pilot
 
 - **Futur simple with a dated or near future** (« demain », « ce week-end », « dans une heure »,
