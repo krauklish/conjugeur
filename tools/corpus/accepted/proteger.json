@@ -115,6 +115,34 @@
      "travail"
     ],
     "cue": "« Une fois » + « quand le client a copié » : événement unique et borné → passé composé"
+   },
+   {
+    "id": "proteger.ind.pc.r3.03",
+    "text": "Pendant leur stage, une épidémie a éclaté, puis les infirmières ___ les patients.",
+    "verb": "protéger",
+    "person": 5,
+    "subject": "les infirmières",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "stage",
+     "infirmier"
+    ],
+    "cue": "« puis » : suite d'événements uniques, action ponctuelle → passé composé"
+   },
+   {
+    "id": "proteger.ind.pc.r3.02",
+    "text": "Sur le sentier de la randonnée, un chien a surgi, puis tu ___ ta fille.",
+    "verb": "protéger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sentier",
+     "randonnée"
+    ],
+    "cue": "« a surgi » + « puis » : événements uniques et successifs → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -476,6 +504,20 @@
      "grand-mère"
     ],
     "cue": "« Au cas où » : hypothèse prévue → conditionnel présent"
+   },
+   {
+    "id": "proteger.cond.present.r3.05",
+    "text": "Si la grêle tombait, tu ___ ton pommier et ta serre.",
+    "verb": "protéger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pommier",
+     "serre"
+    ],
+    "cue": "« Si la grêle tombait » : hypothèse → conditionnel présent"
    }
   ]
  }

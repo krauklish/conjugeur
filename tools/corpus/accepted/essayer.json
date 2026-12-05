@@ -374,6 +374,20 @@
      "franchement"
     ],
     "cue": "« tu veux que » + « ce soir » : souhait pour le soir même → subjonctif présent"
+   },
+   {
+    "id": "essayer.subj.present.r3.03",
+    "text": "Il est important que les stagiaires ___ ensemble de maîtriser cette compétence maintenant.",
+    "verb": "essayer",
+    "person": 5,
+    "subject": "les stagiaires",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ensemble",
+     "compétence"
+    ],
+    "cue": "« Il est important que » + « maintenant » : nécessité présente → subjonctif présent"
    }
   ],
   "subj.passe": [

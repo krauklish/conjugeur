@@ -87,6 +87,49 @@
      "école"
     ],
     "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "corriger.ind.pc.r3.07",
+    "text": "Soudain, les enfants ___ leurs trottinettes, inquiets de l'orage.",
+    "verb": "ranger",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "trottinette",
+     "inquiet"
+    ],
+    "cue": "« Soudain » : geste brusque, unique → passé composé"
+   },
+   {
+    "id": "corriger.ind.pc.r3.02",
+    "text": "D'abord, vous ___ le mot de la liste, puis vous avez fait la cuisine.",
+    "verb": "corriger",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mot",
+     "cuisine"
+    ],
+    "cue": "« D'abord » + « puis » : actions successives finies → passé composé"
+   },
+   {
+    "id": "corriger.ind.pc.r3.10",
+    "text": "Samedi dernier, mon frère et moi ___ le garage et retrouvé la clé perdue.",
+    "verb": "ranger",
+    "person": 3,
+    "subject": "mon frère et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "samedi",
+     "frère",
+     "clé"
+    ],
+    "cue": "« Samedi dernier » : événement unique et daté → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -159,6 +202,20 @@
      "langue"
     ],
     "cue": "« Quand vous étiez étudiants » : habitude passée → imparfait"
+   },
+   {
+    "id": "corriger.ind.imparfait.r3.01",
+    "text": "Quand j'étais petit, je ___ mon pain avec les oiseaux du pommier.",
+    "verb": "partager",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pommier",
+     "pain"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -217,6 +274,20 @@
      "aéroport"
     ],
     "cue": "« quand ils arriveront » : action future liée à une arrivée future → futur simple"
+   },
+   {
+    "id": "corriger.ind.futur.r3.01",
+    "text": "Dès que Léa commencera son stage, elle ___ son bureau avec le chef d'équipe.",
+    "verb": "partager",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "stage",
+     "chef"
+    ],
+    "cue": "« Dès que » + futur : action à venir, après un autre événement → futur simple"
    }
   ],
   "subj.present": [
@@ -277,6 +348,20 @@
      "réunion"
     ],
     "cue": "« Il est possible que » + « maintenant » : doute sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "corriger.subj.present.r3.02",
+    "text": "Est-ce qu'il faut que tu ___ ce rapport plein de fautes au bureau, maintenant ?",
+    "verb": "corriger",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "plein",
+     "bureau"
+    ],
+    "cue": "« il faut que » : obligation présente, maintenant → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -393,6 +478,20 @@
      "bâtiment"
     ],
     "cue": "« a dit que » + « le lendemain » : futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "corriger.cond.present.r3.01",
+    "text": "Si la prof lisait ce texte du concours, elle ___ la faute avant lundi.",
+    "verb": "corriger",
+    "person": 2,
+    "subject": "elle",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "lundi"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
    }
   ]
  }

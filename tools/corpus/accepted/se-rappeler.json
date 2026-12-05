@@ -29,6 +29,21 @@
      "escalade"
     ],
     "cue": "« Quand je suis triste » : habitude, fait général → présent"
+   },
+   {
+    "id": "se-rappeler.ind.present.r3.10",
+    "text": "Mon frère ___ encore le choix de sa première année, ça le fait rire.",
+    "verb": "se rappeler",
+    "person": 2,
+    "subject": "Mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "frère",
+     "choix",
+     "année"
+    ],
+    "cue": "« encore » : souvenir qui dure aujourd'hui → présent"
    }
   ],
   "ind.pc": [
@@ -145,6 +160,20 @@
      "musée"
     ],
     "cue": "« Pendant que le bus roulait » : action de fond → imparfait"
+   },
+   {
+    "id": "se-rappeler.ind.imparfait.r3.03",
+    "text": "Quand je travaillais à la montagne, le chef ___ toutes les randonnées qu'on avait faites.",
+    "verb": "se rappeler",
+    "person": 2,
+    "subject": "le chef",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "randonnée"
+    ],
+    "cue": "« Quand je travaillais » : contexte passé, habitude → imparfait"
    }
   ],
   "ind.futur": [
@@ -376,6 +405,20 @@
      "pierre"
     ],
     "cue": "« Il est possible que » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-rappeler.subj.passe.r3.06",
+    "text": "Est-ce qu'il est possible que tu ___ le mot de passe samedi dernier ?",
+    "verb": "se rappeler",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mot",
+     "samedi"
+    ],
+    "cue": "« est possible que » + « samedi dernier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

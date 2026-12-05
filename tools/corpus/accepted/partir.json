@@ -304,6 +304,20 @@
      "Hongrie"
     ],
     "cue": "« Dès que la réunion sera finie » : action future après un événement à venir → futur simple"
+   },
+   {
+    "id": "partir.ind.futur.r3.06",
+    "text": "Les employés de l'ambassade ___ en poste à l'étranger quand ce sera possible.",
+    "verb": "partir",
+    "person": 5,
+    "subject": "Les employés de l'ambassade",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ambassade",
+     "possible"
+    ],
+    "cue": "« quand ce sera possible » : moment à venir, dans une subordonnée → futur simple"
    }
   ],
   "subj.present": [

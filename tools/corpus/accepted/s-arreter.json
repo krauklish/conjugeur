@@ -202,6 +202,20 @@
      "musique"
     ],
     "cue": "« Quand tu étais jeune » : habitude passée → imparfait"
+   },
+   {
+    "id": "s-arreter.ind.imparfait.r3.04",
+    "text": "Autrefois, nous ___ au bureau le samedi.",
+    "verb": "se concentrer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "samedi",
+     "bureau"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -390,6 +404,20 @@
      "dimanche"
     ],
     "cue": "« Bien que » + « dimanche dernier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "s-arreter.subj.passe.r3.07",
+    "text": "Il est possible que tu ___ du lait tourné hier soir.",
+    "verb": "se débarrasser",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "possible",
+     "lait"
+    ],
+    "cue": "« Il est possible que » + « hier soir » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -434,6 +462,34 @@
      "difficile"
     ],
     "cue": "« Si » + imparfait (« n'était ») : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "s-arreter.cond.present.r3.08",
+    "text": "Avec un peu plus d'argent, vous ___ de ce vieux bouleau du quartier.",
+    "verb": "se débarrasser",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bouleau",
+     "quartier"
+    ],
+    "cue": "« Avec un peu plus d'argent » : condition irréelle → conditionnel présent"
+   },
+   {
+    "id": "s-arreter.cond.present.r3.01",
+    "text": "Au cas où sa trottinette tomberait en panne, Léa ___ devant l'appartement de son amie.",
+    "verb": "s'arrêter",
+    "person": 2,
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "trottinette",
+     "appartement"
+    ],
+    "cue": "« Au cas où » : éventualité non réalisée → conditionnel présent"
    }
   ]
  }

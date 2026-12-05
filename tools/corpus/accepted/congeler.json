@@ -116,6 +116,20 @@
      "voyage"
     ],
     "cue": "« Hier » : enchaînement d'actions passées → passé composé"
+   },
+   {
+    "id": "congeler.ind.pc.r3.01",
+    "text": "Ce matin, j'___ le lait que mon frère a acheté.",
+    "verb": "congeler",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lait",
+     "frère"
+    ],
+    "cue": "« Ce matin » : événement unique et borné → passé composé"
    }
   ],
   "ind.imparfait": [

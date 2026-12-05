@@ -387,6 +387,20 @@
      "maintenant"
     ],
     "cue": "« Ma mère veut que » + « maintenant » : souhait, action présente → subjonctif présent"
+   },
+   {
+    "id": "finir.subj.present.r3.03",
+    "text": "Est-ce qu'il est possible que nous ___ la visite de la mosquée samedi prochain ?",
+    "verb": "finir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mosquée",
+     "samedi"
+    ],
+    "cue": "« il est possible que » + « samedi prochain » : doute sur un fait à venir → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -445,6 +459,20 @@
      "retard"
     ],
     "cue": "« Il est normal que » + « hier » : jugement sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "finir.subj.passe.r3.06",
+    "text": "Bien que ton frère et toi ___ le travail hier, le chef n'est pas content.",
+    "verb": "finir",
+    "person": 4,
+    "subject": "ton frère et toi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "chef"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [

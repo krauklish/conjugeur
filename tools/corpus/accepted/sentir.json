@@ -43,6 +43,48 @@
      "mois"
     ],
     "cue": "« Depuis un mois » : situation qui dure encore → présent"
+   },
+   {
+    "id": "sentir.ind.present.r2.07",
+    "text": "Ah, vous ___ toujours la solution avant tout le monde, vous !",
+    "verb": "sentir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "solution",
+     "toujours"
+    ],
+    "cue": "« toujours » : habitude qui dure jusqu'à maintenant → présent"
+   },
+   {
+    "id": "sentir.ind.present.r2.04",
+    "text": "En ce moment, mes collègues ___ qu'ils sont heureux au travail.",
+    "verb": "sentir",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "heureux",
+     "travail"
+    ],
+    "cue": "« En ce moment » : état actuel qui dure → présent"
+   },
+   {
+    "id": "sentir.ind.present.r2.08",
+    "text": "Puisque la loi change vite, nous ___ franchement que l'avenir est incertain.",
+    "verb": "sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "loi",
+     "franchement"
+    ],
+    "cue": "« Puisque la loi change » : fait actuel qui dure → présent"
    }
   ],
   "ind.imparfait": [
@@ -146,6 +188,34 @@
      "froid"
     ],
     "cue": "« Quand » + futur : action future liée à un moment → futur simple"
+   },
+   {
+    "id": "sentir.ind.futur.r2.05",
+    "text": "Quand le présentateur parlera de la nouvelle loi, il ___ la colère du public.",
+    "verb": "sentir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "loi"
+    ],
+    "cue": "« Quand le présentateur parlera » : événement futur à venir → futur simple"
+   },
+   {
+    "id": "sentir.ind.futur.r2.03",
+    "text": "Quand je serai programmeur, je ___ enfin que l'argent ne compte plus.",
+    "verb": "sentir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "argent"
+    ],
+    "cue": "« Quand je serai programmeur » : situation future, prédiction → futur simple"
    }
   ],
   "subj.present": [
@@ -176,6 +246,48 @@
      "hiver"
     ],
     "cue": "« je veux que » + « ce soir » : souhait présent → subjonctif présent"
+   },
+   {
+    "id": "sentir.subj.present.r2.01",
+    "text": "Il faut que nous ___ la chance de notre côté, maintenant que grand-mère va mieux.",
+    "verb": "sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "chance",
+     "grand-mère"
+    ],
+    "cue": "« Il faut que » + « maintenant » : obligation actuelle → subjonctif présent"
+   },
+   {
+    "id": "sentir.subj.present.r2.05",
+    "text": "Il est possible que la forêt ___ le lierre mouillé demain matin.",
+    "verb": "sentir",
+    "person": 2,
+    "subject": "la forêt",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "forêt",
+     "lierre"
+    ],
+    "cue": "« Il est possible que » + « demain » : doute sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "sentir.subj.present.r2.08",
+    "text": "Il est normal que mes amis ___ le temps passer, maintenant que la rue est vide.",
+    "verb": "sentir",
+    "person": 5,
+    "subject": "mes amis",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "temps",
+     "rue"
+    ],
+    "cue": "« Il est normal que » + « maintenant » : situation actuelle → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -220,6 +332,21 @@
      "fête"
     ],
     "cue": "« Je regrette que » + « hier soir » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "sentir.subj.passe.r2.05",
+    "text": "Bien que les jeunes médecins ___ le problème l'an dernier, ils ont attendu.",
+    "verb": "sentir",
+    "person": 5,
+    "subject": "les jeunes médecins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "jeune",
+     "médecin",
+     "problème"
+    ],
+    "cue": "« Bien que » + « l'an dernier » : concession sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
@@ -264,6 +391,64 @@
      "village"
     ],
     "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "sentir.cond.present.r2.01",
+    "text": "À leur place, elles ___ la pression de ce titre et de ce salaire.",
+    "verb": "sentir",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "titre",
+     "salaire"
+    ],
+    "cue": "« À leur place » : hypothèse imaginée, conseil → conditionnel présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "sentir.ind.pc.r2.11",
+    "text": "Soudain, à la conférence, j'___ que le sujet était ennuyeux.",
+    "verb": "sentir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "ennuyeux"
+    ],
+    "cue": "« Soudain » : fait soudain, ponctuel → passé composé"
+   },
+   {
+    "id": "sentir.ind.pc.r2.03",
+    "text": "Hier soir, tout à coup, mon mari ___ une odeur de fromage brûlé.",
+    "verb": "sentir",
+    "person": 2,
+    "subject": "mon mari",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "fromage"
+    ],
+    "cue": "« tout à coup » : événement soudain, ponctuel → passé composé"
+   },
+   {
+    "id": "sentir.ind.pc.r2.01",
+    "text": "Soudain, nous ___ que le problème venait de l'argent.",
+    "verb": "sentir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "problème",
+     "argent"
+    ],
+    "cue": "« Soudain » : fait soudain, ponctuel → passé composé"
    }
   ]
  }

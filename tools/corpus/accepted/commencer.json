@@ -43,6 +43,20 @@
      "difficile"
     ],
     "cue": "« Ces temps-ci » : situation actuelle → présent"
+   },
+   {
+    "id": "commencer.ind.present.r3.01",
+    "text": "En ce moment, vous ___ un itinéraire de randonnée près du bouleau.",
+    "verb": "tracer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bouleau",
+     "randonnée"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
    }
   ],
   "ind.pc": [
@@ -303,6 +317,48 @@
      "parcours"
     ],
     "cue": "« Je suis content que » + « maintenant » : émotion présente → subjonctif présent"
+   },
+   {
+    "id": "commencer.subj.present.r3.07",
+    "text": "Je veux que mes frères ___ un chemin autour du bouleau demain matin.",
+    "verb": "tracer",
+    "person": 5,
+    "subject": "mes frères",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "frère",
+     "bouleau"
+    ],
+    "cue": "« Je veux que » + « demain matin » : souhait futur → subjonctif présent"
+   },
+   {
+    "id": "commencer.subj.present.r3.02",
+    "text": "Le chef veut que je ___ le plan de la serre maintenant.",
+    "verb": "tracer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chef",
+     "serre"
+    ],
+    "cue": "« veut que » + « maintenant » : souhait présent → subjonctif présent"
+   },
+   {
+    "id": "commencer.subj.present.r3.08",
+    "text": "Il faut que la monitrice ___ un parcours de sport dans le parc demain.",
+    "verb": "tracer",
+    "person": 2,
+    "subject": "la monitrice",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sport",
+     "parc"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation future → subjonctif présent"
    }
   ],
   "subj.passe": [
@@ -419,6 +475,20 @@
      "vide"
     ],
     "cue": "« Au cas où » : éventualité (« serait », conditionnel) → conditionnel présent"
+   },
+   {
+    "id": "commencer.cond.present.r3.05",
+    "text": "Avec un chef plus souple, les cuisiniers ___ le travail à six heures du matin.",
+    "verb": "commencer",
+    "person": 5,
+    "subject": "les cuisiniers",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chef",
+     "matin"
+    ],
+    "cue": "« Avec un chef plus souple » : hypothèse sur un changement → conditionnel présent"
    }
   ]
  }

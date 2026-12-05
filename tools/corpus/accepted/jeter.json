@@ -157,6 +157,20 @@
      "examen"
     ],
     "cue": "« Il y a une semaine » : événement daté dans le passé, terminé → passé composé"
+   },
+   {
+    "id": "jeter.ind.pc.r3.01",
+    "text": "Soudain, mes sœurs ___ les pâtes moisies, sans nous dire un mot.",
+    "verb": "jeter",
+    "person": 5,
+    "subject": "mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "pâtes",
+     "mot"
+    ],
+    "cue": "« Soudain » : action brusque et unique → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -315,6 +329,20 @@
      "jardin"
     ],
     "cue": "« Dans dix ans » : échéance lointaine, action future → futur simple"
+   },
+   {
+    "id": "jeter.ind.futur.r3.04",
+    "text": "Dès que le lait tournera, Léa le ___, même si elle est inquiète de gaspiller.",
+    "verb": "jeter",
+    "person": 2,
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "lait",
+     "inquiet"
+    ],
+    "cue": "« Dès que » + futur : action après un événement futur → futur simple"
    }
   ],
   "subj.present": [
@@ -387,6 +415,20 @@
      "voisin"
     ],
     "cue": "« il faut que » : nécessité, action à venir → subjonctif présent"
+   },
+   {
+    "id": "jeter.subj.present.r3.04",
+    "text": "Il vaut mieux que vous ___ la prune pourrie qui traîne dans la cuisine ce soir.",
+    "verb": "jeter",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "prune",
+     "cuisine"
+    ],
+    "cue": "« Il vaut mieux que » : conseil pour ce soir → subjonctif présent"
    }
   ],
   "subj.passe": [

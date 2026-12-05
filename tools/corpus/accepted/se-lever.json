@@ -101,6 +101,20 @@
      "maison"
     ],
     "cue": "« Hier » : événement ponctuel terminé, daté → passé composé"
+   },
+   {
+    "id": "se-lever.ind.pc.r3.03",
+    "text": "Mon fils ___ sans dire un mot, puis il a éteint l'interrupteur.",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "Mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "interrupteur",
+     "mot"
+    ],
+    "cue": "« puis » : suite d'actions uniques → passé composé"
    }
   ],
   "ind.imparfait": [
@@ -173,6 +187,20 @@
      "bruit"
     ],
     "cue": "« Quand vous étiez jeunes » : habitude passée → imparfait"
+   },
+   {
+    "id": "se-lever.ind.imparfait.r3.03",
+    "text": "Quand mon père était enfant, il ___ chaque matin pour acheter le pain.",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "matin",
+     "pain"
+    ],
+    "cue": "« Quand mon père était enfant » : habitude passée → imparfait"
    }
   ],
   "ind.futur": [
@@ -348,6 +376,34 @@
      "petit"
     ],
     "cue": "« Je ne pense pas que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-lever.subj.passe.r3.06",
+    "text": "Ma mère était inquiète qu'Ali ___ si tôt hier pour son stage.",
+    "verb": "se lever",
+    "person": 2,
+    "subject": "qu'Ali",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "inquiet",
+     "stage"
+    ],
+    "cue": "« inquiète qu'Ali » + « hier » : crainte sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "se-lever.subj.passe.r3.07",
+    "text": "Je doute que les gens du quartier ___ tôt pour le sport samedi dernier.",
+    "verb": "se lever",
+    "person": 5,
+    "subject": "les gens du quartier",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "quartier",
+     "sport"
+    ],
+    "cue": "« Je doute que » + « samedi dernier » : doute sur un fait passé → subjonctif passé"
    }
   ],
   "cond.present": [
