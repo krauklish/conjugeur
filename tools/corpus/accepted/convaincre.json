@@ -1,0 +1,580 @@
+{
+ "pattern": "~convaincre",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "convaincre.ind.present.r1.12",
+    "text": "Les étudiants ___ toujours le présentateur de goûter leur gâteau sucré.",
+    "verb": "convaincre",
+    "person": 5,
+    "subject": "les étudiants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "sucré"
+    ],
+    "cue": "« toujours » : habitude présente → présent"
+   },
+   {
+    "id": "convaincre.ind.present.r1.05",
+    "text": "Quand vous ___ le présentateur de porter ce sac, il accepte toujours sans hésiter.",
+    "verb": "convaincre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "présentateur",
+     "sac"
+    ],
+    "cue": "« Quand » + présent : règle générale → présent"
+   },
+   {
+    "id": "convaincre.ind.present.r2.11",
+    "text": "Chaque hiver, je ___ mon fils agité de laisser la voiture au garage.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "agité",
+     "voiture"
+    ],
+    "cue": "« Chaque hiver » : habitude répétée → présent"
+   },
+   {
+    "id": "convaincre.ind.present.r2.08",
+    "text": "Tous les jours, tu ___ ton frère agité de faire du hockey pour sa santé.",
+    "verb": "convaincre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "agité",
+     "hockey",
+     "santé"
+    ],
+    "cue": "« Tous les jours » : habitude répétée → présent"
+   },
+   {
+    "id": "convaincre.ind.present.r3.01",
+    "text": "En ce moment, Julien ___ ses parents de confier la gestion du loyer à une agence.",
+    "verb": "convaincre",
+    "person": 2,
+    "subject": "Julien",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "gestion",
+     "loyer"
+    ],
+    "cue": "« En ce moment » : situation en cours → présent"
+   },
+   {
+    "id": "convaincre.ind.present.r3.05",
+    "text": "Depuis deux ans, nous ___ notre père de prendre le bus pour ses rendez-vous.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bus",
+     "rendez-vous"
+    ],
+    "cue": "« Depuis deux ans » : action qui dure encore → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "convaincre.ind.pc.r1.09",
+    "text": "Hier, j'___ mon collègue d'arrêter le bruit.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "bruit"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "convaincre.ind.pc.r1.05",
+    "text": "Ce jour-là, le maire ___ la ville de sauver le patrimoine du parc.",
+    "verb": "convaincre",
+    "person": 2,
+    "subject": "le maire",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ville",
+     "patrimoine",
+     "parc"
+    ],
+    "cue": "« Ce jour-là » : événement unique et daté → passé composé"
+   },
+   {
+    "id": "convaincre.ind.pc.r1.06",
+    "text": "Lundi dernier, les organisateurs du colloque ___ les gens de réduire le bruit.",
+    "verb": "convaincre",
+    "person": 5,
+    "subject": "les organisateurs du colloque",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "colloque",
+     "gens",
+     "bruit"
+    ],
+    "cue": "« Lundi dernier » : événement unique et daté → passé composé"
+   },
+   {
+    "id": "convaincre.ind.pc.r1.10",
+    "text": "La semaine dernière, tu ___ le président du colloque de venir en ville.",
+    "verb": "convaincre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "ville"
+    ],
+    "cue": "« La semaine dernière » : événement passé, unique et daté → passé composé"
+   },
+   {
+    "id": "convaincre.ind.pc.r2.01",
+    "text": "Ce matin, sur ton conseil, nous ___ Léa, timide, de jouer au hockey.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conseil",
+     "timide",
+     "hockey"
+    ],
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "convaincre.ind.pc.r2.03",
+    "text": "Hier soir, vous ___ Paul, fatigué, de renoncer au hockey pour sa santé.",
+    "verb": "convaincre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "fatigué",
+     "hockey",
+     "santé"
+    ],
+    "cue": "« Hier soir » : action terminée à un moment précis → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "convaincre.ind.imparfait.r1.08",
+    "text": "Quand j'étais petit, mon cousin ___ toujours ma sœur de jouer dans le bois.",
+    "verb": "convaincre",
+    "person": 2,
+    "subject": "mon cousin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "sœur",
+     "bois"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "convaincre.ind.imparfait.r3.12",
+    "text": "Dans notre ancien appartement, nous ___ souvent nos amis de regarder une émission.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "appartement",
+     "émission"
+    ],
+    "cue": "« souvent » : habitude répétée dans le passé → imparfait"
+   },
+   {
+    "id": "convaincre.ind.imparfait.r4.01",
+    "text": "Quand tu étais petit, tu ___ parfois papa de t'acheter un nouveau vélo.",
+    "verb": "convaincre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parfois",
+     "nouveau"
+    ],
+    "cue": "« Quand tu étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "convaincre.ind.imparfait.r4.06",
+    "text": "Quand j'étais étudiant, je ___ souvent mes amis de prendre l'avion, car c'était moins cher.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "avion",
+     "cher"
+    ],
+    "cue": "« Quand j'étais étudiant » : habitude passée → imparfait"
+   },
+   {
+    "id": "convaincre.ind.imparfait.r4.02",
+    "text": "Quand vous habitiez encore ici, vous ___ parfois le propriétaire de réparer le frigo.",
+    "verb": "convaincre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parfois",
+     "frigo"
+    ],
+    "cue": "« Quand vous habitiez encore ici » : situation passée qui dure → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "convaincre.ind.futur.r1.08",
+    "text": "Dans dix ans, est-ce que le présentateur ___ les chômeurs de suivre ce programme ?",
+    "verb": "convaincre",
+    "person": 2,
+    "subject": "le présentateur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "chômeur"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "convaincre.ind.futur.r4.03",
+    "text": "Tant que tu hésiteras, tu ne ___ jamais personne de ta décision.",
+    "verb": "convaincre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "jamais",
+     "décision"
+    ],
+    "cue": "« Tant que » + futur : condition future → futur simple"
+   },
+   {
+    "id": "convaincre.ind.futur.r4.06",
+    "text": "Un jour, les élèves de cette classe ___ le proviseur de garder ce cours.",
+    "verb": "convaincre",
+    "person": 5,
+    "subject": "les élèves de cette classe",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "classe",
+     "cours"
+    ],
+    "cue": "« Un jour » : moment futur indéterminé → futur simple"
+   },
+   {
+    "id": "convaincre.ind.futur.r3.06",
+    "text": "Dans dix ans, je ___ mes enfants de chercher un appartement plus calme.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "appartement",
+     "calme"
+    ],
+    "cue": "« Dans dix ans » : action lointaine à venir → futur simple"
+   },
+   {
+    "id": "convaincre.ind.futur.r4.01",
+    "text": "Quand notre nièce aura son diplôme de droit, nous la ___ de faire un stage.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "droit",
+     "nièce"
+    ],
+    "cue": "« Quand » + futur : événement futur attendu → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "convaincre.subj.present.r1.11",
+    "text": "Ce soir, j'ai peur que vous ___ vos enfants de faire du vélo en ville.",
+    "verb": "convaincre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "vélo",
+     "ville"
+    ],
+    "cue": "« j'ai peur que » : crainte sur un fait à venir → subjonctif présent"
+   },
+   {
+    "id": "convaincre.subj.present.r1.04",
+    "text": "Maintenant, il est important que je ___ les touristes de prendre leur temps.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "temps"
+    ],
+    "cue": "« il est important que » : action en cours, marqueur « Maintenant » → subjonctif présent"
+   },
+   {
+    "id": "convaincre.subj.present.r1.01",
+    "text": "Demain, il est important que ma voisine ___ ses amis de venir à vélo à l'anniversaire.",
+    "verb": "convaincre",
+    "person": 2,
+    "subject": "ma voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "anniversaire",
+     "vélo"
+    ],
+    "cue": "« il est important que » : jugement, action à venir → subjonctif présent"
+   },
+   {
+    "id": "convaincre.subj.present.r2.03",
+    "text": "Est-ce qu'il faut que tu ___ ton grand frère agité de rentrer à la maison ?",
+    "verb": "convaincre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand",
+     "agité",
+     "maison"
+    ],
+    "cue": "« Est-ce qu'il faut que » : nécessité présente, action à faire → subjonctif présent"
+   },
+   {
+    "id": "convaincre.subj.present.r2.07",
+    "text": "Maintenant, il faut que les adolescents ___ le serveur de servir le petit-déjeuner.",
+    "verb": "convaincre",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "serveur",
+     "petit-déjeuner"
+    ],
+    "cue": "« Maintenant » + « il faut que » : action présente, à faire maintenant → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "convaincre.subj.passe.r1.05",
+    "text": "Franchement, je doute que tu ___ ton ami par téléphone, hier.",
+    "verb": "convaincre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "téléphone"
+    ],
+    "cue": "« je doute que » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "convaincre.subj.passe.r1.03.fix",
+    "text": "Je ne crois pas que nous ___ le voisin de venir au mariage, hier.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "mariage"
+    ],
+    "cue": "« je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "convaincre.subj.passe.r2.07",
+    "text": "Bien que les voisins ___ leur fils de manger sain ce matin, sa santé baisse.",
+    "verb": "convaincre",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sain",
+     "matin",
+     "santé"
+    ],
+    "cue": "« Bien que » + « ce matin » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "convaincre.subj.passe.r2.02",
+    "text": "Il est possible qu'Anne ___ hier son frère agité d'apprendre une langue après le repas.",
+    "verb": "convaincre",
+    "person": 2,
+    "subject": "Anne",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "agité",
+     "langue",
+     "repas"
+    ],
+    "cue": "« Il est possible qu' » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "convaincre.subj.passe.r2.04",
+    "text": "Dommage que j'___ hier ma sœur d'acheter une maison à la montagne, sur mon conseil.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "maison",
+     "montagne",
+     "conseil"
+    ],
+    "cue": "« Dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "convaincre.subj.passe.r4.05",
+    "text": "Il est possible que vous ___ votre mari de sortir hier malgré le froid.",
+    "verb": "convaincre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mari",
+     "froid"
+    ],
+    "cue": "« Il est possible que » + « hier » : possibilité sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "convaincre.cond.present.r1.03",
+    "text": "Si le salaire était meilleur, est-ce que vous ___ votre famille de rester au village ?",
+    "verb": "convaincre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "salaire",
+     "village"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "convaincre.cond.present.r1.01",
+    "text": "Si tu étais moins audacieux, tu ne ___ jamais ce client au magasin.",
+    "verb": "convaincre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "audacieux",
+     "client",
+     "magasin"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "convaincre.cond.present.r2.01",
+    "text": "Si le hockey coûtait moins cher, les adolescents polis ___ leurs parents de les inscrire.",
+    "verb": "convaincre",
+    "person": 5,
+    "subject": "les adolescents polis",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "hockey",
+     "adolescent",
+     "poli"
+    ],
+    "cue": "« Si le hockey coûtait » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "convaincre.cond.present.r3.03",
+    "text": "Si mon patron acceptait, je ___ mes collègues de partir en week-end.",
+    "verb": "convaincre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patron",
+     "week-end"
+    ],
+    "cue": "« Si mon patron acceptait » : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "convaincre.cond.present.r2.10",
+    "text": "Dans un monde idéal, mon frère ___ les gens fatigués de venir au hockey en hiver.",
+    "verb": "convaincre",
+    "person": 2,
+    "subject": "mon frère",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "hiver",
+     "fatigué"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "convaincre.cond.present.r4.06",
+    "text": "Au cas où grand-père serait malade, nous le ___ de consulter un médecin.",
+    "verb": "convaincre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "grand-père",
+     "malade"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   }
+  ]
+ }
+}

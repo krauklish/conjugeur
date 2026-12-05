@@ -1,0 +1,590 @@
+{
+ "pattern": "~passer",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "passer.ind.present.r1.06",
+    "text": "En semaine, vous ne ___ pas au parc avec votre sœur.",
+    "verb": "passer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "sœur"
+    ],
+    "cue": "« En semaine » : habitude → présent"
+   },
+   {
+    "id": "passer.ind.present.r1.10",
+    "text": "En général, les touristes ___ par cette ville et visitent le parc.",
+    "verb": "passer",
+    "person": 5,
+    "subject": "les touristes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ville",
+     "parc"
+    ],
+    "cue": "« En général » : fait habituel → présent"
+   },
+   {
+    "id": "passer.ind.present.r1.03",
+    "text": "Franchement, nous ___ chez ma sœur pour la soupe, tous les dimanches.",
+    "verb": "passer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "soupe"
+    ],
+    "cue": "« tous les dimanches » : habitude → présent"
+   },
+   {
+    "id": "passer.ind.present.r1.01",
+    "text": "En ce moment, tu ___ tes journées à l'hôpital avec ta sœur.",
+    "verb": "passer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "sœur"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "passer.ind.present.r1.12",
+    "text": "En ce moment, ma sœur ___ ses soirées à attendre une réponse.",
+    "verb": "passer",
+    "person": 2,
+    "subject": "ma sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "réponse"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "passer.ind.present.r2.04",
+    "text": "Depuis lundi, je ___ à la bibliothèque, sur le conseil de Léa, prêt pour l'examen.",
+    "verb": "passer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "conseil",
+     "prêt"
+    ],
+    "cue": "« Depuis lundi » : action commencée et toujours en cours → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "passer.ind.pc.r1.04",
+    "text": "Ce matin, vous ___ tôt par le parc, puis par la ville.",
+    "verb": "passer",
+    "person": 4,
+    "aux": "être",
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "tôt",
+     "parc",
+     "ville"
+    ],
+    "cue": "« Ce matin » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "passer.ind.pc.r2.07",
+    "text": "Ce jour-là, Paul ___ sous silence le grand défaut de sa voiture.",
+    "verb": "passer",
+    "person": 2,
+    "aux": "avoir",
+    "subject": "Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "défaut",
+     "voiture",
+     "grand"
+    ],
+    "cue": "« Ce jour-là » : fait ponctuel et unique → passé composé"
+   },
+   {
+    "id": "passer.ind.pc.r4.05",
+    "text": "Samedi dernier, nous ___ par la forêt avant de visiter le palais.",
+    "verb": "passer",
+    "person": 3,
+    "aux": "être",
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "samedi",
+     "forêt",
+     "palais"
+    ],
+    "cue": "« Samedi dernier » : trajet unique terminé → passé composé"
+   },
+   {
+    "id": "passer.ind.pc.r2.03",
+    "text": "Tout à coup, tu ___ chez moi, agité, et tu m'as raconté une drôle d'histoire.",
+    "verb": "passer",
+    "person": 1,
+    "aux": "être",
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "agité",
+     "drôle",
+     "histoire"
+    ],
+    "cue": "« Tout à coup » : changement soudain, événement unique → passé composé"
+   },
+   {
+    "id": "passer.ind.pc.r3.06",
+    "text": "Hier soir, ma mère et mes oncles ___ une mauvaise soirée, franchement !",
+    "verb": "passer",
+    "person": 5,
+    "aux": "avoir",
+    "subject": "ma mère et mes oncles",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "mauvais"
+    ],
+    "cue": "« Hier soir » : soirée bornée et terminée → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "passer.ind.imparfait.r1.11",
+    "text": "Autrefois, son ami ___ vite nous voir.",
+    "verb": "passer",
+    "person": 2,
+    "subject": "son ami",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "vite"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "passer.ind.imparfait.r1.10",
+    "text": "Quand tu étais chômeur, tu ___ tes journées à écrire des lettres.",
+    "verb": "passer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "lettre"
+    ],
+    "cue": "« Quand tu étais chômeur » : période passée, action qui se répétait → imparfait"
+   },
+   {
+    "id": "passer.ind.imparfait.r1.04",
+    "text": "Autrefois, mes cousins ___ leurs anniversaires au village.",
+    "verb": "passer",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "anniversaire",
+     "village"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "passer.ind.imparfait.r2.06",
+    "text": "Quand j'étais enfant, je ___ chaque dimanche chez ma grand-mère, timide devant ses histoires.",
+    "verb": "passer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "dimanche",
+     "timide",
+     "histoire"
+    ],
+    "cue": "« Quand j'étais enfant » : habitude passée → imparfait"
+   },
+   {
+    "id": "passer.ind.imparfait.r2.09",
+    "text": "Quand vous habitiez en Corée, vous ___ vos repas en riant, c'était drôle.",
+    "verb": "passer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "Corée",
+     "repas",
+     "drôle"
+    ],
+    "cue": "« Quand vous habitiez en Corée » : habitude passée → imparfait"
+   },
+   {
+    "id": "passer.ind.imparfait.r4.06",
+    "text": "Pendant que nous ___ nos vacances à la campagne, une branche est tombée.",
+    "verb": "passer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vacances",
+     "branche"
+    ],
+    "cue": "« Pendant que » : action de fond pendant un fait passé → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "passer.ind.futur.r1.08",
+    "text": "Quand tu auras fini tes études, tu ___ un an au Japon avec ton cousin.",
+    "verb": "passer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "Japon",
+     "cousin"
+    ],
+    "cue": "« Quand » + futur : action future liée à un moment à venir → futur simple"
+   },
+   {
+    "id": "passer.ind.futur.r1.07",
+    "text": "Dès que le bruit cessera, nous ___ au parc pour une promenade.",
+    "verb": "passer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bruit",
+     "parc",
+     "promenade"
+    ],
+    "cue": "« Dès que » + futur : action future liée à un moment à venir → futur simple"
+   },
+   {
+    "id": "passer.ind.futur.r1.06",
+    "text": "Quand le processus sera fini, vous ___ vite chez moi.",
+    "verb": "passer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "processus",
+     "vite"
+    ],
+    "cue": "« Quand » + futur : action future liée à un moment à venir → futur simple"
+   },
+   {
+    "id": "passer.ind.futur.r2.01",
+    "text": "Quand je serai grand, je ___ mes soirées devant mon ordinateur, sous la lampe.",
+    "verb": "passer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand",
+     "ordinateur",
+     "lampe"
+    ],
+    "cue": "« Quand je serai grand » : moment lointain dans l'avenir → futur simple"
+   },
+   {
+    "id": "passer.ind.futur.r2.03",
+    "text": "Quand mes neveux seront grands, ils ___ leurs repas à raconter des histoires.",
+    "verb": "passer",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "grand",
+     "repas",
+     "histoire"
+    ],
+    "cue": "« Quand mes neveux seront grands » : moment futur lointain → futur simple"
+   },
+   {
+    "id": "passer.ind.futur.r3.05",
+    "text": "Dans dix ans, Marc ___ ses vacances dans un endroit calme et naturel.",
+    "verb": "passer",
+    "person": 2,
+    "subject": "Marc",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "calme",
+     "naturel"
+    ],
+    "cue": "« Dans dix ans » : projet lointain → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "passer.subj.present.r1.04",
+    "text": "Je veux que vous ___ voir le voisin maintenant, il a cassé sa fenêtre.",
+    "verb": "passer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "fenêtre"
+    ],
+    "cue": "« Je veux que » + « maintenant » : souhait sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "passer.subj.present.r1.10",
+    "text": "Il faut que je ___ voir le client maintenant, le processus est long.",
+    "verb": "passer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "client",
+     "processus"
+    ],
+    "cue": "« Il faut que » + « maintenant » : obligation présente → subjonctif présent"
+   },
+   {
+    "id": "passer.subj.present.r1.02",
+    "text": "Il est important que les jeunes audacieux de la banlieue ___ le concours maintenant.",
+    "verb": "passer",
+    "person": 5,
+    "subject": "les jeunes audacieux de la banlieue",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "audacieux",
+     "banlieue",
+     "concours"
+    ],
+    "cue": "« Il est important que » + « maintenant » : action présente, prescription → subjonctif présent"
+   },
+   {
+    "id": "passer.subj.present.r1.11",
+    "text": "Il est essentiel que le voisin ___ me voir maintenant, car il connaît la règle.",
+    "verb": "passer",
+    "person": 2,
+    "subject": "le voisin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "voisin",
+     "règle"
+    ],
+    "cue": "« Il est essentiel que » + « maintenant » : action présente, nécessité → subjonctif présent"
+   },
+   {
+    "id": "passer.subj.present.r1.08",
+    "text": "Il faut que tu ___ voir ton cousin à l'hôpital maintenant, vite !",
+    "verb": "passer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "hôpital",
+     "vite"
+    ],
+    "cue": "« Il faut que » + « maintenant » : urgence présente → subjonctif présent"
+   },
+   {
+    "id": "passer.subj.present.r1.05.fix",
+    "text": "Maintenant, il ne faut pas que nous ___ devant le directeur en silence.",
+    "verb": "passer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "directeur",
+     "silence"
+    ],
+    "cue": "« Il ne faut pas que » + « Maintenant » : obligation présente → subjonctif présent"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "passer.cond.present.r1.03",
+    "text": "Si tu étais chômeur, tu ___ tes nuits à chercher du travail.",
+    "verb": "passer",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "nuit"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "passer.cond.present.r1.10",
+    "text": "Au cas où il pleuvrait, nous ___ la soirée au coin du feu chez ton cousin.",
+    "verb": "passer",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "feu",
+     "cousin"
+    ],
+    "cue": "« Au cas où » : éventualité hypothétique → conditionnel présent"
+   },
+   {
+    "id": "passer.cond.present.r1.02",
+    "text": "À ta place, je ___ au thé, moins sucré.",
+    "verb": "passer",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "thé",
+     "sucré"
+    ],
+    "cue": "« À ta place » : hypothèse, conseil imaginé → conditionnel présent"
+   },
+   {
+    "id": "passer.cond.present.r3.07",
+    "text": "Dans un monde idéal, mes parents ___ longtemps à la campagne, dans le calme.",
+    "verb": "passer",
+    "person": 5,
+    "subject": "mes parents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parents",
+     "longtemps",
+     "calme"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "passer.cond.present.r4.02",
+    "text": "Si la pancarte annonçait des travaux, vous ne ___ pas tout droit.",
+    "verb": "passer",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pancarte",
+     "droit"
+    ],
+    "cue": "« Si » + imparfait : hypothèse irréelle → conditionnel présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "passer.subj.passe.r2.02",
+    "text": "Il est possible que tu ___ hier, fatigué, pour une question sérieuse.",
+    "verb": "passer",
+    "person": 1,
+    "aux": "être",
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "fatigué",
+     "question",
+     "sérieux"
+    ],
+    "cue": "« Il est possible que » + « hier » : hypothèse sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "passer.subj.passe.r2.07",
+    "text": "Il est possible que Léa ___ à la bibliothèque dimanche dernier, sur mon conseil.",
+    "verb": "passer",
+    "person": 2,
+    "aux": "être",
+    "subject": "Léa",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "bibliothèque",
+     "dimanche",
+     "conseil"
+    ],
+    "cue": "« Il est possible que » + « dimanche dernier » : hypothèse sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "passer.subj.passe.r3.08",
+    "text": "Bien que vous ___ une soirée difficile au restaurant hier, vous avez gardé le sourire.",
+    "verb": "passer",
+    "person": 4,
+    "aux": "avoir",
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "difficile",
+     "restaurant"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "passer.subj.passe.r3.07",
+    "text": "Je doute que nos gentils voisins ___ dans le jardin hier.",
+    "verb": "passer",
+    "person": 5,
+    "aux": "être",
+    "subject": "nos gentils voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "gentil",
+     "jardin"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "passer.subj.passe.r3.10",
+    "text": "Je suis triste que nous ___ Noël loin de la famille l'an dernier.",
+    "verb": "passer",
+    "person": 3,
+    "aux": "avoir",
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "triste",
+     "famille"
+    ],
+    "cue": "« Je suis triste que » + « l'an dernier » : regret d'un fait passé → subjonctif passé"
+   }
+  ]
+ }
+}

@@ -1,0 +1,591 @@
+{
+ "pattern": "~mettre",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "mettre.ind.present.r1.03",
+    "text": "Tous les matins, nous ___ un t-shirt propre avant de voir nos collègues.",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "propre",
+     "collègue"
+    ],
+    "cue": "« Tous les matins » : habitude répétée → présent"
+   },
+   {
+    "id": "mettre.ind.present.r2.06",
+    "text": "En ce moment, il ___ le journal de côté, sur le conseil de sa nouvelle femme.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "journal",
+     "conseil",
+     "nouvelle"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "mettre.ind.present.r2.04",
+    "text": "Quand vous êtes fatigués, vous ___ de la crème et vous êtes prêts à dormir.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "fatigué",
+     "crème",
+     "prêt"
+    ],
+    "cue": "« Quand vous êtes fatigués » : habitude actuelle → présent"
+   },
+   {
+    "id": "mettre.ind.present.r2.14",
+    "text": "En ce moment, les adolescents ___ leur santé en danger, c'est sérieux.",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les adolescents",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "adolescent",
+     "santé",
+     "sérieux"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "mettre.ind.present.r4.08",
+    "text": "Ces jours-ci, je ___ mes cours de droit dans un classeur.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cours",
+     "droit"
+    ],
+    "cue": "« Ces jours-ci » : situation actuelle → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "mettre.ind.pc.r1.02",
+    "text": "Est-ce que nous ___ la soupe sur le feu hier soir ?",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "soupe",
+     "feu"
+    ],
+    "cue": "« hier soir » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "mettre.ind.pc.r1.10",
+    "text": "Hier, tu ___ la lettre sous la porte, sans attendre la réponse.",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "lettre",
+     "réponse"
+    ],
+    "cue": "« Hier » : action terminée à un moment précis → passé composé"
+   },
+   {
+    "id": "mettre.ind.pc.r1.07",
+    "text": "Quand la réponse est arrivée, j'___ mes écouteurs et je suis sorti en ville.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "j'",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "réponse",
+     "écouteurs",
+     "ville"
+    ],
+    "cue": "« Quand la réponse est arrivée » : événement ponctuel, terminé → passé composé"
+   },
+   {
+    "id": "mettre.ind.pc.r1.06",
+    "text": "Hier, au village, vous ___ votre téléphone en charge.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "village",
+     "téléphone"
+    ],
+    "cue": "« Hier » : action passée datée, terminée → passé composé"
+   },
+   {
+    "id": "mettre.ind.pc.r2.05",
+    "text": "Dimanche dernier, le professeur ___ le doigt sur le défaut de notre projet.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "le professeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "dimanche",
+     "professeur",
+     "défaut"
+    ],
+    "cue": "« Dimanche dernier » : fait ponctuel achevé → passé composé"
+   },
+   {
+    "id": "mettre.ind.pc.r4.04",
+    "text": "Hier, les pompiers ___ les cendres dans un vieux seau, puis ils sont partis.",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les pompiers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "cendre",
+     "vieux"
+    ],
+    "cue": "« puis » : suite d'actions finies → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "mettre.ind.imparfait.r3.06",
+    "text": "Quand il était étudiant, dans son appartement, il ___ toujours de l'eau à chauffer.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "eau",
+     "appartement"
+    ],
+    "cue": "« Quand il était étudiant » : habitude passée → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r4.05",
+    "text": "À l'époque, vous ___ parfois les pâtes dans une vieille casserole.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "pâtes",
+     "parfois",
+     "vieux"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r4.02",
+    "text": "Autrefois, les ouvriers ___ de l'argent de côté chaque automne.",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les ouvriers",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "argent",
+     "automne"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r3.04",
+    "text": "Quand tu étais seul, tu ___ toujours la musique très fort !",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "seul",
+     "fort"
+    ],
+    "cue": "« Quand tu étais seul » : état et habitude passés → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r3.07",
+    "text": "Quand j'étais jeune, j'étais méticuleux et je ___ longtemps à ranger ma chambre.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "je",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "méticuleux",
+     "longtemps"
+    ],
+    "cue": "« Quand j'étais jeune » : état et habitude passés → imparfait"
+   },
+   {
+    "id": "mettre.ind.imparfait.r2.05",
+    "text": "À l'époque, nous ___ l'ordinateur de côté pour raconter de bonnes histoires.",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ordinateur",
+     "histoire",
+     "bon"
+    ],
+    "cue": "« À l'époque » : habitude d'autrefois → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "mettre.ind.futur.r1.08",
+    "text": "Quand vous toucherez votre salaire, vous ___ des fenêtres neuves.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "salaire",
+     "fenêtre"
+    ],
+    "cue": "« Quand » + futur : événement à venir → futur simple"
+   },
+   {
+    "id": "mettre.ind.futur.r1.01",
+    "text": "Dès que la réponse arrivera, les collègues ___ le feu aux poudres.",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "réponse",
+     "collègue",
+     "feu"
+    ],
+    "cue": "« Dès que » + futur : événement à venir, non daté → futur simple"
+   },
+   {
+    "id": "mettre.ind.futur.r3.01",
+    "text": "Un jour, quand tu organiseras une conférence, tu ___ au point une méthode.",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "conférence",
+     "méthode"
+    ],
+    "cue": "« Un jour » : avenir lointain → futur simple"
+   },
+   {
+    "id": "mettre.ind.futur.r3.03",
+    "text": "Ce sera difficile, mais quand je dirigerai l'entreprise, je ___ en place une meilleure gestion.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "difficile",
+     "gestion"
+    ],
+    "cue": "« quand je dirigerai » : projet lointain → futur simple"
+   },
+   {
+    "id": "mettre.ind.futur.r4.01",
+    "text": "Dès que nous aurons notre maison, nous ___ une nouvelle porte au jardin.",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "nouveau",
+     "porte"
+    ],
+    "cue": "« Dès que » + futur : action future après une condition → futur simple"
+   },
+   {
+    "id": "mettre.ind.futur.r4.03",
+    "text": "Un jour, mon fils ___ ses cours en ligne, c'est sûr.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "mon fils",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "fils",
+     "cours"
+    ],
+    "cue": "« Un jour » : prédiction sur un avenir lointain → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "mettre.subj.present.r1.10",
+    "text": "Il est essentiel que le magasin ___ ses téléphones en vente bientôt.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "le magasin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "magasin",
+     "téléphone"
+    ],
+    "cue": "« Il est essentiel que » + « bientôt » : exigence à venir → subjonctif présent"
+   },
+   {
+    "id": "mettre.subj.present.r1.02",
+    "text": "Il faut que je ___ du bois maintenant, même si c'est le printemps.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bois",
+     "printemps"
+    ],
+    "cue": "« Il faut que » + « maintenant » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "mettre.subj.present.r1.03",
+    "text": "Il est important que les directeurs ___ leur vélo au garage ce soir.",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les directeurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vélo",
+     "directeur"
+    ],
+    "cue": "« Il est important que » + « ce soir » : exigence présente → subjonctif présent"
+   },
+   {
+    "id": "mettre.subj.present.r1.06",
+    "text": "— Je veux que tu ___ ton cadeau dans ta valise, on part à l'aéroport ce soir.",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cadeau",
+     "aéroport"
+    ],
+    "cue": "« Je veux que » + « ce soir » : souhait présent → subjonctif présent"
+   },
+   {
+    "id": "mettre.subj.present.r1.12",
+    "text": "Il faut que nous ne ___ pas le thé près de la fenêtre ce soir.",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "thé",
+     "fenêtre"
+    ],
+    "cue": "« Il faut que » + « ce soir » : consigne pour ce soir → subjonctif présent"
+   },
+   {
+    "id": "mettre.subj.present.r2.04",
+    "text": "Ce soir, il faut que vous ___ un titre drôle sur votre livre.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "titre",
+     "drôle",
+     "livre"
+    ],
+    "cue": "« Ce soir » + « il faut que » : obligation présente → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "mettre.subj.passe.r1.03",
+    "text": "Je ne crois pas que tu ___ la soupe au congélateur hier.",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "soupe",
+     "congélateur"
+    ],
+    "cue": "« Je ne crois pas que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "mettre.subj.passe.r1.06",
+    "text": "C'est dommage que vous ___ du temps à arriver à l'hôpital hier.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "temps",
+     "hôpital"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "mettre.subj.passe.r1.02",
+    "text": "Il est possible que Paul ___ la lettre dans son livre préféré hier.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "Paul",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "lettre",
+     "préféré"
+    ],
+    "cue": "« Il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "mettre.subj.passe.r1.12",
+    "text": "Il est possible que les voyageurs ___ leurs écouteurs dans le sac hier.",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les voyageurs",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "écouteurs",
+     "sac"
+    ],
+    "cue": "« Il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "mettre.subj.passe.r2.03",
+    "text": "Bien que nous ___ la voiture au garage hier, le défaut persiste aujourd'hui.",
+    "verb": "mettre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "voiture",
+     "défaut",
+     "aujourd'hui"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "mettre.subj.passe.r4.06",
+    "text": "Je doute que j'___ les cendres dans le jardin l'été dernier.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cendre",
+     "été"
+    ],
+    "cue": "« Je doute que » + « l'été dernier » : doute sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "mettre.cond.present.r3.04",
+    "text": "Dans un monde idéal, tu ___ de l'argent en réserve pour tes week-ends à la campagne.",
+    "verb": "mettre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "réserve",
+     "week-end"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r4.01",
+    "text": "Si le jardin était grand, est-ce que les voisins ___ un pommier près de la porte ?",
+    "verb": "mettre",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pommier",
+     "porte"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r2.05",
+    "text": "Le programmeur m'a dit aujourd'hui que je ___ une semaine à maîtriser mon nouvel ordinateur.",
+    "verb": "mettre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "programmeur",
+     "aujourd'hui",
+     "ordinateur"
+    ],
+    "cue": "« m'a dit aujourd'hui que » : discours rapporté au passé → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r3.09",
+    "text": "Dans un monde idéal, vous ___ de l'ambiance dans votre jardin.",
+    "verb": "mettre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "ambiance",
+     "jardin"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "mettre.cond.present.r2.03",
+    "text": "Si mon mari avait le temps dimanche, il ___ un nouveau câble dans le salon.",
+    "verb": "mettre",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "mari",
+     "dimanche",
+     "câble"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

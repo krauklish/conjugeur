@@ -1,0 +1,577 @@
+{
+ "pattern": "~voir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "voir.ind.present.r1.08",
+    "text": "En ce moment, les enfants ne ___ pas l'aéroport depuis leur fenêtre.",
+    "verb": "voir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "aéroport",
+     "fenêtre"
+    ],
+    "cue": "« En ce moment » : situation actuelle → présent"
+   },
+   {
+    "id": "voir.ind.present.r4.03",
+    "text": "Depuis que nous habitons ici, nous ___ la forêt, ce qui nous rend contents.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "forêt",
+     "content"
+    ],
+    "cue": "« Depuis que » : situation qui dure encore → présent"
+   },
+   {
+    "id": "voir.ind.present.r4.01",
+    "text": "Chaque matin, quand tu ouvres le frigo, tu ___ encore les restes de pâtes.",
+    "verb": "voir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "frigo",
+     "pâtes"
+    ],
+    "cue": "« Chaque matin » : habitude actuelle → présent"
+   },
+   {
+    "id": "voir.ind.present.r4.04",
+    "text": "Chaque semaine, le professeur de français ___ un nouveau groupe pendant les cours du soir.",
+    "verb": "voir",
+    "person": 2,
+    "subject": "le professeur de français",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "nouveau",
+     "cours"
+    ],
+    "cue": "« Chaque semaine » : habitude actuelle → présent"
+   },
+   {
+    "id": "voir.ind.present.r1.11",
+    "text": "— Actuellement, je ___ le présentateur au parc, à côté de mon sac.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "parc",
+     "sac"
+    ],
+    "cue": "« Actuellement » : situation actuelle → présent"
+   },
+   {
+    "id": "voir.ind.present.r4.02",
+    "text": "En ce moment, quand vous franchissez la porte du chantier, vous ___ des poutres d'acier.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "porte",
+     "acier"
+    ],
+    "cue": "« En ce moment » : fait en cours → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "voir.ind.pc.r3.02",
+    "text": "Soudain, vous ___ un inconnu entrer dans votre appartement.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "inconnu",
+     "appartement"
+    ],
+    "cue": "« Soudain » : événement subit et unique → passé composé"
+   },
+   {
+    "id": "voir.ind.pc.r3.01",
+    "text": "Hier soir, est-ce que les voisins ___ Pierre au concert ?",
+    "verb": "voir",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pierre",
+     "concert"
+    ],
+    "cue": "« Hier soir » : soirée passée, événement unique → passé composé"
+   },
+   {
+    "id": "voir.ind.pc.r4.04",
+    "text": "Quand le train a quitté la montagne, tu ___ la mer pour la première fois.",
+    "verb": "voir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "montagne",
+     "mer"
+    ],
+    "cue": "« pour la première fois » : événement unique → passé composé"
+   },
+   {
+    "id": "voir.ind.pc.r3.05",
+    "text": "Tout à coup, le cuisinier ___ un inconnu sortir du train.",
+    "verb": "voir",
+    "person": 2,
+    "subject": "le cuisinier",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "cuisinier",
+     "inconnu",
+     "train"
+    ],
+    "cue": "« Tout à coup » : événement subit et unique → passé composé"
+   },
+   {
+    "id": "voir.ind.pc.r4.01",
+    "text": "Soudain, j'___ un message sur la porte.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "message",
+     "porte"
+    ],
+    "cue": "« Soudain » : action ponctuelle et soudaine → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "voir.ind.imparfait.r1.07",
+    "text": "Quand nous étions jeunes, nous ___ nos amis dans notre parc préféré.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "parc",
+     "préféré"
+    ],
+    "cue": "« Quand nous étions jeunes » : habitude passée → imparfait"
+   },
+   {
+    "id": "voir.ind.imparfait.r1.05",
+    "text": "À l'époque, vous ne ___ pas souvent le directeur et les chômeurs du quartier.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "directeur",
+     "chômeur"
+    ],
+    "cue": "« À l'époque » : habitude ou état passé → imparfait"
+   },
+   {
+    "id": "voir.ind.imparfait.r1.10",
+    "text": "— Quand j'étais petit, je ___ mon cousin et le voisin jouer dans le bois.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "voisin",
+     "bois"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "voir.ind.imparfait.r1.03",
+    "text": "Quand tu étais petit, tu ___ le présentateur chaque soir au village.",
+    "verb": "voir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "village"
+    ],
+    "cue": "« Quand tu étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "voir.ind.imparfait.r1.09",
+    "text": "À cette époque, les filles ___ le directeur chaque matin avec leur sac.",
+    "verb": "voir",
+    "person": 5,
+    "subject": "les filles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "fille",
+     "directeur",
+     "sac"
+    ],
+    "cue": "« À cette époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "voir.ind.imparfait.r1.12",
+    "text": "À l'époque, son père ne ___ jamais le temps passer près du feu.",
+    "verb": "voir",
+    "person": 2,
+    "subject": "son père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "temps",
+     "feu"
+    ],
+    "cue": "« À l'époque » : état passé → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "voir.ind.futur.r2.03",
+    "text": "Dans dix ans, je ___ une nouvelle protestation contre la mondialisation.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "protestation",
+     "nouvelle",
+     "mondialisation"
+    ],
+    "cue": "« Dans dix ans » : avenir lointain → futur simple"
+   },
+   {
+    "id": "voir.ind.futur.r4.05",
+    "text": "Dès que le menuisier aura fini, ma voisine ___ la nouvelle porte de la cuisine.",
+    "verb": "voir",
+    "person": 2,
+    "subject": "ma voisine",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "porte",
+     "cuisine"
+    ],
+    "cue": "« Dès que » + futur : action future liée à un moment à venir → futur simple"
+   },
+   {
+    "id": "voir.ind.futur.r3.02",
+    "text": "Un jour, vous ___ ce musée inconnu, et vous serez surpris.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "inconnu",
+     "musée"
+    ],
+    "cue": "« Un jour » : prédiction pour un avenir lointain → futur simple"
+   },
+   {
+    "id": "voir.ind.futur.r2.01",
+    "text": "Quand tu seras grand, tu ___ que le hockey et la musique ne s'opposent pas.",
+    "verb": "voir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand",
+     "hockey",
+     "musique"
+    ],
+    "cue": "« Quand tu seras grand » : événement à venir après une condition → futur simple"
+   },
+   {
+    "id": "voir.ind.futur.r3.05",
+    "text": "Mes collègues et moi, nous ___ le musée quand le patron sera là.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "patron"
+    ],
+    "cue": "« quand » + futur : action future liée à un moment futur → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "voir.subj.present.r1.02",
+    "text": "— Il faut que ta mère ___ les gens ce soir, autour du thé.",
+    "verb": "voir",
+    "person": 2,
+    "subject": "ta mère",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "gens",
+     "thé"
+    ],
+    "cue": "« Il faut que » + « ce soir » : obligation présente ou future → subjonctif présent"
+   },
+   {
+    "id": "voir.subj.present.r1.07",
+    "text": "Il est important que nous ___ le parcours du colloque demain.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parcours",
+     "colloque"
+    ],
+    "cue": "« Il est important que » + « demain » : action future → subjonctif présent"
+   },
+   {
+    "id": "voir.subj.present.r1.06",
+    "text": "Pour que les enfants ___ la banlieue ce soir, il faut partir vite.",
+    "verb": "voir",
+    "person": 5,
+    "subject": "les enfants",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "banlieue",
+     "vite"
+    ],
+    "cue": "« Pour que » + « ce soir » : but futur → subjonctif présent"
+   },
+   {
+    "id": "voir.subj.present.r2.02",
+    "text": "Je doute que tu ___ la mosquée maintenant : tu es plongé dans ton livre d'histoire.",
+    "verb": "voir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mosquée",
+     "livre",
+     "histoire"
+    ],
+    "cue": "« Je doute que » + « maintenant » : doute sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "voir.subj.present.r2.03",
+    "text": "Il est important que je ___ la mosquée et la bibliothèque maintenant, avant le repas.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "mosquée",
+     "bibliothèque",
+     "repas"
+    ],
+    "cue": "« Il est important que » + « maintenant » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "voir.subj.present.r4.03",
+    "text": "Il faut absolument que vous ___ la montagne cet été.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "montagne",
+     "été"
+    ],
+    "cue": "« Il faut absolument que » : obligation pour un futur proche → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "voir.subj.passe.r1.11",
+    "text": "Je doute que tu ___ ta sœur et ta fille hier.",
+    "verb": "voir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sœur",
+     "fille"
+    ],
+    "cue": "« Je doute que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "voir.subj.passe.r1.02",
+    "text": "Bien que vous ___ la lettre de votre cousin hier, vous n'avez rien dit.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "lettre",
+     "cousin"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "voir.subj.passe.r1.09",
+    "text": "Il est possible que les habitants du village ___ le feu au printemps dernier.",
+    "verb": "voir",
+    "person": 5,
+    "subject": "les habitants du village",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "feu",
+     "printemps"
+    ],
+    "cue": "« Il est possible que » + « au printemps dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "voir.subj.passe.r1.10",
+    "text": "— Il est possible que le touriste ___ le sapin hier, pendant sa promenade.",
+    "verb": "voir",
+    "person": 2,
+    "subject": "le touriste",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "touriste",
+     "sapin",
+     "promenade"
+    ],
+    "cue": "« Il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "voir.subj.passe.r2.03",
+    "text": "C'est dommage que nous ___ le professeur fatigué au marché hier.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "professeur",
+     "fatigué",
+     "marché"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "voir.subj.passe.r4.06",
+    "text": "Bien que j'___ le pont l'automne dernier, je ne m'en souviens plus.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "pont",
+     "automne"
+    ],
+    "cue": "« Bien que » + « l'automne dernier » : concession sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "voir.cond.present.r3.08",
+    "text": "Ma sœur pensait que la famille ___ mal cette gestion à la fin de l'année.",
+    "verb": "voir",
+    "person": 2,
+    "subject": "la famille",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "famille",
+     "gestion"
+    ],
+    "cue": "« pensait que » : projet futur vu du passé → conditionnel présent"
+   },
+   {
+    "id": "voir.cond.present.r4.04",
+    "text": "Dans un monde idéal, vous ___ ce beau chêne depuis votre salon.",
+    "verb": "voir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "chêne",
+     "beau"
+    ],
+    "cue": "« Dans un monde idéal » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "voir.cond.present.r4.01",
+    "text": "Tu sais, à ta place, je ___ ton grand-père : il est toujours libre le dimanche.",
+    "verb": "voir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "grand-père",
+     "libre"
+    ],
+    "cue": "« à ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "voir.cond.present.r4.05",
+    "text": "Si tu n'avais pas tes lunettes, tu ne ___ pas la laisse accrochée dans la cuisine.",
+    "verb": "voir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "laisse",
+     "cuisine"
+    ],
+    "cue": "« Si » + imparfait (« n'avais ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "voir.cond.present.r4.02",
+    "text": "Si la rue était plus calme, nous ___ les enfants jouer devant la porte.",
+    "verb": "voir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rue",
+     "porte"
+    ],
+    "cue": "« Si » + imparfait (« était ») : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

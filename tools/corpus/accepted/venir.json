@@ -1,0 +1,621 @@
+{
+ "pattern": "~venir",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "venir.ind.present.r1.09",
+    "text": "Chaque fois que vous ___ au parc, vous apportez de la soupe pour votre sœur.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "parc",
+     "soupe",
+     "sœur"
+    ],
+    "cue": "« Chaque fois que » : habitude répétée → présent"
+   },
+   {
+    "id": "venir.ind.present.r1.03",
+    "text": "Les enfants de ma sœur ne ___ pas jouer à la boule le soir.",
+    "verb": "venir",
+    "person": 5,
+    "subject": "Les enfants de ma sœur",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "sœur",
+     "boule"
+    ],
+    "cue": "« le soir » : habitude quotidienne, négation → présent"
+   },
+   {
+    "id": "venir.ind.present.r2.07",
+    "text": "Depuis deux mois, je ___ au hockey et je trouve les joueurs drôles.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hockey",
+     "drôle"
+    ],
+    "cue": "« Depuis deux mois » : durée qui dure encore → présent"
+   },
+   {
+    "id": "venir.ind.present.r2.03",
+    "text": "Depuis deux ans, nous ___ à la bibliothèque, sur le conseil d'un ami drôle.",
+    "verb": "venir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bibliothèque",
+     "conseil",
+     "drôle"
+    ],
+    "cue": "« Depuis deux ans » : situation qui dure encore → présent"
+   },
+   {
+    "id": "venir.ind.present.r4.01",
+    "text": "Chaque fois que ma nièce ___ chez nous, elle ouvre le frigo pour grignoter.",
+    "verb": "venir",
+    "person": 2,
+    "subject": "ma nièce",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nièce",
+     "frigo"
+    ],
+    "cue": "« Chaque fois que » : habitude répétée dans le présent → présent"
+   },
+   {
+    "id": "venir.ind.present.r4.02",
+    "text": "Tu ___ parfois au cours du soir, ou tu préfères rester chez toi ?",
+    "verb": "venir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cours",
+     "parfois"
+    ],
+    "cue": "« parfois » : habitude au présent → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "venir.ind.pc.r1.04",
+    "text": "Tu ___ au parc hier avec ta fille ?",
+    "verb": "venir",
+    "person": 1,
+    "subject": "Tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parc",
+     "fille"
+    ],
+    "cue": "« hier » : fait passé ponctuel → passé composé"
+   },
+   {
+    "id": "venir.ind.pc.r1.11",
+    "text": "D'abord, les voisins ___ au magasin, puis ils ont appelé leurs amis.",
+    "verb": "venir",
+    "person": 5,
+    "subject": "les voisins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "voisin",
+     "magasin",
+     "ami"
+    ],
+    "cue": "« D'abord » : suite d'actions successives → passé composé"
+   },
+   {
+    "id": "venir.ind.pc.r1.09",
+    "text": "Une fois, vous ___ au parc avec un touriste ukrainien.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "parc",
+     "touriste",
+     "ukrainien"
+    ],
+    "cue": "« Une fois » : événement unique → passé composé"
+   },
+   {
+    "id": "venir.ind.pc.r1.05",
+    "text": "Samedi dernier, mes amis et moi ___ tôt jouer à la boule.",
+    "verb": "venir",
+    "person": 3,
+    "subject": "mes amis et moi",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "ami",
+     "tôt",
+     "boule"
+    ],
+    "cue": "« Samedi dernier » : sortie unique et terminée → passé composé"
+   },
+   {
+    "id": "venir.ind.pc.r2.02",
+    "text": "Soudain, ma grande sœur ___ en voiture.",
+    "verb": "venir",
+    "person": 2,
+    "subject": "ma grande sœur",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "grand",
+     "voiture"
+    ],
+    "cue": "« Soudain » : événement brusque et unique → passé composé"
+   },
+   {
+    "id": "venir.ind.pc.r3.02",
+    "text": "Hier, je ___ chez ma mère, fière de mon nouveau poste.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "mère",
+     "fier"
+    ],
+    "cue": "« Hier » : événement passé unique et daté → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "venir.ind.imparfait.r1.09",
+    "text": "À l'époque, nous ne ___ pas en banlieue pour les anniversaires de nos cousins.",
+    "verb": "venir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "banlieue",
+     "anniversaire"
+    ],
+    "cue": "« À l'époque » : habitude passée négative → imparfait"
+   },
+   {
+    "id": "venir.ind.imparfait.r1.11",
+    "text": "Autrefois, le chômeur ___ souvent au village, sans envie de rester chez lui.",
+    "verb": "venir",
+    "person": 2,
+    "subject": "le chômeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "chômeur",
+     "village",
+     "envie"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "venir.ind.imparfait.r1.10",
+    "text": "À cette époque, tu ___ toujours au concours avec ton vieux manteau.",
+    "verb": "venir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "manteau"
+    ],
+    "cue": "« À cette époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "venir.ind.imparfait.r1.01",
+    "text": "Quand j'étais petit, je ___ souvent au parc avec mon père, même la nuit.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "parc",
+     "nuit"
+    ],
+    "cue": "« Quand j'étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "venir.ind.imparfait.r1.05",
+    "text": "Autrefois, les gens de la banlieue ___ souvent au parc le dimanche.",
+    "verb": "venir",
+    "person": 5,
+    "subject": "les gens de la banlieue",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "banlieue",
+     "parc",
+     "gens"
+    ],
+    "cue": "« Autrefois » : habitude passée → imparfait"
+   },
+   {
+    "id": "venir.ind.imparfait.r3.01",
+    "text": "Quand vous étiez enfants, vous ___ souvent chez votre mère le dimanche.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mère",
+     "souvent"
+    ],
+    "cue": "« Quand vous étiez enfants » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "venir.ind.futur.r1.02",
+    "text": "Un jour, nous ___ visiter le patrimoine de ta ville, promis !",
+    "verb": "venir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "patrimoine",
+     "ville"
+    ],
+    "cue": "« Un jour » : projet lointain et indéfini → futur simple"
+   },
+   {
+    "id": "venir.ind.futur.r1.06",
+    "text": "Dès que j'aurai fini le colloque, je ___ chez mon voisin à vélo.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "voisin",
+     "vélo"
+    ],
+    "cue": "« Dès que » + futur : action future enchaînée → futur simple"
+   },
+   {
+    "id": "venir.ind.futur.r1.07",
+    "text": "Quand Karim aura le temps et l'envie, il ___ couper du bois chez nous.",
+    "verb": "venir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "temps",
+     "envie",
+     "bois"
+    ],
+    "cue": "« Quand Karim aura » : action future conditionnée → futur simple"
+   },
+   {
+    "id": "venir.ind.futur.r1.03",
+    "text": "Dans dix ans, tu ___ vivre en banlieue, près de l'aéroport.",
+    "verb": "venir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "banlieue",
+     "aéroport"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "venir.ind.futur.r2.01",
+    "text": "Quand vous serez fatigués par le grand voyage, vous ___ à l'archipel.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fatigué",
+     "grand",
+     "archipel"
+    ],
+    "cue": "« Quand vous serez fatigués » : action future après « quand » → futur simple"
+   },
+   {
+    "id": "venir.ind.futur.r4.06",
+    "text": "Mes sœurs ___ au dîner festif dès qu'elles seront libres.",
+    "verb": "venir",
+    "person": 5,
+    "subject": "Mes sœurs",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "festif",
+     "libre"
+    ],
+    "cue": "« dès qu'elles seront libres » : « dès que » + futur, action à venir → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "venir.subj.present.r1.09",
+    "text": "Il faut que vous ___ au mariage de votre collègue cette semaine.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "mariage",
+     "collègue"
+    ],
+    "cue": "« Il faut que » + « cette semaine » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "venir.subj.present.r1.05",
+    "text": "Il est important que je ___ à la promenade ce soir, pour profiter du silence.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "promenade",
+     "silence"
+    ],
+    "cue": "« Il est important que » + « ce soir » : jugement sur l'instant → subjonctif présent"
+   },
+   {
+    "id": "venir.subj.present.r1.08",
+    "text": "Bien que mes cousins ___ ce soir, nous n'allumerons pas le feu : il fait trop chaud.",
+    "verb": "venir",
+    "person": 5,
+    "subject": "mes cousins",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "cousin",
+     "feu",
+     "chaud"
+    ],
+    "cue": "« Bien que » : concession sur un fait présent → subjonctif présent"
+   },
+   {
+    "id": "venir.subj.present.r1.06",
+    "text": "Il faut que tu ___ demain visiter le patrimoine avec ce touriste.",
+    "verb": "venir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "patrimoine",
+     "touriste"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation future → subjonctif présent"
+   },
+   {
+    "id": "venir.subj.present.r1.12",
+    "text": "Il est important que ma sœur et moi ___ au concours demain.",
+    "verb": "venir",
+    "person": 3,
+    "subject": "ma sœur et moi",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "concours",
+     "sœur"
+    ],
+    "cue": "« Il est important que » + « demain » : jugement sur un fait futur → subjonctif présent"
+   },
+   {
+    "id": "venir.subj.present.r4.05",
+    "text": "Il est possible que Claire ___ ce soir, elle veut goûter notre nouveau vin.",
+    "verb": "venir",
+    "person": 2,
+    "subject": "Claire",
+    "gender": "f",
+    "number": "s",
+    "lemmas": [
+     "nouveau",
+     "vin"
+    ],
+    "cue": "« Il est possible que » : possibilité incertaine, pour ce soir → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "venir.subj.passe.r1.11",
+    "text": "C'est dommage que vous ___ au village avec votre cousin hier soir.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "village",
+     "cousin"
+    ],
+    "cue": "« C'est dommage que » + « hier soir » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "venir.subj.passe.r1.09",
+    "text": "Il est possible que le médecin de la banlieue ___ à l'hôpital la semaine dernière.",
+    "verb": "venir",
+    "person": 2,
+    "subject": "le médecin",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "hôpital",
+     "banlieue"
+    ],
+    "cue": "« Il est possible que » + « la semaine dernière » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "venir.subj.passe.r1.04",
+    "text": "C'est dommage que tu ___ ce matin sans ton manteau, ta grand-mère s'inquiétait.",
+    "verb": "venir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "manteau",
+     "grand-mère"
+    ],
+    "cue": "« C'est dommage que » + « ce matin » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "venir.subj.passe.r1.03",
+    "text": "Il est possible que les touristes ___ à la plage au printemps dernier.",
+    "verb": "venir",
+    "person": 5,
+    "subject": "les touristes",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "touriste",
+     "plage",
+     "printemps"
+    ],
+    "cue": "« Il est possible que » + « dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "venir.subj.passe.r4.05",
+    "text": "Je doute que je ___ ici l'été dernier, je ne reconnais pas cette pancarte.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "été",
+     "pancarte"
+    ],
+    "cue": "« Je doute que » + « l'été dernier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "venir.subj.passe.r4.06",
+    "text": "Bien que nous ___ à la mer hier, il faisait froid.",
+    "verb": "venir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "mer",
+     "froid"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "venir.cond.present.r2.02",
+    "text": "À ta place, je ___ au repas, c'est un bon conseil.",
+    "verb": "venir",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "repas",
+     "bon",
+     "conseil"
+    ],
+    "cue": "« À ta place » : conseil hypothétique → conditionnel présent"
+   },
+   {
+    "id": "venir.cond.present.r1.11",
+    "text": "Au cas où il neigerait, vous ___ chercher du bois avec un manteau chaud.",
+    "verb": "venir",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "bois",
+     "manteau"
+    ],
+    "cue": "« Au cas où » : éventualité → conditionnel présent"
+   },
+   {
+    "id": "venir.cond.present.r1.05",
+    "text": "Si les chômeurs avaient un vélo, ils ___ au village tous les jours.",
+    "verb": "venir",
+    "person": 5,
+    "subject": "ils",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "chômeur",
+     "vélo",
+     "village"
+    ],
+    "cue": "« Si » + imparfait : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "venir.cond.present.r2.09",
+    "text": "Dans un monde sans examens, est-ce que nous ___ voir le professeur ?",
+    "verb": "venir",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "examen",
+     "professeur"
+    ],
+    "cue": "« Dans un monde sans examens » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "venir.cond.present.r3.01.fix",
+    "text": "Si Marc n'était pas aussi occupé, il ___ bien le week-end.",
+    "verb": "venir",
+    "person": 2,
+    "subject": "il",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "occupé",
+     "week-end"
+    ],
+    "cue": "« Si Marc n'était pas aussi occupé » : hypothèse irréelle → conditionnel présent"
+   },
+   {
+    "id": "venir.cond.present.r4.04",
+    "text": "Si l'école ouvrait le samedi, tu ___ ranger la bibliothèque avec nous.",
+    "verb": "venir",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "école",
+     "samedi"
+    ],
+    "cue": "« Si » + imparfait (« ouvrait ») : hypothèse → conditionnel présent"
+   }
+  ]
+ }
+}

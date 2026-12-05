@@ -156,6 +156,51 @@ conditionnel passé, impératif, infinitif, participe).
        pronominal « se sentir » (a different pattern).
      - **se sentir** (reflexive, être): « se sentir bien / mal / seul / fatigué / en forme / obligé de
        / chez soi / mieux », always with an adjective or adverb after the blank.
+   - **Batch B patterns.** One slot, one verb. Where a pattern has 2 verbs, use the slot's.
+     - **voir** (avoir; je vois, nous voyons, que nous voyions, il verra, il a vu): « voir un film /
+       un ami / le médecin / la mer », « voir que + indicatif », « voir clair », « voir qqn faire qqch ».
+       Not « prévoir » (a different pattern).
+     - **venir** (être; je viens, il viendra, qu'il vienne, il est venu): « venir chez moi / de Paris /
+       en voiture / à la fête », « venir de + infinitif » (= has just: in the passé composé it is
+       « il est venu de », avoid), « venir voir qqn ». Show gender and number in the compound forms.
+     - **prendre** (avoir; nous prenons, ils prennent, que nous prenions, il a pris): « prendre le
+       train / un café / une douche / une décision / son temps / froid », « prendre qqn en photo ».
+     - **mettre** (avoir; il met, nous mettons, il a mis): « mettre la table / un pull / de l'ordre / du
+       sucre dans le café / le livre sur la table », « mettre du temps à + infinitif ».
+     - **prévoir** (avoir; je prévois, il prévoira, il prévoirait, il a prévu: NOT « je prévoyerai »):
+       « prévoir un budget / du temps / un repas / un orage / des difficultés », « prévoir de +
+       infinitif ». The object is always there.
+     - **reconstruire / prédire** (2 verbs; reconstruire: je reconstruis, ils reconstruisent, il a
+       reconstruit; prédire: vous prédisez, nous prédisons, il a prédit): « reconstruire un pont / une
+       maison / sa vie », « prédire la pluie / l'avenir / un succès / une crise ».
+     - **convaincre** (avoir; je convaincs, il convainc, nous convainquons, vous convainquez, il a
+       convaincu): « convaincre qqn de + infinitif / de qqc. », « convaincre un client / le jury /
+       ses parents ». The person convinced is always named.
+     - **éteindre** (avoir; j'éteins, nous éteignons, il éteindra, il a éteint): « éteindre la lumière /
+       la télé / le feu / une bougie / son téléphone ». The object is always there.
+     - **cueillir** (avoir; je cueille, nous cueillons, il cueillera, il cueillerait, il a cueilli):
+       « cueillir des fleurs / des fraises / des pommes / des champignons ». The object is always there.
+     - **soutenir** (avoir; je soutiens, nous soutenons, ils soutiennent, il soutiendra, il a soutenu):
+       « soutenir un ami / une équipe / un projet / une thèse », « soutenir que + indicatif ».
+     - **croire** (avoir; je crois, nous croyons, ils croient, que nous croyions, il a cru): « croire
+       qqn / à qqc. / en qqn », « croire que + indicatif », « je crois que oui ». Not « croire » in a
+       question with an inverted subject.
+     - **savoir** (avoir; je sais, nous savons, que je sache, il saura, il savait, il a su = learned,
+       il saurait): « savoir la réponse / nager / conduire / son texte par cœur », « savoir que +
+       indicatif », « savoir faire qqch ». In the passé composé the meaning is « apprendre » (« il a
+       su la nouvelle hier »); prefer imparfait / futur / present for states.
+     - **devoir** (avoir; je dois, nous devons, ils doivent, que je doive, il devra, il devrait,
+       il a dû): « devoir + infinitif » (obligation or probability), « devoir de l'argent à qqn ». The
+       conditional « devrait » = advice; the passé composé « a dû » = had to / must have.
+     - **falloir** (impersonal, « il » only, `3s`, `gender` `m`, `number` `s`; il faut, il fallait,
+       il faudra, qu'il faille, qu'il ait fallu, il faudrait, il a fallu): « il faut + infinitif », « il
+       faut + nom » (« il faut du temps »), « il faut que + subjonctif ». The blank is only
+       the form of « falloir »; nothing between « il » and the blank except « ne ».
+     - **passer** (**`aux` in the slot**: *avoir* with an object, *être* when intransitive; the
+       meaning must force it, in the compound forms): avoir: « passer un examen / ses vacances /
+       un coup de fil / le sel à qqn / du temps avec qqn »; être: « passer par Lyon / chez qqn /
+       devant la boulangerie / en classe supérieure », « le temps est passé vite ». Present, imparfait,
+       futur, subjunctive and conditional have no auxiliary: any meaning will do there.
 9. **The cue.** After answering, the learner reads one line that explains why this form is
    required. Format, exactly:
 
@@ -316,6 +361,31 @@ imparfait: the frame must be clearly hypothetical or clearly reported from the p
 - **Unnatural** was the commonest review rejection (133): after writing, read the sentence aloud as a
   native speaker and ask « est-ce que quelqu'un dirait ça ? ». A weird or forced scene, a verb with
   the wrong object (« protéger le canapé »), a menu word glued on, all fail.
+
+## What the reader of the batch A pull request still found (after solving and review)
+
+- **A frame that says the opposite**: « Sans le prix du billet, mes cousins partiraient en voyage »
+  (without the money they would not leave). Say aloud what the « sans » / « avec » clause means for
+  the main clause before you keep it.
+- **« avec / sans + nom » alone** before a conditionnel also reads as a plain futur. Use « si » +
+  imparfait, or a second element that makes the hypothesis clear.
+- **A menu word glued on**: « je range l'huile » (one does not « ranger » oil), « protéger le
+  canapé », « s'est distancié de la politique après sa visite chez le médecin » (no link between the
+  parts). If a lemma does not fit the verb's real construction, drop that lemma and use another.
+- **« finir » / « entrer » idioms**: « depuis six mois, l'entreprise finit le pont » (not French);
+  « entrer dans vos pantalons » (it is « rentrer »).
+- **Stacked time phrases** that do not belong together (« pendant le match, après le dîner, hier soir »).
+- **A whole sentence in guillemets** unless it is a real quotation with a speaker.
+
+## What the reader of the batch B pull request found
+
+Batch B rejected about 40 % of what was written. In order of frequency: a menu adjective or adverb
+tacked on where it does not belong (« drôle », « fatigué », « lentement », « prêt à tout »); a
+conditionnel frame in which the futur fits as well (« Avec un peu de temps… »; use « si » + imparfait);
+a passé composé that the imparfait also fits (« il a fallu » / « il fallait » never separate: do not
+write `falloir` in the passé composé without a frame the imparfait cannot take, and expect to fail);
+a subject that contradicts the frame (« À ta place » with a third person); colloquial words (« mes
+vieux », « quoi », « gamins »). Use 2 lemmas when the third would be forced.
 
 ## Metadata per sentence
 

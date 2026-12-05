@@ -1,0 +1,599 @@
+{
+ "pattern": "~prendre",
+ "forms": {
+  "ind.present": [
+   {
+    "id": "prendre.ind.present.r1.08",
+    "text": "En ce moment, nous ___ vite un café avant le colloque, car nous sommes pressés.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "vite",
+     "colloque"
+    ],
+    "cue": "« En ce moment » : action en cours → présent"
+   },
+   {
+    "id": "prendre.ind.present.r1.12",
+    "text": "Actuellement, je ___ des notes au colloque avec mon collègue ukrainien.",
+    "verb": "prendre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "colloque",
+     "collègue",
+     "ukrainien"
+    ],
+    "cue": "« Actuellement » : action en cours → présent"
+   },
+   {
+    "id": "prendre.ind.present.r2.10",
+    "text": "Quand ils sont fatigués, mes amis timides ___ souvent la voiture.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "mes amis timides",
+    "gender": "m",
+    "number": "p",
+    "lemmas": [
+     "fatigué",
+     "timide",
+     "voiture"
+    ],
+    "cue": "« Quand ils sont fatigués » : fait habituel → présent"
+   },
+   {
+    "id": "prendre.ind.present.r2.06",
+    "text": "Depuis deux ans, vous ne ___ plus conseil auprès de personne, vous réfléchissez trop lentement.",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "conseil",
+     "lentement"
+    ],
+    "cue": "« Depuis deux ans » : situation qui dure encore → présent"
+   },
+   {
+    "id": "prendre.ind.present.r2.07",
+    "text": "Chaque hiver, tu ___ froid, c'est une vraie habitude.",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "hiver",
+     "habitude"
+    ],
+    "cue": "« Chaque hiver » : habitude de chaque année → présent"
+   }
+  ],
+  "ind.pc": [
+   {
+    "id": "prendre.ind.pc.r1.12",
+    "text": "La nuit dernière, tu ___ ton sac pour l'aéroport.",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "nuit",
+     "sac",
+     "aéroport"
+    ],
+    "cue": "« La nuit dernière » : événement daté et ponctuel → passé composé"
+   },
+   {
+    "id": "prendre.ind.pc.r1.01",
+    "text": "Tout à coup, pendant l'anniversaire, Karim ___ la parole et a donné sa réponse.",
+    "verb": "prendre",
+    "person": 2,
+    "subject": "Karim",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "anniversaire",
+     "réponse"
+    ],
+    "cue": "« Tout à coup » : événement soudain et daté → passé composé"
+   },
+   {
+    "id": "prendre.ind.pc.r1.07",
+    "text": "Est-ce que mes collègues ___ leurs écouteurs avant le colloque hier ?",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "collègue",
+     "écouteurs",
+     "colloque"
+    ],
+    "cue": "« hier » : événement ponctuel daté → passé composé"
+   },
+   {
+    "id": "prendre.ind.pc.r1.02",
+    "text": "Hier soir, quand le présentateur a annoncé l'orage, nous ___ le chemin du village très vite.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "présentateur",
+     "village",
+     "vite"
+    ],
+    "cue": "« Hier soir » : événement daté et ponctuel → passé composé"
+   },
+   {
+    "id": "prendre.ind.pc.r1.08",
+    "text": "Hier, vous ___ une photo souvenir avec la touriste ukrainienne.",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "souvenir",
+     "touriste",
+     "ukrainien"
+    ],
+    "cue": "« Hier » : événement ponctuel daté → passé composé"
+   },
+   {
+    "id": "prendre.ind.pc.r1.05",
+    "text": "Tout à coup, dans le bruit de l'aéroport, j'___ mon téléphone.",
+    "verb": "prendre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "bruit",
+     "aéroport",
+     "téléphone"
+    ],
+    "cue": "« Tout à coup » : événement soudain et daté → passé composé"
+   }
+  ],
+  "ind.imparfait": [
+   {
+    "id": "prendre.ind.imparfait.r1.12",
+    "text": "Est-ce que vous ___ vos écouteurs préférés pour aller au magasin à l'époque ?",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "écouteurs",
+     "préféré",
+     "magasin"
+    ],
+    "cue": "« à l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "prendre.ind.imparfait.r1.07",
+    "text": "Quand j'étais enfant, mon père ___ toujours une soupe chaude avant sa promenade.",
+    "verb": "prendre",
+    "person": 2,
+    "subject": "mon père",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "soupe",
+     "chaud",
+     "promenade"
+    ],
+    "cue": "« Quand j'étais enfant » : habitude passée → imparfait"
+   },
+   {
+    "id": "prendre.ind.imparfait.r1.04",
+    "text": "À l'époque, les Ukrainiens de la banlieue ___ le train pour la ville.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "les Ukrainiens de la banlieue",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "ukrainien",
+     "banlieue",
+     "ville"
+    ],
+    "cue": "« À l'époque » : habitude passée → imparfait"
+   },
+   {
+    "id": "prendre.ind.imparfait.r1.02",
+    "text": "Quand tu étais petit au village, tu ne ___ pas le temps de manger ta soupe.",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "village",
+     "temps",
+     "soupe"
+    ],
+    "cue": "« Quand tu étais petit » : habitude passée → imparfait"
+   },
+   {
+    "id": "prendre.ind.imparfait.r1.03",
+    "text": "Quand j'étais jeune, au printemps, je ___ mon café sucré au parc.",
+    "verb": "prendre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "sucré",
+     "parc",
+     "printemps"
+    ],
+    "cue": "« Quand j'étais jeune » : habitude passée → imparfait"
+   },
+   {
+    "id": "prendre.ind.imparfait.r3.04",
+    "text": "Quand nous étions petits, nous ___ le temps d'aller au musée avant le concert.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "musée",
+     "concert"
+    ],
+    "cue": "« Quand nous étions petits » : habitude passée → imparfait"
+   }
+  ],
+  "ind.futur": [
+   {
+    "id": "prendre.ind.futur.r1.07",
+    "text": "Dès que tu auras la réponse du concours, tu ___ le train pour voir ton cousin.",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "concours",
+     "réponse",
+     "cousin"
+    ],
+    "cue": "« Dès que tu auras la réponse » : événement à venir → futur simple"
+   },
+   {
+    "id": "prendre.ind.futur.r1.05",
+    "text": "Dans dix ans, mon collègue ___ le temps d'écrire une lettre à ses enfants.",
+    "verb": "prendre",
+    "person": 2,
+    "subject": "mon collègue",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "collègue",
+     "temps",
+     "lettre"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "prendre.ind.futur.r1.08",
+    "text": "Quand votre directeur vous dira la nouvelle, vous ___ une décision audacieuse.",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "directeur",
+     "audacieux"
+    ],
+    "cue": "« Quand votre directeur vous dira la nouvelle » : événement à venir → futur simple"
+   },
+   {
+    "id": "prendre.ind.futur.r1.11",
+    "text": "Dans dix ans, nous ___ le thé au parc avec nos amis.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "thé",
+     "parc",
+     "ami"
+    ],
+    "cue": "« Dans dix ans » : échéance lointaine → futur simple"
+   },
+   {
+    "id": "prendre.ind.futur.r2.06",
+    "text": "Dès que je serai libre, je ___ soin de ma santé et je marcherai lentement.",
+    "verb": "prendre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "santé",
+     "lentement"
+    ],
+    "cue": "« Dès que je serai libre » : action future après un événement → futur simple"
+   },
+   {
+    "id": "prendre.ind.futur.r4.05",
+    "text": "Dans quelques années, quand mes voisines seront libres, elles ___ l'avion pour Lisbonne.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "avion",
+     "libre"
+    ],
+    "cue": "« Dans quelques années » : projet lointain → futur simple"
+   }
+  ],
+  "subj.present": [
+   {
+    "id": "prendre.subj.present.r1.06",
+    "text": "Ce soir, il faut que le présentateur ___ la parole pour rétablir le silence.",
+    "verb": "prendre",
+    "person": 2,
+    "subject": "le présentateur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "présentateur",
+     "silence"
+    ],
+    "cue": "« Ce soir » + « il faut que » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "prendre.subj.present.r1.02",
+    "text": "Il est possible que nous ___ le train bientôt avec nos collègues ukrainiens.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "bientôt",
+     "collègue",
+     "ukrainien"
+    ],
+    "cue": "« Il est possible que » + « bientôt » : possibilité incertaine, fait à venir → subjonctif présent"
+   },
+   {
+    "id": "prendre.subj.present.r1.05",
+    "text": "Il faut que tu ___ ton cousin à l'aéroport demain tôt le matin.",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "cousin",
+     "aéroport",
+     "tôt"
+    ],
+    "cue": "« Il faut que » + « demain » : obligation future → subjonctif présent"
+   },
+   {
+    "id": "prendre.subj.present.r1.12",
+    "text": "Maintenant, il faut que vous ___ vos écouteurs et votre sac pour l'hôpital.",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "écouteurs",
+     "sac",
+     "hôpital"
+    ],
+    "cue": "« Maintenant » + « il faut que » : nécessité présente → subjonctif présent"
+   },
+   {
+    "id": "prendre.subj.present.r1.08",
+    "text": "Il faut que je ___ mon yaourt préféré au magasin ce soir.",
+    "verb": "prendre",
+    "person": 0,
+    "subject": "je",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "yaourt",
+     "préféré",
+     "magasin"
+    ],
+    "cue": "« Il faut que » + « ce soir » : obligation à venir → subjonctif présent"
+   },
+   {
+    "id": "prendre.subj.present.r3.02",
+    "text": "Il est important que mes collègues ___ part à la conférence avec le patron demain.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "conférence",
+     "patron"
+    ],
+    "cue": "« Il est important que » + « demain » : nécessité future → subjonctif présent"
+   }
+  ],
+  "subj.passe": [
+   {
+    "id": "prendre.subj.passe.r1.03",
+    "text": "C'est dommage que tu n'___ qu'un yaourt hier, à l'aéroport.",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "yaourt",
+     "aéroport"
+    ],
+    "cue": "« C'est dommage que » + « hier » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prendre.subj.passe.r1.04",
+    "text": "Bien que mon ami ___ un café sucré hier, il s'est endormi tout de suite.",
+    "verb": "prendre",
+    "person": 2,
+    "subject": "mon ami",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "ami",
+     "sucré"
+    ],
+    "cue": "« Bien que » + « hier » : concession sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prendre.subj.passe.r1.05",
+    "text": "Je suis contente que nous ___ un verre après le concours avec ma collègue, hier.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "concours",
+     "collègue"
+    ],
+    "cue": "« Je suis contente que » + « hier » : émotion sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prendre.subj.passe.r1.10",
+    "text": "Il est dommage que j'___ le train si tôt la semaine dernière, avec ma fille.",
+    "verb": "prendre",
+    "person": 0,
+    "subject": "j'",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "tôt",
+     "fille"
+    ],
+    "cue": "« Il est dommage que » + « la semaine dernière » : regret sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prendre.subj.passe.r2.03",
+    "text": "Est-ce qu'il est possible que vous ___ le bateau pour l'archipel hier, malgré le prix ?",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "archipel",
+     "prix"
+    ],
+    "cue": "« Est-ce qu'il est possible que » + « hier » : doute sur un fait passé → subjonctif passé"
+   },
+   {
+    "id": "prendre.subj.passe.r3.01",
+    "text": "Ça m'étonnerait que mes collègues ___ rendez-vous avec le patron hier.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "mes collègues",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "rendez-vous",
+     "patron"
+    ],
+    "cue": "« Ça m'étonnerait que » + « hier » : doute sur un fait passé → subjonctif passé"
+   }
+  ],
+  "cond.present": [
+   {
+    "id": "prendre.cond.present.r1.01",
+    "text": "Dans un monde idéal, le directeur ___ le temps de préparer le colloque.",
+    "verb": "prendre",
+    "person": 2,
+    "subject": "le directeur",
+    "gender": "m",
+    "number": "s",
+    "lemmas": [
+     "directeur",
+     "temps",
+     "colloque"
+    ],
+    "cue": "« Dans un monde idéal » : situation irréelle → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r4.05",
+    "text": "Si mes amies avaient plus de temps, elles ___ une décision mieux réfléchie pour leur avenir.",
+    "verb": "prendre",
+    "person": 5,
+    "subject": "elles",
+    "gender": "f",
+    "number": "p",
+    "lemmas": [
+     "décision",
+     "avenir"
+    ],
+    "cue": "« Si » + imparfait (« avaient ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r4.04",
+    "text": "Si tu avais une soirée libre, est-ce que tu ___ un verre de vin avec moi ?",
+    "verb": "prendre",
+    "person": 1,
+    "subject": "tu",
+    "gender": null,
+    "number": "s",
+    "lemmas": [
+     "libre",
+     "vin"
+    ],
+    "cue": "« Si » + imparfait (« avais ») : hypothèse → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r4.06",
+    "text": "Bon, au cas où le pont serait fermé, nous ___ un nouveau chemin.",
+    "verb": "prendre",
+    "person": 3,
+    "subject": "nous",
+    "gender": null,
+    "number": "p",
+    "lemmas": [
+     "pont",
+     "nouveau"
+    ],
+    "cue": "« au cas où » : hypothèse éventuelle → conditionnel présent"
+   },
+   {
+    "id": "prendre.cond.present.r2.05",
+    "text": "Franchement, à ma place, vous ___ le journal du matin.",
+    "verb": "prendre",
+    "person": 4,
+    "subject": "vous",
+    "gender": null,
+    "number": null,
+    "lemmas": [
+     "journal",
+     "matin"
+    ],
+    "cue": "« à ma place » : conseil hypothétique → conditionnel présent"
+   }
+  ]
+ }
+}
