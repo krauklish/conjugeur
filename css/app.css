@@ -148,3 +148,6 @@ abbr { text-decoration: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* The sentence and caption are plain text: let people select and copy them. */
+.sentence, .caption { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; }

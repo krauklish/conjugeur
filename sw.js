@@ -3,7 +3,7 @@
 // do not edit them by hand. tests/sw.test.js fails when they are stale.
 
 // <generated>
-const VERSION = 'e76a1d37be3e';
+const VERSION = '11babd87a172';
 const PRECACHE = [
   './',
   'css/app.css',
