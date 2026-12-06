@@ -189,9 +189,18 @@ export function mountPractice(container, ctx) {
   });
 
   // Tapping anywhere on the sentence focuses the blank (on iOS this is what
-  // raises the keyboard). Keep focus on mousedown so the keyboard doesn't blink.
-  sentence.addEventListener('mousedown', (e) => { if (e.target !== input) e.preventDefault(); });
-  sentence.addEventListener('click', () => { if (document.activeElement !== input) input.focus(); });
+  // raises the keyboard). Keep focus on mousedown so the keyboard doesn't blink,
+  // but only on touch screens: with a mouse, mousedown must start a selection.
+  // Touch selection (long-press) doesn't go through mousedown.
+  const coarse = matchMedia('(pointer: coarse)');
+  const hasSelection = () => !(window.getSelection()?.isCollapsed ?? true);
+  sentence.addEventListener('mousedown', (e) => {
+    if (coarse.matches && e.target !== input) e.preventDefault();
+  });
+  // A click that ends a text selection must not steal focus and clear it.
+  sentence.addEventListener('click', () => {
+    if (document.activeElement !== input && !hasSelection()) input.focus();
+  });
 
   // Swipe up (touch only) loads the next exercise, answered or not.
   const SWIPE_MIN = 60;
@@ -207,6 +216,8 @@ export function mountPractice(container, ctx) {
     const dx = t.clientX - swipe.x;
     const dy = t.clientY - swipe.y;
     swipe = null;
+    // Dragging a selection handle is not a swipe.
+    if (hasSelection()) return;
     if (dy < -SWIPE_MIN && Math.abs(dy) > Math.abs(dx) * 1.5) show(true);
   }, { passive: true });
   document.addEventListener('touchcancel', () => { swipe = null; }, { passive: true });
