@@ -67,9 +67,12 @@ export function mountPractice(container, ctx) {
     before, el('span', { class: 'blank-wrap' }, mirror, input, expected), after);
   // Verb hint while answering; once checked, the form and why it is right.
   const caption = el('div', { class: 'caption', lang: 'fr', 'aria-live': 'polite' });
-  // No submit button: the field is the only input, so Enter submits the form.
+  // The button and Enter both submit: reveal (empty field), check, next.
+  const button = el('button', { type: 'submit', class: 'btn' }, S.reveal);
+  // Keep focus in the field so the phone keyboard stays open.
+  button.addEventListener('pointerdown', (e) => e.preventDefault());
   const form = el('form', { class: 'practice', autocomplete: 'off', novalidate: true },
-    el('div', { class: 'stage' }, sentence, caption));
+    el('div', { class: 'stage' }, sentence, caption), button);
   // Zero screen: nothing to practise; the link goes to the settings view (hash routing in main.js).
   const empty = el('div', { class: 'empty-state', hidden: true },
     el('p', {}, S.empty.before, el('a', { href: '#settings' }, S.empty.link), S.empty.after));
@@ -107,6 +110,7 @@ export function mountPractice(container, ctx) {
     const line = sentence.clientWidth || Infinity; // 0 while the view is hidden
     input.style.width = `${Math.min(Math.max(base, typed) + caret, line)}px`;
     input.classList.toggle('is-filled', !!input.value);
+    button.textContent = phase === 'checked' ? S.next : input.value.trim() ? S.check : S.reveal;
   }
   // The first measure can run on the fallback font; redo it once Chivo is in.
   document.fonts?.ready.then(fit);
@@ -155,7 +159,10 @@ export function mountPractice(container, ctx) {
   }
 
   function check() {
-    const r = ctx.checker.check(current, input.value);
+    // An empty field reveals the answer, counted as a miss.
+    const r = input.value.trim()
+      ? ctx.checker.check(current, input.value)
+      : { verdict: 'wrong', expected: current.answers[0] };
     if (!r) { shake(); return; }
     // An accent-only slip counts as right: the accents are filled in.
     const right = r.verdict !== 'wrong';

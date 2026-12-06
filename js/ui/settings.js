@@ -108,7 +108,6 @@ export function mountSettings(container, ctx) {
   const none = el('button', { type: 'button' }, S.settings.none);
 
   container.append(
-    el('h1', { class: 't-display' }, S.settings.title),
     hint,
     el('section', {},
       el('div', { class: 'row' }, el('span', { }, S.settings.forms)),

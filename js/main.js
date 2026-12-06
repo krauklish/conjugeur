@@ -97,18 +97,21 @@ const VIEWS = [
   { id: 'progress', label: S.views.progress, mount: mountProgress },
 ];
 
+const NAV_ORDER = ['progress', 'practice', 'settings'];
+
 function start(root) {
-  // Hidden for now: the views are still mounted and reachable in code.
-  const nav = el('nav', { 'aria-label': S.navLabel, hidden: true });
+  const nav = el('nav', { 'aria-label': S.navLabel });
 
   const views = new Map();
   for (const v of VIEWS) {
-    const button = el('button', { type: 'button' }, v.label);
+    const button = el('button', { type: 'button', class: `nav-button nav-${v.id}`, 'aria-label': v.label },
+      el('span', { class: 'icon', 'aria-hidden': 'true' }));
     button.addEventListener('click', () => go(v.id));
-    nav.append(button);
     const container = el('main', { class: 'view', id: `view-${v.id}`, hidden: true });
     views.set(v.id, { def: v, button, container, api: null });
   }
+  // Nav order follows the Figma (progress, practice, settings), not the view order.
+  nav.append(...NAV_ORDER.map((id) => views.get(id).button));
   root.append(nav, ...[...views.values()].map((v) => v.container));
 
   let current = null;
