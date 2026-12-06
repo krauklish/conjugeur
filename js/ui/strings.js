@@ -12,7 +12,6 @@ export const S = {
   // Zero screen: the middle part links to the settings view.
   empty: { before: `Choisissez au moins un verbe et une forme `, link: 'dans les réglages', after: '.' },
   settings: {
-    title: 'Réglages',
     forms: 'Formes',
     verbs: 'Verbes',
     all: 'Tous',
@@ -20,7 +19,6 @@ export const S = {
     emptyHint: 'Choisissez au moins un verbe et une forme.',
   },
   progress: {
-    title: 'Progrès',
     none: 'Aucune réponse pour l’instant.',
     review: 'À revoir',
     dueNone: 'Rien à réviser pour l’instant.',
@@ -55,6 +53,9 @@ export const S = {
   },
   // Mood prefixes on the form chips in settings; the indicatif is never named.
   moodShort: { Subjonctif: 'Subj.', Conditionnel: 'Cond.' },
+  check: 'Vérifier',
+  reveal: 'Voir la réponse',
+  next: 'Tâche suivante',
   irregular: 'irrégulier',
   group1: '1er groupe',
   group2: '2e groupe',

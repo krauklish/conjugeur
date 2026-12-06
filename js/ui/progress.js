@@ -14,7 +14,6 @@ export function mountProgress(container, ctx) {
   const clear = el('button', { type: 'button', class: 'link t-caption' }, S.progress.clear);
 
   container.append(
-    el('h1', { class: 't-display' }, S.progress.title),
     el('section', {}, line, due),
     el('section', {}, el('div', { class: 'row' }, el('span', { }, S.progress.review)), weak),
     el('section', {},

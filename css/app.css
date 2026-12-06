@@ -37,27 +37,47 @@ button { background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-h
    above the on-screen keyboard. */
 .app {
   display: flex; flex-direction: column;
-  max-width: 620px; min-height: var(--app-h, 100dvh); margin: 0 auto;
-  padding: env(safe-area-inset-top) max(20px, env(safe-area-inset-right))
+  max-width: 600px; min-height: var(--app-h, 100dvh); margin: 0 auto;
+  padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right))
            max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
 }
 
-/* Navigation: text only, spread across the width */
-nav { display: flex; justify-content: space-between; align-items: baseline; padding: 24px 20px; }
-nav button { white-space: nowrap; transition: color .25s var(--ease); }
-nav button[aria-current="page"] { color: var(--accent); }
+/* Navigation: three 64x48 icon buttons spread across the width. Sticky, with a
+   fade so content scrolls out beneath it. */
+nav {
+  position: sticky; top: env(safe-area-inset-top); z-index: 1;
+  display: flex; justify-content: space-between; align-items: center;
+  height: 48px; flex: none; padding: 0 24px;
+  background: linear-gradient(to bottom, var(--paper) 71.875%, color-mix(in srgb, var(--paper) 0%, transparent));
+}
+.nav-button { display: flex; align-items: center; justify-content: center; width: 64px; height: 48px; transition: color .25s var(--ease); }
+.nav-button[aria-current="page"] { color: var(--accent); }
+/* Icons are masks, so they take the text colour. */
+.icon { display: block; background: currentColor; mask: var(--icon) center / contain no-repeat; -webkit-mask: var(--icon) center / contain no-repeat; }
+.nav-practice .icon { --icon: url("../icons/nav-practice.svg"); width: 15px; height: 15px; }
+.nav-settings .icon { --icon: url("../icons/nav-settings.svg"); width: 18px; height: 14px; }
+.nav-progress .icon { --icon: url("../icons/nav-progress.svg"); width: 12px; height: 13px; }
+
+/* Button: outlined pill, border at 50% ink */
+.btn {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; height: 48px; flex: none;
+  border: 1px solid color-mix(in srgb, var(--ink) 50%, transparent); border-radius: 72px;
+  transition: border-color .2s var(--ease);
+}
+@media (hover: hover) { .btn:hover { border-color: var(--ink); } }
 
 /* Views: cross-fade */
-.view { padding-top: 36px; transition: opacity .2s var(--ease), transform .2s var(--ease); }
+.view { padding-top: 24px; transition: opacity .2s var(--ease), transform .2s var(--ease); }
 .view.is-leaving, .view.is-entering { opacity: 0; transform: translateY(6px); }
 
-/* Practice: sentence + caption centred; Enter submits, there is no button */
+/* Practice: sentence + caption centred, button at the bottom */
 #view-practice { padding-top: 0; }
 #view-practice:not([hidden]) { flex: 1; display: flex; flex-direction: column; }
 .practice { flex: 1; display: flex; flex-direction: column; }
 .stage {
   flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 24px;
-  text-align: center; padding-bottom: 24px;
+  text-align: center;
 }
 .sentence { transition: opacity .18s var(--ease), transform .18s var(--ease); }
 .sentence.is-out { opacity: 0; transform: translateY(-10px); }
