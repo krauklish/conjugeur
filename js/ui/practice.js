@@ -162,6 +162,19 @@ export function mountPractice(container, ctx) {
     void input.offsetWidth;
     input.classList.remove('is-resetting');
     form.className = 'practice';
+    setSpeak(null);
+  }
+
+  // Once checked, the nav button reads the full correct sentence with the system voice.
+  function setSpeak(text) {
+    const can = text && 'speechSynthesis' in window;
+    ctx.speak = can ? () => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'fr-FR';
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+    } : null;
+    ctx.onSpeakChange?.();
   }
 
   function show(animate) {
@@ -208,6 +221,7 @@ export function mountPractice(container, ctx) {
     const shown = current;
     title.addEventListener('click', () => conjugationDialog(ctx, shown));
     caption.replaceChildren(line(title), ...(cue ? [line(...cue.map((p) => (p.italic ? el('em', {}, p.text) : p.text)))] : []));
+    setSpeak(`${current.before}${current.answers[0]}${current.after}`);
     form.className = `practice is-checked ${right ? 'is-correct' : 'is-wrong'}`;
     if (!right) shake();
     // The answer counts for the verb's conjugation pattern, not for the verb.
