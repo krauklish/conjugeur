@@ -56,6 +56,7 @@ export const S = {
   check: 'Vérifier',
   reveal: 'Voir la réponse',
   next: 'Tâche suivante',
+  close: 'Fermer',
   irregular: 'irrégulier',
   group1: '1er groupe',
   group2: '2e groupe',
