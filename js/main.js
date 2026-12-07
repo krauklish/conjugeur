@@ -19,6 +19,7 @@ import { createPatterns } from './core/patterns.js';
 import { rekeyStats, rekeyState } from './core/rekey.js';
 import { el, nextFrame } from './ui/dom.js';
 import { S } from './ui/strings.js';
+import { createConjugator } from './core/conjugator.js';
 import { mountPractice } from './ui/practice.js';
 import { mountSettings } from './ui/settings.js';
 import { mountProgress } from './ui/progress.js';
@@ -50,6 +51,7 @@ const ctx = {
   // Pre-written sentences for the patterns that have them; the others use the generator.
   corpus: createCorpus({ packs: CORPUS, verbs: VERBS }),
   checker: createChecker({ verbs: VERBS }),
+  conjugator: createConjugator(VERBS),
   selection: store.loadSelection(ALL_VERBS, ALL_FORM_IDS),
 };
 

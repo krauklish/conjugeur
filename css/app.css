@@ -171,3 +171,17 @@ abbr { text-decoration: none; }
 
 /* The sentence and caption are plain text: let people select and copy them. */
 .sentence, .caption { -webkit-user-select: text; user-select: text; -webkit-touch-callout: default; }
+
+/* Result line « parler · imparfait »: a button that opens the conjugation. */
+.verb-link { text-decoration: underline; text-decoration-thickness: from-font; text-underline-position: from-font; }
+.conj-dialog {
+  width: min(560px, calc(100% - 40px)); max-height: calc(100dvh - 40px); padding: 20px;
+  border: 1px solid var(--ink); background: var(--paper); color: var(--ink);
+  flex-direction: column; gap: 24px; margin: auto;
+}
+.conj-dialog[open] { display: flex; }
+.conj-dialog::backdrop { background: color-mix(in srgb, var(--paper) 80%, transparent); }
+.conj { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 24px; }
+.conj section { gap: 8px; }
+.conj ul { list-style: none; padding: 0; }
+.conj .is-current h2, .conj .is-current li { color: var(--accent); }

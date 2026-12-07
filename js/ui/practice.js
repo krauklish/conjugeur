@@ -1,7 +1,8 @@
 // Practice view: one sentence with an inline blank, check, feedback, next.
 
 import { el, nextFrame } from './dom.js';
-import { S, formName, cueParts, verbHint } from './strings.js';
+import { S, formName, formTitle, cueParts, verbHint } from './strings.js';
+import { startsWithVowelSound } from '../core/french.js';
 import { pick, record, pairKey, advanceCursor } from '../core/scheduler.js';
 
 const SWAP_MS = 180;
@@ -50,6 +51,35 @@ export function drawExercise(ctx, previous, isAvailable, lastVerbs = new Map()) 
     ex = again;
   }
   return ex;
+}
+
+const PRONOUNS = ['je', 'tu', 'il', 'nous', 'vous', 'ils'];
+
+// Dialog with every form of a verb: one block per tense, the current one in accent.
+function conjugationDialog(ctx, ex) {
+  const body = el('div', { class: 'conj' });
+  for (const f of ctx.allForms) {
+    const rows = PRONOUNS.map((pr, person) => {
+      const answers = ctx.conjugator.conjugate(ex.infinitive, f.id, { person });
+      if (!answers) return null;
+      const text = answers.join(' / ');
+      const subject = pr === 'je' && startsWithVowelSound(text) ? "j’" : `${pr} `;
+      return el('li', {}, subject + text.replaceAll("'", '’'));
+    }).filter(Boolean);
+    if (!rows.length) continue;
+    body.append(el('section', { class: f.id === ex.formId ? 'is-current' : '' },
+      el('h2', { class: 't-caption' }, formTitle(f.id)), el('ul', {}, ...rows)));
+  }
+  const close = el('button', { type: 'button', class: 'btn' }, S.close);
+  const dlg = el('dialog', { class: 'conj-dialog', lang: 'fr', 'aria-label': ex.infinitive },
+    el('h1', { class: 't-caption' }, verbHint(ex.infinitive, ctx.verbGroups.get(ex.infinitive))), body, close);
+  close.addEventListener('click', () => dlg.close());
+  // A tap on the backdrop (the dialog element itself) closes it.
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('close', () => dlg.remove());
+  document.body.append(dlg);
+  dlg.showModal();
+  body.querySelector('.is-current')?.scrollIntoView({ block: 'center' });
 }
 
 export function mountPractice(container, ctx) {
@@ -174,7 +204,10 @@ export function mountPractice(container, ctx) {
     fit();
     const cue = cueParts(current.cue);
     const name = formName(current.formId);
-    caption.replaceChildren(line(name), ...(cue ? [line(...cue.map((p) => (p.italic ? el('em', {}, p.text) : p.text)))] : []));
+    const title = el('button', { type: 'button', class: 'verb-link' }, `${current.infinitive} · ${name}`);
+    const shown = current;
+    title.addEventListener('click', () => conjugationDialog(ctx, shown));
+    caption.replaceChildren(line(title), ...(cue ? [line(...cue.map((p) => (p.italic ? el('em', {}, p.text) : p.text)))] : []));
     form.className = `practice is-checked ${right ? 'is-correct' : 'is-wrong'}`;
     if (!right) shake();
     // The answer counts for the verb's conjugation pattern, not for the verb.
