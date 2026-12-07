@@ -108,7 +108,10 @@ function start(root) {
   for (const v of VIEWS) {
     const button = el('button', { type: 'button', class: `nav-button nav-${v.id}`, 'aria-label': v.label },
       el('span', { class: 'icon', 'aria-hidden': 'true' }));
-    button.addEventListener('click', () => go(v.id));
+    button.addEventListener('click', () => {
+      // Practice view, answer shown: the middle button reads the sentence aloud.
+      if (v.id === 'practice' && speakMode()) ctx.speak(); else go(v.id);
+    });
     const container = el('main', { class: 'view', id: `view-${v.id}`, hidden: true });
     views.set(v.id, { def: v, button, container, api: null });
   }
@@ -117,6 +120,15 @@ function start(root) {
   root.append(nav, ...[...views.values()].map((v) => v.container));
 
   let current = null;
+  const speakMode = () => current === 'practice' && !!ctx.speak;
+  // The practice button shows a speaker instead of the cursor while it can speak.
+  const practiceButton = views.get('practice').button;
+  const updateSpeak = () => {
+    const on = speakMode();
+    practiceButton.classList.toggle('is-speak', on);
+    practiceButton.setAttribute('aria-label', on ? S.speak : S.views.practice);
+  };
+  ctx.onSpeakChange = updateSpeak;
   function mountIfNeeded(entry) {
     if (!entry.api) entry.api = entry.def.mount(entry.container, ctx) ?? {};
   }
@@ -146,12 +158,14 @@ function start(root) {
     mark(id);
     if (!current) {
       current = id;
+      updateSpeak();
       to.container.hidden = false;
       mountIfNeeded(to);
       return;
     }
     const from = views.get(current);
     current = id;
+    updateSpeak();
     from.container.classList.add('is-leaving');
     setTimeout(() => {
       from.container.hidden = true;

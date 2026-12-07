@@ -185,3 +185,6 @@ abbr { text-decoration: none; }
 .conj section { gap: 8px; }
 .conj ul { list-style: none; padding: 0; }
 .conj .is-current h2, .conj .is-current li { color: var(--accent); }
+
+/* Answer shown: the practice button becomes a speaker that reads the sentence. */
+.nav-practice.is-speak .icon { --icon: url("../icons/nav-speak.svg"); width: 20px; height: 17px; }

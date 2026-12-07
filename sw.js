@@ -3,7 +3,7 @@
 // do not edit them by hand. tests/sw.test.js fails when they are stale.
 
 // <generated>
-const VERSION = '756ec9bfefd6';
+const VERSION = '960f7959ed01';
 const PRECACHE = [
   './',
   'css/app.css',
@@ -16,6 +16,7 @@ const PRECACHE = [
   'icons/nav-practice.svg',
   'icons/nav-progress.svg',
   'icons/nav-settings.svg',
+  'icons/nav-speak.svg',
   'index.html',
   'js/config.js',
   'js/core/checker.js',

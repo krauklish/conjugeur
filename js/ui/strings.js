@@ -57,6 +57,7 @@ export const S = {
   reveal: 'Voir la réponse',
   next: 'Tâche suivante',
   close: 'Fermer',
+  speak: 'Écouter la phrase',
   irregular: 'irrégulier',
   group1: '1er groupe',
   group2: '2e groupe',
