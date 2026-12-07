@@ -167,6 +167,7 @@ export function mountPractice(container, ctx) {
 
   // Once checked, the nav button reads the full correct sentence with the system voice.
   function setSpeak(text) {
+    if (!text && 'speechSynthesis' in window) speechSynthesis.cancel(); // the sentence is gone
     const can = text && 'speechSynthesis' in window;
     ctx.speak = can ? () => {
       const u = new SpeechSynthesisUtterance(text);
@@ -182,7 +183,7 @@ export function mountPractice(container, ctx) {
     current = ex;
     form.hidden = !ex;
     empty.hidden = !!ex;
-    if (!ex) return;
+    if (!ex) { setSpeak(null); return; }
     if (!animate) { paint(ex); input.focus(); return; }
     // The same input keeps focus during the swap so the phone keyboard stays open.
     sentence.classList.add('is-out');
